@@ -1,20 +1,23 @@
 {
   "total": 12,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 1994,
   "assuntos": [
     {
       "titulo": "Caso Eliseu Resende",
       "data_evento": "1994-01-01",
-      "data_iso": "1994-01-01T00:00:00.000Z",
+      "data_iso": "1994-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1994"
+        "1994",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Irregularidades em Minas Gerais.",
       "relevancia": "media",
@@ -23,9 +26,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -36,12 +37,15 @@
     {
       "titulo": "Caso Ricupero",
       "data_evento": "1994-01-01",
-      "data_iso": "1994-01-01T00:00:00.000Z",
+      "data_iso": "1994-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1994"
+        "1994",
+        "sem-padrao",
+        "D11",
+        "G3"
       ],
       "descricao": "Declarações vazadas sobre economia (Escândalo das Parabólicas).",
       "relevancia": "media",
@@ -50,9 +54,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -63,12 +65,15 @@
     {
       "titulo": "Compra e Venda dos Mandatos dos Deputados do PSD",
       "data_evento": "1994-01-01",
-      "data_iso": "1994-01-01T00:00:00.000Z",
+      "data_iso": "1994-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1994"
+        "1994",
+        "sem-padrao",
+        "D11",
+        "G2"
       ],
       "descricao": "Corrupção em mandatos.",
       "relevancia": "media",
@@ -77,9 +82,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -90,12 +93,15 @@
     {
       "titulo": "Escândalo da Administração de Antônio Carlos Magalhães",
       "data_evento": "1994-01-01",
-      "data_iso": "1994-01-01T00:00:00.000Z",
+      "data_iso": "1994-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1994"
+        "1994",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Corrupção na BA.",
       "relevancia": "media",
@@ -104,9 +110,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -117,12 +121,15 @@
     {
       "titulo": "Escândalo da Administração de Roberto Requião",
       "data_evento": "1994-01-01",
-      "data_iso": "1994-01-01T00:00:00.000Z",
+      "data_iso": "1994-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1994"
+        "1994",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Corrupção no PR.",
       "relevancia": "media",
@@ -131,9 +138,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -144,12 +149,15 @@
     {
       "titulo": "Escândalo da Colac",
       "data_evento": "1994-01-01",
-      "data_iso": "1994-01-01T00:00:00.000Z",
+      "data_iso": "1994-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1994"
+        "1994",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Fraudes no RS.",
       "relevancia": "media",
@@ -158,9 +166,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -171,12 +177,15 @@
     {
       "titulo": "Escândalo da Estacom",
       "data_evento": "1994-01-01",
-      "data_iso": "1994-01-01T00:00:00.000Z",
+      "data_iso": "1994-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1994"
+        "1994",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Fraudes em Tocantins.",
       "relevancia": "media",
@@ -185,9 +194,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -198,12 +205,15 @@
     {
       "titulo": "Escândalo da Paubrasil",
       "data_evento": "1994-01-01",
-      "data_iso": "1994-01-01T00:00:00.000Z",
+      "data_iso": "1994-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1994"
+        "1994",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Fraudes em engenharia.",
       "relevancia": "media",
@@ -212,9 +222,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -225,12 +233,15 @@
     {
       "titulo": "Escândalo da Prefeitura de Natal",
       "data_evento": "1994-01-01",
-      "data_iso": "1994-01-01T00:00:00.000Z",
+      "data_iso": "1994-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1994"
+        "1994",
+        "P05",
+        "D05",
+        "G3"
       ],
       "descricao": "Corrupção no RN.",
       "relevancia": "media",
@@ -239,9 +250,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -252,12 +261,15 @@
     {
       "titulo": "Escândalo da Telemig",
       "data_evento": "1994-01-01",
-      "data_iso": "1994-01-01T00:00:00.000Z",
+      "data_iso": "1994-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1994"
+        "1994",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Corrupção em telecomunicações em MG.",
       "relevancia": "media",
@@ -266,9 +278,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -279,25 +289,27 @@
     {
       "titulo": "Escândalo do INAMPS",
       "data_evento": "1994-01-01",
-      "data_iso": "1994-01-01T00:00:00.000Z",
+      "data_iso": "1994-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1994"
+        "1994",
+        "P05",
+        "D05",
+        "G2"
       ],
-      "descricao": "Desvios na previdência social.",
+      "descricao": "O Escândalo do INAMPS premiou alguns, enriquecendo-os ilicitamente às custas da desgraça das camadas mais pobres da sociedade brasileira. A fraude é destacada como crime doloso, que condenou aqueles que tinham como único recurso de sobrevivência a Previdência Social.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://en.wikipedia.org/wiki/List_of_scandals_in_Brazil",
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm",
-        "https://promilitares.com.br/concursos-militares/conteudo/governo-itamar-franco-1992-1994/"
+        "https://promilitares.com.br/concursos-militares/conteudo/governo-itamar-franco-1992-1994/",
+        "https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_do_INAMPS"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -308,13 +320,15 @@
     {
       "titulo": "Operação Rio I",
       "data_evento": "1994-01-01",
-      "data_iso": "1994-01-01T00:00:00.000Z",
+      "data_iso": "1994-01-01T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "seguranca-publica",
         "trafico-de-drogas",
-        "seguranca-publica"
+        "sem-padrao",
+        "D07",
+        "G3"
       ],
       "descricao": "1994-01-01-Rio de Janeiro, RJ-tráfico de drogas-segurança pública",
       "relevancia": "media",
@@ -330,7 +344,7 @@
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
-      "fonte_arquivo": "_posts\\operacoes\\1994-01-01-operacao-rio-i.md",
+      "fonte_arquivo": "_posts\\operacoes\\1994-10-01-operacao-rio-i.md",
       "id": 81
     }
   ]

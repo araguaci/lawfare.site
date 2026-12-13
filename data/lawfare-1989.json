@@ -1,20 +1,23 @@
 {
   "total": 2,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 1989,
   "assuntos": [
     {
       "titulo": "Escândalo do Contrabando das Pedras Preciosas",
       "data_evento": "1989-01-01",
-      "data_iso": "1989-01-01T00:00:00.000Z",
+      "data_iso": "1989-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-sarney",
-        "1989"
+        "1989",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Contrabando ilegal de gemas.",
       "relevancia": "media",
@@ -23,9 +26,7 @@
       "fontes": [
         "https://www.metropoles.com/brasil/politica-brasil/esquema-de-corrupcao-da-odebrecht-existia-desde-o-governo-sarney"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -47,7 +48,10 @@
         "estrutura-organizacional",
         "sistema-prisional",
         "origem-pcc",
-        "crime-transnacional"
+        "crime-transnacional",
+        "sem-padrao",
+        "D07",
+        "G2"
       ],
       "descricao": "Investigações brasileiras e italianas documentam que os irmãos Torsi, membros da ʼNdrangheta presos no Brasil entre os anos 1980 e 1990, ensinaram aos detentos paulistas os fundamentos da organização mafiosa italiana: estatuto escrito, códigos de conduta, disciplina interna rígida, sintonias (núcleos divididos por atividade e território) e gestão financeira sustentável. Essas estruturas tornaram-se a espinha dorsal do PCC. Renato Torsi foi extraditado à Itália em outubro de 1994; seu irmão, no ano seguinte. Ambos mantiveram contato escrito com liderança do PCC após saída do Brasil. A origem organizacional do PCC tem DNA mafioso italiano documentado — não é coincidência estrutural, é transferência direta de conhecimento.",
       "relevancia": "alta",

@@ -1,20 +1,23 @@
 {
   "total": 13,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 2001,
   "assuntos": [
     {
       "titulo": "Caso Antônio Fernando Guimarães",
       "data_evento": "2001-01-01",
-      "data_iso": "2001-01-01T00:00:00.000Z",
+      "data_iso": "2001-01-01T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
         "judiciario",
-        "minas-gerais"
+        "minas-gerais",
+        "sem-padrao",
+        "D03",
+        "G2"
       ],
       "descricao": "Desembargador teve aluguel de apartamento de luxo pago por escritório de advocacia em troca de decisões favoráveis.Antônio Fernando GuimarãesEscritório Vilhena&Vilhena",
       "relevancia": "media",
@@ -23,9 +26,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$ 37 mi",
@@ -36,12 +37,15 @@
     {
       "titulo": "Caso Toninho do PT",
       "data_evento": "2001-01-01",
-      "data_iso": "2001-01-01T00:00:00.000Z",
+      "data_iso": "2001-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2001"
+        "2001",
+        "sem-padrao",
+        "D00",
+        "G3"
       ],
       "descricao": "Assassinato de prefeito.",
       "relevancia": "media",
@@ -50,9 +54,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -63,12 +65,15 @@
     {
       "titulo": "CPI do Crime Organizado",
       "data_evento": "2001-01-01",
-      "data_iso": "2001-01-01T00:00:00.000Z",
+      "data_iso": "2001-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "2001"
+        "2001",
+        "sem-padrao",
+        "D00",
+        "G0"
       ],
       "descricao": "Crime organizado.",
       "relevancia": "media",
@@ -79,9 +84,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -92,12 +95,16 @@
     {
       "titulo": "Escândalo da Administração de Mão Santa",
       "data_evento": "2001-01-01",
-      "data_iso": "2001-01-01T00:00:00.000Z",
+      "data_iso": "2001-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "2001"
+        "2001",
+        "P05",
+        "D05",
+        "D11",
+        "G3"
       ],
       "descricao": "Corrupção no PI.",
       "relevancia": "media",
@@ -107,9 +114,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -120,12 +125,15 @@
     {
       "titulo": "Escândalo da Banda Podre",
       "data_evento": "2001-01-01",
-      "data_iso": "2001-01-01T00:00:00.000Z",
+      "data_iso": "2001-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "2001"
+        "2001",
+        "sem-padrao",
+        "D07",
+        "G3"
       ],
       "descricao": "Corrupção policial.",
       "relevancia": "media",
@@ -135,9 +143,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -148,12 +154,15 @@
     {
       "titulo": "Escândalo da Quebra do Sigilo do Painel do Senado",
       "data_evento": "2001-01-01",
-      "data_iso": "2001-01-01T00:00:00.000Z",
+      "data_iso": "2001-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "2001"
+        "2001",
+        "sem-padrao",
+        "D11",
+        "G3"
       ],
       "descricao": "Violação de sigilo em votações.",
       "relevancia": "media",
@@ -164,9 +173,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "Senado"
       ],
@@ -179,12 +186,15 @@
     {
       "titulo": "Escândalo da Sudam",
       "data_evento": "2001-01-01",
-      "data_iso": "2001-01-01T00:00:00.000Z",
+      "data_iso": "2001-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "2001"
+        "2001",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Desvios na Superintendência da Amazônia.",
       "relevancia": "media",
@@ -195,9 +205,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$ 2 bilhões",
@@ -208,12 +216,15 @@
     {
       "titulo": "Escândalo da Sudene",
       "data_evento": "2001-01-01",
-      "data_iso": "2001-01-01T00:00:00.000Z",
+      "data_iso": "2001-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "2001"
+        "2001",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Fraudes no Nordeste.",
       "relevancia": "media",
@@ -224,9 +235,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$ 1\n",
@@ -237,12 +246,15 @@
     {
       "titulo": "Escândalo da Transbrasil",
       "data_evento": "2001-01-01",
-      "data_iso": "2001-01-01T00:00:00.000Z",
+      "data_iso": "2001-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "2001"
+        "2001",
+        "P05",
+        "D05",
+        "G3"
       ],
       "descricao": "Favorecimentos à companhia aérea.",
       "relevancia": "media",
@@ -252,9 +264,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -265,12 +275,15 @@
     {
       "titulo": "Escândalos no Senado em 2001",
       "data_evento": "2001-01-01",
-      "data_iso": "2001-01-01T00:00:00.000Z",
+      "data_iso": "2001-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "2001"
+        "2001",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Múltiplos casos.",
       "relevancia": "media",
@@ -280,9 +293,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "Senado"
       ],
@@ -295,12 +306,15 @@
     {
       "titulo": "Forças Armadas Compram Equipamentos De Luxo",
       "data_evento": "2001-01-01",
-      "data_iso": "2001-01-01T00:00:00.000Z",
+      "data_iso": "2001-01-01T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "equipamentos-luxo",
-        "gastos"
+        "gastos",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2001-01-01-Brasília, DF-militar-equipamentos",
       "relevancia": "media",
@@ -320,38 +334,44 @@
     {
       "titulo": "Operação Sanguessugas",
       "data_evento": "2001-01-01",
-      "data_iso": "2001-01-01T00:00:00.000Z",
+      "data_iso": "2001-01-01T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
         "fraude-saude",
-        "corrupcao"
+        "P05",
+        "D05",
+        "G2"
       ],
-      "descricao": "2001-01-01-Brasília, DF-fraude saúde-corrupção",
+      "descricao": "O escândalo dos sanguessugas, também conhecido como máfia das ambulâncias, foi um escândalo de corrupção que estourou em 2006 devido à descoberta de uma quadrilha que tinha como objetivo desviar dinheiro público destinado à compra de ambulâncias. Entre seus principais envolvidos estavam os ex-deputados Ronivon Santiago, Carlos Rodrigues, Cabo Júlio e Cleuber Brandão Carneiro.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "N/A"
+        "N/A",
+        "https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_dos_Sanguessugas"
       ],
       "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
-      "fonte_arquivo": "_posts\\operacoes\\2001-01-01-operacao-sanguessugas.md",
+      "fonte_arquivo": "_posts\\operacoes\\2006-05-04-operacao-sanguessugas.md",
       "id": 138
     },
     {
       "titulo": "Crime Organizado E Prisões No Brasil",
       "data_evento": "2001-05-01",
-      "data_iso": "2001-05-01T00:00:00.000Z",
+      "data_iso": "2001-05-01T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
         "prisoes",
-        "atuacao-global"
+        "atuacao-global",
+        "sem-padrao",
+        "D07",
+        "G0"
       ],
       "descricao": "2001-05-01-Brasil-Crime Organizado-Sistema Prisional",
       "relevancia": "media",
@@ -361,14 +381,7 @@
         "https://www2.mppa.mp.br/sistemas/gcsubsites/upload/60/O%2520Crime%2520Organizado%2520e%2520as%2520pris%25C3%2583%25C2%25B5es%2520no%2520Brasil%281%29.pdf",
         "https://www.camara.leg.br/radio/programas/271725-especial-presidios-a-historia-das-faccoes-criminosas-brasileiras-05-50/"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",

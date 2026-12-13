@@ -1,20 +1,23 @@
 {
-  "total": 26,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "total": 30,
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 2017,
   "assuntos": [
     {
       "titulo": "Congresso Compra Móveis",
       "data_evento": "2017-01-01",
-      "data_iso": "2017-01-01T00:00:00.000Z",
+      "data_iso": "2017-01-01T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "moveis-luxo",
-        "gastos-legislativos"
+        "gastos-legislativos",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2017-01-01-Brasília, DF-legislativo-mobilia",
       "relevancia": "media",
@@ -34,12 +37,15 @@
     {
       "titulo": "Esquema de venda de sentenças (TRF‑5)",
       "data_evento": "2017-01-01",
-      "data_iso": "2017-01-01T00:00:00.000Z",
+      "data_iso": "2017-01-01T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
         "judiciario",
-        "rn"
+        "rn",
+        "sem-padrao",
+        "D03",
+        "G2"
       ],
       "descricao": "Desembargador aposentado e outros envolvidos condenados por exploração de prestígio✧  falsidade ideológica✧  lavagem de dinheiro✧  associação criminosa entre 2015–2017.Desembargador Francisco Barros Dias (aposentado)outros seis acusados",
       "relevancia": "media",
@@ -48,9 +54,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -61,7 +65,7 @@
     {
       "titulo": "Fraude em Sentença BRINK MOBIL - Operação Calvário",
       "data_evento": "2017-01-01",
-      "data_iso": "2017-01-01T00:00:00.000Z",
+      "data_iso": "2017-01-01T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
@@ -82,7 +86,10 @@
         "denuncias-pelo-mp-pb",
         "nomeacao-do-advogado-a-cargo-publico-como-recompensa",
         "gravidade-alta",
-        "judiciario"
+        "judiciario",
+        "P05",
+        "D03",
+        "G3"
       ],
       "descricao": "\"Esquema para obter sentença judicial permitindo retomada de contrato suspenso da empresa BRINK MOBIL, envolvendo o procurador-geral do estado.\"",
       "relevancia": "media",
@@ -93,17 +100,7 @@
         "https://g1.globo.com/pb/paraiba/noticia/2020/01/14/operacao-calvario-investiga-esquema-de-corrupcao-na-paraiba.ghtml",
         "https://www.estadao.com.br/blogs/blog/wp-content/uploads/sites/41/2020/06/denuncia-corrupcao-fraude-e-peculato-contrato-012011-sem-qualificacao_050620202443.pdf"
       ],
-      "pessoas_envolvidas": [
-        "Resumo",
-        "Setor",
-        "Localidade",
-        "Contexto Político",
-        "Dados Financeiros",
-        "Atores",
-        "Vítimas Principais",
-        "Desdobramentos",
-        "Status Atual"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$ 0, ",
@@ -114,12 +111,15 @@
     {
       "titulo": "Tj Pr Compra Poltronas",
       "data_evento": "2017-01-01",
-      "data_iso": "2017-01-01T00:00:00.000Z",
+      "data_iso": "2017-01-01T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "poltronas-luxo",
-        "moveis"
+        "moveis",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2017-01-01-Curitiba, PR-judiciario-mobilia",
       "relevancia": "media",
@@ -137,16 +137,67 @@
       "id": 389
     },
     {
+      "titulo": "CCCC (China Communications Construction) assume o controle da Concremat — 80% por R$ 350 milhões, porta de entrada da estatal chinesa na engenharia brasileira pós-Lava Jato",
+      "data_evento": "2017-01-10",
+      "data_iso": "2017-01-10T12:00:00.000Z",
+      "categoria": "dragao-onca",
+      "tags": [
+        "dragao-onca",
+        "china",
+        "cccc",
+        "lava-jato",
+        "engenharia",
+        "suntzu",
+        "sem-padrao",
+        "D02",
+        "G2"
+      ],
+      "descricao": "Em 10/jan/2017 os acionistas da Concremat Engenharia, assessorados pela RGS Partners, concluem a venda do controle à China Communications Construction Company (CCCC), estatal chinesa. Segundo a Bloomberg Línea (abr/2022), a CCCC adquiriu 80% da empresa por R$ 350 milhões; a família fundadora (terceira geração) seguiu na gestão. A mesma reportagem descreve a Concremat como plataforma de entrada da CCCC na América Latina e registra que ela cresceu no espaço deixado pelas grandes empreiteiras atingidas pela Lava Jato: a Odebrecht (Novonor) passou de operações em 21 países latino-americanos em 2017 para 11; a Andrade Gutierrez, de 17 para 8. Faturamento da Concremat em 2021: R$ 795 milhões (+20%).",
+      "relevancia": "alta",
+      "impacto_diplomatico": "A CCCC, que entra no país via Concremat, aparece depois na Ferrovia do Pará (id_1654, id_1655), na Ponte Salvador–Itaparica (id_1719, id_1725) e na agenda do Ministério de Portos em Pequim (ago/2026).",
+      "tipo_escandalo": "mecanismo_sistemico",
+      "fontes": [
+        "https://world-ma.com/transactions/detail/news/concremat-sells-a-controlling-stake-to-the-chinese-cccc",
+        "https://www.bloomberglinea.com/br-pt/concremat-cresce-no-vacuo-das-grandes-empreiteiras-apos-a-lava-jato/",
+        "https://www.clbrief.com/brazilian-engineering-company-owned-by-chinas-cccc-with-usd-2-8-billion-in-projects-pipeline"
+      ],
+      "pessoas_envolvidas": [
+        "Eduardo Viegas (vice-presidente da Concremat, fonte da Bloomberg Línea)"
+      ],
+      "instituicoes_envolvidas": [
+        "CCCC",
+        "Concremat Engenharia",
+        "RGS Partners"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 350 milhões (80%)",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\dragao-onca\\2017-01-10-id2026-cccc-china-communications-construction-assume-o-controle-da-concremat-80-por-r-3.md",
+      "id": 2026,
+      "connections": [
+        385,
+        1654,
+        1655,
+        1719,
+        1725
+      ],
+      "lacuna_investigativa": "Data de assinatura do acordo (anterior ao closing de 10/jan/2017) e aprovação do CADE não localizadas. Verificar se o percentual de 80% foi atingido no closing ou em etapas.",
+      "analise": "ev-confirmed (aquisição e valor, duas fontes). ev-inference (leitura Sun Tzu): a aquisição ocorre 20 dias após o acordo da Odebrecht com o DOJ/Suíça/Brasil (id_385, 21/dez/2016). Não há evidência de coordenação; o que o corpus documenta é coincidência temporal entre a destruição de valor das campeãs nacionais e a entrada de capital estatal chinês em ativos de engenharia e energia a preços de crise."
+    },
+    {
       "titulo": "Jantar com Temer",
       "data_evento": "2017-01-22",
-      "data_iso": "2017-01-22T00:00:00.000Z",
+      "data_iso": "2017-01-22T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "palacio-do-jaburu",
         "brasilia",
-        "brasil"
+        "brasil",
+        "P03",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -164,13 +215,108 @@
       "id": 390
     },
     {
+      "titulo": "State Grid conclui a aquisição de 31,6% da CPFL Energia (R$ 8,1 bi) de Camargo Corrêa e fundos de pensão — controle da distribuidora passa a estatal chinesa sob a SASAC",
+      "data_evento": "2017-01-23",
+      "data_iso": "2017-01-23T12:00:00.000Z",
+      "categoria": "dragao-onca",
+      "tags": [
+        "dragao-onca",
+        "china",
+        "state-grid",
+        "cpfl",
+        "lava-jato",
+        "suntzu",
+        "P10",
+        "D02",
+        "G3"
+      ],
+      "descricao": "Em 23/jan/2017 a State Grid Brazil Power Participações conclui a aquisição de participação de 31,6% na CPFL Energia (CPFE3), conforme acordo de 28/set/2016 no valor de R$ 8,1 bilhões. Vendedores listados: Camargo Corrêa S.A., Previ, Fundação CESP, Fundação Sistel, Petros e Fundação Sabesp. Com o fechamento, a CPFL passa ao controle da State Grid Corporation of China, estatal supervisionada pela SASAC do Conselho de Estado chinês, seguida de oferta pública aos minoritários (Form CB, SEC 2017).",
+      "relevancia": "alta",
+      "impacto_diplomatico": "Consolida a maior posição chinesa no setor elétrico brasileiro; a CPFL é apontada pelo CEBC como a principal investidora chinesa no Brasil em 2025 (id_2030).",
+      "tipo_escandalo": "mecanismo_sistemico",
+      "fontes": [
+        "https://uk.marketscreener.com/quote/stock/CPFL-ENERGIA-S-A-6497261/news/State-Grid-Brazil-Power-Participacoes-Ltda-State-Grid-completed-the-acquisition-of-31-6-st-35223137",
+        "https://www.sec.gov/Archives/edgar/data/0001300482/000129281417000138/cpl20170123_6k.htm",
+        "https://brasilenergia.com.br/brasilenergy/power/anti-trust-agency-approves-state-grid-cpfl-deal"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "State Grid Brazil Power Participações",
+        "State Grid Corporation of China",
+        "SASAC",
+        "CPFL Energia",
+        "Camargo Corrêa",
+        "Previ",
+        "Petros",
+        "Funcesp",
+        "Sistel",
+        "Sabesprev",
+        "CADE"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 8,1 bilhões (31,6%)",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\dragao-onca\\2017-01-23-id2027-state-grid-conclui-a-aquisicao-de-316-da-cpfl-energia-r-81-bi-de-camargo-correa.md",
+      "id": 2027,
+      "connections": [
+        1763,
+        1983
+      ],
+      "lacuna_investigativa": "Composição da participação vendida por cada acionista do bloco de controle e preço por ação de cada tranche (20-F 2017).",
+      "analise": "ev-confirmed (fechamento e valores, comunicado registrado em bolsa e 6-K na SEC). Divergência a resolver: a fatia de 23% atribuída à Camargo Corrêa em jul/2016 (id_2025) e os 31,6% do fechamento de jan/2017 não somam de forma óbvia ao bloco de controle; conferir no 20-F 2017 da CPFL a composição exata por vendedor."
+    },
+    {
+      "titulo": "Temer indica ao STF seu ministro da Justiça, Alexandre de Moraes, filiado ao PSDB até a indicação; Senado aprova por 55 a 13",
+      "data_evento": "2017-02-06",
+      "data_iso": "2017-02-06T12:00:00.000Z",
+      "categoria": "stf",
+      "tags": [
+        "stf",
+        "P13",
+        "P13-B",
+        "indicacao-judicial",
+        "nomeacao-de-confianca",
+        "alexandre-de-moraes",
+        "temer",
+        "D12",
+        "G2"
+      ],
+      "descricao": "Em 06/02/2017, Michel Temer indicou o ministro da Justiça, Alexandre de Moraes, para a vaga de Teori Zavascki, morto em acidente aéreo em janeiro. Moraes, ex-promotor do MP-SP, ex-secretário de Segurança Pública de São Paulo e ex-secretário de Transportes da capital, era filiado ao PSDB até a indicação e já passara por PMDB e DEM, cujo diretório paulista presidiu. Assumiu o Ministério da Justiça em maio de 2016, com o afastamento de Dilma Rousseff. A CCJ o aprovou por 19 a 7 após cerca de 11 horas de sabatina, e o plenário, em 22/02/2017, por 55 votos a 13. Moraes herdou os processos de Teori, exceto os da Lava Jato, redistribuídos a Edson Fachin. Posse em 22/03/2017.",
+      "relevancia": "alta",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "mecanismo_sistemico",
+      "fontes": [
+        "https://www.migalhas.com.br/quentes/253174/alexandre-de-moraes-e-indicado-para-stf",
+        "https://www2.senado.leg.br/jspui/bitstream/id/531635/1/noticia.html",
+        "https://www.conjur.com.br/?p=455824",
+        "https://diariodonordeste.verdesmares.com.br/ultima-hora/pais/senado-aprova-alexandre-de-moraes-como-novo-ministro-do-stf-1.1709251"
+      ],
+      "pessoas_envolvidas": [
+        "Michel Temer (Presidente; indicou)",
+        "Alexandre de Moraes (Indicado; ministro da Justiça licenciado)"
+      ],
+      "instituicoes_envolvidas": [
+        "Presidência da República",
+        "Senado Federal",
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\stf\\2017-02-06-temer-indica-ao-stf-seu-ministro-da-justica-alexandre-de-moraes-filiado-ao-psdb-ate-a-indi.md",
+      "id": 2086
+    },
+    {
       "titulo": "Câmara aprova conversão da MP 747/2016, permitindo regularização administrativa de concessões de rádio e TV vencidas em vez de extinção",
       "data_evento": "2017-02-21",
       "data_iso": "2017-02-21T12:00:00.000Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
-        "P06"
+        "P06",
+        "D11",
+        "D10",
+        "G2"
       ],
       "descricao": "O Plenário da Câmara dos Deputados aprovou, em 21/02/2017, o projeto de lei de conversão da MP 747/2016, que alterou as regras de renovação de outorga previstas na Lei 5.785/1972 e passou a permitir a regularização administrativa de concessões vencidas, no prazo de 90 dias, desde que o Congresso ainda não tivesse deliberado pela extinção. O governo justificou a medida pelo acúmulo de pedidos de extinção que o Executivo deveria ter enviado ao Congresso por falta de renovação tempestiva pelas próprias emissoras.",
       "relevancia": "alta",
@@ -195,14 +341,17 @@
     {
       "titulo": "Jantar com Temer, Aécio e Serra",
       "data_evento": "2017-03-16",
-      "data_iso": "2017-03-16T00:00:00.000Z",
+      "data_iso": "2017-03-16T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "casa-de-gilmar-mendes",
         "brasilia",
-        "brasil"
+        "brasil",
+        "P03",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -222,13 +371,16 @@
     {
       "titulo": "Operação Carne Fraca",
       "data_evento": "2017-03-17",
-      "data_iso": "2017-03-17T00:00:00.000Z",
+      "data_iso": "2017-03-17T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "fraude",
         "fraude-alimentar",
-        "corrupcao"
+        "corrupcao",
+        "sem-padrao",
+        "D05",
+        "G2"
       ],
       "descricao": "2017-03-17-Curitiba, PR-fraude alimentar-corrupção",
       "relevancia": "media",
@@ -249,12 +401,15 @@
     {
       "titulo": "Alesp Compra Cadeiras",
       "data_evento": "2017-04-01",
-      "data_iso": "2017-04-01T00:00:00.000Z",
+      "data_iso": "2017-04-01T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "cadeiras-luxo",
-        "moveis"
+        "moveis",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2017-04-01-São Paulo, SP-legislativo-mobilia",
       "relevancia": "media",
@@ -274,13 +429,16 @@
     {
       "titulo": "Palestra em Harvard",
       "data_evento": "2017-04-14",
-      "data_iso": "2017-04-14T00:00:00.000Z",
+      "data_iso": "2017-04-14T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "harvard",
-        "eua"
+        "eua",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -300,12 +458,15 @@
     {
       "titulo": "Habeas Corpus Para Cláudio Roberto Ferreira",
       "data_evento": "2017-05-01",
-      "data_iso": "2017-05-01T00:00:00.000Z",
+      "data_iso": "2017-05-01T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
         "guarulhos",
-        "pcc"
+        "pcc",
+        "P03",
+        "D07",
+        "G3"
       ],
       "descricao": "2017-05-01-São Paulo, SP-Roubo Qualificado-Homicídio",
       "relevancia": "media",
@@ -315,14 +476,7 @@
         "https://noticias.stf.jus.br/postsnoticias/mantida-execucao-provisoria-da-pena-de-condenado-por-roubo-a-banco-que-resultou-em-mortes/",
         "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2018/07/24/condenado-a-65-anos-de-prisao-integrante-do-pcc-e-morto-a-tiros-de-fuzil-em-sp.htm"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -335,26 +489,30 @@
     {
       "titulo": "JBS",
       "data_evento": "2017-05-01",
-      "data_iso": "2017-05-01T00:00:00.000Z",
+      "data_iso": "2017-05-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-temer",
-        "2017"
+        "2017",
+        "P05",
+        "D05",
+        "D11",
+        "G1"
       ],
-      "descricao": "Gravação de Temer aprovando suborno, delação dos irmãos Batista.",
+      "descricao": "Em 17/05/2017, O Globo revelou que Joesley Batista gravou o presidente Michel Temer, já no mandato, dando aval a pagamentos para manter Eduardo Cunha em silêncio. A delação dos irmãos Batista, com imunidade penal, foi homologada no STF; o áudio foi divulgado por ordem de Fachin em 18/05. Temer negou irregularidade e jornais questionaram a integridade da gravação.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://en.wikipedia.org/wiki/List_of_scandals_in_Brazil",
         "https://www.cfr.org/backgrounder/brazils-corruption-fallout",
-        "https://www.transparency.org/en/news/25-corruption-scandals",
-        "https://www.usnews.com/news/best-countries/articles/2017-06-19/a-timeline-of-corruption-scandals-in-brazil"
+        "http://web.archive.org/web/20261028120702/https://www.transparency.org/en/news/25-corruption-scandals",
+        "http://web.archive.org/web/20241214103002/https://www.usnews.com/news/best-countries/articles/2017-06-19/a-timeline-of-corruption-scandals-in-brazil",
+        "https://www.jb.com.br/pais/noticias/2017/05/17/dono-da-jbs-grava-temer-dando-aval-para-compra-de-silencio-de-cunha/",
+        "https://www.migalhas.com.br/quentes/259100/lava-jato-veja-a-integra-da-delacao-da-jbs"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "Câmara"
       ],
@@ -367,12 +525,15 @@
     {
       "titulo": "Liberdade Para 12 Narcotraficantes",
       "data_evento": "2017-05-01",
-      "data_iso": "2017-05-01T00:00:00.000Z",
+      "data_iso": "2017-05-01T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
         "lavagem-dinheiro",
-        "operacao-cardume"
+        "operacao-cardume",
+        "P03",
+        "D07",
+        "G2"
       ],
       "descricao": "2017-05-01-Brasil-Trafico Internacional-Organização Criminosa",
       "relevancia": "media",
@@ -382,14 +543,7 @@
         "https://www.jusbrasil.com.br/noticias/stf-manda-soltar-11-traficantes-internacionais-de-drogas/580227542",
         "https://mais.opovo.com.br/jornal/cidades/2018/05/stf-manda-soltar-11-narcotraficantes-condenados-no-ceara.html"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -400,15 +554,63 @@
       "id": 397
     },
     {
+      "titulo": "Janot argui impedimento de Gilmar Mendes no habeas corpus que soltou Eike Batista: a esposa do ministro é sócia do escritório que defende o empresário em outras causas",
+      "data_evento": "2017-05-08",
+      "data_iso": "2017-05-08T12:00:00.000Z",
+      "categoria": "stf",
+      "tags": [
+        "stf",
+        "P13",
+        "P13-C",
+        "parentes-de-ministros",
+        "escritorios-de-familia",
+        "gilmar-mendes",
+        "eike-batista",
+        "guiomar-mendes",
+        "sergio-bermudes",
+        "D12",
+        "G2"
+      ],
+      "descricao": "Em 28/04/2017, Gilmar Mendes concedeu liminar no HC 143.247 e soltou Eike Batista, preso na Lava Jato do Rio. Em 08/05/2017, o PGR Rodrigo Janot arguiu o impedimento do ministro com base no art. 144, VIII, e no art. 145, III, do CPC: a mulher de Gilmar, Guiomar Mendes, integrava o escritório Sergio Bermudes, que representava Eike em diversos processos cíveis; pediu a nulidade das decisões e a oitiva de Guiomar, Bermudes e Eike. Gilmar respondeu que o HC não tinha como advogado o escritório Bermudes. Dois dias depois do pedido de Janot, o ministro Marco Aurélio comunicou à presidência que se declarava impedido em julgamentos envolvendo advogados ou clientes do escritório Bermudes. Em outubro de 2017, a 2ª Turma confirmou a substituição da prisão de Eike por medidas alternativas, com Gilmar como relator.",
+      "relevancia": "alta",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "chokepoint_judicial",
+      "fontes": [
+        "https://www.metropoles.com/brasil/justica/janot-pede-ao-stf-que-gilmar-mendes-seja-impedido-de-julgar-eike",
+        "https://agenciabrasil.ebc.com.br/geral/noticia/2017-05/gilmar-mendes-nega-impedimento-para-julgar-liberdade-de-eike-batista",
+        "https://www.congressoemfoco.com.br/noticias/%e2%80%9co-supremo-tem-que-colocar-limites-no-gilmar-mendes%e2%80%9d-diz-jurista/",
+        "https://www.migalhas.com.br/quentes/266952/stf-confirma-a-substituicao-da-prisao-preventiva-de-eike-por-medidas-alternativas"
+      ],
+      "pessoas_envolvidas": [
+        "Gilmar Mendes (Relator do HC 143.247)",
+        "Rodrigo Janot (PGR; autor da arguição)",
+        "Guiomar Mendes (Sócia do escritório Sergio Bermudes; esposa do ministro)",
+        "Marco Aurélio Mello (Declarou-se impedido em causas do escritório Bermudes)",
+        "Eike Batista (Paciente)"
+      ],
+      "instituicoes_envolvidas": [
+        "STF",
+        "PGR"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\stf\\2017-05-08-janot-argui-impedimento-de-gilmar-mendes-no-habeas-corpus-que-soltou-eike-batista-a-esposa.md",
+      "id": 2098
+    },
+    {
       "titulo": "Caso JBS - Empréstimos BNDES",
       "data_evento": "2017-05-17",
-      "data_iso": "2017-05-17T00:00:00.000Z",
+      "data_iso": "2017-05-17T00:00:00Z",
       "categoria": "bancos",
       "tags": [
         "bancos",
         "corrupcao-financeira",
         "financeiro",
-        "nacional"
+        "nacional",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Propinas para empréstimos favorecidos do BNDES à JBS.",
       "relevancia": "media",
@@ -417,9 +619,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -430,13 +630,16 @@
     {
       "titulo": "Operação Patmos",
       "data_evento": "2017-05-18",
-      "data_iso": "2017-05-18T00:00:00.000Z",
+      "data_iso": "2017-05-18T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
         "corrupcao-presidencial",
-        "propina"
+        "propina",
+        "sem-padrao",
+        "D05",
+        "G2"
       ],
       "descricao": "2017-05-18-Brasília, DF-corrupção presidencial-propina",
       "relevancia": "media",
@@ -457,14 +660,17 @@
     {
       "titulo": "Encontro com Temer",
       "data_evento": "2017-06-27",
-      "data_iso": "2017-06-27T00:00:00.000Z",
+      "data_iso": "2017-06-27T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "casa-de-gilmar-mendes",
         "brasilia",
-        "brasil"
+        "brasil",
+        "P03",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -486,12 +692,15 @@
     {
       "titulo": "Câmara Bh Compra Poltronas",
       "data_evento": "2017-07-01",
-      "data_iso": "2017-07-01T00:00:00.000Z",
+      "data_iso": "2017-07-01T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "poltronas-luxo",
-        "gastos-municipais"
+        "gastos-municipais",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2017-07-01-Belo Horizonte, MG-legislativo-mobilia",
       "relevancia": "media",
@@ -513,12 +722,15 @@
     {
       "titulo": "Câmara Compra Camas",
       "data_evento": "2017-07-01",
-      "data_iso": "2017-07-01T00:00:00.000Z",
+      "data_iso": "2017-07-01T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "camas-luxo",
-        "moveis"
+        "moveis",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2017-07-01-Brasília, DF-legislativo-mobilia",
       "relevancia": "media",
@@ -540,13 +752,16 @@
     {
       "titulo": "Declarações contraditórias",
       "data_evento": "2017-07-05",
-      "data_iso": "2017-07-05T00:00:00.000Z",
+      "data_iso": "2017-07-05T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "brasilia",
-        "brasil"
+        "brasil",
+        "P04",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -570,8 +785,11 @@
       "categoria": "escandalos",
       "tags": [
         "escandalos",
-        "p05",
-        "p10"
+        "P05",
+        "P10",
+        "D00",
+        "D05",
+        "G4"
       ],
       "descricao": "Vale S.A., Green Metals Soluções Ambientais S.A. e Flapa Mineração e Incorporações Ltda. assinaram acordo de confidencialidade para estudos de aproveitamento do 'Estéril de Formação Ferrífera' de Jangada e Córrego do Feijão — onde estava depositada a barragem B1. O acordo tratava o material como estéril aproveitável, não como rejeito/passivo, e incluía cláusula de sigilo sobre a própria existência das tratativas (Cláusula 2.2) e obrigação de destruição de dados ao final das negociações (Cláusula Quarta).",
       "relevancia": "alta",
@@ -601,12 +819,15 @@
     {
       "titulo": "Governo Rj Licita Jatinhos",
       "data_evento": "2017-08-01",
-      "data_iso": "2017-08-01T00:00:00.000Z",
+      "data_iso": "2017-08-01T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "jatinhos-luxo",
-        "viagens"
+        "viagens",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2017-08-01-Rio de Janeiro, RJ-executivo-transporte",
       "relevancia": "media",
@@ -626,12 +847,15 @@
     {
       "titulo": "Senado Compra Cadeiras E Sofás",
       "data_evento": "2017-08-01",
-      "data_iso": "2017-08-01T00:00:00.000Z",
+      "data_iso": "2017-08-01T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "moveis-luxo",
-        "cadeiras"
+        "cadeiras",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2017-08-01-Brasília, DF-legislativo-mobilia",
       "relevancia": "media",
@@ -653,12 +877,15 @@
     {
       "titulo": "Trt Ba Licita Professores De Corrida",
       "data_evento": "2017-08-01",
-      "data_iso": "2017-08-01T00:00:00.000Z",
+      "data_iso": "2017-08-01T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "treinamento-luxo",
-        "gastos-polemicos"
+        "gastos-polemicos",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2017-08-01-Salvador, BA-judiciario-servicos",
       "relevancia": "media",
@@ -678,13 +905,16 @@
     {
       "titulo": "Entrevista sobre momentos de crise",
       "data_evento": "2017-08-30",
-      "data_iso": "2017-08-30T00:00:00.000Z",
+      "data_iso": "2017-08-30T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "brasilia",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -704,13 +934,16 @@
     {
       "titulo": "Declaração a jornalistas",
       "data_evento": "2017-09-04",
-      "data_iso": "2017-09-04T00:00:00.000Z",
+      "data_iso": "2017-09-04T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "paris",
-        "franca"
+        "franca",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -730,24 +963,26 @@
     {
       "titulo": "Caso Geddel - Bunker de R$ 51 mi",
       "data_evento": "2017-09-05",
-      "data_iso": "2017-09-05T00:00:00.000Z",
+      "data_iso": "2017-09-05T00:00:00Z",
       "categoria": "bancos",
       "tags": [
         "bancos",
         "corrupcao-financeira",
         "financeiro",
-        "bahia"
+        "bahia",
+        "sem-padrao",
+        "D05",
+        "G2"
       ],
       "descricao": "Dinheiro encontrado em apartamento ligado a Geddel, proveniente de corrupção via Caixa Econômica.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "N/A"
+        "N/A",
+        "https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Tesouro_Perdido"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$ 51 mi",

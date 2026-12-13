@@ -4,7 +4,7 @@ description: "Após 4 anos de tramitação sem votação em plenário — aprova
 date: 2024-04-09T12:00:00.000Z
 image:
   path: "/assets/solid/weight-scale.svg"
-tags: ["lawfare", "p09", "p04b"]
+tags: ["lawfare", "p09", "p04b", "d01", "d11", "g2"]
 categories: lawfare
 permalink: /posts/2024-04-09-arthur-lira-arquiva-pl-26302020-pl-das-fake-news-na-camara-dos-deputados/
 id_corpus: "1865"
@@ -58,6 +58,7 @@ Arquivamento por decisão unilateral do Presidente da Câmara, sem votação em 
 
 - [808 · Censura a Telegram por campanha contra PL das Fake News](/posts/censura-a-telegram-por-campanha-contra-pl-das-fake-news/)
 - [981 · STF determina suspensão do X (Twitter) por descumprimento de ordens jud…](/posts/stf-determina-suspensao-do-x-twitter-por-descumprimento-de-ordens-judiciais/)
+- [2115 · White paper do YouTube contra dispositivos do PL das Fake News está no…](/posts/2022-03-01-white-paper-do-youtube-contra-dispositivos-do-pl-das-fake-news-esta-no-acervo-da-usaid/)
 
 ## Lacunas investigativas
 

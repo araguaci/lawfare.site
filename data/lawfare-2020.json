@@ -1,31 +1,36 @@
 {
-  "total": 109,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "total": 111,
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 2020,
   "assuntos": [
     {
       "titulo": "Abin Espionagem Ilegal",
       "data_evento": "2020-01-01",
-      "data_iso": "2020-01-01T00:00:00.000Z",
+      "data_iso": "2020-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-bolsonaro",
-        "2020"
+        "2020",
+        "P14",
+        "D09",
+        "D08",
+        "G2"
       ],
-      "descricao": "Uso da Abin para monitorar ilegalmente adversários e família.",
+      "descricao": "Segundo o inquérito, a Abin foi aparelhada por um esquema de espionagem ilegal para atender a interesses políticos e pessoais de Bolsonaro e integrantes de sua família",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://mst.org.br/2022/10/06/17-escandalos-de-corrupcao-do-governo-bolsonaro/"
+        "https://mst.org.br/2022/10/06/17-escandalos-de-corrupcao-do-governo-bolsonaro/",
+        "https://www.opovo.com.br/noticias/politica/2025/06/17/pf-indicia-bolsonaro-carlos-e-ramagem-no-inquerito-da-abin-paralela.html",
+        "https://agenciagov.ebc.com.br/noticias/202407/policia-federal-operacao-ultima-milha-abin-espionagem-autoridades",
+        "https://www.folhape.com.br/politica/politicos-jornalistas-e-adversarios-do-governo-bolsonaro-veja/418746/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "PF"
       ],
@@ -38,23 +43,25 @@
     {
       "titulo": "Caso Witzel",
       "data_evento": "2020-01-01",
-      "data_iso": "2020-01-01T00:00:00.000Z",
+      "data_iso": "2020-01-01T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
         "judiciario",
-        "rio-de-janeiro"
+        "rio-de-janeiro",
+        "sem-padrao",
+        "D05",
+        "G2"
       ],
       "descricao": "Investigação sobre esquema de corrupção durante a gestão do ex-governador Wilson Witzel✧  com condenações de desembargadores.Wilson WitzelDesembargadores condenados",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "N/A"
+        "N/A",
+        "https://pt.wikipedia.org/wiki/Wilson_Witzel"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -65,13 +72,16 @@
     {
       "titulo": "Em 08 de janeiro de 2020, o ministro Dias Toffoli mandou notificar Weintraub por ter chamado a UNE de máfia.",
       "data_evento": "2020-01-01",
-      "data_iso": "2020-01-01T00:00:00.000Z",
+      "data_iso": "2020-01-01T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "mandou",
-        "weintraub"
+        "weintraub",
+        "sem-padrao",
+        "D01",
+        "G4"
       ],
       "descricao": "2020-01-01-cartacapital-Governo Federal-Mandou",
       "relevancia": "media",
@@ -80,11 +90,7 @@
       "fontes": [
         "https://www.cartacapital.com.br/politica/toffoli-manda-notificar-weintraub-por-ter-chamado-a-une-de-mafia/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -95,13 +101,16 @@
     {
       "titulo": "Operação Cravada",
       "data_evento": "2020-01-01",
-      "data_iso": "2020-01-01T00:00:00.000Z",
+      "data_iso": "2020-01-01T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
         "corrupcao-contratos",
-        "fraude"
+        "fraude",
+        "P05",
+        "D05",
+        "G3"
       ],
       "descricao": "2020-01-01-Porto Alegre, RS-corrupção contratos-fraude",
       "relevancia": "media",
@@ -115,7 +124,7 @@
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
-      "fonte_arquivo": "_posts\\operacoes\\2020-01-01-operacao-cravada.md",
+      "fonte_arquivo": "_posts\\operacoes\\2019-08-06-operacao-cravada.md",
       "id": 482
     },
     {
@@ -127,7 +136,10 @@
         "bancos",
         "dragao-onca",
         "china",
-        "soberania"
+        "soberania",
+        "sem-padrao",
+        "D02",
+        "G4"
       ],
       "descricao": "A fabricante chinesa BYD instala unidade fabril de baterias no PIM, iniciando trajetória de expansão que inclui, em 2024, nova linha de produção de blades (módulos de bateria de nova geração) e barramentos, e em 2026 estudos para ampliar produção de componentes para veículos elétricos.",
       "relevancia": "alta",
@@ -149,16 +161,63 @@
       "id": 1675
     },
     {
+      "titulo": "Desembargador do TJ-RJ manda Netflix retirar do ar especial de Natal do Porta dos Fundos; Toffoli suspende em dois dias e 2ª Turma do STF confirma",
+      "data_evento": "2020-01-07",
+      "data_iso": "2020-01-07T12:00:00.000Z",
+      "categoria": "justica",
+      "tags": [
+        "justica",
+        "P06",
+        "P06-C",
+        "humor-alvo-penal",
+        "porta-dos-fundos",
+        "netflix",
+        "censura-previa",
+        "satira-religiosa",
+        "D01",
+        "G3"
+      ],
+      "descricao": "Em 07/01/2020, o desembargador Benedicto Abicair, da 6ª Câmara Cível do TJ-RJ, atendeu pedido da Associação Centro Dom Bosco de Fé e Cultura e determinou que a Netflix suspendesse a exibição do 'Especial de Natal Porta dos Fundos: A Primeira Tentação de Cristo', que retrata Jesus como homossexual. O pedido já havia sido negado em primeira instância e pelo desembargador de plantão. Na decisão, Abicair disse que a retirada não era censura e que a medida serviria para 'acalmar ânimos'. Em 09/01/2020, o presidente do STF, Dias Toffoli, concedeu liminar na Reclamação ajuizada pela Netflix e restabeleceu a exibição. Em 03/11/2020, a 2ª Turma do STF, por unanimidade e com relatoria de Gilmar Mendes, cassou a decisão do TJ-RJ; o relator escreveu que a obra 'constitui mera crítica, realizada por meio de sátira, a elementos caros ao cristianismo'.",
+      "relevancia": "alta",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "abuso_processual",
+      "fontes": [
+        "https://noticias.stf.jus.br/?p=51850",
+        "https://www.conjur.com.br/?p=422487",
+        "https://www.conjur.com.br/2020-jan-08/censura-porta-fundos-absurda-fundamento//?print=1",
+        "https://www.cartacapital.com.br/?p=161414"
+      ],
+      "pessoas_envolvidas": [
+        "Benedicto Abicair (Desembargador relator; ordenou a retirada)",
+        "Dias Toffoli (Presidente do STF; liminar que restabeleceu a exibição)",
+        "Gilmar Mendes (Relator na 2ª Turma; voto que cassou a decisão)"
+      ],
+      "instituicoes_envolvidas": [
+        "TJ-RJ",
+        "STF",
+        "Netflix",
+        "Associação Centro Dom Bosco de Fé e Cultura"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\justica\\2020-01-07-desembargador-do-tj-rj-manda-netflix-retirar-do-ar-especial-de-natal-do-porta-dos-fundos-t.md",
+      "id": 2075
+    },
+    {
       "titulo": "Encontro no Planalto",
       "data_evento": "2020-02-11",
-      "data_iso": "2020-02-11T00:00:00.000Z",
+      "data_iso": "2020-02-11T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "palacio-do-planalto",
         "brasilia",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G3"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -178,13 +237,16 @@
     {
       "titulo": "Operação Último Lance",
       "data_evento": "2020-03-03",
-      "data_iso": "2020-03-03T00:00:00.000Z",
+      "data_iso": "2020-03-03T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "fraude",
         "fraude-empresarial",
-        "lavagem"
+        "lavagem",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "2020-03-03-São Paulo, SP-fraude empresarial-lavagem",
       "relevancia": "media",
@@ -207,13 +269,16 @@
     {
       "titulo": "Em 21 de março de 2020, o STF deu 30 dias para Bolsonaro responder quanto investiu no SUS.",
       "data_evento": "2020-03-21",
-      "data_iso": "2020-03-21T00:00:00.000Z",
+      "data_iso": "2020-03-21T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "prazo",
-        "bolsonaro"
+        "bolsonaro",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2020-03-21-ptsaopaulo-Governo Federal-Prazo",
       "relevancia": "media",
@@ -222,11 +287,7 @@
       "fontes": [
         "https://www.ptsaopaulo.org.br/noticias/em-resposta-a-acao-do-pt-bolsonaro-tera-de-dizer-ao-stf-quanto-cortou-do-sus/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -239,26 +300,25 @@
     {
       "titulo": "Em 22 de março de 2020, o ministro Alexandre de Moraes autorizou o estado de São Paulo a suspender o pagamento de dívidas com a União e a usar o dinheiro contra a Covid-19.",
       "data_evento": "2020-03-22",
-      "data_iso": "2020-03-22T00:00:00.000Z",
+      "data_iso": "2020-03-22T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "alexandre-de-moraes",
-        "uniao"
+        "uniao",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2020-03-22-g1-Governo Federal-Alexandre Moraes",
+      "descricao": "Ministro do STF determinou que o pagamento das parcelas seja suspenso por 180 dias e obrigou o estado a aplicar os valores no custeio da prevenção, contenção e combate ao novo coronavírus.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://g1.globo.com/sp/sao-paulo/noticia/2020/03/22/moraes-autoriza-sp-a-suspender-pagamento-de-divida-com-a-uniao-para-utilizar-recursos-contra-covid-19.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -269,26 +329,25 @@
     {
       "titulo": "Em 23 de março de 2020, o ministro Alexandre de Moraes autorizou o estado da Bahia a suspender o pagamento de dívidas com a União e a usar o dinheiro contra a Covid-19.",
       "data_evento": "2020-03-23",
-      "data_iso": "2020-03-23T00:00:00.000Z",
+      "data_iso": "2020-03-23T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "alexandre-de-moraes",
-        "cv19"
+        "cv19",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2020-03-23-g1-Governo Federal-Alexandre Moraes",
+      "descricao": "Ministro atendeu a pedido do estado, que argumentou que combate ao coronavírus terá reflexos na economia e na arrecadação. Estado precisará comprovar investimento no combate ao vírus.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://g1.globo.com/politica/noticia/2020/03/23/alexandre-de-moraes-suspende-pagamento-de-parcelas-da-divida-da-bahia-com-a-uniao.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -299,26 +358,25 @@
     {
       "titulo": "Em 24 de março de 2020, o ministro Marco Aurélio autorizou as medidas restritivas dos estados para combater a Covid-19. A medida retirou forças do Executivo Federal, visto que, a partir desse momento, os estados e os municípios podiam decretar lockdown, contrariando a legislação e as normas da União e tendo força superior às dela.",
       "data_evento": "2020-03-24",
-      "data_iso": "2020-03-24T00:00:00.000Z",
+      "data_iso": "2020-03-24T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "cv19",
-        "marco-aurelio"
+        "marco-aurelio",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2020-03-24-senado-Governo Federal-CV19",
+      "descricao": "O ministro Marco Aurélio, do Supremo Tribunal Federal (STF), acolheu parte da ação do PDT contra a Medida Provisória (MP) 926/2020 . Essa medida provisória restringiu ao governo federal as competências para determinar o que são serviços essenciais e para limitar a circulação interestadual e intermunicipal de pessoas e mercadorias.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www12.senado.leg.br/noticias/materias/2020/03/24/estados-e-municipios-tambem-podem-tomar-medidas-contra-pandemia-diz-decisao-liminar-do-stf"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF",
         "Senado"
@@ -332,26 +390,25 @@
     {
       "titulo": "Em 26 de março de 2020, o ministro Alexandre de Moraes reverteu a medida provisória que desobrigava o atendimento de prazos de prestação de informações segundo a Lei de Acesso à Informação durante a situação de emergência da Covid-19.",
       "data_evento": "2020-03-26",
-      "data_iso": "2020-03-26T00:00:00.000Z",
+      "data_iso": "2020-03-26T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "alexandre-de-moraes",
-        "reverteu"
+        "reverteu",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2020-03-26-folha-Governo Federal-Alexandre Moraes",
+      "descricao": "Estavam suspensos os prazos de atendimento em órgãos cujo pessoal esteja submetido a quarentena",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2020/03/moraes-do-stf-suspende-medida-de-bolsonaro-que-restringiu-acesso-a-informacoes.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -364,13 +421,16 @@
     {
       "titulo": "Em 27 de março de 2020, o ministro Alexandre de Moraes negou suspender os prazos das medidas provisórias do Executivo Federal.",
       "data_evento": "2020-03-27",
-      "data_iso": "2020-03-27T00:00:00.000Z",
+      "data_iso": "2020-03-27T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "alexandre-de-moraes",
-        "mp"
+        "mp",
+        "sem-padrao",
+        "D04",
+        "G0"
       ],
       "descricao": "2020-03-27-poder360-Governo Federal-Alexandre Moraes",
       "relevancia": "media",
@@ -379,11 +439,7 @@
       "fontes": [
         "https://www.poder360.com.br/coronavirus/stf-recusa-pedido-de-bolsonaro-para-suspender-prazos-de-mp-durante-crise/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -396,13 +452,16 @@
     {
       "titulo": "Em 29 de março de 2020, o ministro Alexandre de Moraes suspendeu a exigência de Lei de Responsabilidade Fiscal e Lei de Diretrizes Orçamentárias na viabilização do combate à Covid-19.",
       "data_evento": "2020-03-29",
-      "data_iso": "2020-03-29T00:00:00.000Z",
+      "data_iso": "2020-03-29T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "alexandre-de-moraes",
-        "cv19"
+        "cv19",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
       "descricao": "2020-03-29-camara-Governo Federal-Alexandre Moraes",
       "relevancia": "media",
@@ -411,11 +470,7 @@
       "fontes": [
         "https://www.camara.leg.br/noticias/649287-ministro-do-supremo-suspende-trechos-da-lrf-e-da-ldo-durante-pandemia-de-coronavirus/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -426,12 +481,15 @@
     {
       "titulo": "Em 31 de março de 2020, o ministro Marco Aurélio encaminhou à PGR o pedido de afastamento de Bolsonaro.",
       "data_evento": "2020-03-31",
-      "data_iso": "2020-03-31T00:00:00.000Z",
+      "data_iso": "2020-03-31T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
-        "marco-aurelio"
+        "marco-aurelio",
+        "sem-padrao",
+        "D08",
+        "G4"
       ],
       "descricao": "2020-03-31-em-Governo Federal-Marco Aurélio",
       "relevancia": "media",
@@ -440,11 +498,7 @@
       "fontes": [
         "https://www.em.com.br/app/noticia/politica/2020/03/31/interna_politica,1134079/marco-aurelio-mello-encaminha-pedido-de-afastamento-de-bolsonaro.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "PGR"
       ],
@@ -457,13 +511,16 @@
     {
       "titulo": "Em 01 de abril de 2020, o ministro Alexandre de Moraes deu prazo de 48 horas para Bolsonaro informar as medidas adotadas contra Covid-19.",
       "data_evento": "2020-04-01",
-      "data_iso": "2020-04-01T00:00:00.000Z",
+      "data_iso": "2020-04-01T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "prazo",
-        "alexandre-de-moraes"
+        "alexandre-de-moraes",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2020-04-01-g1-Governo Federal-Prazo",
       "relevancia": "media",
@@ -472,11 +529,7 @@
       "fontes": [
         "https://g1.globo.com/politica/noticia/2020/04/01/alexandre-de-moraes-da-48-horas-para-bolsonaro-informar-medidas-adotadas-contra-coronavirus.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -487,14 +540,17 @@
     {
       "titulo": "Soltura De Gerson Palermo",
       "data_evento": "2020-04-01",
-      "data_iso": "2020-04-01T00:00:00.000Z",
+      "data_iso": "2020-04-01T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
         "alta-periculosidade",
-        "fuga"
+        "fuga",
+        "sem-padrao",
+        "D07",
+        "G2"
       ],
-      "descricao": "2020-04-01-Mato Grosso do Sul-Trafico de Drogas-Organização Criminosa",
+      "descricao": "Gerson Palermo estava no Estabelecimento Penal de Segurança Máxima de Campo Grande e conseguiu uma liminar judicial do desembargador Divoncir Schreiner Maran, para prisão domiciliar, quando fugiu.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
@@ -502,14 +558,7 @@
         "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2024/04/04/alexandre-de-moraes-tira-afastamento-de-desembargador-de-ms-que-em-feriado-mandou-soltar-chefe-de-faccao-condenado-a-126-anos.ghtml",
         "https://www.capitalnews.com.br/colunistas/marco-eusebio/as-vesperas-da-aposentadoria-divoncir-maran-reassume-cargo-de-desembargador-no-tjms/401284"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -522,12 +571,16 @@
     {
       "titulo": "Soltura De José Ivan Do Carmo De Brito",
       "data_evento": "2020-04-01",
-      "data_iso": "2020-04-01T00:00:00.000Z",
+      "data_iso": "2020-04-01T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
         "transferencia-penitenciaria",
-        "ameacas"
+        "ameacas",
+        "P01",
+        "P03",
+        "D07",
+        "G3"
       ],
       "descricao": "2020-04-01-Brasil-Trafico Internacional-Homicídio",
       "relevancia": "media",
@@ -537,14 +590,7 @@
         "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2020/10/16/policia-procura-21-criminosos-soltos-por-decisoes-do-ministro-marco-aurelio.htm",
         "https://www.jusbrasil.com.br/jurisprudencia/busca?q=jose%2Bivan%2Bcarmo%2Bde%2Bbrito"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -557,26 +603,25 @@
     {
       "titulo": "Em 8 de abril de 2020, o ministro Alexandre de Moraes proibiu o Executivo Federal de vetar o isolamento social nos estados.",
       "data_evento": "2020-04-08",
-      "data_iso": "2020-04-08T00:00:00.000Z",
+      "data_iso": "2020-04-08T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "alexandre-de-moraes",
-        "proibiu"
+        "proibiu",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2020-04-08-g1-Governo Federal-Alexandre Moraes",
+      "descricao": "Alexandre de Moraes analisou ação da OAB, que pediu ao STF para obrigar Bolsonaro a respeitar atos locais. Em decisão, ministro pediu união e cooperação entre poderes contra coronavírus.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://g1.globo.com/politica/noticia/2020/04/08/governo-federal-nao-pode-derrubar-decisoes-de-estados-e-municipios-sobre-isolamento-decide-ministro-do-stf.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -589,13 +634,16 @@
     {
       "titulo": "Entrevista ao UOL",
       "data_evento": "2020-04-08",
-      "data_iso": "2020-04-08T00:00:00.000Z",
+      "data_iso": "2020-04-08T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "brasilia",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -615,7 +663,7 @@
     {
       "titulo": "Operação Plantão",
       "data_evento": "2020-04-09",
-      "data_iso": "2020-04-09T00:00:00.000Z",
+      "data_iso": "2020-04-09T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
@@ -633,7 +681,10 @@
         "afastamento-do-desembargador-por-180-dias",
         "proibicao-de-contato-entre-investigados",
         "gravidade-alta",
-        "judiciario"
+        "judiciario",
+        "sem-padrao",
+        "D03",
+        "G2"
       ],
       "descricao": "\"PF deflagra operação contra venda de sentenças no TJ-RJ beneficiando milicianos e traficantes.\"",
       "relevancia": "media",
@@ -644,17 +695,7 @@
         "https://agenciabrasil.ebc.com.br/justica/noticia/2020-04/stj-afasta-desembargador-do-rio-acusado-de-vender-sentenca",
         "https://agenciabrasil.ebc.com.br/geral/noticia/2019-09/pf-faz-operacao-contra-venda-de-sentencas-no-rio-de-janeiro"
       ],
-      "pessoas_envolvidas": [
-        "Resumo",
-        "Setor",
-        "Localidade",
-        "Contexto Político",
-        "Dados Financeiros",
-        "Atores",
-        "Vítimas Principais",
-        "Desdobramentos",
-        "Status Atual"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "PF"
       ],
@@ -667,26 +708,25 @@
     {
       "titulo": "Em 15 de abril de 2020, sob o argumento de combater a Covid-19, o STF deu poder para os estados e municípios contrariarem a legislação federal.",
       "data_evento": "2020-04-15",
-      "data_iso": "2020-04-15T00:00:00.000Z",
+      "data_iso": "2020-04-15T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "cv19",
-        "autonomia"
+        "autonomia",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
       "descricao": "2020-04-15-uol-Governo Federal-CV19",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://noticias.uol.com.br/saude/ultimas-noticias/redacao/2020/04/15/stf-tem-4-votos-a-favor-de-autonomia-de-governadores-durante-a-pandemia.htm"
+        "http://web.archive.org/web/20251119233428/https://noticias.uol.com.br/saude/ultimas-noticias/redacao/2020/04/15/stf-tem-4-votos-a-favor-de-autonomia-de-governadores-durante-a-pandemia.htm"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -699,7 +739,7 @@
     {
       "titulo": "Instauração do Inquérito dos Atos Antidemocráticos após o Dia do Exército",
       "data_evento": "2020-04-21",
-      "data_iso": "2020-04-21T00:00:00.000Z",
+      "data_iso": "2020-04-21T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -708,7 +748,11 @@
         "separacao-de-poderes",
         "devido-processo-legal",
         "alexandre-de-moraes",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "D04",
+        "D08",
+        "G2"
       ],
       "descricao": "Ação em 2020/04/21 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -717,10 +761,7 @@
       "fontes": [
         "https://www.cnnbrasil.com.br/politica/alexandre-de-moraes-levanta-sigilo-do-inquerito-sobre-atos-antidemocraticos/"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -731,13 +772,16 @@
     {
       "titulo": "Em 22 de abril de 2020, o ministro Alexandre de Moraes deu prazo de 5 dias para Bolsonaro explicar as medidas de divulgação de dados da Covid-19.",
       "data_evento": "2020-04-22",
-      "data_iso": "2020-04-22T00:00:00.000Z",
+      "data_iso": "2020-04-22T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "alexandre-de-moraes",
-        "cv19"
+        "cv19",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2020-04-22-cnn-Governo Federal-Alexandre Moraes",
       "relevancia": "media",
@@ -746,11 +790,7 @@
       "fontes": [
         "https://www.cnnbrasil.com.br/politica/2020/04/22/stf-da-5-dias-para-bolsonaro-explicar-divulgacao-de-dados-da-pandemia"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -763,13 +803,16 @@
     {
       "titulo": "Em 27 de abril de 2020, o ministro Celso de Mello abriu um inquérito contra Bolsonaro com base nas supostas irregularidades denunciadas por Sérgio Moro.",
       "data_evento": "2020-04-27",
-      "data_iso": "2020-04-27T00:00:00.000Z",
+      "data_iso": "2020-04-27T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "celso-de-mello",
-        "sergio-moro"
+        "sergio-moro",
+        "sem-padrao",
+        "D08",
+        "G3"
       ],
       "descricao": "2020-04-27-uol-Governo Federal-Celso de Mello",
       "relevancia": "media",
@@ -778,11 +821,7 @@
       "fontes": [
         "https://noticias.uol.com.br/politica/ultimas-noticias/2020/04/27/celso-de-mello-stf-inquerito-bolsonaro-moro.htm"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -795,13 +834,16 @@
     {
       "titulo": "Em 29 de abril de 2020, o ministro Celso de Mello abriu um inquérito contra o ministro da educação Abraham Weintraub para apurar um suposto crime de racismo.",
       "data_evento": "2020-04-29",
-      "data_iso": "2020-04-29T00:00:00.000Z",
+      "data_iso": "2020-04-29T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "celso-de-mello",
-        "weintraub"
+        "weintraub",
+        "sem-padrao",
+        "D08",
+        "G3"
       ],
       "descricao": "2020-04-29-congressoemfoco-Governo Federal-Celso de Mello",
       "relevancia": "media",
@@ -810,11 +852,7 @@
       "fontes": [
         "https://congressoemfoco.uol.com.br/judiciario/stf-abre-inquerito-contra-weintraub-para-apurar-crime-de-racismo/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -827,7 +865,7 @@
     {
       "titulo": "Suspensão da nomeação de Alexandre Ramagem para diretor da PF",
       "data_evento": "2020-04-29",
-      "data_iso": "2020-04-29T00:00:00.000Z",
+      "data_iso": "2020-04-29T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -837,7 +875,10 @@
         "seguranca-juridica",
         "alexandre-de-moraes",
         "alexandre-ramagem",
-        "gravidade-media"
+        "gravidade-media",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
       "descricao": "Ação em 2020/04/29 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -846,10 +887,7 @@
       "fontes": [
         "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=442298&ori=1"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF",
         "PF"
@@ -863,26 +901,25 @@
     {
       "titulo": "Também em 29 de abril de 2020, o ministro Alexandre de Moraes suspendeu a nomeação de Ramagem para a Polícia Federal.",
       "data_evento": "2020-04-29",
-      "data_iso": "2020-04-29T00:00:00.000Z",
+      "data_iso": "2020-04-29T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "alexandre-de-moraes",
-        "nomeacao"
+        "nomeacao",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2020-04-29-conjur-Governo Federal-Alexandre Moraes",
+      "descricao": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal, suspendeu a nomeação de Alexandre Ramagem para a chefia da Polícia Federal nesta quarta-feira (29/4), atendendo a pedido feito em mandado de segurança. Rosinei Coutinho/SCO/STFPF não é órgão de inteligência da Presidência da República, afirma Moraes Rosinei Coutinho/SCO/STF Ele vislumbrou perigo na demora para tomar a decisão, […]",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.conjur.com.br/2020-abr-29/alexandre-suspende-nomeacao-ramagem-chefia-pf"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "PF"
       ],
@@ -895,13 +932,16 @@
     {
       "titulo": "Em 30 de abril de 2020, o STF deu cinco dias para a PF tomar o depoimento de Moro.",
       "data_evento": "2020-04-30",
-      "data_iso": "2020-04-30T00:00:00.000Z",
+      "data_iso": "2020-04-30T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "prazo",
-        "sergio-moro"
+        "sergio-moro",
+        "sem-padrao",
+        "D08",
+        "G3"
       ],
       "descricao": "2020-04-30-agenciabrasil-Governo Federal-Prazo",
       "relevancia": "media",
@@ -910,11 +950,7 @@
       "fontes": [
         "https://agenciabrasil.ebc.com.br/justica/noticia/2020-04/ministro-do-stf-da-5-dias-para-pf-tomar-depoimento-de-moro"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF",
         "PF"
@@ -928,13 +964,17 @@
     {
       "titulo": "Em 02 de maio de 2020, o ministro Barroso suspendeu por 10 dias a expulsão de ex-diplomatas venezuelanos.",
       "data_evento": "2020-05-02",
-      "data_iso": "2020-05-02T00:00:00.000Z",
+      "data_iso": "2020-05-02T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "barroso",
-        "diplomatas"
+        "diplomatas",
+        "sem-padrao",
+        "D04",
+        "D02",
+        "G3"
       ],
       "descricao": "2020-05-02-gazetadopovo-Governo Federal-Barroso",
       "relevancia": "media",
@@ -943,11 +983,7 @@
       "fontes": [
         "https://www.gazetadopovo.com.br/republica/breves/barroso-do-stf-suspende-expulsao-de-diplomatas-venezuelanos-determinada-por-bolsonaro/?ref=link-interno-materia"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -960,26 +996,25 @@
     {
       "titulo": "Em 04 de maio de 2020, o STF decidiu que a Covid-19 é uma doença ocupacional.",
       "data_evento": "2020-05-04",
-      "data_iso": "2020-05-04T00:00:00.000Z",
+      "data_iso": "2020-05-04T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "cv19",
-        "decidiu"
+        "decidiu",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2020-05-04-cut-Governo Federal-CV19",
+      "descricao": "STF decide que Covid-19 é doença ocupacional e Bolsonaro sofre mais uma derrota. Ministros do Supremo Tribunal Federal concordaram que novo coronavírus coloca em risco trabalhadores da saúde e de outros serviços essenciais.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.cut.org.br/noticias/stf-decide-que-covid-19-e-doenca-ocupacional-e-bolsonaro-sofre-mais-uma-derrota-61b8"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -992,13 +1027,16 @@
     {
       "titulo": "Em 05 de maio de 2020, o ministro Alexandre de Moraes deu 10 dias para Bolsonaro explicar a recondução de Ramagem para a ABIN.",
       "data_evento": "2020-05-05",
-      "data_iso": "2020-05-05T00:00:00.000Z",
+      "data_iso": "2020-05-05T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "alexandre-de-moraes",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2020-05-05-estadao-Governo Federal-Alexandre Moraes",
       "relevancia": "media",
@@ -1007,11 +1045,7 @@
       "fontes": [
         "https://politica.estadao.com.br/blogs/fausto-macedo/alexandre-da-dez-dias-para-bolsonaro-explicar-reconducao-de-ramagem-para-abin/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1022,13 +1056,16 @@
     {
       "titulo": "Em 06 de maio de 2020, o ministro Celso de Mello deu prazo de 72 horas para o Governo Federal enviar o vídeo da gravação da reunião ministerial.",
       "data_evento": "2020-05-06",
-      "data_iso": "2020-05-06T00:00:00.000Z",
+      "data_iso": "2020-05-06T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "celso-de-mello",
-        "reuniao-ministerial"
+        "reuniao-ministerial",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2020-05-06-g1-Governo Federal-Celso de Mello",
       "relevancia": "media",
@@ -1037,11 +1074,7 @@
       "fontes": [
         "https://g1.globo.com/jornal-nacional/noticia/2020/05/06/ministro-do-stf-da-prazo-de-72-horas-para-governo-enviar-gravacao-de-reuniao-ministerial.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1054,13 +1087,16 @@
     {
       "titulo": "Operação Mercadores Do Caos",
       "data_evento": "2020-05-07",
-      "data_iso": "2020-05-07T00:00:00.000Z",
+      "data_iso": "2020-05-07T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "fraude",
         "fraude-saude",
-        "pandemia"
+        "pandemia",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "2020-05-07-Rio de Janeiro, RJ-fraude saúde-pandemia",
       "relevancia": "media",
@@ -1068,7 +1104,7 @@
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://g1.globo.com/rj/rio-de-janeiro/noticia/2020/05/07/pf-apreende-respiradores-em-operacao-contra-desvios-na-saude-no-rj.ghtml",
-        "https://agenciabrasil.ebc.com.br/geral/noticia/2018-08/orgaos-publicos-usam-inteligencia-artificial-para-combater-corrupcao"
+        "http://web.archive.org/web/20261125075713/https://agenciabrasil.ebc.com.br/geral/noticia/2018-08/orgaos-publicos-usam-inteligencia-artificial-para-combater-corrupcao"
       ],
       "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
@@ -1083,13 +1119,16 @@
     {
       "titulo": "Em 13 de maio de 2020, o ministro Lewandowski determinou a divulgação dos exames de Bolsonaro contra a Covid-19.",
       "data_evento": "2020-05-13",
-      "data_iso": "2020-05-13T00:00:00.000Z",
+      "data_iso": "2020-05-13T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "lewandowski",
-        "cv19"
+        "cv19",
+        "sem-padrao",
+        "D09",
+        "G3"
       ],
       "descricao": "2020-05-13-conjur-Governo Federal-Lewandowski",
       "relevancia": "media",
@@ -1098,11 +1137,7 @@
       "fontes": [
         "https://www.conjur.com.br/2020-mai-13/lewandowski-determina-divulgacao-exames-bolsonaro-covid-19"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1113,26 +1148,25 @@
     {
       "titulo": "Em 14 de maio de 2020, o Plenário do STF confirmou a dispensa da Lei de Responsabilidade Fiscal no combate à Covid-19.",
       "data_evento": "2020-05-14",
-      "data_iso": "2020-05-14T00:00:00.000Z",
+      "data_iso": "2020-05-14T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "confirmou",
-        "lrf"
+        "lrf",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2020-05-14-senado-Governo Federal-Confirmou",
+      "descricao": "O Supremo Tribunal Federal (STF) confirmou esta semana decisão anterior do ministro Alexandre de Moraes de que as exigências da Lei de Responsabilidade Fiscal (LRF) e da Lei de Diretrizes Orçamentárias (LDO) de 2020 não podem impedir a criação e expansão de programas públicos destinados ao enfrentamento da pandemia de covid-19.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www12.senado.leg.br/noticias/materias/2020/05/14/supremo-confirma-que-lrf-nao-pode-restringir-combate-ao-coronavirus"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF",
         "Senado"
@@ -1146,13 +1180,17 @@
     {
       "titulo": "Em 16 de maio de 2020, o ministro Barroso vetou a expulsão de funcionários da embaixada da Venezuela até o fim da crise da Covid-19.",
       "data_evento": "2020-05-16",
-      "data_iso": "2020-05-16T00:00:00.000Z",
+      "data_iso": "2020-05-16T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "barroso",
-        "vetou"
+        "vetou",
+        "sem-padrao",
+        "D04",
+        "D02",
+        "G3"
       ],
       "descricao": "2020-05-16-correiodopovo-Governo Federal-Barroso",
       "relevancia": "media",
@@ -1161,11 +1199,7 @@
       "fontes": [
         "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/barroso-veta-expuls%C3%A3o-de-diplomatas-da-venezuela-at%C3%A9-o-fim-da-pandemia-1.423418"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1176,26 +1210,26 @@
     {
       "titulo": "Em 17 de junho de 2020, o STF formou maioria pela validade do inquérito das fake news.",
       "data_evento": "2020-05-17",
-      "data_iso": "2020-05-17T00:00:00.000Z",
+      "data_iso": "2020-05-17T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "fake-news",
-        "inquerito"
+        "inquerito",
+        "P03",
+        "D04",
+        "D08",
+        "G1"
       ],
-      "descricao": "2020-05-17-diariodonordeste-Governo Federal-Fake News",
+      "descricao": "O plenário do Supremo Tribunal Federal (STF) acaba de formar maioria a favor da continuidade das investigações do inquérito que apura ameaças, ofensas e fake news disparadas contra integrantes da Corte e seus familiares. O tribuna",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://diariodonordeste.verdesmares.com.br/politica/stf-forma-maioria-pela-validade-do-inquerito-das-fake-news-1.2956347"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1208,13 +1242,16 @@
     {
       "titulo": "Em 22 de maio de 2020, o ministro Celso de Mello mandou divulgar o vídeo da reunião ministerial do dia 22 de abril de 2020.",
       "data_evento": "2020-05-22",
-      "data_iso": "2020-05-22T00:00:00.000Z",
+      "data_iso": "2020-05-22T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "celso-de-mello",
-        "mandou"
+        "mandou",
+        "sem-padrao",
+        "D08",
+        "G3"
       ],
       "descricao": "2020-05-22-bbc-Governo Federal-Celso de Mello",
       "relevancia": "media",
@@ -1223,11 +1260,7 @@
       "fontes": [
         "https://www.bbc.com/portuguese/brasil-52779450"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1238,7 +1271,7 @@
     {
       "titulo": "Determinação de depoimento de Weintraub à PF por fala contra STF no inquérito fake news",
       "data_evento": "2020-05-26",
-      "data_iso": "2020-05-26T00:00:00.000Z",
+      "data_iso": "2020-05-26T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -1248,7 +1281,10 @@
         "imunidade-de-opiniao",
         "alexandre-de-moraes",
         "abraham-weintraub",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "D08",
+        "G3"
       ],
       "descricao": "Ação em 2020/05/26 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -1257,10 +1293,7 @@
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2020/05/moraes-manda-weintraub-prestar-depoimento-a-pf-em-5-dias-por-defender-prisao-de-ministros-do-stf.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF",
         "PF"
@@ -1274,13 +1307,15 @@
     {
       "titulo": "Operação Placebo",
       "data_evento": "2020-05-26",
-      "data_iso": "2020-05-26T00:00:00.000Z",
+      "data_iso": "2020-05-26T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
         "fraude-pandemia",
-        "corrupcao"
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "2020-05-26-Rio de Janeiro, RJ-fraude pandemia-corrupção",
       "relevancia": "media",
@@ -1301,13 +1336,16 @@
     {
       "titulo": "Série de entrevistas ÉPOCA",
       "data_evento": "2020-05-26",
-      "data_iso": "2020-05-26T00:00:00.000Z",
+      "data_iso": "2020-05-26T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "brasilia",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -1327,7 +1365,7 @@
     {
       "titulo": "Deflagração da Operação Lupa com buscas contra desafetos no inquérito das fake news",
       "data_evento": "2020-05-27",
-      "data_iso": "2020-05-27T00:00:00.000Z",
+      "data_iso": "2020-05-27T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -1339,19 +1377,20 @@
         "proibicao-de-juiz-de-excecao",
         "alexandre-de-moraes",
         "desafetos",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "D08",
+        "D01",
+        "G2"
       ],
-      "descricao": "Ação em 2020/05/27 com violações, envolvidos, fontes e gravidade media",
+      "descricao": "Roberto Jefferson, Luciano Hang e ativistas bolsonaristas são alvos de operação contra fake news. Ordens foram expedidas pelo ministro Alexandre de Moraes e estão sendo executadas no DF, além de RJ, SP, MT, PR e SC.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2020/05/pf-cumpre-mandados-de-busca-e-apreensao-em-inquerito-do-supremo-contra-fake-news.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "PF"
       ],
@@ -1362,9 +1401,43 @@
       "id": 520
     },
     {
+      "titulo": "Busca contra Luciano Hang no inquérito das fake news",
+      "data_evento": "2020-05-27",
+      "data_iso": "2020-05-27T00:00:00Z",
+      "categoria": "dossie",
+      "tags": [
+        "dossie",
+        "domicilio-violado",
+        "devido-processo-legal",
+        "proporcionalidade",
+        "liberdade-de-expressao",
+        "alexandre-de-moraes",
+        "luciano-hang",
+        "gravidade-alta",
+        "P03",
+        "D08",
+        "G3"
+      ],
+      "descricao": "Em 27/05/2020, a Polícia Federal cumpriu mandados de busca e apreensão expedidos pelo ministro Alexandre de Moraes, do STF, no inquérito das fake news, contra o empresário Luciano Hang, na sede da Havan e em dois endereços residenciais do empresário, em Brusque e Balneário Camboriú (SC). Foram apreendidos celulares e computadores. A operação cumpriu ao todo 29 mandados no Distrito Federal, Rio de Janeiro, São Paulo, Mato Grosso, Paraná e Santa Catarina.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www1.folha.uol.com.br/poder/2020/09/moraes-autoriza-quebra-de-sigilos-de-grupo-bolsonarista-que-defendeu-golpe-em-mensagens-privadas.shtml",
+        "https://www.nsctotal.com.br/?p=5849305"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\dossie\\2020-09-16-busca-contra-luciano-hang-no-inquerito-das-fake-news.md",
+      "id": 553
+    },
+    {
       "titulo": "Escândalo do TRT-SP - Desenvolvimentos Pós-Condenação",
       "data_evento": "2020-05-31",
-      "data_iso": "2020-05-31T00:00:00.000Z",
+      "data_iso": "2020-05-31T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
@@ -1381,7 +1454,10 @@
         "cassacao-de-aposentadoria",
         "batalha-por-pensao",
         "gravidade-alta",
-        "judiciario"
+        "judiciario",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "\"Ex-juiz Nicolau dos Santos Neto, condenado por desvios no Fórum Trabalhista de SP, morre em 2020 após indulto.\"",
       "relevancia": "media",
@@ -1391,17 +1467,7 @@
         "https://www1.folha.uol.com.br/poder/2020/05/morre-o-ex-juiz-nicolau-dos-santos-neto-condenado-por-desvios-em-forum-de-sp.shtml",
         "https://memoriaglobo.globo.com/jornalismo/coberturas/escandalo-do-trt/noticia/escandalo-do-trt.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Resumo",
-        "Setor",
-        "Localidade",
-        "Contexto Político",
-        "Dados Financeiros",
-        "Atores",
-        "Vítimas Principais",
-        "Desdobramentos",
-        "Status Atual"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$ 169 milhões",
@@ -1417,7 +1483,10 @@
       "tags": [
         "stf",
         "P02",
-        "P03"
+        "P03",
+        "D04",
+        "D08",
+        "G1"
       ],
       "descricao": "Mais de um ano após a abertura de ofício, o plenário do STF julgou ação questionando a legalidade do INQ 4.781 e decidiu, por 10 votos a 1, manter o inquérito e sua condução por Alexandre de Moraes. Único voto divergente: Marco Aurélio Mello. Votaram pela manutenção: Edson Fachin, Alexandre de Moraes, Roberto Barroso, Gilmar Mendes, Rosa Weber, Luiz Fux, Cármen Lúcia, Ricardo Lewandowski, Celso de Mello e Dias Toffoli.",
       "relevancia": "alta",
@@ -1449,7 +1518,9 @@
         "P05",
         "dragao-onca",
         "china",
-        "soberania"
+        "soberania",
+        "D02",
+        "G0"
       ],
       "descricao": "Com a pandemia de covid-19 já declarada pela OMS (março/2020), Butantan e Sinovac formalizam acordo específico de 21 páginas para avançar os testes clínicos da CoronaVac à Fase 3, com 9 mil voluntários em São Paulo. Documento não menciona preço ou quantidade de doses; Butantan arca com os custos e não recebe propriedade intelectual.",
       "relevancia": "alta",
@@ -1477,7 +1548,7 @@
     {
       "titulo": "Prisão temporária de Sara Winter e ativistas bolsonaristas",
       "data_evento": "2020-06-15",
-      "data_iso": "2020-06-15T00:00:00.000Z",
+      "data_iso": "2020-06-15T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -1487,19 +1558,19 @@
         "alexandre-de-moraes",
         "sara-winter",
         "ativistas",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "D08",
+        "G2"
       ],
-      "descricao": "Ação em 2020/06/15 com violações, envolvidos, fontes e gravidade media",
+      "descricao": "Ministro do STF manda prender Winter e mais cinco em inquérito sobre atos antidemocráticos. Decisão é do ministro Alexandre de Moraes no âmbito do inquérito que investiga protestos pró-golpe.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2020/06/ministro-do-stf-manda-prender-winter-e-mais-cinco-em-inquerito-sobre-atos-antidemocraticos.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1510,9 +1581,59 @@
       "id": 522
     },
     {
+      "titulo": "Ministro da Justiça André Mendonça requisita inquérito pela Lei de Segurança Nacional contra o chargista Aroeira e o jornalista Ricardo Noblat por charge de Bolsonaro",
+      "data_evento": "2020-06-15",
+      "data_iso": "2020-06-15T12:00:00.000Z",
+      "categoria": "lawfare",
+      "tags": [
+        "lawfare",
+        "P02",
+        "P06",
+        "P06-C",
+        "humor-alvo-penal",
+        "aroeira",
+        "noblat",
+        "lei-de-seguranca-nacional",
+        "charge",
+        "D01",
+        "D08",
+        "G3"
+      ],
+      "descricao": "Em 15/06/2020, o ministro da Justiça e Segurança Pública, André Mendonça, anunciou que pediu à Polícia Federal e à PGR a abertura de inquérito, com base no art. 26 da Lei de Segurança Nacional (Lei 7.170/1983), contra o cartunista Renato Aroeira, autor de charge que associava Jair Bolsonaro à suástica nazista, e contra o jornalista Ricardo Noblat, que a compartilhou. Aroeira disse à PF que a charge era crítica à fala de Bolsonaro que incentivava a entrada em hospitais durante a pandemia. A Rede ajuizou a ADPF 697 contra o inquérito; a AGU sustentou no STF que o ministro agiu amparado na lei. Em março de 2021, o MPF pediu o arquivamento; em maio de 2021, a juíza da 12ª Vara Federal do DF arquivou o inquérito (IP 1040241-18.2020.4.01.3400) por atipicidade da conduta. No mesmo período, Mendonça requisitou inquéritos pela LSN contra o advogado Marcelo Feller e contra Noblat por outra publicação; ambos foram arquivados.",
+      "relevancia": "alta",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "perseguicao_processual",
+      "fontes": [
+        "https://www.congressoemfoco.com.br/area/governo/governo-vai-investigar-jornalista-que-publicou-charge-de-bolsonaro/",
+        "https://www.conjur.com.br/2021-mar-20/mpf-arquiva-inquerito-motivado-charge-critica-jair-bolsonaro",
+        "https://www.conjur.com.br/2021-mai-26/juiza-arquiva-inquerito-noblat-charge-bolsonaro2//?print=1",
+        "https://www.migalhas.com.br/quentes/342174/arquivado-inquerito-contra-noblat-e-chargista-por-critica-a-bolsonaro",
+        "https://trf1.jus.br/sjdf/conteudo/files/12avaraDecis_o Terminativa.pdf"
+      ],
+      "pessoas_envolvidas": [
+        "André Mendonça (Ministro da Justiça; requisitou o inquérito)",
+        "Renato Aroeira (Investigado; autor da charge)",
+        "Ricardo Noblat (Investigado; compartilhou a charge)",
+        "Pollyanna Kelly Maciel Medeiros Martins Alves (Juíza que arquivou os inquéritos LSN)"
+      ],
+      "instituicoes_envolvidas": [
+        "Ministério da Justiça",
+        "Polícia Federal",
+        "MPF",
+        "Justiça Federal do DF",
+        "AGU",
+        "STF (ADPF 697)"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\lawfare\\2020-06-15-ministro-da-justica-andre-mendonca-requisita-inquerito-pela-lei-de-seguranca-nacional-cont.md",
+      "id": 2076
+    },
+    {
       "titulo": "Voto pela rejeição da ADPF 572, defendendo continuidade do inquérito das fake news",
       "data_evento": "2020-06-17",
-      "data_iso": "2020-06-17T00:00:00.000Z",
+      "data_iso": "2020-06-17T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -1521,7 +1642,10 @@
         "principio-acusatorio",
         "separacao-dos-poderes",
         "alexandre-de-moraes",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "D04",
+        "G2"
       ],
       "descricao": "Ação em 2020/06/17 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -1530,10 +1654,7 @@
       "fontes": [
         "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=445764&ori=1"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF",
         "PF"
@@ -1547,13 +1668,16 @@
     {
       "titulo": "Em 22 de junho de 2020, o ministro Gilmar Mendes deu 48 horas para o Governo Federal se manifestar sobre a revogação de ações afirmativas na pós-graduação.",
       "data_evento": "2020-06-22",
-      "data_iso": "2020-06-22T00:00:00.000Z",
+      "data_iso": "2020-06-22T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "gilmar-mendes",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2020-06-22-g1-Governo Federal-Gilmar Mendes",
       "relevancia": "media",
@@ -1562,11 +1686,7 @@
       "fontes": [
         "https://g1.globo.com/politica/noticia/2020/06/22/ministro-da-48-horas-para-governo-se-manifestar-sobre-revogacao-de-acao-afirmativa-na-pos-graduacao.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1577,12 +1697,16 @@
     {
       "titulo": "Soltura De Clovis Ruiz Ribeiro",
       "data_evento": "2020-06-23",
-      "data_iso": "2020-06-23T00:00:00.000Z",
+      "data_iso": "2020-06-23T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
         "bolivia",
-        "foragido"
+        "foragido",
+        "P01",
+        "P03",
+        "D07",
+        "G3"
       ],
       "descricao": "2020-06-23-Brasil-Trafico de Drogas-Quadrilha Internacional",
       "relevancia": "media",
@@ -1592,14 +1716,7 @@
         "https://www.metropoles.com/brasil/justica/policia-procura-21-criminosos-soltos-por-decisoes-do-ministro-marco-aurelio",
         "https://www.correiobraziliense.com.br/brasil/2020/10/4882636-policia-procura-21-criminosos-soltos-por-decisoes-do-ministro-marco-aurelio.html"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1612,7 +1729,7 @@
     {
       "titulo": "Determinação de bloqueio de contas de redes sociais de investigados no inquérito fake news",
       "data_evento": "2020-07-01",
-      "data_iso": "2020-07-01T00:00:00.000Z",
+      "data_iso": "2020-07-01T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -1622,19 +1739,19 @@
         "censura",
         "alexandre-de-moraes",
         "investigados",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "D01",
+        "G2"
       ],
-      "descricao": "Ação em 2020/07/01 com violações, envolvidos, fontes e gravidade media",
+      "descricao": "Entenda censura a perfis de bolsonaristas em controverso inquérito das fake news no Supremo. Decisão do ministro Alexandre de Moraes atinge políticos, blogueiros e empresários aliados do presidente Bolsonaro.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2020/08/entenda-censura-a-perfis-de-bolsonaristas-em-controverso-inquerito-das-fake-news-no-supremo.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1645,13 +1762,16 @@
     {
       "titulo": "Em 01 de julho de 2020, o ministro Celso de Mello prorrogou novamente o inquérito sobre a suposta interferência de Bolsonaro na PF.",
       "data_evento": "2020-07-01",
-      "data_iso": "2020-07-01T00:00:00.000Z",
+      "data_iso": "2020-07-01T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "celso-de-mello",
-        "prorrogou"
+        "prorrogou",
+        "sem-padrao",
+        "D08",
+        "G3"
       ],
       "descricao": "2020-07-01-cnn-Governo Federal-Celso de Mello",
       "relevancia": "media",
@@ -1660,11 +1780,7 @@
       "fontes": [
         "https://www.cnnbrasil.com.br/politica/2020/07/02/celso-prorroga-novamente-apuracao-de-suposta-interferencia-de-bolsonaro-na-pf"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "PF"
       ],
@@ -1677,7 +1793,7 @@
     {
       "titulo": "Nova prorrogação do inquérito das fake news por mais 180 dias",
       "data_evento": "2020-07-01",
-      "data_iso": "2020-07-01T00:00:00.000Z",
+      "data_iso": "2020-07-01T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -1685,19 +1801,21 @@
         "devido-processo-legal",
         "proporcionalidade",
         "alexandre-de-moraes",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "P06",
+        "D04",
+        "D08",
+        "G2"
       ],
-      "descricao": "Ação em 2020/07/01 com violações, envolvidos, fontes e gravidade media",
+      "descricao": "Inquérito apura disseminação de conteúdo falso na internet e ameaças a ministros do STF. No mês passado, plenário do Supremo decidiu pela validade das investigações.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://g1.globo.com/politica/noticia/2020/07/01/alexandre-de-moraes-prorroga-inquerito-das-fake-news-por-mais-seis-meses.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1708,12 +1826,15 @@
     {
       "titulo": "Em 02 de julho de 2020, o ministro Barroso deu 48 horas para o Governo Federal se manifestar sobre as medidas contra Covid-19 entre índios.",
       "data_evento": "2020-07-02",
-      "data_iso": "2020-07-02T00:00:00.000Z",
+      "data_iso": "2020-07-02T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
-        "barroso"
+        "barroso",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2020-07-02-g1-Governo Federal-",
       "relevancia": "media",
@@ -1722,11 +1843,7 @@
       "fontes": [
         "https://g1.globo.com/politica/noticia/2020/07/02/barroso-da-48-horas-para-governo-se-manifestar-sobre-medidas-contra-coronavirus-entre-indios.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1737,13 +1854,16 @@
     {
       "titulo": "Entrevista Poder em Foco",
       "data_evento": "2020-07-06",
-      "data_iso": "2020-07-06T00:00:00.000Z",
+      "data_iso": "2020-07-06T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "brasilia",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -1763,26 +1883,25 @@
     {
       "titulo": "Em 08 de julho de 2020, uma liminar do ministro Barroso estabeleceu o plano de atuação do Governo Federal com medidas para proteger os índios da Covid-19.",
       "data_evento": "2020-07-08",
-      "data_iso": "2020-07-08T00:00:00.000Z",
+      "data_iso": "2020-07-08T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "barroso",
-        "estabeleceu"
+        "estabeleceu",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
       "descricao": "2020-07-08-isa-Governo Federal-Barroso",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://www.socioambiental.org/pt-br/blog/blog-do-isa/liminar-do-stf-obriga-governo-a-proteger-povos-indigenas-durante-a-pandemia"
+        "http://web.archive.org/web/20220119230626/https://www.socioambiental.org/pt-br/blog/blog-do-isa/liminar-do-stf-obriga-governo-a-proteger-povos-indigenas-durante-a-pandemia"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1795,13 +1914,16 @@
     {
       "titulo": "Declaração sobre Exército",
       "data_evento": "2020-07-11",
-      "data_iso": "2020-07-11T00:00:00.000Z",
+      "data_iso": "2020-07-11T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "brasilia",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G3"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -1821,13 +1943,16 @@
     {
       "titulo": "Declaração sobre militares",
       "data_evento": "2020-07-12",
-      "data_iso": "2020-07-12T00:00:00.000Z",
+      "data_iso": "2020-07-12T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "brasilia",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G3"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -1849,13 +1974,16 @@
     {
       "titulo": "Podcast sobre embate",
       "data_evento": "2020-07-16",
-      "data_iso": "2020-07-16T00:00:00.000Z",
+      "data_iso": "2020-07-16T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "brasilia",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -1875,7 +2003,7 @@
     {
       "titulo": "Prorrogação do inquérito dos atos antidemocráticos por 90 dias",
       "data_evento": "2020-07-22",
-      "data_iso": "2020-07-22T00:00:00.000Z",
+      "data_iso": "2020-07-22T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -1883,7 +2011,12 @@
         "devido-processo-legal",
         "proporcionalidade",
         "alexandre-de-moraes",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "P06",
+        "D04",
+        "D08",
+        "G2"
       ],
       "descricao": "Ação em 2020/07/22 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -1892,10 +2025,7 @@
       "fontes": [
         "https://www.cnnbrasil.com.br/politica/alexandre-de-moraes-levanta-sigilo-do-inquerito-sobre-atos-antidemocraticos/"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1906,7 +2036,7 @@
     {
       "titulo": "Determinação de bloqueio internacional de contas de redes sociais de investigados no inquérito fake news",
       "data_evento": "2020-07-30",
-      "data_iso": "2020-07-30T00:00:00.000Z",
+      "data_iso": "2020-07-30T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -1916,19 +2046,19 @@
         "censura",
         "alexandre-de-moraes",
         "investigados",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "D01",
+        "G2"
       ],
-      "descricao": "Ação em 2020/07/30 com violações, envolvidos, fontes e gravidade media",
+      "descricao": "Entenda censura a perfis de bolsonaristas em controverso inquérito das fake news no Supremo. Decisão do ministro Alexandre de Moraes atinge políticos, blogueiros e empresários aliados do presidente Bolsonaro.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2020/08/entenda-censura-a-perfis-de-bolsonaristas-em-controverso-inquerito-das-fake-news-no-supremo.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1939,26 +2069,25 @@
     {
       "titulo": "Em 31 de julho de 2020, no âmbito do Inquérito das Fake News, o ministro Alexandre de Moraes determinou o bloqueio mundial de contas de apoiadores do presidente em redes sociais.",
       "data_evento": "2020-07-31",
-      "data_iso": "2020-07-31T00:00:00.000Z",
+      "data_iso": "2020-07-31T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "alexandre-de-moraes",
-        "fake-news"
+        "fake-news",
+        "P03",
+        "D01",
+        "G2"
       ],
       "descricao": "2020-07-31-convergenciadigital-Governo Federal-Alexandre Moraes",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://www.convergenciadigital.com.br/Internet/STF-determina-bloqueio-mundial-de-contas-em-redes-sociais-de-apoiadores-de-Bolsonaro-54386.html"
+        "http://web.archive.org/web/20220922204703/https://www.convergenciadigital.com.br/Internet/STF-determina-bloqueio-mundial-de-contas-em-redes-sociais-de-apoiadores-de-Bolsonaro-54386.html"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1971,26 +2100,25 @@
     {
       "titulo": "Em 01 de agosto de 2020, Pressionado por STF, Facebook bloqueia globalmente contas de apoiadores de Bolsonaro.",
       "data_evento": "2020-08-01",
-      "data_iso": "2020-08-01T00:00:00.000Z",
+      "data_iso": "2020-08-01T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "alexandre-de-moraes",
         "censura",
-        "bloqueio"
+        "bloqueio",
+        "P03",
+        "D01",
+        "G2"
       ],
-      "descricao": "2020-08-01-elpais-Alexandre Moraes-Censura",
+      "descricao": "Pressionado por STF, Facebook bloqueia globalmente contas de apoiadores de Bolsonaro. Bloqueio acontece um dia depois que Alexandre de Moraes, do Supremo, multou a empresa por descumprir ordem de suspender perfis bolsonaristas.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://brasil.elpais.com/brasil/2020-08-01/pressionado-por-stf-facebook-bloqueia-globalmente-contas-de-apoiadores-de-bolsonaro.html?ssm=TW_CC"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -2003,7 +2131,7 @@
     {
       "titulo": "Quebra de sigilo bancário de 102 alvos no inquérito fake news",
       "data_evento": "2020-08-01",
-      "data_iso": "2020-08-01T00:00:00.000Z",
+      "data_iso": "2020-08-01T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -2013,7 +2141,11 @@
         "legalidade",
         "alexandre-de-moraes",
         "102-alvos",
-        "gravidade-alta"
+        "gravidade-alta",
+        "P03",
+        "D09",
+        "D08",
+        "G2"
       ],
       "descricao": "Ação em 2020/08/01 com violações, envolvidos, fontes e gravidade alta",
       "relevancia": "media",
@@ -2022,10 +2154,7 @@
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2020/08/moraes-investigacao-de-empresarios-bolsonaristas.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -2036,13 +2165,16 @@
     {
       "titulo": "Em 03 de agosto de 2020, o ministro Fachin deu cinco dias para Câmara explicar o apoio de Bolsonaro a apoiadores bloqueados após a decisão do ministro Alexandre de Moraes.",
       "data_evento": "2020-08-03",
-      "data_iso": "2020-08-03T00:00:00.000Z",
+      "data_iso": "2020-08-03T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "fachin",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2020-08-03-istoe-Governo Federal-Fachin",
       "relevancia": "media",
@@ -2051,11 +2183,7 @@
       "fontes": [
         "https://istoe.com.br/fachin-da-5-dias-para-camara-explicar-apoio-de-bolsonaro-a-apoiadores-bloqueados/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "Câmara"
       ],
@@ -2068,26 +2196,29 @@
     {
       "titulo": "Ainda em 04 de agosto de 2020, a ministra Cármen Lúcia deu 48 horas para o Ministério da Justiça explicar o relatório sobre os servidores ligados a movimentos autointitulados antifascistas.",
       "data_evento": "2020-08-04",
-      "data_iso": "2020-08-04T00:00:00.000Z",
+      "data_iso": "2020-08-04T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "carmen-lucia",
-        "prazo"
+        "prazo",
+        "P14",
+        "D09",
+        "D08",
+        "G3"
       ],
-      "descricao": "2020-08-04-g1-Governo Federal-Cármen Lúcia",
+      "descricao": "Em 04/08/2020, a ministra Cármen Lúcia deu 48 horas ao Ministério da Justiça para explicar o relatório produzido pela Secretaria de Operações Integradas (Seopi) sobre 579 servidores públicos e professores identificados com o movimento antifascista. Em 20/08/2020, o plenário do STF suspendeu a produção do dossiê por 9 a 1 (ADPF 722, relatora Cármen Lúcia, vencido Marco Aurélio); em 13/05/2022, confirmou a decisão no mérito.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://g1.globo.com/politica/noticia/2020/08/04/carmen-lucia-abre-prazo-para-ministerio-da-justica-explicar-relatorio-com-dados-de-opositores.ghtml"
+        "https://g1.globo.com/politica/noticia/2020/08/04/carmen-lucia-abre-prazo-para-ministerio-da-justica-explicar-relatorio-com-dados-de-opositores.ghtml",
+        "https://noticias.stf.jus.br/?p=51236",
+        "https://www.conjur.com.br/2020-ago-20/ministerio-justica-parar-producao-dossie-antifascistas//?print=1",
+        "https://www.gazetadopovo.com.br/republica/stf-proibe-governo-dossie-monitoramento-opositores/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -2098,13 +2229,16 @@
     {
       "titulo": "Em 04 de agosto de 2020, o ministro Gilmar Mendes, via liminar, suspendeu o veto de Bolsonaro sobre a obrigatoriedade do uso de máscaras.",
       "data_evento": "2020-08-04",
-      "data_iso": "2020-08-04T00:00:00.000Z",
+      "data_iso": "2020-08-04T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "gilmar-mendes",
-        "cv19"
+        "cv19",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
       "descricao": "2020-08-04-camara-Governo Federal-Gilmar Mendes",
       "relevancia": "media",
@@ -2113,11 +2247,7 @@
       "fontes": [
         "https://www.camara.leg.br/noticias/681576-stf-suspende-veto-sobre-uso-de-mascaras/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -2130,26 +2260,25 @@
     {
       "titulo": "Em 05 de agosto de 2020, o STF confirmou integralmente a liminar do ministro Barroso obrigando o Governo Federal a tomar medidas específicas para proteger povos indígenas contra a Covid-19.",
       "data_evento": "2020-08-05",
-      "data_iso": "2020-08-05T00:00:00.000Z",
+      "data_iso": "2020-08-05T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "barroso",
-        "obrigou"
+        "obrigou",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
       "descricao": "2020-08-05-isa-Governo Federal-Barroso",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://www.socioambiental.org/pt-br/noticias-socioambientais/stf-confirma-liminar-obrigando-governo-bolsonaro-a-combater-covid-19-entre-povos-indigenas"
+        "http://web.archive.org/web/20220120000500/https://www.socioambiental.org/pt-br/noticias-socioambientais/stf-confirma-liminar-obrigando-governo-bolsonaro-a-combater-covid-19-entre-povos-indigenas"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -2162,7 +2291,7 @@
     {
       "titulo": "Remoção de perfis de redes sociais de investigados no inquérito fake news",
       "data_evento": "2020-08-12",
-      "data_iso": "2020-08-12T00:00:00.000Z",
+      "data_iso": "2020-08-12T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -2172,19 +2301,19 @@
         "censura",
         "alexandre-de-moraes",
         "investigados",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "D01",
+        "G2"
       ],
-      "descricao": "Ação em 2020/08/12 com violações, envolvidos, fontes e gravidade media",
+      "descricao": "Entenda censura a perfis de bolsonaristas em controverso inquérito das fake news no Supremo. Decisão do ministro Alexandre de Moraes atinge políticos, blogueiros e empresários aliados do presidente Bolsonaro.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2020/08/entenda-censura-a-perfis-de-bolsonaristas-em-controverso-inquerito-das-fake-news-no-supremo.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -2195,26 +2324,25 @@
     {
       "titulo": "Em 13 de agosto de 2020, o STF limitou a atividade de inteligência do Governo Federal.",
       "data_evento": "2020-08-13",
-      "data_iso": "2020-08-13T00:00:00.000Z",
+      "data_iso": "2020-08-13T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "mandou",
-        "limitou"
+        "limitou",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2020-08-13-folha-Governo Federal-Mandou",
+      "descricao": "Ministros esclareceram que relatórios de inteligência não podem acessar dados sigilosos e só devem ser produzidos quando há evidente interesse público",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2020/08/stf-reafirma-limites-da-atividade-de-inteligencia-e-manda-recados-a-bolsonaro.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -2225,49 +2353,17 @@
       "id": 545
     },
     {
-      "titulo": "Prisão de Roberto Jefferson por ataque a Moraes",
-      "data_evento": "2020-08-18",
-      "data_iso": "2020-08-18T00:00:00.000Z",
-      "categoria": "dossie",
-      "tags": [
-        "dossie",
-        "liberdade-de-expressao",
-        "devido-processo-legal",
-        "proporcionalidade",
-        "presuncao-de-inocencia",
-        "alexandre-de-moraes",
-        "roberto-jefferson",
-        "gravidade-alta"
-      ],
-      "descricao": "Ação em 2020/08/18 com violações, envolvidos, fontes e gravidade alta",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=470957&ori=1"
-      ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\dossie\\2020-08-18-prisao-de-roberto-jefferson-por-ataque-a-moraes.md",
-      "id": 546
-    },
-    {
       "titulo": "Em 26 de agosto de 2020, o STF encaminhou denúncia contra Bolsonaro para PGR por ofensa a jornalista.",
       "data_evento": "2020-08-26",
-      "data_iso": "2020-08-26T00:00:00.000Z",
+      "data_iso": "2020-08-26T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
-        "rosa-weber"
+        "rosa-weber",
+        "sem-padrao",
+        "D08",
+        "G4"
       ],
       "descricao": "2020-08-26-congressoemfoco-Governo Federal-Rosa Weber",
       "relevancia": "media",
@@ -2276,11 +2372,7 @@
       "fontes": [
         "https://congressoemfoco.uol.com.br/judiciario/stf-encaminha-denuncia-contra-bolsonaro-a-pgr-por-ofensa-a-jornalista/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF",
         "PGR"
@@ -2294,26 +2386,25 @@
     {
       "titulo": "Em 29 de agosto de 2020, o STF confirmou a decisão de Gilmar Mendes que derrubou o veto do presidente sobre a obrigatoriedade do uso de máscaras.",
       "data_evento": "2020-08-29",
-      "data_iso": "2020-08-29T00:00:00.000Z",
+      "data_iso": "2020-08-29T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "gilmar-mendes",
-        "derrubou"
+        "derrubou",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2020-08-29-conjur-Governo Federal-Gilmar Mendes",
+      "descricao": "Por unanimidade, o Supremo Tribunal Federal referendou nesta sexta-feira (29/8) a liminar que derrubou os vetos do presidente Jair Bolsonaro em lei sobre obrigatoriedade do uso de máscaras. Três ações chegaram à Corte contra os vetos trazidos pela republicação da Lei 14.019/2020, de 2 de julho.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.conjur.com.br/2020-ago-29/stf-mantem-derrubada-vetos-lei-uso-mascaras"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -2326,26 +2417,25 @@
     {
       "titulo": "Em 01 de setembro de 2020, o ministro Barroso homologou plano de Barreiras Sanitárias para a proteção dos Povos Indígenas Isolados e de Recente Contato.",
       "data_evento": "2020-09-01",
-      "data_iso": "2020-09-01T00:00:00.000Z",
+      "data_iso": "2020-09-01T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "barroso",
-        "indios"
+        "indios",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2020-09-01-pdt-Governo Federal-Barroso",
+      "descricao": "O ministro do Supremo Tribunal Federal (STF), Luís Roberto Barroso, homologou, nesta segunda feira (31), o Plano de Barreiras Sanitárias para a proteção dos Povos Indígenas Isolados e de Recente Contato. Decreto atendeu a ação movida pelo PDT, juntamente com Articulação dos Povos Indígenas do Brasil (APIB), e os partidos Rede Sustentável, PSB, PSOL, PT,",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.pdt.org.br/index.php/stf-atende-pdt-apib-e-partidos-de-oposicao-para-proteger-povos-indigenas-contra-a-covid-19/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -2362,10 +2452,13 @@
       "categoria": "dragao-onca",
       "tags": [
         "crise-diplomatica",
-        "P05",
         "dragao-onca",
         "china",
-        "soberania"
+        "soberania",
+        "sem-padrao",
+        "D02",
+        "D05",
+        "G3"
       ],
       "descricao": "Governo de São Paulo firma acordo de compra antecipada de 46 milhões de doses da vacina CoronaVac por aproximadamente US$427 milhões, usando recursos próprios do estado, à frente e paralelamente a qualquer definição do governo federal sobre imunização nacional.",
       "relevancia": "alta",
@@ -2391,13 +2484,16 @@
     {
       "titulo": "Em 03 de setembro de 2020, a ministra Cármen Lúcia deu cinco dias para Bolsonaro e o Ministro da Defesa explicarem a presença das Forças Armadas na Amazônia.",
       "data_evento": "2020-09-03",
-      "data_iso": "2020-09-03T00:00:00.000Z",
+      "data_iso": "2020-09-03T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "carmen-lucia",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2020-09-03-correiobraziliense-Governo Federal-Cármen Lúcia",
       "relevancia": "media",
@@ -2406,11 +2502,7 @@
       "fontes": [
         "https://www.correiobraziliense.com.br/politica/2020/09/4873057-carmen-lucia-da-5-dias-a-bolsonaro-para-explicar-forcas-armadas-na-amazonia.html"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -2421,12 +2513,15 @@
     {
       "titulo": "Operação Tris In Idem",
       "data_evento": "2020-09-09",
-      "data_iso": "2020-09-09T00:00:00.000Z",
+      "data_iso": "2020-09-09T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
-        "corrupcao-governamental"
+        "corrupcao-governamental",
+        "sem-padrao",
+        "D05",
+        "G2"
       ],
       "descricao": "2020-09-09-Rio de Janeiro, RJ-corrupção governamental-",
       "relevancia": "media",
@@ -2445,28 +2540,83 @@
       "id": 551
     },
     {
+      "titulo": "Operação E$quema S: PF faz buscas em escritórios de filhos de ministros do STJ e do TCU e nos advogados de Lula por desvio de R$ 151 milhões da Fecomércio-RJ para comprar influência",
+      "data_evento": "2020-09-09",
+      "data_iso": "2020-09-09T12:00:00.000Z",
+      "categoria": "operacoes",
+      "tags": [
+        "operacoes",
+        "P13",
+        "P13-C",
+        "parentes-de-ministros",
+        "escritorios-de-familia",
+        "esquema-s",
+        "stj",
+        "tcu",
+        "humberto-martins",
+        "eduardo-martins",
+        "zanin",
+        "D03",
+        "D12",
+        "G2"
+      ],
+      "descricao": "Em 09/09/2020, MPF, PF e Receita deflagraram a Operação E$quema S, com 50 mandados de busca autorizados pelo juiz Marcelo Bretas (7ª Vara Federal Criminal do RJ), a partir da delação de Orlando Diniz, ex-presidente da Fecomércio, Sesc e Senac do Rio. Segundo o MPF, de 2012 a 2018 essas entidades destinaram mais da metade do orçamento anual a contratos com escritórios de advocacia, ao menos R$ 151 milhões em contratos fictícios, para obter influência no STJ e no TCU. A denúncia aponta Eduardo Martins, filho do recém-empossado presidente do STJ, Humberto Martins, como destinatário de R$ 77 milhões (R$ 37,4 milhões e R$ 40,1 milhões, em contratos de honorários classificados como ideologicamente falsos) para obter no STJ decisões que mantivessem Diniz à frente da Fecomércio. Também foram alvos o ex-ministro do STJ Cesar Asfor Rocha e o filho Caio Rocha, Tiago Cedraz (filho do ministro do TCU Aroldo Cedraz), Roberto Teixeira e Cristiano Zanin (advogados de Lula, apontados como líderes) e Frederick Wassef. A denúncia contra 26 pessoas incluía Sérgio Cabral.",
+      "relevancia": "alta",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "operacao_policial",
+      "fontes": [
+        "https://www.cartacapital.com.br/?p=146268",
+        "https://www.metropoles.com/brasil/justica/operacao-esquema-s-veja-quem-sao-os-alvos-da-lava-jato-no-rio",
+        "https://www.correiobraziliense.com.br/politica/2020/09/4874137-wassef-e-advogados-de-lula-e-witzel-sao-alvo-de-buscas-sobre-desvios-no-sistema-s.html",
+        "https://mais.opovo.com.br/jornal/politica/2020/09/10/lava-jato-acusa-advogado-de-lula-e-filhos-de-ministros-por-desvios-no-sistema-s.html"
+      ],
+      "pessoas_envolvidas": [
+        "Eduardo Martins (Advogado; filho do presidente do STJ)",
+        "Humberto Martins (Presidente do STJ (2020–2022))",
+        "Cesar Asfor Rocha / Caio Rocha (Ex-ministro do STJ e filho)",
+        "Tiago Cedraz (Filho de ministro do TCU)",
+        "Cristiano Zanin / Roberto Teixeira (Apontados como líderes)",
+        "Orlando Diniz (Delator)",
+        "Marcelo Bretas (Juiz)"
+      ],
+      "instituicoes_envolvidas": [
+        "MPF",
+        "PF",
+        "Receita Federal",
+        "Fecomércio-RJ",
+        "Sesc-RJ",
+        "Senac-RJ",
+        "STJ",
+        "TCU"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\operacoes\\2020-09-09-operacao-equema-s-pf-faz-buscas-em-escritorios-de-filhos-de-ministros-do-stj-e-do-tcu-e-no.md",
+      "id": 2099
+    },
+    {
       "titulo": "Em 15 de setembro de 2020, o STF declarou o voto impresso inconstitucional.",
       "data_evento": "2020-09-15",
-      "data_iso": "2020-09-15T00:00:00.000Z",
+      "data_iso": "2020-09-15T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "declarou",
-        "inconstitucional"
+        "inconstitucional",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2020-09-15-agenciabrasil-Governo Federal-Declarou",
+      "descricao": "STF declara inconstitucional a impressão do voto pela urna eletrônica. A impressão do comprovante de votação já se estava suspensa por força de liminar concedida também pelo plenário do Supremo, em junho de 2018.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://agenciabrasil.ebc.com.br/justica/noticia/2020-09/stf-declara-inconstitucional-impressao-do-voto-pela-urna-eletronica"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -2477,48 +2627,19 @@
       "id": 552
     },
     {
-      "titulo": "Busca contra Luciano Hang no inquérito das fake news",
-      "data_evento": "2020-09-16",
-      "data_iso": "2020-09-16T00:00:00.000Z",
-      "categoria": "dossie",
-      "tags": [
-        "dossie",
-        "domicilio-violado",
-        "devido-processo-legal",
-        "proporcionalidade",
-        "liberdade-de-expressao",
-        "alexandre-de-moraes",
-        "luciano-hang",
-        "gravidade-alta"
-      ],
-      "descricao": "Ação em 2020/09/16 com violações, envolvidos, fontes e gravidade alta",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www1.folha.uol.com.br/poder/2020/09/moraes-autoriza-quebra-de-sigilos-de-grupo-bolsonarista-que-defendeu-golpe-em-mensagens-privadas.shtml"
-      ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\dossie\\2020-09-16-busca-contra-luciano-hang-no-inquerito-das-fake-news.md",
-      "id": 553
-    },
-    {
       "titulo": "Dois Trilhões de Suspeitas",
       "data_evento": "2020-09-20",
-      "data_iso": "2020-09-20T00:00:00.000Z",
+      "data_iso": "2020-09-20T00:00:00Z",
       "categoria": "bancos",
       "tags": [
         "bancos",
         "corrupcao-financeira",
         "financeiro",
-        "nacional"
+        "nacional",
+        "P10",
+        "D05",
+        "D07",
+        "G2"
       ],
       "descricao": "Bancos globais como HSBC, JPMorgan moveram US$ 2 tri suspeitos, incluindo fluxos no Brasil.",
       "relevancia": "media",
@@ -2527,9 +2648,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -2538,16 +2657,61 @@
       "id": 554
     },
     {
+      "titulo": "Bolsonaro indica ao STF o desembargador Kassio Nunes Marques; universidades contestam itens do currículo; Senado aprova por 57 a 10",
+      "data_evento": "2020-10-01",
+      "data_iso": "2020-10-01T12:00:00.000Z",
+      "categoria": "stf",
+      "tags": [
+        "stf",
+        "indicacao-judicial",
+        "nomeacao-de-confianca",
+        "kassio-nunes-marques",
+        "curriculo",
+        "sem-padrao",
+        "D12",
+        "G2"
+      ],
+      "descricao": "Em 01/10/2020, Jair Bolsonaro anunciou a indicação do desembargador do TRF-1 Kassio Nunes Marques para a vaga de Celso de Mello, que se aposentaria em 13/10; a mensagem foi publicada no DOU em 02/10. Ao defender a escolha, Bolsonaro perguntou: 'Acham que ele vai ser o ministro lá que vai ser leal às nossas causas?'. O senador Ciro Nogueira (PP-PI), líder do PP, comemorou. O Estadão e O Globo apontaram incongruências no currículo: a Universidad de La Coruña negou oferecer a pós-graduação em 'Contratación Pública' listada, e o pós-doutorado em Messina foi questionado. Na sabatina de 21/10/2020, Kassio disse que o currículo não menciona pós-graduação na Espanha e explicou que os pós-doutorados foram concluídos antes do doutorado, com certificados emitidos depois. O Senado aprovou o nome por 57 votos a 10.",
+      "relevancia": "alta",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "mecanismo_sistemico",
+      "fontes": [
+        "https://www12.senado.leg.br/noticias/materias/2020/10/02/senado-pode-sabatinar-kassio-nunes-marques-para-o-stf-ainda-este-mes",
+        "https://www.congressoemfoco.com.br/judiciario/universidade-nega-curso-de-pos-graduacao-de-indicado-ao-supremo/",
+        "https://www12.senado.leg.br/noticias/materias/2020/10/21/em-apresentacao-inicial-kassio-marques-esclarece-formacao-academica",
+        "https://www.conjur.com.br/2020-out-03/indicacao-kassio-marques-vaga-celso-foi-destaque2//?print=1"
+      ],
+      "pessoas_envolvidas": [
+        "Jair Bolsonaro (Presidente; indicou)",
+        "Kassio Nunes Marques (Indicado; desembargador do TRF-1)",
+        "Ciro Nogueira (Senador; apoiador)"
+      ],
+      "instituicoes_envolvidas": [
+        "Presidência da República",
+        "Senado Federal",
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\stf\\2020-10-01-bolsonaro-indica-ao-stf-o-desembargador-kassio-nunes-marques-universidades-contestam-itens.md",
+      "id": 2087
+    },
+    {
       "titulo": "Soltura De André Oliveira Macedo",
       "data_evento": "2020-10-09",
-      "data_iso": "2020-10-09T00:00:00.000Z",
+      "data_iso": "2020-10-09T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
         "faccao-criminosa",
-        "porto-santos"
+        "porto-santos",
+        "P01",
+        "P03",
+        "D07",
+        "G2"
       ],
-      "descricao": "2020-10-09-São Paulo, SP-Trafico de Drogas-PCC",
+      "descricao": "Ligado a facção criminosa, André Oliveira Macedo é investigado por ter função de liderança dentro do PCC e por gerenciar o envio de grandes remessas de cocaína à Europa.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
@@ -2555,14 +2719,7 @@
         "https://g1.globo.com/sp/sao-paulo/noticia/2020/10/09/ministro-marco-aurelio-mello-do-stf-determina-soltura-do-traficando-andre-do-rap-em-sp.ghtml",
         "https://g1.globo.com/sp/sao-paulo/noticia/2020/10/10/traficante-andre-do-rap-e-libertado-em-sp-apos-habeas-corpus-concedido-pelo-stf.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -2575,24 +2732,24 @@
     {
       "titulo": "Cerca de 231 mil presos podem ser beneficiados com soltura de André do Rap.",
       "data_evento": "2020-10-13",
-      "data_iso": "2020-10-13T00:00:00.000Z",
+      "data_iso": "2020-10-13T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
-        "marco-aurelio"
+        "marco-aurelio",
+        "P01",
+        "P03",
+        "D07",
+        "G2"
       ],
-      "descricao": "2020-10-13-metropoles-Marco Aurélio-",
+      "descricao": "Cerca de 231 mil presos podem ser beneficiados com soltura de André do Rap. Segundo o CNJ, 30% dos presidiários no país se encontram nessa situação, ou seja, estão presos preventivamente.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.metropoles.com/brasil/justica/cerca-de-231-mil-presos-podem-ser-beneficiados-com-soltura-de-andre-do-rap"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -2603,14 +2760,18 @@
     {
       "titulo": "Marco Aurélio Mandou Soltar Quase 80 Presos Usando Artigo 316",
       "data_evento": "2020-10-13",
-      "data_iso": "2020-10-13T00:00:00.000Z",
+      "data_iso": "2020-10-13T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
         "prisoes-preventivas",
-        "pacote-anticrime"
+        "pacote-anticrime",
+        "P01",
+        "P03",
+        "D07",
+        "G2"
       ],
-      "descricao": "2020-10-13-Brasil-Trafico de Drogas-Organização Criminosa",
+      "descricao": "Marco Aurélio mandou soltar quase 80 presos usando mesmo critério do caso André do Rap. Decisões apontam falta de revisão das prisões preventivas; regra vale desde janeiro, como trecho do pacote anticrime. Fux suspendeu decisão sobre André do Rap, que agora está foragido.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
@@ -2618,14 +2779,7 @@
         "https://g1.globo.com/politica/noticia/2020/10/13/marco-aurelio-mandou-soltar-quase-80-presos-usando-o-mesmo-criterio-do-caso-andre-do-rap.ghtml",
         "https://g1.globo.com/politica/blog/valdo-cruz/post/2020/10/13/plenario-do-supremo-deve-rever-decisao-de-marco-aurelio-que-beneficiou-traficante.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -2637,15 +2791,19 @@
     },
     {
       "titulo": "Polícia Procura 21 Criminosos Soltos Por Marco Aurélio",
-      "data_evento": "2020-10-14",
-      "data_iso": "2020-10-14T00:00:00.000Z",
+      "data_evento": "2020-10-16",
+      "data_iso": "2020-10-16T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
         "andre-do-rap",
-        "prisoes-preventivas"
+        "prisoes-preventivas",
+        "P01",
+        "P03",
+        "D07",
+        "G2"
       ],
-      "descricao": "2020-10-14-Brasil-PCC-Trafico de Drogas",
+      "descricao": "O traficante de drogas André Oliveira Macedo, o André do Rap, não é o único criminoso beneficiado por decisões tomadas pelo ministro Marco Aurélio Mello, do Supremo Tribunal Federal (STF). As polícias Federal e dos Estados procuram ao menos outras 20 pess",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
@@ -2653,14 +2811,7 @@
         "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2020/10/16/policia-procura-21-criminosos-soltos-por-decisoes-do-ministro-marco-aurelio.htm",
         "https://www.metropoles.com/brasil/justica/policia-procura-21-criminosos-soltos-por-decisoes-do-ministro-marco-aurelio"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -2673,13 +2824,16 @@
     {
       "titulo": "Declaração irônica sobre Fux",
       "data_evento": "2020-10-16",
-      "data_iso": "2020-10-16T00:00:00.000Z",
+      "data_iso": "2020-10-16T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "brasilia",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -2697,45 +2851,9 @@
       "id": 559
     },
     {
-      "titulo": "Polícia Procura 21 Criminosos Soltos Por Decisões De Marco Aurélio",
-      "data_evento": "2020-10-16",
-      "data_iso": "2020-10-16T00:00:00.000Z",
-      "categoria": "impunidade",
-      "tags": [
-        "impunidade",
-        "mandados-abertos",
-        "prisao-preventiva"
-      ],
-      "descricao": "2020-10-16-Brasil-Crime Organizado-PCC",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2020/10/16/policia-procura-21-criminosos-soltos-por-decisoes-do-ministro-marco-aurelio.htm",
-        "https://www.metropoles.com/brasil/justica/policia-procura-21-criminosos-soltos-por-decisoes-do-ministro-marco-aurelio"
-      ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
-      "instituicoes_envolvidas": [
-        "STF",
-        "CNJ"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\impunidade\\2020-10-16-policia-procura-21-criminosos-soltos-por-decisoes-de-marco-aurelio.md",
-      "id": 560
-    },
-    {
       "titulo": "Prisão de Oswaldo Eustáquio no inquérito dos atos antidemocráticos",
       "data_evento": "2020-10-20",
-      "data_iso": "2020-10-20T00:00:00.000Z",
+      "data_iso": "2020-10-20T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -2744,19 +2862,20 @@
         "liberdade-de-expressao",
         "alexandre-de-moraes",
         "oswaldo-eustaquio",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "P02",
+        "D08",
+        "G2"
       ],
-      "descricao": "Ação em 2020/10/20 com violações, envolvidos, fontes e gravidade media",
+      "descricao": "De acordo com a decisão do ministro Alexandre de Moraes, Oswaldo Eustáquio continua proibido de acessar redes sociais e terá de usar tornozeleira eletrônica.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=459291&ori=1"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -2767,28 +2886,69 @@
       "id": 561
     },
     {
+      "titulo": "Senado aprova por 53 a 7 Jorge Oliveira, ministro da Secretaria-Geral e ex-assessor de Jair e Eduardo Bolsonaro, para o TCU",
+      "data_evento": "2020-10-20",
+      "data_iso": "2020-10-20T12:00:00.000Z",
+      "categoria": "governo",
+      "tags": [
+        "governo",
+        "P13",
+        "P13-B",
+        "indicacao-judicial",
+        "nomeacao-de-confianca",
+        "jorge-oliveira",
+        "tcu",
+        "bolsonaro",
+        "D12",
+        "G2"
+      ],
+      "descricao": "Em 20/10/2020, o plenário do Senado aprovou por 53 votos a 7 a indicação de Jorge Oliveira, ministro da Secretaria-Geral da Presidência, para a vaga de livre escolha do presidente no Tribunal de Contas da União, aberta com a aposentadoria antecipada de José Múcio Monteiro. Advogado e policial militar da reserva, Oliveira foi assessor parlamentar de Jair Bolsonaro e chefe de gabinete de Eduardo Bolsonaro na Câmara, e subchefe de Assuntos Jurídicos da Casa Civil antes da Secretaria-Geral; seu pai trabalhou no gabinete de Bolsonaro como deputado. Na sabatina da CAE, admitiu 'relação pessoal próxima' com a família e negou que seria 'advogado do presidente' no tribunal; o senador Jorge Kajuru anunciou voto contrário por essas ligações. Tomou posse no TCU em 31/12/2020.",
+      "relevancia": "alta",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "mecanismo_sistemico",
+      "fontes": [
+        "https://www12.senado.leg.br/noticias/materias/2020/10/20/senado-aprova-indicacao-de-jorge-oliveira-para-o-tribunal-de-contas-da-uniao",
+        "https://congressoemfoco.com.br/legislativo/plenario-do-senado-confirma-indicacao-de-jorge-oliveira-para-o-tcu",
+        "https://www.diariodepernambuco.com.br/noticia/politica/2020/12/jorge-oliveira-e-exonerado-de-ministerio-de-bolsonaro-e-nomeado-para-o.html"
+      ],
+      "pessoas_envolvidas": [
+        "Jair Bolsonaro (Presidente; indicou)",
+        "Jorge Antonio de Oliveira Francisco (Indicado; ministro da Secretaria-Geral)",
+        "Jorge Kajuru (Senador; votou contra pelas ligações familiares)"
+      ],
+      "instituicoes_envolvidas": [
+        "Presidência da República",
+        "Senado Federal",
+        "TCU"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\governo\\2020-10-20-senado-aprova-por-53-a-7-jorge-oliveira-ministro-da-secretaria-geral-e-ex-assessor-de-jair.md",
+      "id": 2088
+    },
+    {
       "titulo": "Em 27 de outubro de 2020, o STF declarou inconstitucional a “pílula do câncer”.",
       "data_evento": "2020-10-27",
-      "data_iso": "2020-10-27T00:00:00.000Z",
+      "data_iso": "2020-10-27T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "derrubou",
-        "declarou"
+        "declarou",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2020-10-27-uol-Governo Federal-Derrubou",
+      "descricao": "Pílula do câncer: STF derruba lei que permitia uso de fosfoetanolamina. A Lei 13.269/2016 liberava o uso para pacientes diagnosticados com neoplasia maligna, mesmo sem que a medicação fosse registrada pela Anvisa.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://noticias.uol.com.br/saude/ultimas-noticias/redacao/2020/10/26/stf-derruba-lei-que-autorizava-distribuicao-da-pilula-do-cancer.htm"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -2801,13 +2961,16 @@
     {
       "titulo": "Em 04 de novembro de 2020, o STF deu 15 dias para Bolsonaro se manifestar sobre a declaração a respeito de Flávio Dino em entrevista.",
       "data_evento": "2020-11-04",
-      "data_iso": "2020-11-04T00:00:00.000Z",
+      "data_iso": "2020-11-04T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "marco-aurelio",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2020-11-04-oimparcial-Governo Federal-Marco Aurélio",
       "relevancia": "media",
@@ -2816,11 +2979,7 @@
       "fontes": [
         "https://oimparcial.com.br/noticias/2020/11/stf-notifica-bolsonaro-sobre-queixa-de-flavio-dino/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -2833,13 +2992,16 @@
     {
       "titulo": "Em 06 de novembro de 2020, Precisamos amar um pouco mais a Constituição, diz Marco Aurélio sobre veto a reeleição no Legislativo.",
       "data_evento": "2020-11-06",
-      "data_iso": "2020-11-06T00:00:00.000Z",
+      "data_iso": "2020-11-06T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "vetou",
         "reeleicao",
-        "legislativo"
+        "legislativo",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "2020-11-06-bbc-Vetou-Reeleição",
       "relevancia": "media",
@@ -2848,11 +3010,7 @@
       "fontes": [
         "https://www.bbc.com/portuguese/brasil-56503701"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -2863,13 +3021,16 @@
     {
       "titulo": "Em 10 de novembro de 2020, o STF deu 48 horas para a Anvisa explicar a suspensão dos estudos da Coronavac.",
       "data_evento": "2020-11-10",
-      "data_iso": "2020-11-10T00:00:00.000Z",
+      "data_iso": "2020-11-10T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "lewandowski",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2020-11-10-r7-Governo Federal-Lewandowski",
       "relevancia": "media",
@@ -2878,11 +3039,7 @@
       "fontes": [
         "https://noticias.r7.com/brasil/stf-da-48-horas-para-anvisa-explicar-criterios-em-testes-de-vacinas-10112020"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -2903,7 +3060,9 @@
         "bahia",
         "ppp",
         "infraestrutura",
-        "P05"
+        "sem-padrao",
+        "D02",
+        "G2"
       ],
       "descricao": "O consórcio formado pelas empresas chinesas China Communications Construction Company (CCCC) e China Railway 20 Bureau Group Corporation (CR20), vencedor do leilão de dezembro de 2019, assina com o Governo do Estado da Bahia (SEINFRA) o contrato de Parceria Público-Privada para construir e operar a Ponte Salvador-Itaparica: 12,4 km sobre a Baía de Todos-os-Santos, R$7,65 bilhões, concessão de 35 anos (1 ano de estudos, 5 de construção, 29 de operação). É o evento fundador da relação Bahia-China nesta infraestrutura, referenciado por todas as renegociações posteriores do capítulo.",
       "relevancia": "alta",
@@ -2923,7 +3082,7 @@
       "pais": "Brasil",
       "valor_envolvido": "R$ 7,65 bilhões",
       "prioridade": 2,
-      "fonte_arquivo": "_posts\\dragao-onca\\2020-11-12-id1719-ppp-ponte-salvador-itaparica-contrato-original.md",
+      "fonte_arquivo": "_posts\\dragao-onca\\2020-11-12-id1719-consorcio-chines-cccc-cr20-assina-contrato-de-concessao-no-0012020-para-construc.md",
       "id": 1719,
       "connections": [
         "id_1722",
@@ -2934,13 +3093,16 @@
     {
       "titulo": "Em 19 de novembro de 2020, o ministro Fachin deu prazo de cinco dias para o Governo Federal explicar critérios para seleção de reitores em universidades federais.",
       "data_evento": "2020-11-19",
-      "data_iso": "2020-11-19T00:00:00.000Z",
+      "data_iso": "2020-11-19T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "fachin",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2020-11-19-correiobraziliense-Governo Federal-Fachin",
       "relevancia": "media",
@@ -2949,11 +3111,7 @@
       "fontes": [
         "https://www.correiobraziliense.com.br/politica/2020/11/4889919-fachin-da-5-dias-para-bolsonaro-explicar-escolha-de-reitores.html"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -2964,26 +3122,25 @@
     {
       "titulo": "Em 21 de novembro de 2020, o ministro Barroso estendeu o prazo para Bolsonaro apresentar um plano de barreiras para isolar indígenas da sociedade e evitar contaminação por Covid-19.",
       "data_evento": "2020-11-21",
-      "data_iso": "2020-11-21T00:00:00.000Z",
+      "data_iso": "2020-11-21T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "barroso",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2020-11-21-estadao-Governo Federal-Barroso",
+      "descricao": "Barroso estende prazo para que governo Bolsonaro apresente novo plano de contenção da Covid-19 em terras indígenas.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://politica.estadao.com.br/blogs/fausto-macedo/barroso-estende-prazo-para-que-governo-bolsonaro-apresente-novo-plano-de-contencao-da-covid-19-em-terras-indigenas/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -3001,7 +3158,9 @@
         "P04b",
         "dragao-onca",
         "china",
-        "soberania"
+        "soberania",
+        "D02",
+        "G4"
       ],
       "descricao": "Deputado federal Eduardo Bolsonaro, presidente da Comissão de Relações Exteriores da Câmara, publica em rede social acusação de espionagem chinesa via tecnologia 5G da Huawei, associando-se à iniciativa Clean Network do governo Trump. Embaixada da China reage classificando as declarações como \"infames\" e alertando que o Brasil poderá \"arcar com consequências negativas\".",
       "relevancia": "alta",
@@ -3026,26 +3185,25 @@
     {
       "titulo": "Em 25 de novembro de 2020, o ministro Lewandowski adiantou o voto para que o Governo Federal apresentasse um plano de vacinação em 30 dias.",
       "data_evento": "2020-11-25",
-      "data_iso": "2020-11-25T00:00:00.000Z",
+      "data_iso": "2020-11-25T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "lewandowski",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2020-11-25-correiobraziliense-Governo Federal-Lewandowski",
+      "descricao": "Ministro Ricardo Lewandowski, do Supremo Tribunal Federal, defende que governo apresente a estratégia a ser adotada para imunizar a população contra o novo coronavírus. Magistrado é relator de ADPFs que questionam rejeição do Executivo à CoronaVac",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.correiobraziliense.com.br/politica/2020/11/4891056-governo-tem-30-dias-para-apresentar-plano-de-vacinacao-defende-lewandowski.html"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -3059,7 +3217,10 @@
       "data_iso": "2020-11-26T12:00:00.000Z",
       "categoria": "escandalos",
       "tags": [
-        "escandalos"
+        "escandalos",
+        "sem-padrao",
+        "D08",
+        "G3"
       ],
       "descricao": "As juízas do TJRJ Cristiane da Silva Brandão Lima e Larissa Nunes Pinto Sally, viajando com os quatro filhos para Nova York a lazer, dirigiram-se ao aeroporto do Galeão quando o voo de conexão para São Paulo partiria do Santos Dumont. Não conseguiram embarcar em nenhum dos dois aeroportos; a Latam, por política de no-show regulada pela ANAC, cancelou as 12 passagens de ida e volta. As juízas compraram novas passagens, pernoitaram em hotel e viajaram no dia seguinte. Processaram a companhia e o 2º Juizado Especial Cível de Niterói condenou a Latam a restituir R$ 26.963,89 e pagar R$ 10 mil de dano moral a cada uma (total R$ 73.927,78), sob o fundamento de que, ainda que as autoras tenham se dirigido ao aeroporto errado, foi abusivo o cancelamento das passagens de volta. Decisão mantida pela 5ª Turma Recursal e por negativa de seguimento a recurso extraordinário da Latam pela vice-presidente do TJRJ, desembargadora Elisabete Filizzola Assunção.",
       "relevancia": "alta",
@@ -3089,13 +3250,16 @@
     {
       "titulo": "Em 27 de novembro de 2020, o STF prorrogou por mais 60 dias o inquérito sobre a suposta interferência de Bolsonaro na PF.",
       "data_evento": "2020-11-27",
-      "data_iso": "2020-11-27T00:00:00.000Z",
+      "data_iso": "2020-11-27T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "alexandre-de-moraes",
-        "pf"
+        "pf",
+        "sem-padrao",
+        "D08",
+        "G3"
       ],
       "descricao": "2020-11-27-moneytimes-Governo Federal-Alexandre Moraes",
       "relevancia": "media",
@@ -3104,11 +3268,7 @@
       "fontes": [
         "https://www.moneytimes.com.br/stf-prorroga-por-mais-60-dias-inquerito-sobre-possivel-interferencia-de-bolsonaro-na-pf/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF",
         "PF"
@@ -3120,48 +3280,18 @@
       "id": 569
     },
     {
-      "titulo": "Prisão de Eduardo Bolsonaro no inquérito dos atos antidemocráticos",
-      "data_evento": "2020-11-27",
-      "data_iso": "2020-11-27T00:00:00.000Z",
-      "categoria": "dossie",
-      "tags": [
-        "dossie",
-        "prerrogativas-parlamentares",
-        "devido-processo-legal",
-        "liberdade-de-expressao",
-        "proporcionalidade",
-        "alexandre-de-moraes",
-        "eduardo-bolsonaro",
-        "gravidade-media"
-      ],
-      "descricao": "Ação em 2020/11/27 com violações, envolvidos, fontes e gravidade media",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.cnnbrasil.com.br/politica/alexandre-de-moraes-levanta-sigilo-do-inquerito-sobre-atos-antidemocraticos/"
-      ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\dossie\\2020-11-27-prisao-de-eduardo-bolsonaro-no-inquerito-dos-atos-antidemocraticos.md",
-      "id": 570
-    },
-    {
       "titulo": "Em 01 de dezembro de 2020, o ministro Dias Toffoli suspendeu o decreto de Bolsonaro que previa a educação de alunos com deficiência em salas e escolas especiais.",
       "data_evento": "2020-12-01",
-      "data_iso": "2020-12-01T00:00:00.000Z",
+      "data_iso": "2020-12-01T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "toffoli",
-        "decreto"
+        "decreto",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
       "descricao": "2020-12-01-uol-Governo Federal-Toffoli",
       "relevancia": "media",
@@ -3170,11 +3300,7 @@
       "fontes": [
         "https://educacao.uol.com.br/noticias/2020/12/01/toffoli-suspende-decreto-que-incentiva-separacao-de-alunos-com-deficiencia.htm"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -3185,14 +3311,18 @@
     {
       "titulo": "Polícia Vai A Caça De 21 Criminosos Soltos Por Marco Aurélio",
       "data_evento": "2020-12-02",
-      "data_iso": "2020-12-02T00:00:00.000Z",
+      "data_iso": "2020-12-02T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
         "caca-criminosos",
-        "prisoes-preventivas"
+        "prisoes-preventivas",
+        "P01",
+        "P03",
+        "D07",
+        "G2"
       ],
-      "descricao": "2020-12-02-Brasil-Crime Organizado-PCC",
+      "descricao": "O traficante de drogas André Oliveira Macedo, o André do Rap, não é o único criminoso beneficiado por decisões tomadas pelo ministro Marco Aurélio Mello, do Supremo Tribunal Federal (STF). As polícias Federal e dos Estados procuram ao menos outras 20 pess",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
@@ -3200,14 +3330,7 @@
         "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2020/10/16/policia-procura-21-criminosos-soltos-por-decisoes-do-ministro-marco-aurelio.htm",
         "https://gauchazh.clicrbs.com.br/politica/noticia/2020/10/policia-procura-21-criminosos-soltos-por-decisoes-do-ministro-marco-aurelio-ckgce1nyr000h01jdb8xy5qvp.html"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -3218,46 +3341,18 @@
       "id": 572
     },
     {
-      "titulo": "Prorrogação do inquérito dos atos antidemocráticos por mais 90 dias",
-      "data_evento": "2020-12-10",
-      "data_iso": "2020-12-10T00:00:00.000Z",
-      "categoria": "dossie",
-      "tags": [
-        "dossie",
-        "duracao-razoavel-do-processo",
-        "devido-processo-legal",
-        "proporcionalidade",
-        "alexandre-de-moraes",
-        "gravidade-media"
-      ],
-      "descricao": "Ação em 2020/12/10 com violações, envolvidos, fontes e gravidade media",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.cnnbrasil.com.br/politica/alexandre-de-moraes-levanta-sigilo-do-inquerito-sobre-atos-antidemocraticos/"
-      ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\dossie\\2020-12-10-prorrogacao-do-inquerito-dos-atos-antidemocraticos-por-mais-90-dias.md",
-      "id": 573
-    },
-    {
       "titulo": "Em 13 de dezembro de 2020, o ministro Lewandowski deu prazo de 48h para o ministro Pazuello responder sobre data para início da vacinação.",
       "data_evento": "2020-12-13",
-      "data_iso": "2020-12-13T00:00:00.000Z",
+      "data_iso": "2020-12-13T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "lewandowski",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2020-12-13-jovempan-Governo Federal-Lewandowski",
       "relevancia": "media",
@@ -3266,11 +3361,7 @@
       "fontes": [
         "https://jovempan.com.br/noticias/politica/lewandowski-quer-resposta-de-pazuello-sobre-inicio-da-vacinacao-contra-covid-19-em-48-horas.html"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -3281,13 +3372,16 @@
     {
       "titulo": "Em 14 de dezembro de 2020, a ministra Cármen Lúcia deu 24 horas para a Abin e o GSI explicarem a suposta ajuda à defesa de Flávio Bolsonaro.",
       "data_evento": "2020-12-14",
-      "data_iso": "2020-12-14T00:00:00.000Z",
+      "data_iso": "2020-12-14T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "carmen-lucia",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2020-12-14-oglobo-Governo Federal-Cármen Lúcia",
       "relevancia": "media",
@@ -3296,11 +3390,7 @@
       "fontes": [
         "https://oglobo.globo.com/brasil/carmen-lucia-da-24-horas-para-abin-gsi-explicarem-suposta-ajuda-defesa-de-flavio-bolsonaro-24796950"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -3309,15 +3399,52 @@
       "id": 575
     },
     {
+      "titulo": "Prorrogação do inquérito dos atos antidemocráticos por mais 90 dias",
+      "data_evento": "2020-12-15",
+      "data_iso": "2020-12-15T00:00:00Z",
+      "categoria": "dossie",
+      "tags": [
+        "dossie",
+        "duracao-razoavel-do-processo",
+        "devido-processo-legal",
+        "proporcionalidade",
+        "alexandre-de-moraes",
+        "gravidade-media",
+        "P03",
+        "P06",
+        "D04",
+        "D08",
+        "G2"
+      ],
+      "descricao": "Em 15/12/2020, o ministro Alexandre de Moraes, do STF, prorrogou por mais 90 dias o inquérito das fake news e também o inquérito dos atos antidemocráticos, segundo O Antagonista. Na decisão sobre o inquérito das fake news, o novo prazo foi contado a partir do encerramento do anterior, em 25/12/2020, considerando \"a necessidade de prosseguimento das investigações e a proximidade do recesso\".",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.cnnbrasil.com.br/politica/alexandre-de-moraes-levanta-sigilo-do-inquerito-sobre-atos-antidemocraticos/",
+        "https://oantagonista.com.br/?p=481018"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\dossie\\2020-12-10-prorrogacao-do-inquerito-dos-atos-antidemocraticos-por-mais-90-dias.md",
+      "id": 573
+    },
+    {
       "titulo": "Em 15 de dezembro de 2020, o STF prorrogou por mais 90 dias a ação sobre a interferência de Bolsonaro na PF.",
       "data_evento": "2020-12-15",
-      "data_iso": "2020-12-15T00:00:00.000Z",
+      "data_iso": "2020-12-15T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "alexandre-de-moraes",
-        "sergio-moro"
+        "sergio-moro",
+        "sem-padrao",
+        "D08",
+        "G3"
       ],
       "descricao": "2020-12-15-r7-Governo Federal-Alexandre Moraes",
       "relevancia": "media",
@@ -3326,11 +3453,7 @@
       "fontes": [
         "https://noticias.r7.com/brasil/stf-prorroga-por-90-dias-acao-sobre-interferencia-de-bolsonaro-na-pf-15122020"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF",
         "PF"
@@ -3344,26 +3467,25 @@
     {
       "titulo": "Ainda em 17 de dezembro de 2020, o STF decidiu que União, estados e municípios poderiam obrigar a vacinação contra Covid-19.",
       "data_evento": "2020-12-17",
-      "data_iso": "2020-12-17T00:00:00.000Z",
+      "data_iso": "2020-12-17T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "lewandowski",
-        "decidiu"
+        "decidiu",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2020-12-17-bbc-Governo Federal-Lewandowski",
+      "descricao": "STF decide que União, Estados e municípios podem obrigar vacinação contra covid-19. Ministros também decidiram que pais são obrigados a vacinar os filhos.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.bbc.com/portuguese/brasil-55358241"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -3376,26 +3498,25 @@
     {
       "titulo": "Em 17 de dezembro de 2020, o ministro Lewandowski, em liminar, autorizou os estados e os municípios a importar e distribuir vacinas sem aval da Anvisa.",
       "data_evento": "2020-12-17",
-      "data_iso": "2020-12-17T00:00:00.000Z",
+      "data_iso": "2020-12-17T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "lewandowski",
-        "autonomia"
+        "autonomia",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2020-12-17-tecmundo-Governo Federal-Lewandowski",
+      "descricao": "A liberação será automática para os imunizantes aprovados no exterior, caso a Anvisa não responda aos pedidos em até 72 horas",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.tecmundo.com.br/ciencia/208477-stf-autoriza-importacao-vacinas-mesmo-aval-anvisa.htm"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -3408,13 +3529,16 @@
     {
       "titulo": "Em 23 de dezembro de 2020, a ministra Cármen Lúcia determinou que Bolsonaro e Ricardo Salles prestassem depoimento em ação sobre o desmatamento.",
       "data_evento": "2020-12-23",
-      "data_iso": "2020-12-23T00:00:00.000Z",
+      "data_iso": "2020-12-23T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "carmen-lucia",
-        "determinou"
+        "determinou",
+        "sem-padrao",
+        "D08",
+        "G3"
       ],
       "descricao": "2020-12-23-correiodopovo-Governo Federal-Cármen Lúcia",
       "relevancia": "media",
@@ -3423,11 +3547,7 @@
       "fontes": [
         "https://www.correiodopovo.com.br/not%C3%ADcias/geral/bolsonaro-e-salles-devem-prestar-esclarecimentos-ao-stf-em-a%C3%A7%C3%A3o-sobre-desmatamento-1.542993"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -3440,26 +3560,25 @@
     {
       "titulo": "Em 30 de dezembro de 2020, o STF prorrogou o estado de calamidade pública em decorrência da Covid-19.",
       "data_evento": "2020-12-30",
-      "data_iso": "2020-12-30T00:00:00.000Z",
+      "data_iso": "2020-12-30T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "lewandowski",
-        "prorrogou"
+        "prorrogou",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
       "descricao": "2020-12-30-recontaai-Governo Federal-Lewandowski",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://recontaai.com.br/stf-prorroga-estado-de-calamidade-publica-por-conta-da-pandemia-mas-sem-auxilio-emergencial"
+        "http://web.archive.org/web/20220922204704/https://recontaai.com.br/stf-prorroga-estado-de-calamidade-publica-por-conta-da-pandemia-mas-sem-auxilio-emergencial"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],

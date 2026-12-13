@@ -4,7 +4,7 @@ description: "Análise publicada em 3 de setembro de 2026 aponta que o relatóri
 date: 2026-09-03T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "inq4781", "banco-master", "p02"]
+tags: ["stf", "inq4781", "banco-master", "p02", "d09", "d12", "g2"]
 categories: stf
 permalink: /posts/2026-09-03-moraes-usa-relatorio-de-inteligencia-da-pf-sobre-mendonca-produzido-antes-de-pedido-formal/
 id_corpus: "1908"
@@ -57,6 +57,10 @@ ev-inference: se a cronologia alegada se confirmar, o padrão documentado é P02
 ## Lacunas investigativas
 
 - Fonte única (coluna de opinião/análise, não veículo estritamente factual) — classificar ev-alleged até corroboração por reportagem factual independente sobre a data exata de início da produção do relatório de inteligência. A alegação central — que o relatório sobre Mendonça é anterior à investigação de Mendonça sobre Moraes — é o ponto que mais precisa de checagem cronológica documental (datas de produção interna da PF raramente são públicas).
+
+## Atualizacao 2026-11-29
+
+Rechecado em 2026-11-29: a imprensa relata que os materiais de inteligência sobre Mendonça não tinham assinatura nem data e que Mendonça pediu apuração da origem (Trendahora 23/09; Brasil 247). Nenhuma confirmação oficial de STF ou PGR. Status mantido: ev-alleged.
 
 ## Fontes verificaveis
 

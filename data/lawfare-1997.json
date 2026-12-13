@@ -1,33 +1,36 @@
 {
   "total": 6,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 1997,
   "assuntos": [
     {
       "titulo": "Escândalo da Compra de Votos Para Emenda da Reeleição",
       "data_evento": "1997-01-01",
-      "data_iso": "1997-01-01T00:00:00.000Z",
+      "data_iso": "1997-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "1997"
+        "1997",
+        "sem-padrao",
+        "D11",
+        "G1"
       ],
-      "descricao": "Compra de votos para reeleição.",
+      "descricao": "Em maio de 1997, a Folha de S.Paulo publicou gravação em que deputados do Acre admitiam ter recebido R$ 200 mil para votar a favor da emenda da reeleição, aprovada pela Câmara em fevereiro e promulgada em 4 de junho de 1997. Segundo relatos da época, os pagamentos teriam partido de governadores aliados; não houve condenação judicial pelos pagamentos, e a CPMI de 2005 voltou ao caso.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://en.wikipedia.org/wiki/List_of_scandals_in_Brazil",
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
-        "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
+        "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/",
+        "https://www.congressoemfoco.com.br/noticia/101925/votos-comprados",
+        "https://www.camara.leg.br/noticias/74853-cpmi-ouve-ex-deputado-sobre-compra-de-votos-para-reeleicao/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -38,12 +41,15 @@
     {
       "titulo": "Escândalo da CONAN",
       "data_evento": "1997-01-01",
-      "data_iso": "1997-01-01T00:00:00.000Z",
+      "data_iso": "1997-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "1997"
+        "1997",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Irregularidades em agência.",
       "relevancia": "media",
@@ -53,9 +59,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -66,14 +70,18 @@
     {
       "titulo": "Escândalo da Venda da Companhia Vale do Rio Doce",
       "data_evento": "1997-01-01",
-      "data_iso": "1997-01-01T00:00:00.000Z",
+      "data_iso": "1997-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "1997"
+        "1997",
+        "P05",
+        "D05",
+        "D02",
+        "G2"
       ],
-      "descricao": "Privatização subvalorizada.",
+      "descricao": "Em 6 de maio de 1997, o governo Fernando Henrique Cardoso vendeu em leilão na Bolsa de Valores do Rio de Janeiro 41,73% das ações ordinárias da Companhia Vale do Rio Doce, bloco que dava o controle da estatal. O comprador foi o Consórcio Brasil, liderado pela Companhia Siderúrgica Nacional, de Benjamin Steinbruch, com os fundos de pensão Previ, Petros, Funcef e Fundação Cesp, o banco Opportunity e o NationsBank. O preço foi de cerca de 3,3 bilhões, com ágio de 19,99%; a fonte registra o valor ora em reais, ora em dólares. A venda foi contestada por acusações de propina no leilão, vícios no edital e subvalorização. Documento da liderança do PT na Câmara (2005–2006) afirma que especialistas estimavam a empresa em pelo menos R$ 30 bilhões e que Ricardo Sérgio de Oliveira foi acusado de pedir R$ 15 milhões de propina pelo apoio dos fundos de pensão ao consórcio vencedor. Em 2007, mais de cem ações judiciais questionavam a venda; em 2010, uma decisão no STF suspendeu as ações que pediam a anulação da privatização.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
@@ -83,9 +91,7 @@
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/",
         "https://pt.wikipedia.org/wiki/Privatiza%C3%A7%C3%B5es_do_governo_Fernando_Henrique_Cardoso"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$ 3\n",
@@ -96,25 +102,27 @@
     {
       "titulo": "Escândalo dos Precatórios",
       "data_evento": "1997-01-01",
-      "data_iso": "1997-01-01T00:00:00.000Z",
+      "data_iso": "1997-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "1997"
+        "1997",
+        "P05",
+        "D05",
+        "G2"
       ],
-      "descricao": "Fraudes em pagamentos judiciais.",
+      "descricao": "A CPI dos Títulos Públicos, também conhecida como CPI dos Precatórios foi uma comissão parlamentar do Senado que investigou durante noventa dias, no final de 1996 e início de 1997, irregularidades relacionadas à autorização, emissão e negociação de títulos públicos, estaduais e municipais, nos exercícios de 1995 e 1996, dos governos de Alagoas, Pernambuco e Santa Catarina e de prefeituras como São",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://en.wikipedia.org/wiki/List_of_scandals_in_Brazil",
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
-        "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
+        "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/",
+        "https://pt.wikipedia.org/wiki/CPI_dos_T%C3%ADtulos_P%C3%BAblicos"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -125,12 +133,15 @@
     {
       "titulo": "Quebra do Monopólio do Petróleo",
       "data_evento": "1997-01-01",
-      "data_iso": "1997-01-01T00:00:00.000Z",
+      "data_iso": "1997-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "1997"
+        "1997",
+        "sem-padrao",
+        "D00",
+        "G3"
       ],
       "descricao": "Criação da ANP com irregularidades.",
       "relevancia": "media",
@@ -141,9 +152,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -154,24 +163,26 @@
     {
       "titulo": "Caso Bamerindus",
       "data_evento": "1997-03-26",
-      "data_iso": "1997-03-26T00:00:00.000Z",
+      "data_iso": "1997-03-26T00:00:00Z",
       "categoria": "bancos",
       "tags": [
         "bancos",
         "corrupcao-financeira",
         "financeiro",
-        "parana"
+        "parana",
+        "sem-padrao",
+        "D05",
+        "G2"
       ],
       "descricao": "Fraudes e má gestão levando à falência do Bamerindus, com intervenção do BC e prejuízo de R$ 4 bilhões.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "N/A"
+        "N/A",
+        "https://pt.wikipedia.org/wiki/Bamerindus"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",

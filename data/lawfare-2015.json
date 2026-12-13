@@ -1,31 +1,33 @@
 {
-  "total": 18,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "total": 19,
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 2015,
   "assuntos": [
     {
       "titulo": "Caso Delcídio do Amaral",
       "data_evento": "2015-01-01",
-      "data_iso": "2015-01-01T00:00:00.000Z",
+      "data_iso": "2015-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-dilma",
-        "2015"
+        "2015",
+        "P02",
+        "D08",
+        "G2"
       ],
       "descricao": "Tentativa de obstruir Lava Jato.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://en.wikipedia.org/wiki/List_of_scandals_in_Brazil"
+        "https://en.wikipedia.org/wiki/List_of_scandals_in_Brazil",
+        "https://pt.wikipedia.org/wiki/Delc%C3%ADdio_do_Amaral"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "PF"
       ],
@@ -38,12 +40,15 @@
     {
       "titulo": "Congresso Compra Flores",
       "data_evento": "2015-01-01",
-      "data_iso": "2015-01-01T00:00:00.000Z",
+      "data_iso": "2015-01-01T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "flores-luxo",
-        "gastos-desnecessarios"
+        "gastos-desnecessarios",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2015-01-01-Brasília, DF-legislativo-decoração",
       "relevancia": "media",
@@ -63,12 +68,15 @@
     {
       "titulo": "Escândalo da Eletronuclear",
       "data_evento": "2015-01-01",
-      "data_iso": "2015-01-01T00:00:00.000Z",
+      "data_iso": "2015-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-dilma",
-        "2015"
+        "2015",
+        "P05",
+        "D05",
+        "G3"
       ],
       "descricao": "Desvios em Angra 3, ligado à Lava Jato.",
       "relevancia": "media",
@@ -77,9 +85,7 @@
       "fontes": [
         "https://en.wikipedia.org/wiki/List_of_scandals_in_Brazil"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -90,12 +96,15 @@
     {
       "titulo": "Operação Águas Profundas (Caso Petrobras)",
       "data_evento": "2015-01-01",
-      "data_iso": "2015-01-01T00:00:00.000Z",
+      "data_iso": "2015-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-dilma",
-        "2015"
+        "2015",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Parte da Lava Jato.",
       "relevancia": "media",
@@ -104,9 +113,7 @@
       "fontes": [
         "https://en.wikipedia.org/wiki/List_of_scandals_in_Brazil"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -117,23 +124,25 @@
     {
       "titulo": "Operação Expresso 150",
       "data_evento": "2015-01-01",
-      "data_iso": "2015-01-01T00:00:00.000Z",
+      "data_iso": "2015-01-01T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
         "judiciario",
-        "ce"
+        "ce",
+        "sem-padrao",
+        "D03",
+        "G2"
       ],
       "descricao": "Desembargadores e juízes do Ceará investigados por venda de habeas corpus e liminares durante plantões judiciais.Desembargadores Francisco Pedrosa Teixeira✧  Sergia Maria Mendonça Miranda✧  Váldsen da Silva Alves Pereira (aposentado)advogados e traficantes beneficiados",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "N/A"
+        "N/A",
+        "https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Expresso_150"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -144,13 +153,15 @@
     {
       "titulo": "Operação O Recebedor",
       "data_evento": "2015-01-01",
-      "data_iso": "2015-01-01T00:00:00.000Z",
+      "data_iso": "2015-01-01T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
-        "corrupcao",
-        "propina"
+        "propina",
+        "P05",
+        "D05",
+        "G3"
       ],
       "descricao": "2015-01-01-Rio de Janeiro, RJ-corrupção-propina",
       "relevancia": "media",
@@ -164,29 +175,32 @@
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
-      "fonte_arquivo": "_posts\\operacoes\\2015-01-01-operacao-o-recebedor.md",
+      "fonte_arquivo": "_posts\\operacoes\\2016-02-26-operacao-o-recebedor.md",
       "id": 356
     },
     {
       "titulo": "Operação Zelotes",
       "data_evento": "2015-01-01",
-      "data_iso": "2015-01-01T00:00:00.000Z",
+      "data_iso": "2015-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-dilma-2011-2016",
-        "2015"
+        "2015",
+        "P05",
+        "D05",
+        "D03",
+        "G2"
       ],
-      "descricao": "Fraudes no CARF para anular débitos fiscais via propina.",
+      "descricao": "A Operação Zelotes foi uma operação da Polícia Federal (PF) deflagrada em 26 de março de 2015 visando investigar um esquema de corrupção no Conselho de Administração de Recursos Fiscais (CARF), órgão colegiado do Ministério da Fazenda, responsável por julgar os recursos administrativos de autuações contra empresas e pessoas físicas por sonegação fiscal e previdenciária.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://en.wikipedia.org/wiki/List_of_scandals_in_Brazil"
+        "https://en.wikipedia.org/wiki/List_of_scandals_in_Brazil",
+        "https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Zelotes"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$ 20 bilhões",
@@ -197,23 +211,26 @@
     {
       "titulo": "Operação Zelotes",
       "data_evento": "2015-01-01",
-      "data_iso": "2015-01-01T00:00:00.000Z",
+      "data_iso": "2015-01-01T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
         "judiciario",
-        "nacional"
+        "nacional",
+        "P05",
+        "D05",
+        "D03",
+        "G2"
       ],
       "descricao": "Operação iniciada em março de 2015 investigando corrupção no CARF✧  com empresas pagando propinas para anular multas fiscais✧  causando prejuízo estimado de R$ 19 bilhões.GerdauBradescoSantanderRBSBanco SafraAndré GerdauGuido MantegaLuiz Claudio (filho de Lula)Lobistas",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "N/A"
+        "N/A",
+        "https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Zelotes"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$ 19 bilhões",
@@ -224,27 +241,29 @@
     {
       "titulo": "Petrolão (Lava Jato)",
       "data_evento": "2015-01-01",
-      "data_iso": "2015-01-01T00:00:00.000Z",
+      "data_iso": "2015-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-dilma-2011-2016",
-        "2015"
+        "2015",
+        "P05",
+        "D05",
+        "G1"
       ],
-      "descricao": "Esquema de corrupção na Petrobras com propinas de empreiteiras.",
+      "descricao": "Operação Lava Jato foi um conjunto de investigações realizadas pela Polícia Federal do Brasil (PF), que cumpriu mais de mil mandados de busca e apreensão, de prisão temporária, de prisão preventiva e de condução coercitiva, visando apurar um esquema de lavagem de dinheiro que movimentou bilhões de reais em propina, denominado Petrolão.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://en.wikipedia.org/wiki/List_of_scandals_in_Brazil",
         "https://www.cfr.org/backgrounder/brazils-corruption-fallout",
-        "https://www.transparency.org/en/news/25-corruption-scandals",
-        "https://www.britannica.com/event/Petrobras-scandal",
-        "https://www.infomoney.com.br/colunistas/terraco-economico/dissimulacao-displicencia-e-corrupcao-o-ano-a-ano-de-lula-na-presidencia/"
+        "http://web.archive.org/web/20261028120702/https://www.transparency.org/en/news/25-corruption-scandals",
+        "http://web.archive.org/web/20261028064054/https://www.britannica.com/event/Petrobras-scandal",
+        "https://www.infomoney.com.br/colunistas/terraco-economico/dissimulacao-displicencia-e-corrupcao-o-ano-a-ano-de-lula-na-presidencia/",
+        "https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Lava_Jato"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$ 6 bilhões",
@@ -253,26 +272,67 @@
       "id": 359
     },
     {
+      "titulo": "Novo CPC (Lei 13.105/2015) cria impedimento do juiz em processo de cliente do escritório de cônjuge ou parente, ainda que representado por outra banca",
+      "data_evento": "2015-03-16",
+      "data_iso": "2015-03-16T12:00:00.000Z",
+      "categoria": "justica",
+      "tags": [
+        "justica",
+        "parentes-de-ministros",
+        "escritorios-de-familia",
+        "cpc-2015",
+        "art-144-viii",
+        "impedimento",
+        "sem-padrao",
+        "D12",
+        "G0"
+      ],
+      "descricao": "Em 16/03/2015 foi sancionado o Código de Processo Civil (Lei 13.105/2015). O art. 144 manteve o impedimento do juiz quando o próprio cônjuge ou parente atua no processo (inciso III), estendeu-o ao caso de mandato conferido a membro de escritório que tenha o parente em seus quadros, ainda que este não intervenha diretamente (§3º), e criou o inciso VIII: impedimento no processo 'em que figure como parte cliente do escritório de advocacia de seu cônjuge, companheiro ou parente, consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau, inclusive, mesmo que patrocinado por advogado de outro escritório'. Segundo voto de Zanin na ADI 5953, a regra, junto com o inciso III, visa combater o tráfico de influência no âmbito processual.",
+      "relevancia": "alta",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "ato_legislativo",
+      "fontes": [
+        "https://legis.senado.leg.br/norma/37567085",
+        "https://www.conjur.com.br/dl/voto-vogal-zanin-adi-5953.pdf"
+      ],
+      "pessoas_envolvidas": [
+        "Congresso Nacional (Aprovou o CPC)",
+        "Dilma Rousseff (Presidente; sancionou)"
+      ],
+      "instituicoes_envolvidas": [
+        "Congresso Nacional",
+        "Presidência da República"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\justica\\2015-03-16-novo-cpc-lei-131052015-cria-impedimento-do-juiz-em-processo-de-cliente-do-escritorio-de-co.md",
+      "id": 2095
+    },
+    {
       "titulo": "Operação Zelotes",
       "data_evento": "2015-03-26",
-      "data_iso": "2015-03-26T00:00:00.000Z",
+      "data_iso": "2015-03-26T00:00:00Z",
       "categoria": "bancos",
       "tags": [
         "bancos",
         "corrupcao-financeira",
         "financeiro",
-        "nacional"
+        "nacional",
+        "P05",
+        "D05",
+        "D03",
+        "G2"
       ],
       "descricao": "Fraudes no CARF envolvendo bancos como Bradesco e Santander para redução de multas fiscais.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "N/A"
+        "N/A",
+        "https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Zelotes"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -283,15 +343,18 @@
     {
       "titulo": "Operação Zelotes",
       "data_evento": "2015-03-27",
-      "data_iso": "2015-03-27T00:00:00.000Z",
+      "data_iso": "2015-03-27T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
         "fraude-fiscal",
-        "corrupcao"
+        "P05",
+        "D05",
+        "D03",
+        "G2"
       ],
-      "descricao": "2015-03-27-Brasília, DF-fraude fiscal-corrupção",
+      "descricao": "A Operação Zelotes foi uma operação da Polícia Federal (PF) deflagrada em 26 de março de 2015 visando investigar um esquema de corrupção no Conselho de Administração de Recursos Fiscais (CARF), órgão colegiado do Ministério da Fazenda, responsável por julgar os recursos administrativos de autuações contra empresas e pessoas físicas por sonegação fiscal e previdenciária.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
@@ -310,15 +373,19 @@
     {
       "titulo": "Operação Acrônimo",
       "data_evento": "2015-05-19",
-      "data_iso": "2015-05-19T00:00:00.000Z",
+      "data_iso": "2015-05-19T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
         "corrupcao-eleitoral",
-        "fraude"
+        "fraude",
+        "P05",
+        "D05",
+        "D11",
+        "G2"
       ],
-      "descricao": "2015-05-19-Belo Horizonte, MG-corrupção eleitoral-fraude",
+      "descricao": "Operação Acrônimo é uma operação da Polícia Federal do Brasil que apura um suposto esquema de lavagem de dinheiro para campanhas eleitorais. A operação foi deflagrada em 29 de maio de 2015, em Goiás, Minas Gerais, Rio Grande do Sul e Distrito Federal. A PF suspeita que 24 empresas foram favorecidas no esquema criminoso investigado nesta operação.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
@@ -345,7 +412,9 @@
       "tags": [
         "operacoes",
         "P05",
-        "P07"
+        "D05",
+        "D11",
+        "G2"
       ],
       "descricao": "A Polícia Federal e o Ministério Público Federal deflagram a Operação Acrônimo em 29 de maio de 2015, cobrindo Goiás, Minas Gerais, Rio Grande do Sul e Distrito Federal. Objeto central: esquema de caixa dois na campanha eleitoral de Fernando Pimentel (PT) ao governo de Minas Gerais em 2014. Mecanismo investigado: intermediação de empréstimo do BNDES para a construtora JHSF Participações; em contrapartida, a JHSF teria pago caixa dois simulando contrato com o instituto de pesquisas Vox Populi (R$ 750 mil). Operador identificado: empresário Benedito de Oliveira Neto ('Bené'), que assinou acordo de delação premiada. Operação atinge ao todo 6 fases documentadas entre 2015 e 2016.",
       "relevancia": "media",
@@ -382,7 +451,9 @@
         "stf",
         "P02",
         "P05",
-        "P01"
+        "P01",
+        "D05",
+        "G0"
       ],
       "descricao": "O juiz Adevanir Carlos Moreira da Silveira, da 4ª Vara Cível do Foro Regional de Santana (TJ-SP), condena a Transcooper por subfaturamento sistemático de tarifas. A cooperativa recebia valores da SPTrans entre 2005 e 2009 e deixava de repassar integralmente aos perueiros cooperados. A sentença (26/08/2015) determina pagamento de R$ 67.160,92. Dois acórdãos confirmam a decisão: apelação e embargos declaratórios julgados entre maio e julho de 2017. Na sentença, o juiz afirma que 'o valor da tarifa foi subfaturado pela ré ao longo do tempo de modo a reduzir a remuneração devida ao autor cooperado'. O período de 2007 a 2009 coincide com a presidência de Alexandre de Moraes na SPTrans — autoridade que supervisionava os contratos com a cooperativa. Moraes passou a advogar para a Transcooper após deixar o cargo.",
       "relevancia": "media",
@@ -410,15 +481,17 @@
     {
       "titulo": "Operação Greenfield",
       "data_evento": "2015-09-10",
-      "data_iso": "2015-09-10T00:00:00.000Z",
+      "data_iso": "2015-09-10T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
         "fraude-fundos-pensao",
-        "corrupcao"
+        "P05",
+        "D05",
+        "G2"
       ],
-      "descricao": "2015-09-10-Brasília, DF-fraude fundos pensão-corrupção",
+      "descricao": "Operação Greenfield é uma operação policial brasileira deflagrada pela Polícia Federal e pelo Ministério Público Federal em 5 de setembro de 2016 que investiga um desvio dos fundos de pensão, bancos públicos e estatais estimado, inicialmente, em pelo menos 8 bilhões de reais. Também integram a operação a Superintendência Nacional de Previdência Complementar (Previc) e a Comissão de Valores Mobiliários (CVM).",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
@@ -439,12 +512,15 @@
     {
       "titulo": "Soltura De Antônio Márcio Renes Araújo E Outros",
       "data_evento": "2015-09-12",
-      "data_iso": "2015-09-12T00:00:00.000Z",
+      "data_iso": "2015-09-12T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
         "operacao-cardume",
-        "apelacao"
+        "apelacao",
+        "P03",
+        "D07",
+        "G2"
       ],
       "descricao": "2015-09-12-Brasil-Trafico Internacional-Lavagem Dinheiro",
       "relevancia": "media",
@@ -454,14 +530,7 @@
         "https://diariodonordeste.verdesmares.com.br/seguranca/condenado-por-enviar-droga-do-ceara-para-a-europa-em-garrafas-de-cachaca-e-solto-pelo-stj-1.3456184",
         "https://www.jusbrasil.com.br/jurisprudencia/busca?q=opera%25C3%25A7%25C3%25A3o%2Bcardume"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -474,13 +543,16 @@
     {
       "titulo": "Declarações polêmicas",
       "data_evento": "2015-09-18",
-      "data_iso": "2015-09-18T00:00:00.000Z",
+      "data_iso": "2015-09-18T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "brasilia",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -514,13 +586,16 @@
     {
       "titulo": "Caso BTG Pactual",
       "data_evento": "2015-11-25",
-      "data_iso": "2015-11-25T00:00:00.000Z",
+      "data_iso": "2015-11-25T00:00:00Z",
       "categoria": "bancos",
       "tags": [
         "bancos",
         "corrupcao-financeira",
         "financeiro",
-        "nacional"
+        "nacional",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "André Esteves preso na Lava Jato por obstrução de justiça e corrupção.",
       "relevancia": "media",
@@ -529,9 +604,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",

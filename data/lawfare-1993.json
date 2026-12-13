@@ -1,20 +1,23 @@
 {
   "total": 20,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 1993,
   "assuntos": [
     {
       "titulo": "Caso Edmundo Pinto",
       "data_evento": "1993-01-01",
-      "data_iso": "1993-01-01T00:00:00.000Z",
+      "data_iso": "1993-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1993"
+        "1993",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Assassinato ligado a corrupção.",
       "relevancia": "media",
@@ -23,9 +26,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -36,12 +37,15 @@
     {
       "titulo": "Caso José Carlos da Rocha Lima",
       "data_evento": "1993-01-01",
-      "data_iso": "1993-01-01T00:00:00.000Z",
+      "data_iso": "1993-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1993"
+        "1993",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Acusações de irregularidades.",
       "relevancia": "media",
@@ -50,9 +54,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -63,12 +65,15 @@
     {
       "titulo": "Caso Ney Maranhão",
       "data_evento": "1993-01-01",
-      "data_iso": "1993-01-01T00:00:00.000Z",
+      "data_iso": "1993-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1993"
+        "1993",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Acusações de corrupção.",
       "relevancia": "media",
@@ -77,9 +82,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -90,12 +93,15 @@
     {
       "titulo": "Caso Nilo Coelho",
       "data_evento": "1993-01-01",
-      "data_iso": "1993-01-01T00:00:00.000Z",
+      "data_iso": "1993-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1993"
+        "1993",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Acusações de corrupção em Pernambuco.",
       "relevancia": "media",
@@ -104,9 +110,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -117,12 +121,15 @@
     {
       "titulo": "Caso Queiroz Galvão",
       "data_evento": "1993-01-01",
-      "data_iso": "1993-01-01T00:00:00.000Z",
+      "data_iso": "1993-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1993"
+        "1993",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Fraudes em contratos em Pernambuco.",
       "relevancia": "media",
@@ -131,9 +138,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -144,12 +149,15 @@
     {
       "titulo": "Caso Restaurante Gulliver",
       "data_evento": "1993-01-01",
-      "data_iso": "1993-01-01T00:00:00.000Z",
+      "data_iso": "1993-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1993"
+        "1993",
+        "P02",
+        "D08",
+        "G3"
       ],
       "descricao": "Tentativa de assassinato por denúncias na Sudene.",
       "relevancia": "media",
@@ -158,9 +166,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -171,12 +177,15 @@
     {
       "titulo": "Centro Federal de Inteligência",
       "data_evento": "1993-01-01",
-      "data_iso": "1993-01-01T00:00:00.000Z",
+      "data_iso": "1993-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1993"
+        "1993",
+        "sem-padrao",
+        "D09",
+        "G2"
       ],
       "descricao": "Criação para combater corrupção, mas controversa.",
       "relevancia": "media",
@@ -185,9 +194,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -198,12 +205,15 @@
     {
       "titulo": "CPI do Detran",
       "data_evento": "1993-01-01",
-      "data_iso": "1993-01-01T00:00:00.000Z",
+      "data_iso": "1993-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1993"
+        "1993",
+        "P05",
+        "D05",
+        "G3"
       ],
       "descricao": "Fraudes no Detran de SC.",
       "relevancia": "media",
@@ -212,9 +222,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -225,12 +233,15 @@
     {
       "titulo": "CPI do Pó",
       "data_evento": "1993-01-01",
-      "data_iso": "1993-01-01T00:00:00.000Z",
+      "data_iso": "1993-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1993"
+        "1993",
+        "sem-padrao",
+        "D00",
+        "G0"
       ],
       "descricao": "Tráfico de drogas na PB.",
       "relevancia": "media",
@@ -239,9 +250,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -252,12 +261,15 @@
     {
       "titulo": "Escândalo da Administração de Jaime Campos",
       "data_evento": "1993-01-01",
-      "data_iso": "1993-01-01T00:00:00.000Z",
+      "data_iso": "1993-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1993"
+        "1993",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Irregularidades no MT.",
       "relevancia": "media",
@@ -266,9 +278,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -279,12 +289,15 @@
     {
       "titulo": "Escândalo da Administração de Ottomar Pinto",
       "data_evento": "1993-01-01",
-      "data_iso": "1993-01-01T00:00:00.000Z",
+      "data_iso": "1993-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1993"
+        "1993",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Fraudes em Roraima.",
       "relevancia": "media",
@@ -293,9 +306,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -306,12 +317,15 @@
     {
       "titulo": "Escândalo da Cruz Vermelha Brasileira",
       "data_evento": "1993-01-01",
-      "data_iso": "1993-01-01T00:00:00.000Z",
+      "data_iso": "1993-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1993"
+        "1993",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Desvios em ajuda humanitária.",
       "relevancia": "media",
@@ -320,9 +334,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -333,12 +345,15 @@
     {
       "titulo": "Escândalo da Fundação Padre Francisco de Assis Castro Monteiro",
       "data_evento": "1993-01-01",
-      "data_iso": "1993-01-01T00:00:00.000Z",
+      "data_iso": "1993-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1993"
+        "1993",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Desvios em fundação no CE.",
       "relevancia": "media",
@@ -347,9 +362,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -360,12 +373,15 @@
     {
       "titulo": "Escândalo da IBF",
       "data_evento": "1993-01-01",
-      "data_iso": "1993-01-01T00:00:00.000Z",
+      "data_iso": "1993-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1993"
+        "1993",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Irregularidades em formulários.",
       "relevancia": "media",
@@ -374,9 +390,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -387,12 +401,15 @@
     {
       "titulo": "Escândalo da Sudene de Pernambuco",
       "data_evento": "1993-01-01",
-      "data_iso": "1993-01-01T00:00:00.000Z",
+      "data_iso": "1993-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1993"
+        "1993",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Desvios na Superintendência do Desenvolvimento do Nordeste.",
       "relevancia": "media",
@@ -401,9 +418,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -414,12 +429,15 @@
     {
       "titulo": "Escândalo do DNOCS",
       "data_evento": "1993-01-01",
-      "data_iso": "1993-01-01T00:00:00.000Z",
+      "data_iso": "1993-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1993"
+        "1993",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Fraudes em obras contra seca.",
       "relevancia": "media",
@@ -428,9 +446,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -441,24 +457,27 @@
     {
       "titulo": "Escândalo do Orçamento da União",
       "data_evento": "1993-01-01",
-      "data_iso": "1993-01-01T00:00:00.000Z",
+      "data_iso": "1993-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1993"
+        "1993",
+        "P05",
+        "D05",
+        "D11",
+        "G2"
       ],
-      "descricao": "Desvios no orçamento federal (Anões do Orçamento).",
+      "descricao": "Anões do Orçamento foi um grupo de congressistas brasileiros que, no final dos anos 80 e início dos anos 90, envolveram-se em fraudes com recursos do Orçamento da União até serem descobertos e investigados, em 1993, perante uma Comissão Parlamentar de Inquérito (CPI) de grande repercussão.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://en.wikipedia.org/wiki/List_of_scandals_in_Brazil",
-        "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
+        "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm",
+        "https://pt.wikipedia.org/wiki/An%C3%B5es_do_Or%C3%A7amento"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -469,12 +488,15 @@
     {
       "titulo": "Irregularidades no Programa Nacional de Desestatização",
       "data_evento": "1993-01-01",
-      "data_iso": "1993-01-01T00:00:00.000Z",
+      "data_iso": "1993-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1993"
+        "1993",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Fraudes em privatizações.",
       "relevancia": "media",
@@ -483,9 +505,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -496,12 +516,15 @@
     {
       "titulo": "Jogo do Bicho",
       "data_evento": "1993-01-01",
-      "data_iso": "1993-01-01T00:00:00.000Z",
+      "data_iso": "1993-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-itamar-franco",
-        "1993"
+        "1993",
+        "sem-padrao",
+        "D07",
+        "G3"
       ],
       "descricao": "Ligações com crime organizado no RJ.",
       "relevancia": "media",
@@ -510,9 +533,7 @@
       "fontes": [
         "https://www.historiadomundo.com.br/idade-contemporanea/governo-itamar-franco.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -530,7 +551,9 @@
         "P10",
         "dragao-onca",
         "china",
-        "soberania"
+        "soberania",
+        "D02",
+        "G0"
       ],
       "descricao": "Governo brasileiro e governo chinês estabelecem Parceria Estratégica bilateral, precedendo por uma década o ciclo de aproximação intensiva que se consolidaria a partir de 2003.",
       "relevancia": "alta",

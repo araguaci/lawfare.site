@@ -1,20 +1,23 @@
 {
-  "total": 32,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "total": 34,
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 2006,
   "assuntos": [
     {
       "titulo": "Aeronáutica Compra Jatos De Luxo",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "jatos-luxo",
-        "veiculos"
+        "veiculos",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2006-01-01-Brasília, DF-militar-luxo",
       "relevancia": "media",
@@ -34,12 +37,16 @@
     {
       "titulo": "Caso dos Dólares de Cuba",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "sem-padrao",
+        "D02",
+        "D11",
+        "G3"
       ],
       "descricao": "Doações alegadas.",
       "relevancia": "media",
@@ -48,9 +55,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -61,12 +66,15 @@
     {
       "titulo": "Caso Pinheiro Landim",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "sem-padrao",
+        "D03",
+        "G2"
       ],
       "descricao": "Propina.",
       "relevancia": "media",
@@ -75,9 +83,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -88,12 +94,15 @@
     {
       "titulo": "CPI da Imigração Ilegal",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "sem-padrao",
+        "D00",
+        "G0"
       ],
       "descricao": "Tráfico humano.",
       "relevancia": "media",
@@ -102,9 +111,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -115,12 +122,15 @@
     {
       "titulo": "CPI do Tráfico de Armas",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "sem-padrao",
+        "D00",
+        "G0"
       ],
       "descricao": "Armas ilegais.",
       "relevancia": "media",
@@ -129,9 +139,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -142,12 +150,15 @@
     {
       "titulo": "Crise da Varig",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "sem-padrao",
+        "D00",
+        "G3"
       ],
       "descricao": "Falência.",
       "relevancia": "media",
@@ -156,9 +167,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -169,23 +178,25 @@
     {
       "titulo": "Crise no Setor Aéreo",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006-2007"
+        "2006-2007",
+        "sem-padrao",
+        "D00",
+        "G2"
       ],
-      "descricao": "Caos em aeroportos.",
+      "descricao": "A crise no setor aéreo brasileiro ou \"apagão aéreo\", como divulgado pela imprensa, é uma série de colapsos no transporte aéreo que foram deflagrados após o acidente do voo Gol 1907 em 29 de setembro de 2006.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
+        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710",
+        "https://pt.wikipedia.org/wiki/Apag%C3%A3o_a%C3%A9reo_no_Brasil_em_2006"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -196,12 +207,15 @@
     {
       "titulo": "Doação de Roupas da Lu Alckmin",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Doações pessoais controversas.",
       "relevancia": "media",
@@ -210,9 +224,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -223,12 +235,15 @@
     {
       "titulo": "Doação de Terninhos de Marísa da Silva",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Gastos pessoais.",
       "relevancia": "media",
@@ -237,9 +252,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -250,12 +263,15 @@
     {
       "titulo": "Escândalo da Gamecorp-Telemar",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Contratos suspeitos.",
       "relevancia": "media",
@@ -264,9 +280,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -277,12 +291,16 @@
     {
       "titulo": "Escândalo da Quebra do Sigilo Bancário do Caseiro Francenildo",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "P02",
+        "D09",
+        "D08",
+        "G3"
       ],
       "descricao": "Violação de sigilo.",
       "relevancia": "media",
@@ -291,9 +309,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -304,12 +320,15 @@
     {
       "titulo": "Escândalo da Suposta Ligação do PT com o MLST",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "sem-padrao",
+        "D00",
+        "G3"
       ],
       "descricao": "Alegações não comprovadas.",
       "relevancia": "media",
@@ -318,9 +337,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -331,12 +348,15 @@
     {
       "titulo": "Escândalo da Suposta Ligação do PT com o PCC",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "sem-padrao",
+        "D07",
+        "G3"
       ],
       "descricao": "Alegações não comprovadas.",
       "relevancia": "media",
@@ -345,9 +365,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -358,12 +376,15 @@
     {
       "titulo": "Escândalo da Venda da Varig",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Privatização suspeita.",
       "relevancia": "media",
@@ -372,9 +393,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -385,12 +404,15 @@
     {
       "titulo": "Escândalo das Cartilhas do PT",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Propaganda irregular.",
       "relevancia": "media",
@@ -399,9 +421,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -412,24 +432,26 @@
     {
       "titulo": "Escândalo das Sanguessugas",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "P05",
+        "D05",
+        "G2"
       ],
-      "descricao": "Fraudes em ambulâncias.",
+      "descricao": "O escândalo dos sanguessugas, também conhecido como máfia das ambulâncias, foi um escândalo de corrupção que estourou em 2006 devido à descoberta de uma quadrilha que tinha como objetivo desviar dinheiro público destinado à compra de ambulâncias. Entre seus principais envolvidos estavam os ex-deputados Ronivon Santiago, Carlos Rodrigues, Cabo Júlio e Cleuber Brandão Carneiro.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://en.wikipedia.org/wiki/List_of_scandals_in_Brazil",
-        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
+        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710",
+        "https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_dos_Sanguessugas"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "PF"
       ],
@@ -442,12 +464,15 @@
     {
       "titulo": "Escândalo das Vendas de Madeira da Amazônia",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Exploração ilegal.",
       "relevancia": "media",
@@ -456,9 +481,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -469,23 +492,26 @@
     {
       "titulo": "Escândalo do Dossiê",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "P04",
+        "D11",
+        "D10",
+        "G2"
       ],
-      "descricao": "Dossiê falso.",
+      "descricao": "O escândalo do dossiê ou escândalo dos aloprados, entre outros nomes, foi uma tentativa de compra de um dossiê contra o candidato a governador de São Paulo José Serra.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
+        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710",
+        "https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_do_dossi%C3%AA"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -496,12 +522,15 @@
     {
       "titulo": "Escândalo do Vazamento de Informações da Operação Mão-de-Obra",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "sem-padrao",
+        "D08",
+        "G3"
       ],
       "descricao": "Vazamentos.",
       "relevancia": "media",
@@ -510,9 +539,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "PF"
       ],
@@ -525,12 +552,15 @@
     {
       "titulo": "Escândalo dos Fiscais do IBAMA do Rio de Janeiro",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Corrupção ambiental.",
       "relevancia": "media",
@@ -539,9 +569,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -552,12 +580,17 @@
     {
       "titulo": "Escândalo dos Funcionários Federais Empregados que não Trabalhavam",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "P05",
+        "P11",
+        "D05",
+        "D06",
+        "G2"
       ],
       "descricao": "Funcionários fantasmas.",
       "relevancia": "media",
@@ -566,9 +599,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -579,12 +610,16 @@
     {
       "titulo": "Escândalo dos Gastos de Combustíveis dos Deputados",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "P05",
+        "P11",
+        "D06",
+        "G3"
       ],
       "descricao": "Abusos em verbas.",
       "relevancia": "media",
@@ -593,9 +628,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -606,12 +639,15 @@
     {
       "titulo": "Escândalo dos Grampos no TSE",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "sem-padrao",
+        "D09",
+        "G3"
       ],
       "descricao": "Espionagem eleitoral.",
       "relevancia": "media",
@@ -620,9 +656,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "TSE"
       ],
@@ -635,23 +669,25 @@
     {
       "titulo": "Esquema do Plano Safra Legal",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "P05",
+        "D05",
+        "G2"
       ],
-      "descricao": "Fraudes agrícolas.",
+      "descricao": "O esquema do Plano Safra Legal funcionou de novembro de 2004 até abril de 2005 e foi usado para arrecadar de forma irregular recursos financeiros para políticos ligados ao Partido dos Trabalhadores (PT).",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
+        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710",
+        "https://pt.wikipedia.org/wiki/Esquema_do_Plano_Safra_Legal"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -662,12 +698,15 @@
     {
       "titulo": "Mensalinho nas Prefeituras do Estado de São Paulo",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Esquemas locais.",
       "relevancia": "media",
@@ -676,9 +715,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -689,12 +726,15 @@
     {
       "titulo": "ONG Unitrabalho",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "P05",
+        "D05",
+        "G3"
       ],
       "descricao": "Desvios.",
       "relevancia": "media",
@@ -703,9 +743,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -716,23 +754,25 @@
     {
       "titulo": "Operação Dominó",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2006"
+        "2006",
+        "P05",
+        "D05",
+        "G2"
       ],
-      "descricao": "Fraudes em RO.",
+      "descricao": "A Operação Dominó deflagrada pela Polícia Federal do Brasil em 4 de agosto de 2006 visou desbaratar o desvio de recursos públicos na assembleia legislativa do estado de Rondônia sobre o poder judiciário, o ministério público, o tribunal de contas e o poder executivo do estado.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
+        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710",
+        "https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Domin%C3%B3"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -743,13 +783,15 @@
     {
       "titulo": "Operação Planador",
       "data_evento": "2006-01-01",
-      "data_iso": "2006-01-01T00:00:00.000Z",
+      "data_iso": "2006-01-01T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
         "fraude-licitacoes",
-        "corrupcao"
+        "P05",
+        "D05",
+        "G3"
       ],
       "descricao": "2006-01-01-São Paulo, SP-fraude licitações-corrupção",
       "relevancia": "media",
@@ -763,18 +805,21 @@
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
-      "fonte_arquivo": "_posts\\operacoes\\2006-01-01-operacao-planador.md",
+      "fonte_arquivo": "_posts\\operacoes\\2003-08-06-operacao-planador.md",
       "id": 251
     },
     {
       "titulo": "Violência Institucional E Crime Organizado",
       "data_evento": "2006-05-01",
-      "data_iso": "2006-05-01T00:00:00.000Z",
+      "data_iso": "2006-05-01T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
         "ditadura",
-        "direitos-humanos"
+        "direitos-humanos",
+        "sem-padrao",
+        "D07",
+        "G0"
       ],
       "descricao": "2006-05-01-Brasil-Crime Organizado-Violência Estatal",
       "relevancia": "media",
@@ -784,20 +829,75 @@
         "https://pt.wikipedia.org/wiki/Atos_de_viol%C3%AAncia_organizada_no_Brasil_em_2006",
         "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2016-05/crimes-de-maio-causaram-564-mortes-em-2006-entenda-o-caso"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
       "fonte_arquivo": "_posts\\impunidade\\2006-05-01-violencia-institucional-e-crime-organizado.md",
       "id": 252
+    },
+    {
+      "titulo": "Alckmin responsabiliza Lula pelo crescimento do PCC — contexto eleitoral 2006",
+      "data_evento": "2006-05-02",
+      "data_iso": "2006-05-02T12:00:00.000Z",
+      "categoria": "escandalos",
+      "tags": [
+        "escandalos",
+        "P04b",
+        "P09"
+      ],
+      "descricao": "Candidato do PSDB à Presidência, Geraldo Alckmin, afirmou em visita ao Rio Grande do Sul que o governo Lula se omitiu na área de segurança pública, responsabilizando-o pelo crescimento das ações do PCC em todo o país. A declaração ocorreu um dia após a PF prender 38 pessoas ligadas à facção. Alckmin citou contingenciamento de recursos do Fundo Nacional de Segurança Pública e ausência de presídios adequados.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://congressoemfoco.uol.com.br/area/pais/alckmin-responsabiliza-lula-pelo-crescimento-do-pcc/"
+      ],
+      "pessoas_envolvidas": [
+        "Geraldo Alckmin (Candidato à Presidência (PSDB) / Governador de São Paulo)",
+        "Luiz Inácio Lula da Silva (Presidente da República)"
+      ],
+      "instituicoes_envolvidas": [
+        "PSDB",
+        "Presidência da República",
+        "Polícia Federal"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\escandalos\\2006-05-02-alckmin-responsabiliza-lula-pelo-crescimento-do-pcc-contexto-eleitoral-2006.md",
+      "id": 2166
+    },
+    {
+      "titulo": "Bornhausen (PFL) afirma que PT pode estar 'manuseando' ações do PCC em São Paulo",
+      "data_evento": "2006-07-13",
+      "data_iso": "2006-07-13T12:00:00.000Z",
+      "categoria": "escandalos",
+      "tags": [
+        "escandalos",
+        "P04b",
+        "P09"
+      ],
+      "descricao": "O presidente nacional do PFL, senador Jorge Bornhausen (SC), lançou a suspeita de que o PT estaria manipulando as ações do PCC contra policiais, prédios e veículos em São Paulo. Afirmou que 'o PT vive no submundo' e relacionou o partido ao assassinato do prefeito Celso Daniel, ao Mensalão e ao MST. Declaração publicada pela Folha de S.Paulo durante a crise de segurança de julho de 2006.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www1.folha.uol.com.br/fsp/brasil/fc1307200616.htm"
+      ],
+      "pessoas_envolvidas": [
+        "Jorge Bornhausen (Presidente Nacional do PFL / Senador (SC))"
+      ],
+      "instituicoes_envolvidas": [
+        "PFL",
+        "Senado Federal"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\escandalos\\2006-07-13-bornhausen-pfl-afirma-que-pt-pode-estar-manuseando-acoes-do-pcc-em-sao-paulo.md",
+      "id": 2167
     },
     {
       "titulo": "José Serra endossa Bornhausen e afirma ver 'indícios de elo entre PT e PCC'",
@@ -807,7 +907,9 @@
       "tags": [
         "escandalos",
         "P04b",
-        "P09"
+        "P09",
+        "D10",
+        "G4"
       ],
       "descricao": "José Serra, candidato ao governo de São Paulo (PSDB), endossou a posição do senador Bornhausen e afirmou ver indícios de ligação entre PT e PCC, segundo matéria da Folha de S.Paulo de 14/07/2006. Alckmin, segundo o mesmo texto, foi mais evasivo mas identificou 'coisas estranhas' nos ataques. A declaração foi feita enquanto Serra atacava o governo Lula por corte de repasse de verbas a São Paulo.",
       "relevancia": "media",
@@ -836,7 +938,9 @@
       "categoria": "escandalos",
       "tags": [
         "escandalos",
-        "P04b"
+        "P04b",
+        "D10",
+        "G4"
       ],
       "descricao": "O senador Arthur Virgílio (AM/PSDB) responsabilizou o presidente Lula pelas ações criminosas do PCC em São Paulo, Pernambuco e Rio Grande do Sul, argumentando que o governo federal havia contingenciado recursos do Fundo Nacional de Segurança Pública e não exerceu controle efetivo das fronteiras, deixando livre o tráfico de drogas e armas. A declaração foi feita em plenário do Senado como resposta ao senador Aloizio Mercadante (PT-SP).",
       "relevancia": "media",
@@ -863,12 +967,15 @@
     {
       "titulo": "As Letras E O Seu Ensino",
       "data_evento": "2006-09-18",
-      "data_iso": "2006-09-18T00:00:00.000Z",
+      "data_iso": "2006-09-18T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
         "estetico",
-        "bakhtin"
+        "bakhtin",
+        "sem-padrao",
+        "D00",
+        "G0"
       ],
       "descricao": "2006-09-18-Brasil-Impunidade-Educação",
       "relevancia": "media",
@@ -878,14 +985,7 @@
         "https://www.scielo.br/j/rbhe/a/fwm4ZrwQvVmYVrvQrf69Bbk/?format=pdf&lang=pt",
         "https://lljournal.commons.gc.cuny.edu/2013-1-borstel-texto/"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",

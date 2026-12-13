@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-10-29",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "total_eventos": 1905,
-  "total_verificado": 1905,
+  "gerado_em": "2026-12-13",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "total_eventos": 2004,
+  "total_verificado": 2004,
   "anos": [
     {
       "ano": 1979,
@@ -86,7 +86,7 @@
     },
     {
       "ano": 1995,
-      "total": 7,
+      "total": 6,
       "arquivo": "lawfare-1995.json"
     },
     {
@@ -126,7 +126,7 @@
     },
     {
       "ano": 2003,
-      "total": 26,
+      "total": 24,
       "arquivo": "lawfare-2003.json"
     },
     {
@@ -136,27 +136,27 @@
     },
     {
       "ano": 2005,
-      "total": 29,
+      "total": 30,
       "arquivo": "lawfare-2005.json"
     },
     {
       "ano": 2006,
-      "total": 32,
+      "total": 34,
       "arquivo": "lawfare-2006.json"
     },
     {
       "ano": 2007,
-      "total": 27,
+      "total": 26,
       "arquivo": "lawfare-2007.json"
     },
     {
       "ano": 2008,
-      "total": 13,
+      "total": 12,
       "arquivo": "lawfare-2008.json"
     },
     {
       "ano": 2009,
-      "total": 9,
+      "total": 10,
       "arquivo": "lawfare-2009.json"
     },
     {
@@ -181,37 +181,37 @@
     },
     {
       "ano": 2014,
-      "total": 10,
+      "total": 11,
       "arquivo": "lawfare-2014.json"
     },
     {
       "ano": 2015,
-      "total": 18,
+      "total": 19,
       "arquivo": "lawfare-2015.json"
     },
     {
       "ano": 2016,
-      "total": 25,
+      "total": 26,
       "arquivo": "lawfare-2016.json"
     },
     {
       "ano": 2017,
-      "total": 26,
+      "total": 30,
       "arquivo": "lawfare-2017.json"
     },
     {
       "ano": 2018,
-      "total": 26,
+      "total": 24,
       "arquivo": "lawfare-2018.json"
     },
     {
       "ano": 2019,
-      "total": 59,
+      "total": 56,
       "arquivo": "lawfare-2019.json"
     },
     {
       "ano": 2020,
-      "total": 109,
+      "total": 111,
       "arquivo": "lawfare-2020.json"
     },
     {
@@ -221,27 +221,27 @@
     },
     {
       "ano": 2022,
-      "total": 112,
+      "total": 114,
       "arquivo": "lawfare-2022.json"
     },
     {
       "ano": 2023,
-      "total": 164,
+      "total": 161,
       "arquivo": "lawfare-2023.json"
     },
     {
       "ano": 2024,
-      "total": 226,
+      "total": 227,
       "arquivo": "lawfare-2024.json"
     },
     {
       "ano": 2025,
-      "total": 403,
+      "total": 411,
       "arquivo": "lawfare-2025.json"
     },
     {
       "ano": 2026,
-      "total": 273,
+      "total": 361,
       "arquivo": "lawfare-2026.json"
     }
   ]

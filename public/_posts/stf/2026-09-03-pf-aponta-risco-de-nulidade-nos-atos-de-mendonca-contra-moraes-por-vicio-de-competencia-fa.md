@@ -4,7 +4,7 @@ description: "Relatórios de inteligência da Polícia Federal enviados a Alexan
 date: 2026-09-03T12:00:00.000Z
 image:
   path: "/assets/solid/gavel.svg"
-tags: ["stf", "inq4781", "banco-master", "p01", "p02"]
+tags: ["stf", "inq4781", "banco-master", "p01", "p02", "d04", "g0"]
 categories: stf
 permalink: /posts/2026-09-03-pf-aponta-risco-de-nulidade-nos-atos-de-mendonca-contra-moraes-por-vicio-de-competencia-fa/
 id_corpus: "1907"
@@ -59,6 +59,10 @@ ev-inference: a avaliação de nulidade produzida pela própria PF — institui�
 ## Lacunas investigativas
 
 - Fonte única localizada até o momento (SpaceMoney) para o conteúdo específico do relatório PF sobre risco de nulidade — classificado ev-alleged até corroboração por segunda fonte independente; checar Estadão/Metrópoles/JOTA nas próximas 48h. Prazo de 5 dias úteis para esclarecimentos ainda em curso — não fechar entrada até decisão de Fachin.
+
+## Atualizacao 2026-11-29
+
+Rechecado em 2026-11-29: Mixvale (27/11) e Trendahora (23/09) confirmam a disputa Moraes × Mendonça sobre a legalidade dos relatórios da PF e o pedido de Mendonça para investigar origem e autoria do material, mas não o prazo de 5 dias úteis de Fachin. Status mantido: ev-alleged.
 
 ## Fontes verificaveis
 

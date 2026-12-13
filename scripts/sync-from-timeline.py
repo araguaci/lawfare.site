@@ -1,15 +1,22 @@
 #!/usr/bin/env python3
-"""Reconcilia o Astro com o lawfare-timeline usando o timeline como dono dos ids.
+"""Reconcilia o Astro com o lawfare-timeline. O timeline é o dono dos ids e do conteúdo.
 
-Para cada id do timeline:
-  - mesma ficha no site (mesmo fonte_arquivo ou título+data): mantém a versão do
-    site, que carrega as limpezas locais;
-  - ficha diferente no mesmo id: a do timeline entra e a do site vai para o id que
-    ela tem no timeline (a troca fica registrada em src/data/id-changes.json);
-  - id ausente no site: entra a ficha do timeline.
-Fichas que só existem no site são mantidas e listadas como órfãs.
-Nas fichas mantidas, descricao (">", vazia) e fontes sem link http estragadas no
-site são trocadas pelas do timeline quando lá estiverem boas.
+Para cada id do timeline, a ficha do site passa a ser a do timeline (todos os
+campos), com duas exceções:
+  - descricao: se a do timeline estiver vazia ou estragada e a do site estiver
+    boa, fica a do site;
+  - tags locais: as de src/data/tags-locais.json são acrescentadas.
+
+Fichas do site que não estão no timeline:
+  - duplicata marcada no timeline (meta.duplicata_de) ou fundida em outra
+    (registro de fusão): sai do site e o id antigo redireciona para a canônica;
+  - removida do timeline (registro de remoção): sai do site;
+  - achada no timeline com outro id: sai do id antigo, que redireciona para o novo;
+  - sem par: fica no site e é listada como órfã.
+
+Proteção: se o id existe nos dois lados com título diferente, a ficha do site
+não aparece em outro id do timeline e não há registro de fusão, o sync para
+sem gravar (é o sinal de colisão de ids no timeline).
 
 Uso:
   python scripts/sync-from-timeline.py --dry-run
@@ -32,28 +39,20 @@ ASTRO = Path(__file__).resolve().parents[1]
 TIMELINE = Path(os.environ.get("LAWFARE_TIMELINE") or ASTRO.parent / "lawfare-timeline")
 ROOT_FULL = ASTRO / "lawfare-full.json"
 ID_CHANGES = ASTRO / "src" / "data" / "id-changes.json"
-# Recorte do acervo: textos de 1855/1900 (ids 1–12 do timeline) não são eventos.
+REDIRECTS = ASTRO / "src" / "data" / "redirects.json"
+REMOVIDAS = ASTRO / "src" / "data" / "removidas.json"
+TAGS_LOCAIS = ASTRO / "src" / "data" / "tags-locais.json"
+# Registros do timeline sobre fichas retiradas do corpus
+REGISTROS_TIMELINE = [
+    "_data/classificacao-padroes/indecoro-fusao-2026-11-30.json",
+    "_data/classificacao-padroes/dossie-pendentes-2026-11-30.json",
+    "_data/classificacao-padroes/stubs-removidos-2026-11-30.json",
+    "_data/classificacao-padroes/geral-reflexao-removida-2026-11-30.json",
+    "_data/classificacao-padroes/lawfare-pendentes-2026-11-30.json",
+]
+# Recorte do acervo: textos de 1855/1900 não são eventos.
 DATA_MINIMA = "1979-01-01"
 
-CANON = [
-    "titulo",
-    "data_evento",
-    "data_iso",
-    "categoria",
-    "tags",
-    "descricao",
-    "relevancia",
-    "impacto_diplomatico",
-    "tipo_escandalo",
-    "fontes",
-    "pessoas_envolvidas",
-    "instituicoes_envolvidas",
-    "pais",
-    "valor_envolvido",
-    "prioridade",
-    "fonte_arquivo",
-    "id",
-]
 KEEP_EXTRA = [
     "fontes_verificadas",
     "connections",
@@ -71,11 +70,11 @@ CAT_MAP = {
 }
 
 
-def load(path: Path) -> dict:
+def load(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def dump(path: Path, data: dict) -> None:
+def dump(path: Path, data) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(
         json.dumps(data, ensure_ascii=False, indent=2) + "\n",
@@ -103,6 +102,10 @@ def year_of(entry: dict) -> int:
         return 1
 
 
+def bad_descricao(value) -> bool:
+    return not isinstance(value, str) or value.strip() in ("", ">", "|", ">-", "|-", ">+", "|+")
+
+
 def normalize(entry: dict) -> dict | None:
     titulo = (entry.get("titulo") or "").strip()
     if not titulo:
@@ -117,7 +120,7 @@ def normalize(entry: dict) -> dict | None:
     categoria = CAT_MAP.get(categoria, categoria) or "estudos"
 
     descricao = (entry.get("descricao") or "").strip()
-    if not descricao:
+    if bad_descricao(descricao):
         descricao = (
             entry.get("observacao_analitica")
             or entry.get("analise")
@@ -127,7 +130,7 @@ def normalize(entry: dict) -> dict | None:
         if isinstance(descricao, list):
             descricao = " ".join(str(x) for x in descricao)
 
-    tags = as_list(entry.get("tags"))
+    tags = list(dict.fromkeys(as_list(entry.get("tags"))))
     if not tags:
         tags = as_list(entry.get("padroes_ativados"))
     if categoria and categoria not in tags:
@@ -163,7 +166,7 @@ def normalize(entry: dict) -> dict | None:
         "data_iso": data_iso,
         "categoria": categoria,
         "tags": tags or [categoria],
-        "descricao": descricao or titulo,
+        "descricao": descricao or "",
         "relevancia": entry.get("relevancia") or "media",
         "impacto_diplomatico": entry.get("impacto_diplomatico") or "N/A",
         "tipo_escandalo": entry.get("tipo_escandalo") or "N/A",
@@ -182,19 +185,21 @@ def normalize(entry: dict) -> dict | None:
     return out
 
 
-def copy_post(fonte: str) -> bool:
+def sync_post(fonte: str) -> str | None:
+    """Copia o .md do timeline para public/ quando falta ou mudou."""
     if not fonte or fonte in ("N/A", ""):
-        return False
+        return None
     rel = fonte.replace("\\", "/").lstrip("/")
     src = TIMELINE / rel
     dst = ASTRO / "public" / rel
     if not src.is_file():
-        return False
-    if dst.is_file():
-        return False
+        return None
+    if dst.is_file() and dst.read_bytes() == src.read_bytes():
+        return None
+    status = "atualizado" if dst.is_file() else "novo"
     dst.parent.mkdir(parents=True, exist_ok=True)
     shutil.copy2(src, dst)
-    return True
+    return status
 
 
 def rebuild_year_files(assuntos: list[dict], meta: dict) -> dict:
@@ -203,10 +208,13 @@ def rebuild_year_files(assuntos: list[dict], meta: dict) -> dict:
         by_year[year_of(item)].append(item)
 
     data_dir = ASTRO / "data"
+    for old in data_dir.glob("lawfare-[0-9][0-9][0-9][0-9].json"):
+        if int(old.stem[-4:]) not in by_year:
+            old.unlink()
     years_index = []
     for year in sorted(by_year):
         chunk = by_year[year]
-        name = f"lawfare-{year:04d}.json" if year != 1 else "lawfare-0001.json"
+        name = f"lawfare-{year:04d}.json"
         dump(
             data_dir / name,
             {
@@ -219,13 +227,7 @@ def rebuild_year_files(assuntos: list[dict], meta: dict) -> dict:
                 "assuntos": chunk,
             },
         )
-        years_index.append(
-            {
-                "ano": year,
-                "total": len(chunk),
-                "arquivo": name,
-            }
-        )
+        years_index.append({"ano": year, "total": len(chunk), "arquivo": name})
     return {
         "gerado_em": meta["data_extração"],
         "fonte_original": meta["fonte_original"],
@@ -240,54 +242,76 @@ def fonte_key(entry: dict) -> str:
     return "" if raw in ("", "n/a") else raw
 
 
-def titulo_key(entry: dict) -> tuple[str, str]:
+def plain_title(entry: dict) -> str:
     titulo = unicodedata.normalize("NFKD", str(entry.get("titulo") or ""))
     titulo = titulo.encode("ascii", "ignore").decode().lower()
-    return (str(entry.get("data_evento") or "")[:10], re.sub(r"[^a-z0-9]+", "", titulo)[:60])
+    return re.sub(r"[^a-z0-9]+", "", titulo)[:60]
 
 
-def bad_descricao(value) -> bool:
-    return not isinstance(value, str) or value.strip() in ("", ">", "|", ">-", "|-", ">+", "|+")
-
-
-def has_http(fontes) -> bool:
-    return isinstance(fontes, list) and any(str(f).startswith("http") for f in fontes)
-
-
-def repair_from_timeline(local: dict, ficha: dict) -> list[str]:
-    """Traz do timeline só descricao/fontes que o site tem estragadas."""
-    fixed = []
-    if bad_descricao(local.get("descricao")) and not bad_descricao(ficha.get("descricao")):
-        local["descricao"] = ficha["descricao"]
-        fixed.append("descricao")
-    if not has_http(local.get("fontes")) and has_http(ficha.get("fontes")):
-        local["fontes"] = ficha["fontes"]
-        fixed.append("fontes")
-    return fixed
+def titulo_key(entry: dict) -> tuple[str, str]:
+    return (str(entry.get("data_evento") or "")[:10], plain_title(entry))
 
 
 def same_ficha(a: dict, b: dict) -> bool:
+    """Mesma ficha: mesmo arquivo, mesmo título e data, ou mesmo título (data corrigida)."""
     if fonte_key(a) and fonte_key(a) == fonte_key(b):
         return True
-    return titulo_key(a) == titulo_key(b)
+    return bool(plain_title(a)) and plain_title(a) == plain_title(b)
 
 
 def build_lookup(entries: list[dict]):
     by_fonte: dict[str, list[int]] = defaultdict(list)
     by_titulo: dict[tuple[str, str], list[int]] = defaultdict(list)
+    by_plain: dict[str, list[int]] = defaultdict(list)
     for e in entries:
         if fonte_key(e):
             by_fonte[fonte_key(e)].append(e["id"])
         by_titulo[titulo_key(e)].append(e["id"])
+        by_plain[plain_title(e)].append(e["id"])
 
     def find(entry: dict) -> int | None:
         """Id da mesma ficha no timeline, só quando o casamento é inequívoco."""
-        hits = by_fonte.get(fonte_key(entry), []) if fonte_key(entry) else []
-        if len(hits) != 1:
-            hits = by_titulo.get(titulo_key(entry), [])
-        return hits[0] if len(hits) == 1 else None
+        for hits in (
+            by_fonte.get(fonte_key(entry), []) if fonte_key(entry) else [],
+            by_titulo.get(titulo_key(entry), []),
+            by_plain.get(plain_title(entry), []),
+        ):
+            if len(hits) == 1:
+                return hits[0]
+        return None
 
     return find
+
+
+def load_registros() -> tuple[dict[int, int], dict[int, str]]:
+    """Fusões (id removido -> id que ficou) e remoções registradas no timeline."""
+    fusoes: dict[int, int] = {}
+    removidas: dict[int, str] = {}
+    for rel in REGISTROS_TIMELINE:
+        path = TIMELINE / rel
+        if not path.is_file():
+            print(f"  aviso: registro ausente no timeline: {rel}")
+            continue
+        data = load(path)
+        nome = path.stem
+        if isinstance(data, list):  # lista simples de fichas removidas (stubs)
+            for item in data:
+                if isinstance(item, dict) and isinstance(item.get("id"), int):
+                    removidas[item["id"]] = nome
+            continue
+        stack = [data]
+        while stack:
+            node = stack.pop()
+            if isinstance(node, dict):
+                for f in node.get("fusoes") or []:
+                    fusoes[int(f["removida"])] = int(f["fundida_em"])
+                for r in node.get("removidas") or []:
+                    if isinstance(r, dict) and isinstance(r.get("id"), int):
+                        removidas[r["id"]] = nome
+                stack.extend(v for v in node.values() if isinstance(v, (dict, list)))
+            elif isinstance(node, list):
+                stack.extend(v for v in node if isinstance(v, (dict, list)))
+    return fusoes, removidas
 
 
 def main() -> None:
@@ -299,12 +323,22 @@ def main() -> None:
     dst_path = ASTRO / "src" / "data" / "assuntos.json"
     dst = load(dst_path)
     site = {e["id"]: e for e in dst["assuntos"] if isinstance(e.get("id"), int)}
+    tags_locais = (
+        {k: v for k, v in load(TAGS_LOCAIS).items() if not k.startswith("_")} if TAGS_LOCAIS.is_file() else {}
+    )
+    fusoes, removidas_reg = load_registros()
+    fusao_destinos = set(fusoes.values())
 
     timeline: dict[int, dict] = {}
+    duplicatas: dict[int, int] = {}
     skipped = []
     for raw in src["assuntos"]:
         eid = raw.get("id")
         if not isinstance(eid, int):
+            continue
+        canon = (raw.get("meta") or {}).get("duplicata_de")
+        if canon:
+            duplicatas[eid] = int(canon)
             continue
         norm = normalize(raw)
         if not norm or norm["data_evento"] < DATA_MINIMA:
@@ -313,78 +347,107 @@ def main() -> None:
         timeline[eid] = norm
     find_in_timeline = build_lookup(list(timeline.values()))
 
-    kept, added, replaced = [], [], []
-    repaired: Counter = Counter()
+    # 1. Fichas do timeline: o timeline prevalece
+    final: dict[int, dict] = {}
+    added, updated, unchanged, desc_site = [], [], [], []
+    title_changed, lost = [], []
     for eid, ficha in timeline.items():
         local = site.get(eid)
+        if local is not None and not same_ficha(local, ficha):
+            elsewhere = find_in_timeline(local)
+            if (elsewhere is None or elsewhere == eid) and eid not in fusao_destinos:
+                lost.append((eid, local["titulo"], ficha["titulo"]))
+            else:
+                title_changed.append((eid, local["titulo"], ficha["titulo"]))
+        if local is not None and bad_descricao(ficha["descricao"]) and not bad_descricao(local.get("descricao")):
+            ficha["descricao"] = local["descricao"]
+            desc_site.append(eid)
+        if bad_descricao(ficha["descricao"]):
+            ficha["descricao"] = ficha["titulo"]
+        for tag, ids in tags_locais.items():
+            if eid in ids and tag not in ficha["tags"]:
+                ficha["tags"].append(tag)
+        final[eid] = ficha
         if local is None:
-            added.append(ficha)
-        elif same_ficha(local, ficha):
-            repaired.update(repair_from_timeline(local, ficha))
-            kept.append(local)
+            added.append(eid)
+        elif local != ficha:
+            updated.append(eid)
         else:
-            replaced.append(ficha)
+            unchanged.append(eid)
 
+    # 2. Fichas que só o site tem
     today = date.today().isoformat()
     id_changes = load(ID_CHANGES) if ID_CHANGES.is_file() else {}
-    moved, orphans, lost = [], [], []
+    redirects = {int(k): v for k, v in load(REDIRECTS).items()} if REDIRECTS.is_file() else {}
+    removidas = {int(k): v for k, v in load(REMOVIDAS).items()} if REMOVIDAS.is_file() else {}
+    gone_dup, gone_fusao, gone_removida, moved, orphans = [], [], [], [], []
     for eid, local in site.items():
-        if eid in timeline and same_ficha(local, timeline[eid]):
+        if eid in final:
             continue
-        novo_id = find_in_timeline(local)
-        if novo_id is None:
-            if eid in timeline:
-                lost.append(local)
-                print(f"  ERRO: #{eid} '{local['titulo'][:60]}' perde o id e não existe no timeline")
+        resumo = {"titulo": local["titulo"], "data_evento": local.get("data_evento"), "retirada_em": today}
+        if eid in duplicatas and duplicatas[eid] in final:
+            redirects[eid] = {"novo_id": duplicatas[eid], "motivo": "duplicata", **resumo}
+            gone_dup.append(eid)
+        elif eid in fusoes and fusoes[eid] in final:
+            redirects[eid] = {"novo_id": fusoes[eid], "motivo": "fusao", **resumo}
+            gone_fusao.append(eid)
+        elif eid in removidas_reg:
+            removidas[eid] = {"registro_timeline": removidas_reg[eid], **resumo}
+            gone_removida.append(eid)
+        else:
+            novo_id = find_in_timeline(local)
+            if novo_id is not None:
+                redirects[eid] = {"novo_id": novo_id, "motivo": "id_alterado", **resumo}
+                moved.append((eid, novo_id, local["titulo"]))
             else:
-                orphans.append(local)
-                print(f"  aviso: #{eid} '{local['titulo'][:60]}' sem par inequívoco no timeline")
-            continue
-        if novo_id != eid:
-            moved.append((eid, novo_id, local["titulo"]))
-            id_changes[str(eid)] = {
-                "titulo_anterior": local["titulo"],
-                "novo_id": novo_id,
-                "alterado_em": today,
-            }
+                final[eid] = local
+                orphans.append(eid)
+                print(f"  aviso: #{eid} '{local['titulo'][:60]}' só existe no site (órfã mantida)")
+    for eid in final:
+        redirects.pop(eid, None)
+        removidas.pop(eid, None)
 
+    for eid, antes, depois in title_changed:
+        print(f"  título mudou #{eid}: '{antes[:50]}' -> '{depois[:50]}'")
     for old_id, new_id, titulo in sorted(moved):
         print(f"  #{old_id} -> #{new_id}  {titulo[:70]}")
+    for eid, antes, depois in lost:
+        print(f"  ERRO: #{eid} no site é '{antes[:50]}', no timeline é '{depois[:50]}', e a ficha do site não está em outro id")
 
-    copied = 0
-    for item in added + replaced:
-        if not args.dry_run and copy_post(item.get("fonte_arquivo", "")):
-            copied += 1
-
-    merged = kept + added + replaced + orphans
-    merged.sort(key=lambda e: (str(e.get("data_evento") or ""), e.get("id") or 0))
-    max_id = max(site)
-
-    print(f"astro_antes {len(site)} timeline_eventos {len(timeline)} ignorados_fora_do_recorte {len(skipped)}")
+    merged = sorted(final.values(), key=lambda e: (str(e.get("data_evento") or ""), e.get("id") or 0))
+    cats = Counter(e["categoria"] for e in merged)
     print(
-        f"mantidas {len(kept)} adicionadas {len(added)} substituidas {len(replaced)} "
-        f"movidas {len(moved)} orfas_mantidas {[e['id'] for e in orphans]}"
+        f"site_antes {len(site)} timeline_eventos {len(timeline)} "
+        f"duplicatas_no_timeline {len(duplicatas)} fora_do_recorte {len(skipped)}"
     )
-    print(f"reparadas_do_timeline {dict(repaired)}")
-    print(f"astro_depois {len(merged)}")
+    print(f"adicionadas {len(added)} atualizadas {len(updated)} iguais {len(unchanged)}")
+    print(f"saem_por_duplicata {gone_dup}")
+    print(f"saem_por_fusao {gone_fusao}")
+    print(f"saem_removidas_no_timeline {gone_removida}")
+    print(f"movidas {len(moved)} orfas_mantidas {orphans}")
+    print(f"descricao_do_site_mantida {len(desc_site)} titulos_alterados {len(title_changed)}")
+    print(f"site_depois {len(merged)}")
     if lost:
-        raise SystemExit(
-            f"{len(lost)} fichas do site seriam apagadas: recupere-as no lawfare.json do timeline antes do sync"
-        )
+        raise SystemExit(f"{len(lost)} fichas do site seriam perdidas: verifique colisão de ids no timeline antes do sync")
     if args.dry_run:
         print("simulação: nada gravado")
         return
 
+    posts = Counter()
+    for item in merged:
+        status = sync_post(item.get("fonte_arquivo", ""))
+        if status:
+            posts[status] += 1
+
     datas = [e.get("data_evento") for e in merged if e.get("data_evento")]
     meta = {
         "total": len(merged),
-        "data_extração": date.today().isoformat(),
+        "data_extração": today,
         "periodo": f"{min(datas)} a {max(datas)}" if datas else "",
-        "fonte_original": str(TIMELINE / "_data" / "lawfare.json"),
+        "fonte_original": "lawfare-timeline/_data/lawfare.json",
         "nota": (
-            f"Sync do lawfare-timeline (ids do timeline): +{len(added)} fichas, "
-            f"{len(replaced)} ids reatribuídos, {len(moved)} fichas movidas "
-            f"(max_id anterior {max_id})."
+            f"Sync do lawfare-timeline em {today}: +{len(added)} fichas, {len(updated)} atualizadas, "
+            f"{len(gone_dup) + len(gone_fusao) + len(moved)} redirecionadas, {len(gone_removida)} removidas."
         ),
     }
     payload = {**meta, "assuntos": merged}
@@ -393,9 +456,9 @@ def main() -> None:
     dump(ROOT_FULL, payload)
     dump(ASTRO / "data" / "index.json", rebuild_year_files(merged, meta))
     dump(ID_CHANGES, dict(sorted(id_changes.items(), key=lambda kv: int(kv[0]))))
-
-    cats = Counter(e["categoria"] for e in added + replaced)
-    print(f"markdown_copiados {copied}")
+    dump(REDIRECTS, {str(k): v for k, v in sorted(redirects.items())})
+    dump(REMOVIDAS, {str(k): v for k, v in sorted(removidas.items())})
+    print(f"posts_md {dict(posts)}")
     print("categorias", dict(cats))
 
 

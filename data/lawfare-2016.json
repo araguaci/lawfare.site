@@ -1,20 +1,23 @@
 {
-  "total": 25,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "total": 26,
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 2016,
   "assuntos": [
     {
       "titulo": "Caso José Admilson Gomes Pereira",
       "data_evento": "2016-01-01",
-      "data_iso": "2016-01-01T00:00:00.000Z",
+      "data_iso": "2016-01-01T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
         "judiciario",
-        "para"
+        "para",
+        "sem-padrao",
+        "D03",
+        "G2"
       ],
       "descricao": "Juiz cobrou R$ 70 mil por habeas corpus que garantiu liberdade de acusado de contratar pistoleiros.José Admilson Gomes PereiraCarlos José Campos SoutoIrmã de Carlos José Campos SoutoIrmão do magistrado",
       "relevancia": "media",
@@ -23,9 +26,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$ 70 mi",
@@ -36,14 +37,16 @@
     {
       "titulo": "Lula - Cadê as mulheres do grelo duro do nosso partido?...",
       "data_evento": "2016-01-01",
-      "data_iso": "2016-01-01T00:00:00.000Z",
+      "data_iso": "2016-01-01T00:00:00Z",
       "categoria": "indecoro",
       "tags": [
         "indecoro",
         "lula",
-        "lula",
         "sexismo",
-        "linguagem vulgar"
+        "linguagem vulgar",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Frase dita por lula em Áudio interceptado (Lava Jato)",
       "relevancia": "media",
@@ -52,7 +55,9 @@
       "fontes": [
         "https://oglobo.globo.com/politica/relembre-as-50-frases-mais-polemicas-de-lula-durante-os-oito-anos-de-mandato-2903171"
       ],
-      "pessoas_envolvidas": [],
+      "pessoas_envolvidas": [
+        "Lula"
+      ],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -63,13 +68,15 @@
     {
       "titulo": "Operação Sépsis",
       "data_evento": "2016-01-01",
-      "data_iso": "2016-01-01T00:00:00.000Z",
+      "data_iso": "2016-01-01T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
         "fraude-fundos",
-        "corrupcao"
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "2016-01-01-Brasília, DF-fraude fundos-corrupção",
       "relevancia": "media",
@@ -87,41 +94,18 @@
       "id": 369
     },
     {
-      "titulo": "Operação Zelotes",
-      "data_evento": "2016-01-01",
-      "data_iso": "2016-01-01T00:00:00.000Z",
-      "categoria": "escandalos",
-      "tags": [
-        "escandalos",
-        "governo-dilma",
-        "2016"
-      ],
-      "descricao": "Fraudes no CARF, envolvendo filho de Lula.",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://en.wikipedia.org/wiki/List_of_scandals_in_Brazil"
-      ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\escandalos\\2016-01-01-operacao-zelotes.md",
-      "id": 370
-    },
-    {
       "titulo": "Pedaladas Fiscais",
       "data_evento": "2016-01-01",
-      "data_iso": "2016-01-01T00:00:00.000Z",
+      "data_iso": "2016-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-dilma",
-        "2016"
+        "2016",
+        "sem-padrao",
+        "D05",
+        "D11",
+        "G2"
       ],
       "descricao": "Manobras contábeis ilegais.",
       "relevancia": "media",
@@ -131,9 +115,7 @@
         "https://en.wikipedia.org/wiki/List_of_scandals_in_Brazil",
         "https://www.bbc.com/portuguese/noticias/2016/04/160415_cronologia_governo_dilma_if"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "TCU"
       ],
@@ -146,12 +128,15 @@
     {
       "titulo": "Planalto Licita Vinhos E Uísques",
       "data_evento": "2016-01-01",
-      "data_iso": "2016-01-01T00:00:00.000Z",
+      "data_iso": "2016-01-01T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "bebidas-luxo",
-        "licitacao"
+        "licitacao",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2016-01-01-Brasília, DF-executivo-alimentacao",
       "relevancia": "media",
@@ -171,14 +156,55 @@
       "id": 372
     },
     {
+      "titulo": "Folha mostra que 10 dos 33 ministros do STJ têm parentes advogando no tribunal e que o presidente Francisco Falcão decidiu processos representados pelo filho",
+      "data_evento": "2016-01-01",
+      "data_iso": "2016-01-01T12:00:00.000Z",
+      "categoria": "justica",
+      "tags": [
+        "justica",
+        "P13",
+        "P13-C",
+        "parentes-de-ministros",
+        "escritorios-de-familia",
+        "stj",
+        "falcao",
+        "levantamento",
+        "D12",
+        "G3"
+      ],
+      "descricao": "Em 2016, levantamento da Folha de S.Paulo apontou que parentes de 10 dos 33 ministros do STJ advogavam no tribunal. A mesma série mostrou que Francisco Falcão, então presidente do STJ, tomou decisões em processos representados por seu filho, o advogado Djaci Falcão Neto. Reportagens posteriores registraram filhos de Humberto Martins, João Otávio de Noronha e Francisco Falcão atuando no tribunal e o aumento da atuação dos herdeiros de Noronha na advocacia criminal depois que o pai assumiu a presidência da corte.",
+      "relevancia": "alta",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "mecanismo_sistemico",
+      "fontes": [
+        "https://www.bnews.com.br/noticias/crime-e-justica-bahia/308718-fux-julga-no-supremo-processos-de-clientes-do-filho-em-outra-instancia.html",
+        "https://www.revistaoeste.com/politica/parentes-de-ministros-no-stj-atuam-em-causas-bilionarias-e-geram-desconforto-na-corte/"
+      ],
+      "pessoas_envolvidas": [
+        "Francisco Falcão (Presidente do STJ (2014–2016))",
+        "Djaci Falcão Neto (Advogado; filho do ministro)"
+      ],
+      "instituicoes_envolvidas": [
+        "STJ"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\justica\\2016-01-01-folha-mostra-que-10-dos-33-ministros-do-stj-tem-parentes-advogando-no-tribunal-e-que-o-pre.md",
+      "id": 2097
+    },
+    {
       "titulo": "Validade De Provas Colhidas",
       "data_evento": "2016-03-01",
-      "data_iso": "2016-03-01T00:00:00.000Z",
+      "data_iso": "2016-03-01T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
         "mecanismos-legais",
-        "aspectos-gerais"
+        "aspectos-gerais",
+        "sem-padrao",
+        "D07",
+        "G0"
       ],
       "descricao": "2016-03-01-Brasil-Crime Organizado-Provas",
       "relevancia": "media",
@@ -188,14 +214,7 @@
         "https://repositorio.ufc.br/bitstream/riufc/25283/1/2016_tcc_cbduarte.pdf",
         "https://www.tjsp.jus.br/download/EPM/Publicacoes/CadernosJuridicos/pp%25208.pdf"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -211,7 +230,9 @@
       "tags": [
         "escandalos",
         "P04b",
-        "P09"
+        "P09",
+        "D10",
+        "G0"
       ],
       "descricao": "Colunista da Veja, Reinaldo Azevedo, publicou artigo com o título 'O PCC, o PT e as eleições: uma organização trafica drogas; a outra, as dificuldades do povo', sugerindo paralelismo funcional entre o PCC e o PT como organizações que exploram precariedades da população. O texto foi publicado durante o período de máxima tensão política pré-impeachment de Dilma Rousseff.",
       "relevancia": "media",
@@ -236,7 +257,7 @@
     {
       "titulo": "Escândalo de Fraude na Distribuição de Processos no TJ-MA",
       "data_evento": "2016-03-10",
-      "data_iso": "2016-03-10T00:00:00.000Z",
+      "data_iso": "2016-03-10T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
@@ -252,7 +273,10 @@
         "denuncia-publica-e-investigacao-interna-no-tj-ma",
         "exposicao-de-falhas-no-sistema-de-distribuicao-de-processos",
         "gravidade-media",
-        "judiciario"
+        "judiciario",
+        "sem-padrao",
+        "D03",
+        "G2"
       ],
       "descricao": "\"Denúncia de esquema de fraude na distribuição de processos no Tribunal de Justiça do Maranhão, com direcionamento seletivo custando até R$ 15 mil.\"",
       "relevancia": "media",
@@ -261,17 +285,7 @@
       "fontes": [
         "https://blogdoantoniomartins.com/tj-ma-e-alvo-de-novo-escandalo-na-distribuicao-de-processos/"
       ],
-      "pessoas_envolvidas": [
-        "Resumo",
-        "Setor",
-        "Localidade",
-        "Contexto Político",
-        "Dados Financeiros",
-        "Atores",
-        "Vítimas Principais",
-        "Desdobramentos",
-        "Status Atual"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "CNJ"
       ],
@@ -284,13 +298,16 @@
     {
       "titulo": "Entrevista à agência Lusa",
       "data_evento": "2016-03-29",
-      "data_iso": "2016-03-29T00:00:00.000Z",
+      "data_iso": "2016-03-29T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "lisboa",
-        "portugal"
+        "portugal",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -310,13 +327,16 @@
     {
       "titulo": "Entrevista no Roda Viva",
       "data_evento": "2016-04-18",
-      "data_iso": "2016-04-18T00:00:00.000Z",
+      "data_iso": "2016-04-18T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "sao-paulo",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -338,14 +358,17 @@
     {
       "titulo": "Jantar no STJ",
       "data_evento": "2016-06-01",
-      "data_iso": "2016-06-01T00:00:00.000Z",
+      "data_iso": "2016-06-01T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "casa-do-presidente-do-stj",
         "brasilia",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -365,13 +388,16 @@
     {
       "titulo": "Operação Saqueador",
       "data_evento": "2016-06-02",
-      "data_iso": "2016-06-02T00:00:00.000Z",
+      "data_iso": "2016-06-02T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
         "lavagem-de-dinheiro",
-        "fraude-contratos"
+        "fraude-contratos",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "2016-06-02-Rio de Janeiro, RJ-lavagem de dinheiro-fraude contratos",
       "relevancia": "media",
@@ -392,14 +418,17 @@
     {
       "titulo": "Operação Recomeço",
       "data_evento": "2016-06-24",
-      "data_iso": "2016-06-24T00:00:00.000Z",
+      "data_iso": "2016-06-24T00:00:00Z",
       "categoria": "bancos",
       "tags": [
         "bancos",
         "corrupcao-financeira",
         "financeiro",
         "rj",
-        "sp-nacional"
+        "sp-nacional",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Desvios de cerca de R$ 100 milhões dos fundos de pensão Petros, Postalis, etc., usados para financiar a Galileo e afetar universidades.",
       "relevancia": "media",
@@ -408,9 +437,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$ 1,35 bi",
@@ -419,13 +446,59 @@
       "id": 379
     },
     {
+      "titulo": "Camargo Corrêa anuncia venda de seus 23% na CPFL Energia à State Grid (~R$ 6 bi) — empreiteira impedida de contratar com o poder público pela Lava Jato",
+      "data_evento": "2016-07-01",
+      "data_iso": "2016-07-01T12:00:00.000Z",
+      "categoria": "dragao-onca",
+      "tags": [
+        "dragao-onca",
+        "china",
+        "state-grid",
+        "lava-jato",
+        "suntzu",
+        "P10",
+        "D02",
+        "G3"
+      ],
+      "descricao": "Em 1º/jul/2016 a Camargo Corrêa anuncia a venda de sua participação de 23% na CPFL Energia ao grupo estatal chinês State Grid, por cerca de R$ 6 bilhões (R$ 25 por ação). Reportagem da CartaCapital republicada pelo IHU-Unisinos (22/jul/2016) atribui a venda a problemas de caixa de curto prazo: a empreiteira estava impedida havia dois anos de firmar contratos com o poder público por envolvimento na Lava Jato, somado à restrição de crédito bancário. A mesma reportagem registra que os fundos de pensão do bloco de controle (Previ e fundos de Cesp, Petrobras, telefonia e Sabesp) também tendiam a vender para cobrir déficits. Primeira peça da sequência que transfere o controle de uma das maiores distribuidoras do país a uma estatal supervisionada pela SASAC.",
+      "relevancia": "alta",
+      "impacto_diplomatico": "Abre a porta para a State Grid assumir o controle da CPFL (concluído em jan/2017) — base a partir da qual o grupo arremataria a CEEE-T (id_1763) e se tornaria o maior investidor chinês individual no setor elétrico brasileiro.",
+      "tipo_escandalo": "mecanismo_sistemico",
+      "fontes": [
+        "https://istoe.com.br/state-grid-compra-fatia-da-camargo-correa-na-cpfl",
+        "https://ihu.unisinos.br/558026-a-china-cresce-no-setor-eletrico-brasileiro",
+        "https://exame.com/negocios/camargo-correa-aceita-vender-sua-fatia-na-cfpl-energia"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "Camargo Corrêa",
+        "State Grid Corporation of China",
+        "CPFL Energia",
+        "Previ"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "~R$ 6 bilhões (23% da CPFL)",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\dragao-onca\\2016-07-01-id2025-camargo-correa-anuncia-venda-de-seus-23-na-cpfl-energia-a-state-grid-r-6-bi-empr.md",
+      "id": 2025,
+      "connections": [
+        1763,
+        1983
+      ],
+      "lacuna_investigativa": "Localizar fato relevante da Camargo Corrêa/CPFL (CVM) ou demonstração financeira de 2016 que declare a destinação dos recursos da venda (pagamento de dívida, multa de leniência, capital de giro).",
+      "analise": "ev-alleged (nexo Lava Jato→venda): o vínculo causal entre o impedimento de contratar e a venda é afirmado por uma reportagem (CartaCapital/IHU); a IstoÉ, no mesmo dia, cita apenas a retomada de vendas de ativos para reforçar caixa, sem mencionar a Lava Jato. Tratar como hipótese sustentada por uma fonte, não como fato confirmado."
+    },
+    {
       "titulo": "IEPTBA arrecada R$1 milhão em caráter 'urgente' entre tabeliães da Bahia após suspensão de julgamento no STF por Dias Toffoli",
       "data_evento": "2016-08-04",
       "data_iso": "2016-08-04T12:00:00.000Z",
       "categoria": "bancos",
       "tags": [
         "bancos",
-        "P06"
+        "P06",
+        "D03",
+        "D12",
+        "G3"
       ],
       "descricao": "Ata de reunião do Instituto de Estudos e Protestos de Títulos da Bahia (IEPTBA), datada de 04/08/2016, registra decisão de arrecadar R$1 milhão 'em caráter urgente' para quitar honorários advocatícios em atraso, além de contratar novo escritório com remuneração mensal de R$315 mil e cláusula de êxito de R$3,5 milhões condicionada à vitória no processo. A reunião ocorreu mais de 40 dias após o então relator Dias Toffoli suspender pela vez o julgamento da ADI que questiona a permanência de titulares de cartório na Bahia nomeados sem concurso específico (lei estadual de 2011). Reunião anterior, em 11/06/2016, já havia decidido repasse de R$500 mil à Anoreg e contratação de outro escritório com entrada de R$320 mil, R$65 mil/mês e êxito de R$1,5 milhão.",
       "relevancia": "alta",
@@ -462,7 +535,10 @@
         "stf",
         "P07",
         "P03",
-        "P02"
+        "P02",
+        "D12",
+        "D08",
+        "G2"
       ],
       "descricao": "Durante a 6ª fase da Operação Acrônimo, no cumprimento de mandado de busca e apreensão nos escritórios da JHSF em São Paulo, a PF encontra sobre a mesa de um executivo uma planilha impressa com o nome 'Alexandre Moraes', valores e as siglas PT e PSDB. Os valores estão associados à palavra 'Parkbem' — antigo nome de empresa de estacionamentos do grupo JHSF. Em depoimento de 31/08/2016, o proprietário da JHSF, José Auriemo Neto, confirma por meio de sua defesa que a referência é ao então ministro da Justiça Alexandre de Moraes. Novas planilhas revelam total de R$ 4 milhões pagos ao escritório entre 2010 e 2014. A coordenação da Acrônimo pede ao ministro Herman Benjamin (STJ) que informe o STF sobre a necessidade de abertura de inquérito. Em 22/09/2016 — 8 dias após entrada da documentação no STF — o ministro Luiz Fux arquiva monocraticamente, sem inquérito, sem quebra de sigilos bancário/fiscal, sem consultar a PGR. Aplica dispositivo regimental que permite arquivamento quando 'o fato narrado evidentemente não constitui crime'. Sigilo decretado sobre o processo. Moraes alega cláusula de confidencialidade e impossibilidade de detalhar os serviços prestados.",
       "relevancia": "media",
@@ -495,12 +571,15 @@
     {
       "titulo": "Impeachment de Dilma",
       "data_evento": "2016-08-31",
-      "data_iso": "2016-08-31T00:00:00.000Z",
+      "data_iso": "2016-08-31T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-dilma-2011-2016",
-        "2016"
+        "2016",
+        "sem-padrao",
+        "D00",
+        "G0"
       ],
       "descricao": "Processo de impeachment por pedaladas fiscais e irregularidades orçamentárias.",
       "relevancia": "media",
@@ -511,9 +590,7 @@
         "https://www.bbc.com/portuguese/noticias/2016/04/160415_cronologia_governo_dilma_if",
         "https://www.usnews.com/news/best-countries/articles/2017-06-19/a-timeline-of-corruption-scandals-in-brazil"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -524,13 +601,16 @@
     {
       "titulo": "Declaração sobre TST",
       "data_evento": "2016-10-21",
-      "data_iso": "2016-10-21T00:00:00.000Z",
+      "data_iso": "2016-10-21T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "brasilia",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -557,7 +637,10 @@
         "operacoes",
         "corporativismo",
         "PF",
-        "gravidade-critica"
+        "gravidade-critica",
+        "sem-padrao",
+        "D08",
+        "G2"
       ],
       "descricao": "Delegado Marcelo Ivo de Carvalho atropela e mata Francisco Lopes da Silva Neto (36 anos) na Rodovia Raposo Tavares em Sorocaba. Viatura PF em uso pessoal. Bafômetro: 0,49 mg/L (acima do limite criminal). CNH vencida há 1 ano e 3 meses. Absolvido em 2020 por 'insuficiência de provas'. Nenhuma consequência disciplinar. Em 2023, nomeado oficial de ligação PF no ICE em Miami.",
       "relevancia": "alta",
@@ -589,13 +672,16 @@
     {
       "titulo": "Críticas a declarações",
       "data_evento": "2016-10-28",
-      "data_iso": "2016-10-28T00:00:00.000Z",
+      "data_iso": "2016-10-28T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "brasilia",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -620,7 +706,9 @@
       "tags": [
         "stf",
         "P06",
-        "P03"
+        "P03",
+        "D03",
+        "G0"
       ],
       "descricao": "Em 2016, o então procurador-geral da República, Rodrigo Janot, formalizou pedido de celeridade no julgamento da ADI sobre os cartórios baianos, alegando haver documentação apontando 'necessidade de medida cautelar para resguardo da efetividade do provimento judicial' diante de tentativas de retardar a análise da ação. O pedido não foi apreciado pelo STF naquele momento. Janot também mencionou o atraso na nomeação dos aprovados em concurso público que assumiriam as vagas caso a lei fosse declarada inconstitucional.",
       "relevancia": "alta",
@@ -647,13 +735,16 @@
     {
       "titulo": "Operação Calicute",
       "data_evento": "2016-11-17",
-      "data_iso": "2016-11-17T00:00:00.000Z",
+      "data_iso": "2016-11-17T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
         "corrupcao-governamental",
-        "obras-publicas"
+        "obras-publicas",
+        "P05",
+        "D05",
+        "G3"
       ],
       "descricao": "2016-11-17-Rio de Janeiro, RJ-corrupção governamental-obras públicas",
       "relevancia": "media",
@@ -683,7 +774,10 @@
         "conflito-de-interesse",
         "idp",
         "decano",
-        "gravidade-alta"
+        "gravidade-alta",
+        "P10",
+        "D12",
+        "G2"
       ],
       "descricao": "Entre 2011 e 2016, 23 empresas patrocinaram o IDP (instituto de Gilmar) com R$ 7 milhões. Muitos eram ocultos. Souza Cruz pagou R$ 2 mi com cláusula de sigilo; JBS R$ 2 mi; Google R$ 200 mil sem exibição da marca. 300+ processos dessas empresas passaram pelo gabinete de Gilmar. Bradesco concedeu empréstimo de R$ 26 mi a 11,35% ao ano — condição indisponível em 99,92% dos casos — liberado no mesmo dia em que o filho de Gilmar comprou cota por R$ 12 mi.",
       "relevancia": "alta",
@@ -716,12 +810,15 @@
     {
       "titulo": "Política Criminal Do Brasil",
       "data_evento": "2016-12-20",
-      "data_iso": "2016-12-20T00:00:00.000Z",
+      "data_iso": "2016-12-20T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
         "politica-criminal",
-        "desigualdades"
+        "desigualdades",
+        "sem-padrao",
+        "D07",
+        "G0"
       ],
       "descricao": "2016-12-20-Brasil-Sistema Prisional-Crime Organizado",
       "relevancia": "media",
@@ -731,14 +828,7 @@
         "https://www.ipea.gov.br/atlasviolencia/arquivos/artigos/7194-politicacriminal.pdf",
         "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra%3Bjsessionid=5AE266F802C996C3806D6EA16B77AD5B.proposicoesWeb1?codteor=1489163&filename=Avulso%2B-PL%2B4372/2016"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -749,24 +839,27 @@
     {
       "titulo": "Caso Odebrecht - Departamento de Propinas",
       "data_evento": "2016-12-21",
-      "data_iso": "2016-12-21T00:00:00.000Z",
+      "data_iso": "2016-12-21T00:00:00Z",
       "categoria": "bancos",
       "tags": [
         "bancos",
         "corrupcao-financeira",
         "financeiro",
-        "nacional"
+        "nacional",
+        "P10",
+        "D05",
+        "D11",
+        "G1"
       ],
-      "descricao": "Uso de bancos suíços e offshores para pagamento de propinas.",
+      "descricao": "O Setor de Operações Estruturadas da Odebrecht funcionava como departamento de propinas, com sistema próprio (Drousys) e servidor na Suíça. Em 21/12/2016, Odebrecht e Braskem admitiram culpa na Justiça dos EUA e aceitaram pagar ao menos US$ 3,5 bilhões em penalidades globais; no Brasil, o acordo de leniência fixou R$ 3,28 bilhões e obrigou a empresa a decifrar os arquivos do setor.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "N/A"
+        "https://www.justice.gov/archives/opa/pr/odebrecht-and-braskem-plead-guilty-and-agree-pay-least-35-billion-global-penalties-resolve",
+        "https://www.gazetadopovo.com.br/vida-publica/acordo-de-delacao-obriga-odebrecht-a-decifrar-arquivos-do-setor-da-propina-7a0w4wo1obyc567dpzvivzcwc"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",

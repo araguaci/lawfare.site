@@ -1,31 +1,34 @@
 {
   "total": 9,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 2002,
   "assuntos": [
     {
       "titulo": "Caso Celso Daniel",
       "data_evento": "2002-01-01",
-      "data_iso": "2002-01-01T00:00:00.000Z",
+      "data_iso": "2002-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2002"
+        "2002",
+        "P05",
+        "D05",
+        "D07",
+        "G2"
       ],
-      "descricao": "Assassinato ligado a corrupção.",
+      "descricao": "Caso Celso Daniel refere-se aos acontecimentos que envolveram a morte de Celso Daniel, então prefeito de Santo André, em 18 de janeiro de 2002.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
+        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710",
+        "https://pt.wikipedia.org/wiki/Assassinato_de_Celso_Daniel"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -36,12 +39,15 @@
     {
       "titulo": "Caso Lunus",
       "data_evento": "2002-01-01",
-      "data_iso": "2002-01-01T00:00:00.000Z",
+      "data_iso": "2002-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "2002"
+        "2002",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Caso Roseana Sarney com dinheiro em empresa.",
       "relevancia": "media",
@@ -51,9 +57,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -64,12 +68,16 @@
     {
       "titulo": "Dossiê Cayman",
       "data_evento": "2002-01-01",
-      "data_iso": "2002-01-01T00:00:00.000Z",
+      "data_iso": "2002-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "2002"
+        "2002",
+        "P04",
+        "D10",
+        "D11",
+        "G3"
       ],
       "descricao": "Dossiê falso contra opositores.",
       "relevancia": "media",
@@ -80,9 +88,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -93,12 +99,16 @@
     {
       "titulo": "Escândalo da Administração da Roseana Sarney",
       "data_evento": "2002-01-01",
-      "data_iso": "2002-01-01T00:00:00.000Z",
+      "data_iso": "2002-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "2002"
+        "2002",
+        "P05",
+        "D05",
+        "D11",
+        "G3"
       ],
       "descricao": "Corrupção no MA.",
       "relevancia": "media",
@@ -108,9 +118,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -121,12 +129,16 @@
     {
       "titulo": "Escândalo do Abafamento das CPIs no Governo do FHC",
       "data_evento": "2002-01-01",
-      "data_iso": "2002-01-01T00:00:00.000Z",
+      "data_iso": "2002-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "2002"
+        "2002",
+        "P06",
+        "D04",
+        "D11",
+        "G2"
       ],
       "descricao": "Bloqueio de investigações.",
       "relevancia": "media",
@@ -136,9 +148,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -149,12 +159,15 @@
     {
       "titulo": "Escândalo do Banpará",
       "data_evento": "2002-01-01",
-      "data_iso": "2002-01-01T00:00:00.000Z",
+      "data_iso": "2002-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "2002"
+        "2002",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Privatização suspeita.",
       "relevancia": "media",
@@ -164,9 +177,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -177,23 +188,25 @@
     {
       "titulo": "Escândalo do Proprinoduto",
       "data_evento": "2002-01-01",
-      "data_iso": "2002-01-01T00:00:00.000Z",
+      "data_iso": "2002-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2002"
+        "2002",
+        "P05",
+        "D05",
+        "G2"
       ],
-      "descricao": "Desvios em obras no RJ.",
+      "descricao": "Escândalo do Propinoduto foi um escândalo político ocorrido no Rio de Janeiro, durante o governo de Anthony Garotinho. O escândalo, descoberto em agosto de 2002, durante o curto governo de Benedita da Silva, envolvia fiscais da receita estadual, entre eles Rodrigo Silveirinha, subsecretário de Administração Tributária durante a gestão de Garotinho.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
+        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710",
+        "https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_do_Propinoduto"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -204,12 +217,15 @@
     {
       "titulo": "Escândalo dos Grampos Contra FHC e Aliados",
       "data_evento": "2002-01-01",
-      "data_iso": "2002-01-01T00:00:00.000Z",
+      "data_iso": "2002-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "2002"
+        "2002",
+        "sem-padrao",
+        "D09",
+        "G3"
       ],
       "descricao": "Espionagem ilegal.",
       "relevancia": "media",
@@ -219,9 +235,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -232,12 +246,15 @@
     {
       "titulo": "Tst Compra Móveis De Luxo",
       "data_evento": "2002-01-01",
-      "data_iso": "2002-01-01T00:00:00.000Z",
+      "data_iso": "2002-01-01T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "moveis-luxo",
-        "gastos"
+        "gastos",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2002-01-01-Brasília, DF-judiciario-mobilia",
       "relevancia": "media",

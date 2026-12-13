@@ -4,8 +4,9 @@ description: "As mensagens coletadas dos celulares apreendidos foram divulgadas 
 date: 2025-08-20T20:49:38.778Z
 image: 
   path: "/assets/solid/rss.svg"
-tags: ['lawfare', justica, 'silas-malafaia', soberania, 'perseguicao-politica', 'direitos-fundamentais', 'abuso-de-autoridade', 'devido-processo-legal']
+tags: ["lawfare", "justica", "silas-malafaia", "soberania", "perseguicao-politica", "direitos-fundamentais", "abuso-de-autoridade", "devido-processo-legal", "p04", "p03", "d09", "d08", "g3"]
 categories: [lawfare]
+permalink: /posts/2025-08-20-silas-malafaia-tem-mensagens-vazadas-na-imprensa/
 ---
 
 ### 📱 Quem apreendeu os celulares de Silas Malafaia?

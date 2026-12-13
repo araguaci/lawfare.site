@@ -1,20 +1,23 @@
 {
-  "total": 13,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "total": 12,
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 2008,
   "assuntos": [
     {
       "titulo": "Escândalo da Nossa Caixa",
       "data_evento": "2008-01-01",
-      "data_iso": "2008-01-01T00:00:00.000Z",
+      "data_iso": "2008-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2008"
+        "2008",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Venda suspeita.",
       "relevancia": "media",
@@ -23,9 +26,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -36,12 +37,15 @@
     {
       "titulo": "Escândalo Daniel Dantas",
       "data_evento": "2008-01-01",
-      "data_iso": "2008-01-01T00:00:00.000Z",
+      "data_iso": "2008-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2008"
+        "2008",
+        "sem-padrao",
+        "D05",
+        "G2"
       ],
       "descricao": "Fraudes financeiras.",
       "relevancia": "media",
@@ -50,9 +54,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -63,23 +65,26 @@
     {
       "titulo": "Escândalo de Cartões de Crédito Corporativos da Presidência",
       "data_evento": "2008-01-01",
-      "data_iso": "2008-01-01T00:00:00.000Z",
+      "data_iso": "2008-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2008"
+        "2008",
+        "P05",
+        "P11",
+        "D06",
+        "G2"
       ],
-      "descricao": "Uso indevido.",
+      "descricao": "O escândalo dos cartões corporativos é uma crise política no governo do Brasil iniciada em 2008 após denúncias sobre gastos irregulares no uso de cartões corporativos. Os cartões foram instituídos em 2001 mas só entraram em funcionamento no ano seguinte para uma maior transparência e rapidez em gastos emergenciais.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
+        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710",
+        "https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_dos_cart%C3%B5es_corporativos"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -90,23 +95,27 @@
     {
       "titulo": "Escândalo dos Grampos na Abin",
       "data_evento": "2008-01-01",
-      "data_iso": "2008-01-01T00:00:00.000Z",
+      "data_iso": "2008-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2008"
+        "2008",
+        "sem-padrao",
+        "ev-alleged",
+        "D09",
+        "G3"
       ],
-      "descricao": "Espionagem.",
+      "descricao": "Segundo o Congresso em Foco (15/11/2008), citando O Globo, a gravação de uma conversa entre o presidente do STF, Gilmar Mendes, e o senador Demóstenes Torres (DEM-GO) teria sido feita por um servidor da Agência Brasileira de Inteligência; a informação teria partido do general Jorge Félix, ministro-chefe do GSI. O presidente da Associação dos Servidores da Abin, Nery Kluwe, negou participação, e a Abin, em nota, negou que ele fosse o autor. A apuração começou após a Operação Satiagraha, que prendeu Daniel Dantas, Naji Nahas e Celso Pitta em julho de 2008; o delegado Protógenes Queiroz era acusado de usar servidores da Abin. Em 04/03/2009, o relatório final da CPI das Escutas Telefônicas, do relator Nelson Pellegrino (PT-BA), não pediu o indiciamento dos ex-dirigentes da Abin Paulo Lacerda, Milton Campana e Márcio Seltz nem de Nery Kluwe, por falta de elementos. As duas reportagens tratam o grampo como suposto; nenhuma registra sua comprovação.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
+        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710",
+        "https://www.congressoemfoco.com.br/noticia/100043/grampo-contra-mendes-partiu-da-abin",
+        "https://www.congressoemfoco.com.br/noticia/74365/cpi-dos-grampos-livra-ex-diretores-da-abin-de-indiciamento"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -115,41 +124,17 @@
       "id": 283
     },
     {
-      "titulo": "Escândalo dos Grampos",
-      "data_evento": "2008-01-01",
-      "data_iso": "2008-01-01T00:00:00.000Z",
-      "categoria": "escandalos",
-      "tags": [
-        "escandalos",
-        "governo-lula",
-        "2008"
-      ],
-      "descricao": "Gravações ilegais pela ABIN.",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
-      ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\escandalos\\2008-01-01-escandalo-dos-grampos.md",
-      "id": 284
-    },
-    {
       "titulo": "Esposa de líder das FARC no Ministério da Pesca",
       "data_evento": "2008-01-01",
-      "data_iso": "2008-01-01T00:00:00.000Z",
+      "data_iso": "2008-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2008"
+        "2008",
+        "sem-padrao",
+        "D02",
+        "G4"
       ],
       "descricao": "Emprego para familiar de guerrilheiro.",
       "relevancia": "media",
@@ -158,9 +143,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -171,12 +154,15 @@
     {
       "titulo": "Mensagem em computador de Raúl Reyes",
       "data_evento": "2008-01-01",
-      "data_iso": "2008-01-01T00:00:00.000Z",
+      "data_iso": "2008-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2008"
+        "2008",
+        "sem-padrao",
+        "D02",
+        "G3"
       ],
       "descricao": "Apoio da cúpula brasileira.",
       "relevancia": "media",
@@ -185,9 +171,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -198,12 +182,15 @@
     {
       "titulo": "Operação Águas Profundas",
       "data_evento": "2008-01-01",
-      "data_iso": "2008-01-01T00:00:00.000Z",
+      "data_iso": "2008-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2008"
+        "2008",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Caso Petrobras.",
       "relevancia": "media",
@@ -212,9 +199,7 @@
       "fontes": [
         "https://en.wikipedia.org/wiki/List_of_scandals_in_Brazil"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -225,12 +210,15 @@
     {
       "titulo": "Operação Naufrágio",
       "data_evento": "2008-01-01",
-      "data_iso": "2008-01-01T00:00:00.000Z",
+      "data_iso": "2008-01-01T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
         "judiciario",
-        "espirito-santo"
+        "espirito-santo",
+        "P06",
+        "D03",
+        "G2"
       ],
       "descricao": "Investigação iniciada em 2008 sobre suspeitas de nepotismo e venda de decisões no Tribunal de Justiça do Espírito Santo✧  com ação penal ainda não julgada pelo STJ.Três desembargadores (presos em 2008)Um desembargador (réu atual)26 pessoas denunciadas em 2010 pelo Ministério Público Federal",
       "relevancia": "media",
@@ -239,9 +227,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -252,12 +238,15 @@
     {
       "titulo": "Planalto Reforma Móveis",
       "data_evento": "2008-01-01",
-      "data_iso": "2008-01-01T00:00:00.000Z",
+      "data_iso": "2008-01-01T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "reformas-luxo",
-        "moveis"
+        "moveis",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2008-01-01-Brasília, DF-executivo-mobilia",
       "relevancia": "media",
@@ -277,12 +266,15 @@
     {
       "titulo": "Soltura De Cláudio Roberto Ferreira",
       "data_evento": "2008-05-01",
-      "data_iso": "2008-05-01T00:00:00.000Z",
+      "data_iso": "2008-05-01T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
         "guarulhos",
-        "pcc"
+        "pcc",
+        "P03",
+        "D07",
+        "G3"
       ],
       "descricao": "2008-05-01-Guarulhos, SP-Roubo Qualificado-Homicídio",
       "relevancia": "media",
@@ -292,14 +284,7 @@
         "https://www1.folha.uol.com.br/cotidiano/2023/11/em-7-anos-mais-de-30-chefes-do-pcc-deixaram-a-prisao-pela-porta-da-frente.shtml",
         "https://diariodopoder.com.br/brasil-e-regioes/xwk-brasil/em-sete-anos-justica-libera-mais-de-30-integrantes-do-pcc"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -312,13 +297,16 @@
     {
       "titulo": "Caso Daniel Dantas - Opportunity",
       "data_evento": "2008-07-08",
-      "data_iso": "2008-07-08T00:00:00.000Z",
+      "data_iso": "2008-07-08T00:00:00Z",
       "categoria": "bancos",
       "tags": [
         "bancos",
         "corrupcao-financeira",
         "financeiro",
-        "nacional"
+        "nacional",
+        "sem-padrao",
+        "D05",
+        "G2"
       ],
       "descricao": "Fraudes e corrupção envolvendo o Banco Opportunity em disputas societárias e subornos.",
       "relevancia": "media",
@@ -327,9 +315,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -340,15 +326,18 @@
     {
       "titulo": "Operação Satiagraha",
       "data_evento": "2008-07-08",
-      "data_iso": "2008-07-08T00:00:00.000Z",
+      "data_iso": "2008-07-08T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
         "corrupcao-financeira",
-        "lavagem"
+        "lavagem",
+        "P02",
+        "D08",
+        "G2"
       ],
-      "descricao": "2008-07-08-São Paulo, SP-corrupção financeira-lavagem",
+      "descricao": "A Operação Satiagraha foi uma operação da Polícia Federal Brasileira contra o desvio de verbas públicas, a corrupção e a lavagem de dinheiro desencadeada em princípios de 2004 e que resultou na prisão, determinada pela 6ª Vara da Justiça Federal em São Paulo, de políticos, empresários, doleiros, diretores de banco e investidores, em 8 de julho de 2008.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",

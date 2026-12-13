@@ -1,20 +1,23 @@
 {
   "total": 4,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 1998,
   "assuntos": [
     {
       "titulo": "Escândalo da Administração do PT",
       "data_evento": "1998-01-01",
-      "data_iso": "1998-01-01T00:00:00.000Z",
+      "data_iso": "1998-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "1998"
+        "1998",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Denúncias contra PT.",
       "relevancia": "media",
@@ -24,9 +27,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -37,14 +38,18 @@
     {
       "titulo": "Escândalo da Telebrás",
       "data_evento": "1998-01-01",
-      "data_iso": "1998-01-01T00:00:00.000Z",
+      "data_iso": "1998-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "1998"
+        "1998",
+        "P05",
+        "D05",
+        "D09",
+        "G2"
       ],
-      "descricao": "Privatização suspeita.",
+      "descricao": "Escândalo do Grampo do BNDES foi um escândalo ocorrido no Governo do Presidente Fernando Henrique Cardoso (1995-2002). Durante o período anterior à privatização do antigo Sistema Telebrás, na fase de habilitação dos consórcios participantes para o leilão.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
@@ -54,9 +59,7 @@
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/",
         "https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_do_grampo_do_BNDES"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -67,12 +70,15 @@
     {
       "titulo": "Escândalo do BNDES",
       "data_evento": "1998-01-01",
-      "data_iso": "1998-01-01T00:00:00.000Z",
+      "data_iso": "1998-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "1998"
+        "1998",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Verbas para estatais privatizadas.",
       "relevancia": "media",
@@ -81,11 +87,10 @@
       "fontes": [
         "https://en.wikipedia.org/wiki/List_of_scandals_in_Brazil",
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
-        "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
+        "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/",
+        "https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_do_grampo_do_BNDES"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -96,13 +101,15 @@
     {
       "titulo": "Operação Mandarim",
       "data_evento": "1998-01-01",
-      "data_iso": "1998-01-01T00:00:00.000Z",
+      "data_iso": "1998-01-01T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "crime-organizado",
         "contrabando",
-        "crime-organizado"
+        "sem-padrao",
+        "D07",
+        "G3"
       ],
       "descricao": "1998-01-01-São Paulo, SP-contrabando-crime organizado",
       "relevancia": "media",

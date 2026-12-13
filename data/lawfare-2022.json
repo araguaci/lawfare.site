@@ -1,21 +1,24 @@
 {
-  "total": 112,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "total": 114,
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 2022,
   "assuntos": [
     {
       "titulo": "golpes operadoras de planos de saúde no pós‑Covid",
       "data_evento": "2022-01-01",
-      "data_iso": "2022-01-01T00:00:00.000Z",
+      "data_iso": "2022-01-01T00:00:00Z",
       "categoria": "bancos",
       "tags": [
         "bancos",
         "corrupcao-financeira",
         "financeiro",
-        "nacional"
+        "nacional",
+        "sem-padrao",
+        "D00",
+        "G3"
       ],
       "descricao": "Fraudes massivas via reembolsos duplicados, falsas cobranças, laudos fraudulentos e prestadores fantasmas.",
       "relevancia": "media",
@@ -24,9 +27,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$ 30",
@@ -37,12 +38,15 @@
     {
       "titulo": "Judges atuando em casos de recuperação judicial",
       "data_evento": "2022-01-01",
-      "data_iso": "2022-01-01T00:00:00.000Z",
+      "data_iso": "2022-01-01T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
         "judiciario",
-        "es"
+        "es",
+        "P13",
+        "D12",
+        "G3"
       ],
       "descricao": "Juízes que atuaram em grandes recuperações judiciais aceitaram cargos ou consultorias em empresas envolvidas nos processos✧  violando impedimentos legais.Juiz do ES responsável por recuperações da Itapemirim e outras empresasadministradores judiciais e credores",
       "relevancia": "media",
@@ -51,9 +55,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "CNJ"
       ],
@@ -66,13 +68,15 @@
     {
       "titulo": "Operação Clickbait",
       "data_evento": "2022-01-01",
-      "data_iso": "2022-01-01T00:00:00.000Z",
+      "data_iso": "2022-01-01T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "cibercrime",
-        "cibercrime",
-        "fake-news"
+        "fake-news",
+        "sem-padrao",
+        "D00",
+        "G4"
       ],
       "descricao": "2022-01-01-Brasília, DF-cibercrime-fake news",
       "relevancia": "media",
@@ -93,12 +97,15 @@
     {
       "titulo": "Processo contra desembargadora aposentada",
       "data_evento": "2022-01-01",
-      "data_iso": "2022-01-01T00:00:00.000Z",
+      "data_iso": "2022-01-01T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
         "judiciario",
-        "amazonas"
+        "amazonas",
+        "sem-padrao",
+        "D03",
+        "G2"
       ],
       "descricao": "Ação aberta em 2022 contra uma desembargadora aposentada do Tribunal de Justiça do Amazonas✧  sob suspeita de beneficiar traficantes e outras organizações criminosas.Uma desembargadora aposentada do TJ-AM",
       "relevancia": "media",
@@ -107,9 +114,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -120,7 +125,7 @@
     {
       "titulo": "Solturas de Líderes do PCC",
       "data_evento": "2022-01-01",
-      "data_iso": "2022-01-01T00:00:00.000Z",
+      "data_iso": "2022-01-01T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
@@ -138,7 +143,10 @@
         "criticas-ao-sistema-judicial",
         "alguns-recapturados-ou-mortos",
         "gravidade-alta",
-        "judiciario"
+        "judiciario",
+        "sem-padrao",
+        "D07",
+        "G2"
       ],
       "descricao": "\"Mais de 30 líderes do PCC foram soltos por decisões judiciais entre 2019 e 2022, muitas do TJ-SP.\"",
       "relevancia": "media",
@@ -148,17 +156,7 @@
         "https://canalcienciascriminais.com.br/pcc-30-chefes-podem-ser-liberados/",
         "https://www.gazetadopovo.com.br/republica/crime-organizado-faccao-pcc-lideres-soltos/"
       ],
-      "pessoas_envolvidas": [
-        "Resumo",
-        "Setor",
-        "Localidade",
-        "Contexto Político",
-        "Dados Financeiros",
-        "Atores",
-        "Vítimas Principais",
-        "Desdobramentos",
-        "Status Atual"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$ 0, ",
@@ -169,7 +167,7 @@
     {
       "titulo": "Nova prorrogação do inquérito das fake news por mais 90 dias",
       "data_evento": "2022-01-03",
-      "data_iso": "2022-01-03T00:00:00.000Z",
+      "data_iso": "2022-01-03T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -177,7 +175,12 @@
         "devido-processo-legal",
         "proporcionalidade",
         "alexandre-de-moraes",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "P06",
+        "D04",
+        "D08",
+        "G2"
       ],
       "descricao": "Ação em 2022/01/03 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -186,10 +189,7 @@
       "fontes": [
         "https://www.jota.info/stf/do-supremo/moraes-prorroga-inquerito-das-milicias-digitais"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -202,26 +202,26 @@
     {
       "titulo": "O ministro do Supremo Tribunal Federal (STF) Alexandre de Moraes determinou o bloqueio das contas do Partido da Causa Operária (PCO) nas redes sociais. A medida vale para Twitter, Instagram,...",
       "data_evento": "2022-01-20",
-      "data_iso": "2022-01-20T00:00:00.000Z",
+      "data_iso": "2022-01-20T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "censura",
         "alexandre-de-moraes",
-        "eleicoes"
+        "eleicoes",
+        "P03",
+        "D01",
+        "D11",
+        "G2"
       ],
-      "descricao": "2022-01-20-tecnoblog-Censura-Alexandre Moraes",
+      "descricao": "Alexandre de Moraes, do STF, diz que PCO usa dinheiro público para impulsionar declarações criminosas; partido chama ministro de \"ditador\"",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://tecnoblog.net/noticias/2022/06/20/stf-manda-bloquear-redes-sociais-do-pco-em-ate-24-horas-por-ataques-a-corte/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -234,12 +234,15 @@
     {
       "titulo": "Edson Fachin - A Justiça Eleitoral pode estar sob ataque de hackers, com origem principal na Rússia...",
       "data_evento": "2022-02-01",
-      "data_iso": "2022-02-01T00:00:00.000Z",
+      "data_iso": "2022-02-01T00:00:00Z",
       "categoria": "indecoro",
       "tags": [
         "indecoro",
         "polêmica",
-        "ameaça cibernética"
+        "ameaça cibernética",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Frase dita por Edson Fachin em criticando interferências externas nas eleições",
       "relevancia": "media",
@@ -248,9 +251,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Ministro"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -261,12 +262,15 @@
     {
       "titulo": "Luiz Fux - Em 2022 não há espaço para ações contra o regime democrático...",
       "data_evento": "2022-02-01",
-      "data_iso": "2022-02-01T00:00:00.000Z",
+      "data_iso": "2022-02-01T00:00:00Z",
       "categoria": "indecoro",
       "tags": [
         "indecoro",
         "polêmica",
-        "defesa democracia"
+        "defesa democracia",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Frase dita por Luiz Fux em discurso de abertura do STF, pedindo moderação",
       "relevancia": "media",
@@ -275,9 +279,7 @@
       "fontes": [
         "https://agenciabrasil.ebc.com.br/justica/noticia/2022-08/noticias-falsas-causam-danos-irreparaveis-diz-presidente-do-stf"
       ],
-      "pessoas_envolvidas": [
-        "Ministro"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -290,11 +292,15 @@
     {
       "titulo": "Procurador Lucas Furtado, do TCU, recebeu auxílio-moradia mesmo com mansão em Brasília.",
       "data_evento": "2022-02-17",
-      "data_iso": "2022-02-17T00:00:00.000Z",
+      "data_iso": "2022-02-17T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
-        "Luiz Fux"
+        "Luiz Fux",
+        "P05",
+        "P11",
+        "D06",
+        "G3"
       ],
       "descricao": "2022-02-17-metropoles-Luiz Fux-",
       "relevancia": "media",
@@ -303,11 +309,7 @@
       "fontes": [
         "https://www.metropoles.com/brasil/procurador-lucas-furtado-do-tcu-recebeu-auxilio-moradia-mesmo-com-mansao-em-brasilia"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "TCU"
       ],
@@ -320,12 +322,15 @@
     {
       "titulo": "Absolvição De Patrick Uelinton Salomão",
       "data_evento": "2022-02-18",
-      "data_iso": "2022-02-18T00:00:00.000Z",
+      "data_iso": "2022-02-18T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
         "lider-pcc",
-        "lavagem-dinheiro"
+        "lavagem-dinheiro",
+        "sem-padrao",
+        "D07",
+        "G3"
       ],
       "descricao": "2022-02-18-Brasília, DF-PCC-Trafico de Drogas",
       "relevancia": "media",
@@ -335,14 +340,7 @@
         "https://www.estadao.com.br/politica/marcelo-godoy/como-o-homem-apontado-como-o-lider-do-pcc-nas-ruas-se-safou-de-todas-as-acusacoes-na-justica/",
         "https://www.jusbrasil.com.br/busca?q=patrick%2Buelinton%2Bsalomao"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -353,11 +351,14 @@
     {
       "titulo": "Barroso participa de evento nos EUA sobre como se livrar de um presidente | Radar",
       "data_evento": "2022-02-18",
-      "data_iso": "2022-02-18T00:00:00.000Z",
+      "data_iso": "2022-02-18T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
-        "Barroso"
+        "Barroso",
+        "sem-padrao",
+        "D12",
+        "G3"
       ],
       "descricao": "2022-02-18-veja-Barroso-",
       "relevancia": "media",
@@ -366,11 +367,7 @@
       "fontes": [
         "https://veja.abril.com.br/coluna/radar/barroso-participa-de-evento-nos-eua-sobre-como-se-livrar-de-um-presidente/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -381,12 +378,15 @@
     {
       "titulo": "Cármen Lúcia - O cupim do autoritarismo, o cupim do populismo......",
       "data_evento": "2022-03-01",
-      "data_iso": "2022-03-01T00:00:00.000Z",
+      "data_iso": "2022-03-01T00:00:00Z",
       "categoria": "indecoro",
       "tags": [
         "indecoro",
         "polêmica",
-        "crítica ao populismo"
+        "crítica ao populismo",
+        "sem-padrao",
+        "D12",
+        "G3"
       ],
       "descricao": "Frase dita por Cármen Lúcia em criticando políticas ambientais de Bolsonaro, em julgamento no STF",
       "relevancia": "media",
@@ -395,9 +395,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Ministro"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -410,12 +408,15 @@
     {
       "titulo": "Cristiano Zanin - Moro deve desculpas...",
       "data_evento": "2022-03-01",
-      "data_iso": "2022-03-01T00:00:00.000Z",
+      "data_iso": "2022-03-01T00:00:00Z",
       "categoria": "indecoro",
       "tags": [
         "indecoro",
         "polêmica",
-        "crítica à Lava Jato"
+        "crítica à Lava Jato",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Frase dita por Cristiano Zanin em entrevista à Veja, criticando Sergio Moro por supostos abusos na Lava Jato",
       "relevancia": "media",
@@ -424,9 +425,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Ministro"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -441,7 +440,10 @@
       "categoria": "bancos",
       "tags": [
         "bancos",
-        "P10"
+        "P10",
+        "D00",
+        "D12",
+        "G3"
       ],
       "descricao": "O Instituto Água e Terra (IAT), órgão ambiental do governo do Paraná, concedeu em março de 2022 licença prévia ao empreendimento Tayayá Porto Rico Residence & Resort (São Pedro do Paraná, PR) autorizando parte de sua estrutura dentro de Área de Preservação Permanente (APP) do Rio Paraná — situação que colide com o Código Florestal. A responsável pelo projeto, Terras do Paraná, foi fundada em 2021 por um grupo de empresários que inclui Carlos Roberto Massa ('Ratinho'), pai do governador Carlos Massa Ratinho Junior (PSD). A empresa Gralha Azul, da família Massa, permaneceu sócia do empreendimento até maio de 2024. O Ministério Público Federal ajuizou ação civil pública em 2022 apontando ilegalidade no licenciamento; o projeto foi reformulado para excluir a APP, e as obras seguem em andamento fora da área protegida. IAT e governo estadual negaram publicamente qualquer influência política, afirmando que a análise técnica não considera a composição societária dos empreendimentos.",
       "relevancia": "alta",
@@ -471,9 +473,52 @@
       "id": 1829
     },
     {
+      "titulo": "White paper do YouTube contra dispositivos do PL das Fake News está no acervo da USAID",
+      "data_evento": "2022-03-01",
+      "data_iso": "2022-03-01T12:00:00.000Z",
+      "categoria": "crise-diplomatica",
+      "tags": [
+        "crise-diplomatica",
+        "usaid",
+        "usaid-files",
+        "youtube",
+        "google",
+        "pl-2630",
+        "sem-padrao",
+        "D01",
+        "D02",
+        "G4"
+      ],
+      "descricao": "Entre os USAID Files está o white paper do YouTube 'Rethinking the Freedom & Transparency Act: Content Moderation, Transparency, and Due Process at YouTube', de março de 2022 (19 páginas). O texto não cita o número do projeto, mas os dispositivos que discute correspondem ao substitutivo do relator Orlando Silva ao PL 2630/2020, a 'Lei Brasileira de Liberdade, Responsabilidade e Transparência na Internet': art. 15 (devido processo para 'reduction of reach' e sinalizações), art. 38 (remuneração de conteúdo jornalístico, 'added ... in late 2021'), arts. 5 e 10 (ferramentas de busca) e art. 9 (relatórios de transparência). Na p. 4, o YouTube diz ter um plano 'to support the integrity of the upcoming Presidential election in Brazil', mas se diz preocupado com 'unintended consequences' de vários dispositivos. O arquivo mostra que o documento de posição da plataforma contra o projeto brasileiro chegou à USAID; o acervo não mostra quem o enviou, a que pedido respondia, nem o que a agência fez com ele. O PL 2630 foi arquivado na Câmara (1865).",
+      "relevancia": "alta",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "interferencia_externa",
+      "fontes": [
+        "https://www.usaid.gov/files/brazil-fta-youtube-white-paper-485524789f38.pdf",
+        "https://web.archive.org/web/20261125061832/https://www.usaid.gov/files/brazil-fta-youtube-white-paper-485524789f38.pdf",
+        "https://www.congressoemfoco.com.br/noticia/10015/veja-o-que-diz-o-pl-das-fake-news-sobre-a-remuneracao-de-conteudos-jornalisticos-nas-redes-sociais",
+        "https://teletime.com.br/24/03/2022/nova-versao-do-relatorio-do-pl-da-fake-news-iguala-redes-sociais-a-meios-de-comunicacao/"
+      ],
+      "pessoas_envolvidas": [
+        "YouTube (Google) (Autor do white paper)",
+        "Orlando Silva (Relator do PL 2630/2020 na Câmara)"
+      ],
+      "instituicoes_envolvidas": [
+        "USAID",
+        "YouTube",
+        "Google",
+        "Câmara dos Deputados"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\crise-diplomatica\\2022-03-01-white-paper-do-youtube-contra-dispositivos-do-pl-das-fake-news-esta-no-acervo-da-usaid.md",
+      "id": 2115
+    },
+    {
       "titulo": "Tornozeleira eletrônica para Daniel Silveira",
       "data_evento": "2022-03-11",
-      "data_iso": "2022-03-11T00:00:00.000Z",
+      "data_iso": "2022-03-11T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -483,7 +528,10 @@
         "dignidade-da-pessoa-humana",
         "alexandre-de-moraes",
         "daniel-silveira",
-        "gravidade-alta"
+        "gravidade-alta",
+        "P03",
+        "D08",
+        "G3"
       ],
       "descricao": "Ação em 2022/03/11 com violações, envolvidos, fontes e gravidade alta",
       "relevancia": "media",
@@ -492,10 +540,7 @@
       "fontes": [
         "https://www.conjur.com.br/2022-mar-30/alexandre-estipula-multa-manda-bloquear-contas-daniel-silveira2/"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -506,26 +551,25 @@
     {
       "titulo": "Alexandre de Moraes, do Supremo Tribunal Federal (STF), determinou a suspensão do aplicativo de mensagens A ordem atende a um pedido da e foi encaminhada a plataformas digitais e provedores de internet, que devem adotar os mecanismos para inviabilizar a utilização do aplicativo Telegram no país.",
       "data_evento": "2022-03-18",
-      "data_iso": "2022-03-18T00:00:00.000Z",
+      "data_iso": "2022-03-18T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "censura",
         "alexandre-de-moraes",
-        "eleicoes"
+        "eleicoes",
+        "P03",
+        "D01",
+        "G2"
       ],
-      "descricao": "2022-03-18-g1-Censura-Alexandre Moraes",
+      "descricao": "Decisão atende a pedido da Polícia Federal e terá que ser cumprida por provedores e plataformas digitais. Bloqueio ocorre após app, utilizado por Bolsonaro e aliados, descumprir ordens judiciais.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://g1.globo.com/politica/noticia/2022/03/18/bloqueio-do-telegram-leia-a-integra-da-decisao-de-moraes.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -538,7 +582,7 @@
     {
       "titulo": "Prisão de Daniel Silveira por descumprir tornozeleira",
       "data_evento": "2022-03-24",
-      "data_iso": "2022-03-24T00:00:00.000Z",
+      "data_iso": "2022-03-24T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -548,7 +592,10 @@
         "liberdade-de-expressao",
         "alexandre-de-moraes",
         "daniel-silveira",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "D08",
+        "G2"
       ],
       "descricao": "Ação em 2022/03/24 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -557,10 +604,7 @@
       "fontes": [
         "https://www.conjur.com.br/2022-mar-30/alexandre-estipula-multa-manda-bloquear-contas-daniel-silveira2/"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -571,12 +615,15 @@
     {
       "titulo": "Flávio Dino - Bolsonaro perderá, mas nós precisamos que o bolsonarismo volte para a sua casinha, que o demônio volte para o inferno....",
       "data_evento": "2022-04-01",
-      "data_iso": "2022-04-01T00:00:00.000Z",
+      "data_iso": "2022-04-01T00:00:00Z",
       "categoria": "indecoro",
       "tags": [
         "indecoro",
         "polêmica",
-        "anti-bolsonarismo"
+        "anti-bolsonarismo",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Frase dita por Flávio Dino em Criticando bolsonarismo, em entrevista ao Valor",
       "relevancia": "media",
@@ -585,9 +632,7 @@
       "fontes": [
         "https://g1.globo.com/politica/noticia/2023/11/27/relembre-frases-de-flavio-dino.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Ministro"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -598,12 +643,15 @@
     {
       "titulo": "Luís Roberto Barroso - As Forças Armadas estão sendo orientadas para atacar o processo eleitoral...",
       "data_evento": "2022-04-01",
-      "data_iso": "2022-04-01T00:00:00.000Z",
+      "data_iso": "2022-04-01T00:00:00Z",
       "categoria": "indecoro",
       "tags": [
         "indecoro",
         "polêmica",
-        "crítica militar"
+        "crítica militar",
+        "sem-padrao",
+        "D12",
+        "G3"
       ],
       "descricao": "Frase dita por Luís Roberto Barroso em em seminário na Alemanha",
       "relevancia": "media",
@@ -612,9 +660,7 @@
       "fontes": [
         "https://www.gazetadopovo.com.br/vida-e-cidadania/derrotamos-bolsonarismo-historico-frases-politicas-barroso/"
       ],
-      "pessoas_envolvidas": [
-        "Ministro"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -625,12 +671,15 @@
     {
       "titulo": "Próteses Penianas Para Forças Armadas",
       "data_evento": "2022-04-01",
-      "data_iso": "2022-04-01T00:00:00.000Z",
+      "data_iso": "2022-04-01T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "medicamentos",
-        "escandalo"
+        "escandalo",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2022-04-01-Brasília, DF-militar-saude",
       "relevancia": "media",
@@ -650,7 +699,7 @@
     {
       "titulo": "Nova prorrogação do inquérito das fake news por mais 90 dias",
       "data_evento": "2022-04-04",
-      "data_iso": "2022-04-04T00:00:00.000Z",
+      "data_iso": "2022-04-04T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -658,7 +707,12 @@
         "devido-processo-legal",
         "proporcionalidade",
         "alexandre-de-moraes",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "P06",
+        "D04",
+        "D08",
+        "G2"
       ],
       "descricao": "Ação em 2022/04/04 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -667,10 +721,7 @@
       "fontes": [
         "https://noticias.stf.jus.br/postsnoticias/stf-prorroga-inquerito-das-fake-news-por-180-dias/"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -683,12 +734,15 @@
     {
       "titulo": "Forças Armadas Compram Viagra",
       "data_evento": "2022-04-11",
-      "data_iso": "2022-04-11T00:00:00.000Z",
+      "data_iso": "2022-04-11T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "medicamentos",
-        "escandalo"
+        "escandalo",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2022-04-11-Brasília, DF-militar-saude",
       "relevancia": "media",
@@ -712,9 +766,11 @@
       "categoria": "escandalos",
       "tags": [
         "escandalos",
-        "p01",
-        "p04b",
-        "p05"
+        "P01",
+        "P04b",
+        "P05",
+        "D05",
+        "G3"
       ],
       "descricao": "Pressionada pela CVM, a Vale assinou declaração formal de que os rejeitos de minério de ferro de suas operações no Brasil não poderiam ser registrados como ativo de nenhuma natureza. Quatro anos antes, no processo de aprovação da compra da New Steel pelo CADE, a mesma Vale havia justificado o valor de US$500 milhões citando 'expectativa de rentabilidade a longo prazo' sobre a recuperação dos finos de minério depositados nas mesmas barragens.",
       "relevancia": "alta",
@@ -741,12 +797,15 @@
     {
       "titulo": "Gastos Com Lanchonete Durante Motociata",
       "data_evento": "2022-04-15",
-      "data_iso": "2022-04-15T00:00:00.000Z",
+      "data_iso": "2022-04-15T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "cartao-corporativo",
-        "gastos-polemicos"
+        "gastos-polemicos",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2022-04-15-São Paulo, SP-executivo-alimentacao",
       "relevancia": "media",
@@ -766,7 +825,7 @@
     {
       "titulo": "Condenação de Daniel Silveira a 8 anos e 9 meses de prisão",
       "data_evento": "2022-04-20",
-      "data_iso": "2022-04-20T00:00:00.000Z",
+      "data_iso": "2022-04-20T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -776,7 +835,10 @@
         "proporcionalidade",
         "alexandre-de-moraes",
         "daniel-silveira",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "D08",
+        "G2"
       ],
       "descricao": "Ação em 2022/04/20 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -785,10 +847,7 @@
       "fontes": [
         "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=485660&ori=1"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -805,8 +864,10 @@
       "categoria": "escandalos",
       "tags": [
         "escandalos",
-        "p05",
-        "p06"
+        "P05",
+        "P06",
+        "D05",
+        "G3"
       ],
       "descricao": "New Steel S.A., Centro Tecnológico Soluções Sustentáveis S.A. e a holding estrangeira (New Steel Global N.V./S.à r.l.) nunca registraram receita operacional entre 2019 e 2021. Vale injetou R$50,4 milhões (2020), R$70,5 milhões (2021) e R$130 milhões (jan/2022). Na incorporação, patrimônio contábil consolidado das três entidades foi avaliado em R$78,5 milhões — cerca de 4% dos R$1,9 bilhão pagos em dezembro de 2018.",
       "relevancia": "alta",
@@ -829,12 +890,15 @@
     {
       "titulo": "Edson Fachin - A liberdade deve proteger a liberdade, a democracia deve proteger a democracia...",
       "data_evento": "2022-05-01",
-      "data_iso": "2022-05-01T00:00:00.000Z",
+      "data_iso": "2022-05-01T00:00:00Z",
       "categoria": "indecoro",
       "tags": [
         "indecoro",
         "polêmica",
-        "regulação redes"
+        "regulação redes",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Frase dita por Edson Fachin em defendendo regulação de redes sociais contra desinformação",
       "relevancia": "media",
@@ -843,9 +907,7 @@
       "fontes": [
         "https://www.gazetadopovo.com.br/republica/fachin-polemicas-declaracoes-publicas-lula-general-lula/"
       ],
-      "pessoas_envolvidas": [
-        "Ministro"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -856,12 +918,15 @@
     {
       "titulo": "Luiz Fux - Vem ao lume notícias de atos preparatórios de terrorismos contra o STF...",
       "data_evento": "2022-05-01",
-      "data_iso": "2022-05-01T00:00:00.000Z",
+      "data_iso": "2022-05-01T00:00:00Z",
       "categoria": "indecoro",
       "tags": [
         "indecoro",
         "polêmica",
-        "ameaça terrorismo"
+        "ameaça terrorismo",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Frase dita por Luiz Fux em defendendo inquérito de fake news e Moraes, alegando sigilo necessário",
       "relevancia": "media",
@@ -870,9 +935,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Ministro"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -885,25 +948,28 @@
     {
       "titulo": "Tratoraço",
       "data_evento": "2022-05-01",
-      "data_iso": "2022-05-01T00:00:00.000Z",
+      "data_iso": "2022-05-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-bolsonaro",
-        "2022"
+        "2022",
+        "P05",
+        "D05",
+        "D11",
+        "G2"
       ],
-      "descricao": "Superfaturamento na compra de tratores com emendas parlamentares.",
+      "descricao": "O orçamento secreto é uma prática legislativa brasileira iniciada em 2020 para destinação de verbas do orçamento público a projetos definidos por parlamentares sem a devida identificação. A caracterização como \"secreto\" surgiu na mídia, justamente, devido à falta de transparência quanto aos valores de cada repasse e dos nomes dos parlamentares envolvidos.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://mst.org.br/2022/10/06/17-escandalos-de-corrupcao-do-governo-bolsonaro/",
         "https://www.brasildefato.com.br/2022/06/23/muito-mais-que-o-mec-veja-outros-casos-de-corrupcao-do-governo-bolsonaro/",
-        "https://www.cartacapital.com.br/politica/governo-bolsonaro-acumula-escandalos-de-corrupcao-confira-os-principais/"
+        "https://www.cartacapital.com.br/politica/governo-bolsonaro-acumula-escandalos-de-corrupcao-confira-os-principais/",
+        "https://pt.wikipedia.org/wiki/Or%C3%A7amento_secreto"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "PF",
         "TCU"
@@ -927,7 +993,10 @@
         "licenciamento",
         "conflito-interesse",
         "serra-do-curral",
-        "minas-gerais"
+        "minas-gerais",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Em maio de 2022, Zema empossou Marília Palhares Machado na presidência do Instituto Estadual do Patrimônio Histórico e Artístico de Minas Gerais (Iepha), cargo que ocupou até maio de 2024. Marília é prima em primeiro grau de Guilherme Augusto Gonçalves Machado, que consta no CNPJ da Taquaril Mineração S/A (Tamisa) como diretor responsável. O Iepha é órgão consultivo obrigatório no processo de licenciamento de mineradoras e integrava o conjunto de instâncias cujas decisões impactavam diretamente a viabilidade operacional da Tamisa na Serra do Curral.",
       "relevancia": "alta",
@@ -954,7 +1023,7 @@
     {
       "titulo": "Investigação por Venda de Sentenças contra Juiz Aposentado",
       "data_evento": "2022-05-03",
-      "data_iso": "2022-05-03T00:00:00.000Z",
+      "data_iso": "2022-05-03T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
@@ -972,7 +1041,10 @@
         "congelamento-de-bens",
         "colaboracao-do-perito-com-a-justica",
         "gravidade-alta",
-        "judiciario"
+        "judiciario",
+        "sem-padrao",
+        "D03",
+        "G2"
       ],
       "descricao": "\"MPRJ ajuíza ação civil pública contra juiz aposentado compulsoriamente por improbidade administrativa e venda de sentenças.\"",
       "relevancia": "media",
@@ -981,17 +1053,7 @@
       "fontes": [
         "https://agenciabrasil.ebc.com.br/justica/noticia/2022-05/juiz-aposentado-compulsoriamente-e-investigado-por-venda-de-sentencas"
       ],
-      "pessoas_envolvidas": [
-        "Resumo",
-        "Setor",
-        "Localidade",
-        "Contexto Político",
-        "Dados Financeiros",
-        "Atores",
-        "Vítimas Principais",
-        "Desdobramentos",
-        "Status Atual"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$ 3,130,000, ",
@@ -1002,26 +1064,25 @@
     {
       "titulo": "Diretor da CIA teria alertado governo Bolsonaro a não questionar eleições no Brasil",
       "data_evento": "2022-05-05",
-      "data_iso": "2022-05-05T00:00:00.000Z",
+      "data_iso": "2022-05-05T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "eleicoes",
         "cia",
-        "voto-impresso"
+        "voto-impresso",
+        "sem-padrao",
+        "D02",
+        "G2"
       ],
-      "descricao": "2022-05-05-gazetadopovo-Eleições-CIA",
+      "descricao": "Reportagem da agência Reuters de 05/05/2022, reproduzida pela Gazeta do Povo, afirmou, com base em fontes anônimas, que o diretor da CIA, William Burns, disse em reunião a portas fechadas no Palácio do Planalto, em julho de 2021, que o presidente Jair Bolsonaro deveria parar de lançar dúvidas sobre o sistema de votação eletrônica brasileiro. Segundo a Reuters, participaram o ministro do Gabinete de Segurança Institucional, general Augusto Heleno, e o então diretor da Abin, Alexandre Ramagem; Burns e Heleno também teriam jantado com o então ministro da Casa Civil, general Luiz Eduardo Ramos. Ainda segundo a agência, o conselheiro de Segurança Nacional dos EUA, Jake Sullivan, reforçou a mensagem um mês depois. A CIA não comentou. O GSI respondeu que a reunião foi anunciada publicamente, que os assuntos tratados em reuniões de inteligência são confidenciais e que o órgão \"não recebe mensagens de nenhum país do mundo, nem as transmite\".",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.gazetadopovo.com.br/eleicoes/2022/cia-teria-alertado-governo-bolsonaro-a-nao-levantar-duvidas-sobre-as-eleicoes-no-brasil/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1030,58 +1091,28 @@
       "id": 708
     },
     {
-      "titulo": "Diretor da CIA teria alertado governo Bolsonaro a não questionar eleições no Brasil",
-      "data_evento": "2022-05-05",
-      "data_iso": "2022-05-05T00:00:00.000Z",
-      "categoria": "stf",
-      "tags": [
-        "stf",
-        "eleicoes",
-        "cia",
-        "voto-impresso"
-      ],
-      "descricao": "Diretor da CIA teria alertado governo Bolsonaro a não questionar eleições no Brasil. publicação 2022-05-05, veículo gazetadopovo. Temas: Eleições, CIA, Voto…",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.gazetadopovo.com.br/eleicoes/2022/cia-teria-alertado-governo-bolsonaro-a-nao-levantar-duvidas-sobre-as-eleicoes-no-brasil/"
-      ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\stf\\2022-05-05-diretor-da-cia-teria-alertado-governo-bolsonaro-a-nao-questionar-eleicoes-no-brasil.md",
-      "id": 709
-    },
-    {
       "titulo": "Preso por ordem do STF em 2021, jornalista ainda não sabe por qual crime é investigado. Jornalista Wellington Macedo ficou 42 dias preso no Complexo da Papuda até passar à prisão domiciliar.",
       "data_evento": "2022-05-14",
-      "data_iso": "2022-05-14T00:00:00.000Z",
+      "data_iso": "2022-05-14T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "alexandre-de-moraes",
         "extrapola",
-        "abuso-de-autoridade"
+        "abuso-de-autoridade",
+        "P03",
+        "P02",
+        "D08",
+        "G2"
       ],
-      "descricao": "2022-05-14-gazetadopovo-Alexandre Moraes-Extrapola",
+      "descricao": "Preso por ordem do STF em 2021, jornalista ainda não sabe por qual crime é investigado.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.gazetadopovo.com.br/vida-e-cidadania/caso-wellington-macedo-preso-ordem-alexandre-de-moraes/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1094,13 +1125,16 @@
     {
       "titulo": "Em 18 de maio de 2022, Toffoli rejeita pedido de Bolsonaro ao STF para investigar Alexandre Moraes por abuso de autoridade.",
       "data_evento": "2022-05-18",
-      "data_iso": "2022-05-18T00:00:00.000Z",
+      "data_iso": "2022-05-18T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "toffoli",
         "rejeita",
-        "investigar"
+        "investigar",
+        "P03",
+        "D12",
+        "G4"
       ],
       "descricao": "2022-05-18-g1-Toffoli-Rejeita",
       "relevancia": "media",
@@ -1109,11 +1143,7 @@
       "fontes": [
         "https://g1.globo.com/politica/noticia/2022/05/18/toffoli-rejeita-pedido-de-investigacao-de-bolsonaro-contra-moraes.ghtml?utm_source=twitter&utm_medium=share-bar-desktop&utm_campaign=materias"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1126,7 +1156,7 @@
     {
       "titulo": "Bloqueio de Telegram no Brasil por desobediência a ordens judiciais",
       "data_evento": "2022-05-31",
-      "data_iso": "2022-05-31T00:00:00.000Z",
+      "data_iso": "2022-05-31T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -1136,7 +1166,10 @@
         "censura",
         "alexandre-de-moraes",
         "telegram",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "D01",
+        "G2"
       ],
       "descricao": "Ação em 2022/05/31 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -1145,10 +1178,7 @@
       "fontes": [
         "https://www.bbc.com/portuguese/articles/cvgr28328359d4o"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1159,26 +1189,27 @@
     {
       "titulo": "Mulher de Silveira diz que Moraes bloqueou sua conta bancária. Defesa diz que não há processo ou ordem escrita no sistema do STF; Supremo afirma que processo está em sigilo...",
       "data_evento": "2022-06-04",
-      "data_iso": "2022-06-04T00:00:00.000Z",
+      "data_iso": "2022-06-04T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "censura",
         "alexandre-de-moraes",
-        "eleicoes"
+        "eleicoes",
+        "P05",
+        "P05-B",
+        "D08",
+        "D09",
+        "G2"
       ],
-      "descricao": "2022-06-04-poder360-Censura-Alexandre Moraes",
+      "descricao": "Defesa diz que não há processo ou ordem escrita no sistema do STF; Supremo afirma que processo está em sigilo. Leia no Poder360.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.poder360.com.br/justica/mulher-de-silveira-diz-que-moraes-bloqueou-sua-conta-bancaria/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1191,26 +1222,27 @@
     {
       "titulo": "Moraes bloqueia contas partidárias nas vésperas do pleito. Por determinação monocrática do Ministro do STF Alexandre de Moraes, as contas nas redes sociais do PCO foram bloqueadas.",
       "data_evento": "2022-06-06",
-      "data_iso": "2022-06-06T00:00:00.000Z",
+      "data_iso": "2022-06-06T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "censura",
         "alexandre-de-moraes",
-        "eleicoes"
+        "eleicoes",
+        "P03",
+        "P05",
+        "D11",
+        "D01",
+        "G2"
       ],
       "descricao": "2022-06-06-causaoperaria-Censura-Alexandre Moraes",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://causaoperaria.org.br/2022/moraes-bloqueia-contas-partidarias-nas-vesperas-do-pleito/"
+        "http://web.archive.org/web/20261102222431/https://causaoperaria.org.br/2022/moraes-bloqueia-contas-partidarias-nas-vesperas-do-pleito/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1223,13 +1255,16 @@
     {
       "titulo": "STF fora do controle popular é ditadura! A esquerda de conjunto precisa se levantar em defesa de uma mudança profunda no judiciário e em todo o regime político.",
       "data_evento": "2022-06-18",
-      "data_iso": "2022-06-18T00:00:00.000Z",
+      "data_iso": "2022-06-18T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "censura",
         "alexandre-de-moraes",
-        "eleicoes"
+        "eleicoes",
+        "sem-padrao",
+        "D00",
+        "G0"
       ],
       "descricao": "2022-06-18-causaoperaria-Censura-Alexandre Moraes",
       "relevancia": "media",
@@ -1238,11 +1273,7 @@
       "fontes": [
         "https://causaoperaria.org.br/2022/stf-fora-do-controle-popular-e-ditadura/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1255,13 +1286,16 @@
     {
       "titulo": "Entrevista à GloboNews",
       "data_evento": "2022-06-20",
-      "data_iso": "2022-06-20T00:00:00.000Z",
+      "data_iso": "2022-06-20T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "brasilia",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -1283,14 +1317,17 @@
     {
       "titulo": "Jantar com políticos do PSD",
       "data_evento": "2022-06-20",
-      "data_iso": "2022-06-20T00:00:00.000Z",
+      "data_iso": "2022-06-20T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "tratoria-da-rosario",
         "brasilia",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G3"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -1310,7 +1347,7 @@
     {
       "titulo": "Nova prorrogação do inquérito das fake news por mais 180 dias",
       "data_evento": "2022-06-30",
-      "data_iso": "2022-06-30T00:00:00.000Z",
+      "data_iso": "2022-06-30T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -1318,7 +1355,12 @@
         "devido-processo-legal",
         "proporcionalidade",
         "alexandre-de-moraes",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "P06",
+        "D04",
+        "D08",
+        "G2"
       ],
       "descricao": "Ação em 2022/06/30 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -1327,10 +1369,7 @@
       "fontes": [
         "https://noticias.stf.jus.br/postsnoticias/stf-prorroga-inquerito-das-fake-news-por-180-dias/"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1341,9 +1380,51 @@
       "id": 718
     },
     {
+      "titulo": "Meta relata à USAID que trabalha com a autoridade eleitoral para as eleições no Brasil e vai direcionar usuários a informação oficial",
+      "data_evento": "2022-07-01",
+      "data_iso": "2022-07-01T12:00:00.000Z",
+      "categoria": "crise-diplomatica",
+      "tags": [
+        "crise-diplomatica",
+        "usaid",
+        "usaid-files",
+        "meta",
+        "tse",
+        "eleicoes-2022",
+        "sem-padrao",
+        "D01",
+        "D02",
+        "G4"
+      ],
+      "descricao": "Entre os USAID Files há uma nota da Meta intitulada 'Northern Triangle Deep Dive Follow-Up', escrita para as missões da USAID em El Salvador, Guatemala e Honduras depois de uma reunião sobre a América Central. O texto não traz data; diz que o próximo relatório trimestral de ameaças da Meta 'will be published August 4', o que situa a nota em julho de 2022. Na seção 'Elections and Integrity Efforts' (p. 3), ao lado de exemplos da Costa Rica e do México, a Meta escreve: 'Towards the upcoming elections in Brazil, we are working with the Electoral Authority to protect the democratic process, identify and act on threats and help people gain access to reliable information about the vote', e que vai direcionar quem usa Facebook e Instagram no Brasil 'to official information about the voting system and articles countering misinformation about the electoral process'. Essa cooperação já era pública: o TSE e a Meta assinaram em 15/02/2022 o Memorando de Entendimento 03/2022, que previa rótulo eleitoral com link para informação oficial, canal de denúncias para o TSE e a ferramenta 'megafone'. O que o arquivo acrescenta é que a Meta relatou essa cooperação à USAID. A nota não registra pedido, orientação ou financiamento da USAID sobre o Brasil.",
+      "relevancia": "alta",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "interferencia_externa",
+      "fontes": [
+        "https://www.usaid.gov/files/meta-northern-triangle-28-8cfe8a4c1c69.pdf",
+        "https://web.archive.org/web/20261125063844/https://www.usaid.gov/files/meta-northern-triangle-28-8cfe8a4c1c69.pdf",
+        "https://www.tse.jus.br/imprensa/noticias-tse/2022/Fevereiro/tse-e-plataformas-digitais-assinam-acordo-nesta-terca-feira-15",
+        "https://www.justicaeleitoral.jus.br/desinformacao/arquivos/termos-de-cooperacao-plataformas-digitais/facebook-e-instagram.pdf",
+        "https://about.fb.com/br/news/2022/02/facebook-e-instagram-terao-canal-dedicado-ao-tse-para-denuncias/"
+      ],
+      "pessoas_envolvidas": [
+        "Meta Platforms (Autora da nota enviada à USAID)"
+      ],
+      "instituicoes_envolvidas": [
+        "USAID",
+        "Meta",
+        "TSE"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\crise-diplomatica\\2022-07-01-meta-relata-a-usaid-que-trabalha-com-a-autoridade-eleitoral-para-as-eleicoes-no-brasil-e-v.md",
+      "id": 2114
+    },
+    {
       "titulo": "4 ministros do STF vão a NY em evento com Merval Pereira Lide realizará o Brazil Conference em novembro nos EUA; Fux, Moraes, Toffoli e Gilmar estão confirmados...",
       "data_evento": "2022-07-07",
-      "data_iso": "2022-07-07T00:00:00.000Z",
+      "data_iso": "2022-07-07T00:00:00Z",
       "categoria": "stf",
       "tags": [
         "stf",
@@ -1352,7 +1433,9 @@
         "alexandre-de-moraes",
         "toffoli",
         "luiz-fux",
-        "lide"
+        "P10",
+        "D12",
+        "G4"
       ],
       "descricao": "4 ministros do STF vão a NY em evento com Merval Pereira Lide realizará o Brazil Conference em novembro nos EUA; Fux, Mo. publicação 2022-07-07, veículo…",
       "relevancia": "media",
@@ -1361,11 +1444,7 @@
       "fontes": [
         "https://www.poder360.com.br/internacional/4-ministros-do-stf-vao-a-ny-em-evento-com-merval-pereira/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1378,7 +1457,7 @@
     {
       "titulo": "Multa diária de R$100 mil a Daniel Silveira por descumprir tornozeleira",
       "data_evento": "2022-07-13",
-      "data_iso": "2022-07-13T00:00:00.000Z",
+      "data_iso": "2022-07-13T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -1388,7 +1467,10 @@
         "direito-a-propriedade",
         "alexandre-de-moraes",
         "daniel-silveira",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "D08",
+        "G3"
       ],
       "descricao": "Ação em 2022/07/13 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -1397,10 +1479,7 @@
       "fontes": [
         "https://www.conjur.com.br/2022-mar-30/alexandre-estipula-multa-manda-bloquear-contas-daniel-silveira2/"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$100 mi",
@@ -1411,13 +1490,16 @@
     {
       "titulo": "Em 15 de julho de 2022, Deputado do ES tem conta do Instagram suspensa por decisão do STF.",
       "data_evento": "2022-07-15",
-      "data_iso": "2022-07-15T00:00:00.000Z",
+      "data_iso": "2022-07-15T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "alexandre-de-moraes",
         "censura",
-        "deputado"
+        "deputado",
+        "P03",
+        "D01",
+        "G3"
       ],
       "descricao": "2022-07-15-agazeta-Alexandre Moraes-Censura",
       "relevancia": "media",
@@ -1426,11 +1508,7 @@
       "fontes": [
         "https://www.agazeta.com.br/es/politica/deputado-do-es-tem-conta-do-instagram-suspensa-por-decisao-do-stf-0722?utm_medium=share-site&utm_source=twitter"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1443,12 +1521,15 @@
     {
       "titulo": "Gilmar Mendes - Quem posa usando armas, ameaçando as pessoas, não está usando a liberdade de expressão...",
       "data_evento": "2022-08-01",
-      "data_iso": "2022-08-01T00:00:00.000Z",
+      "data_iso": "2022-08-01T00:00:00Z",
       "categoria": "indecoro",
       "tags": [
         "indecoro",
         "polêmica",
-        "liberdade de expressão"
+        "liberdade de expressão",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Frase dita por Gilmar Mendes em sobre limites à expressão e caso Roberto Jefferson",
       "relevancia": "media",
@@ -1457,9 +1538,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Ministro"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1470,14 +1549,18 @@
     {
       "titulo": "Implementação de campanhas e treinamentos institucionais",
       "data_evento": "2022-08-01",
-      "data_iso": "2022-08-01T00:00:00.000Z",
+      "data_iso": "2022-08-01T00:00:00Z",
       "categoria": "tse",
       "tags": [
         "tse",
-        "tse",
         "nacional-brasil",
         "usaid",
-        "cepps"
+        "cepps",
+        "P04",
+        "P09",
+        "D10",
+        "D01",
+        "G3"
       ],
       "descricao": "Durante o processo eleitoral de 2022, TSE executa programas permanentes contra desinformação em parceria com USAID e CEPPS, envolvendo treinamentos internos, produção de manuais e colaboração com ONGs e plataformas digitais.",
       "relevancia": "media",
@@ -1500,14 +1583,18 @@
     {
       "titulo": "Implementação do Programa Permanente de Enfrentamento à Desinformação",
       "data_evento": "2022-08-01",
-      "data_iso": "2022-08-01T00:00:00.000Z",
+      "data_iso": "2022-08-01T00:00:00Z",
       "categoria": "tse",
       "tags": [
         "tse",
-        "tse",
         "nacional-brasil",
         "usaid",
-        "cepps"
+        "cepps",
+        "P04",
+        "P09",
+        "D10",
+        "D01",
+        "G3"
       ],
       "descricao": "Durante o período eleitoral, o TSE, com apoio da USAID e ONGs locais (beneficiadas com recursos internacionais), estruturou campanhas de combate à desinformação e treinamento de servidores e públicos-alvo. Foram realizados acordos de cooperação técnico-institucional, incluindo produção de material educativo e envolvimento de plataformas digitais.",
       "relevancia": "media",
@@ -1530,7 +1617,7 @@
     {
       "titulo": "Busca contra empresários bolsonaristas por supostas mensagens contra STF",
       "data_evento": "2022-08-10",
-      "data_iso": "2022-08-10T00:00:00.000Z",
+      "data_iso": "2022-08-10T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -1541,19 +1628,19 @@
         "direito-a-privacidade",
         "alexandre-de-moraes",
         "empresarios-bolsonaristas",
-        "gravidade-alta"
+        "gravidade-alta",
+        "P03",
+        "D08",
+        "G2"
       ],
-      "descricao": "Ação em 2022/08/10 com violações, envolvidos, fontes e gravidade alta",
+      "descricao": "Oito empresários são alvos de mandados de busca e apreensão por causa de conversas em grupo no WhatsApp",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2022/08/moraes-autoriza-quebra-de-sigilos-de-grupo-bolsonarista-que-defendeu-golpe-em-mensagens-privadas.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1566,7 +1653,7 @@
     {
       "titulo": "Censura à Jovem Pan por críticas ao TSE",
       "data_evento": "2022-08-23",
-      "data_iso": "2022-08-23T00:00:00.000Z",
+      "data_iso": "2022-08-23T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -1577,7 +1664,10 @@
         "censura",
         "alexandre-de-moraes",
         "jovem-pan",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "D01",
+        "G2"
       ],
       "descricao": "Ação em 2022/08/23 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -1586,10 +1676,7 @@
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2022/10/tse-censura-filme-sobre-facada-pune-canais-bolsonaristas-e-intima-carlos-em-acao-contra-fake-news.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "TSE"
       ],
@@ -1598,6 +1685,41 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\dossie\\2022-08-23-censura-a-jovem-pan-por-criticas-ao-tse.md",
       "id": 726
+    },
+    {
+      "titulo": "Busca contra Luciano Hang e outros empresários por mensagens golpistas em grupo de WhatsApp",
+      "data_evento": "2022-08-23",
+      "data_iso": "2022-08-23T00:00:00Z",
+      "categoria": "dossie",
+      "tags": [
+        "dossie",
+        "liberdade-de-expressao",
+        "domicilio-violado",
+        "devido-processo-legal",
+        "proporcionalidade",
+        "alexandre-de-moraes",
+        "luciano-hang",
+        "gravidade-alta",
+        "P03",
+        "D08",
+        "G3"
+      ],
+      "descricao": "Em 23/08/2022, a Polícia Federal cumpriu mandados de busca e apreensão contra oito empresários, entre eles Luciano Hang, por determinação do ministro Alexandre de Moraes, do STF, tomada em 19/08/2022. A investigação apura mensagens em defesa de um golpe de Estado trocadas no grupo de WhatsApp \"Empresários e Política\". Segundo a PF, as medidas foram tomadas em inquérito policial já em tramitação no STF.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www1.folha.uol.com.br/poder/2022/08/moraes-teve-reportagem-como-unica-base-para-decisao-contra-empresarios-bolsonaristas.shtml",
+        "https://www.brasildefato.com.br/2022/08/23/pf-faz-acao-contra-empresarios-bolsonaristas-que-defenderam-golpe-caso-lula-seja-eleito",
+        "https://www.opovo.com.br/eleicoes-2022/2022/08/23/saiba-o-que-investiga-a-operacao-que-envolve-o-dono-do-coco-bambu.html"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\dossie\\2022-09-06-busca-contra-luciano-hang-por-fake-news-eleitorais.md",
+      "id": 729
     },
     {
       "titulo": "Moraes ordena busca e apreensão contra empresários bolsonaristas em 5 estados, com base em reportagem única do Metrópoles",
@@ -1611,9 +1733,9 @@
         "empresarios-bolsonaristas",
         "8-de-janeiro-precedente",
         "eleicoes-2022",
-        "p01",
-        "p04",
-        "ev-confirmed"
+        "ev-confirmed",
+        "D08",
+        "G2"
       ],
       "descricao": "Em 23/08/2022, dez dias antes do primeiro debate presidencial, a PF cumpriu mandados de busca e apreensão em cinco estados contra empresários ligados a Jair Bolsonaro — entre eles Luciano Hang, Meyer Nigri (Tecnisa), José Koury (Barra World Shopping), Nelson Piquet, Flávio Rocha e Afrânio Barreira —, com bloqueio de contas bancárias e perfis em redes sociais. A justificativa formal citava vínculo com o inquérito da PF sobre atos antidemocráticos, mas a única base fática pública era uma reportagem de Guilherme Amado (Metrópoles, 17/08/2022) sobre mensagens do grupo de WhatsApp 'Empresários & Política'. Segundo o ex-assessor Eduardo Tagliaferro, em depoimento ao Senado (02/09/2025), a ordem partiu do gabinete com urgência: o plano original era executar as buscas na segunda-feira, mas a operação só ocorreu na terça (23/08) por atraso na montagem do material de sustentação. Hang já havia sido alvo de vazamento anterior do mesmo grupo em maio de 2022, que resultou em sua condenação por danos morais contra o padre Julio Lancellotti — ocasião em que o próprio Hang escreveu no grupo: 'Pessoal aqui no grupo temos um X9, um dedo duro...'.",
       "relevancia": "alta",
@@ -1649,8 +1771,11 @@
       "categoria": "stf",
       "tags": [
         "stf",
-        "p05",
-        "p05-b"
+        "P05",
+        "P05-B",
+        "D08",
+        "D09",
+        "G2"
       ],
       "descricao": "O ministro Alexandre de Moraes determinou em 24/08/2022 o bloqueio de contas bancárias e redes sociais de Paola da Silva Daniel, esposa e advogada de defesa do deputado Daniel Silveira (PTB-RJ), após Silveira publicar vídeo criticando o STF usando o perfil dela. Decisão (sob sigilo, texto visto pela CNN Brasil) afirma que a conduta de Paola 'pretende colocar obstáculos à ação do STF' e determina depoimento à PF em 5 dias. Episódio anterior (03-04/06/2022) já havia bloqueado conta bancária dela sob suspeita de retirar bens em nome do marido, que acumulava R$ 645 mil em multas por descumprimento de tornozeleira eletrônica. Paola não era ré em nenhum processo.",
       "relevancia": "alta",
@@ -1687,9 +1812,9 @@
         "vazatoga",
         "cadeia-de-custodia",
         "fraude-processual",
-        "p01",
-        "p03",
-        "ev-confirmed"
+        "ev-confirmed",
+        "D08",
+        "G2"
       ],
       "descricao": "Conversas de WhatsApp entre Eduardo Tagliaferro (então chefe da AEED/TSE) e a jornalista Letícia Sallorenzo ('Bruxa') mostram que, na noite de 27/08/2022, quatro dias após a operação de 23/08 (id_1869), o gabinete de Moraes pressionava por material que justificasse retroativamente a ação já realizada. Segundo Tagliaferro, a ordem para montar os documentos partiu de Airton Vieira, assessor sênior de Moraes no STF, que teria instruído a falsificação de relatórios para dar 'verniz de legalidade' à operação — sem que Moraes soubesse do envolvimento direto de Vieira, segundo o próprio Tagliaferro. Sallorenzo atuava como ponte entre o TSE e um infiltrado no grupo 'Empresários & Política', identificado por A Investigação como o jornalista e documentarista Lucas Mesquita — hoje assessor no governo Lula (Ministério do Empreendedorismo desde jan/2024), com histórico de infiltração em outros grupos de WhatsApp de direita (caso 'Parlatório'). Sallorenzo enviou prints e a exportação integral do grupo à 1h da noite de 27/08, com o objetivo declarado de 'sossegar o amigo' (Moraes). O material foi consolidado em relatório assinado pelo delegado da PF Fábio Alvarez Shor, datado formalmente de 19/08/2022 — antes da operação. Perícia forense independente contratada por A Investigação (revelada 08/10/2025) constatou que os metadados de criação do arquivo correspondem a 29/08/2022 — o mesmo dia em que Moraes levantou o sigilo do processo, não à data formal alegada. Nenhum registro formal de cadeia de custódia (arts. 158-A a 158-F do CPP) foi produzido para o material informal repassado via WhatsApp/Signal.",
       "relevancia": "alta",
@@ -1722,12 +1847,15 @@
     {
       "titulo": "Soltura Indevida De Sidney Aparecido Piovesan",
       "data_evento": "2022-09-01",
-      "data_iso": "2022-09-01T00:00:00.000Z",
+      "data_iso": "2022-09-01T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
         "explosao-caixas",
-        "tentativa-homicidio"
+        "tentativa-homicidio",
+        "sem-padrao",
+        "D07",
+        "G3"
       ],
       "descricao": "2022-09-01-São Vicente, SP-Roubo-Trafico de Drogas",
       "relevancia": "media",
@@ -1737,14 +1865,7 @@
         "https://www.gazetadopovo.com.br/ideias/seis-traficantes-pcc-soltos-justica-brasileira/",
         "https://www.metropoles.com/sao-paulo/a-ficha-criminal-do-bando-do-pcc-envolvido-no-plano-de-atentados"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1755,7 +1876,7 @@
     {
       "titulo": "Bloqueio de salários de empresários investigados",
       "data_evento": "2022-09-02",
-      "data_iso": "2022-09-02T00:00:00.000Z",
+      "data_iso": "2022-09-02T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -1765,7 +1886,12 @@
         "presuncao-de-inocencia",
         "alexandre-de-moraes",
         "empresarios-bolsonaristas",
-        "gravidade-alta"
+        "gravidade-alta",
+        "P03",
+        "P05",
+        "D08",
+        "D09",
+        "G2"
       ],
       "descricao": "Ação em 2022/09/02 com violações, envolvidos, fontes e gravidade alta",
       "relevancia": "media",
@@ -1774,10 +1900,7 @@
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2022/09/moraes-autoriza-quebra-de-sigilos-de-grupo-bolsonarista-que-defendeu-golpe-em-mensagens-privadas.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1786,48 +1909,18 @@
       "id": 728
     },
     {
-      "titulo": "Busca contra Luciano Hang por fake news eleitorais",
-      "data_evento": "2022-09-06",
-      "data_iso": "2022-09-06T00:00:00.000Z",
-      "categoria": "dossie",
-      "tags": [
-        "dossie",
-        "liberdade-de-expressao",
-        "domicilio-violado",
-        "devido-processo-legal",
-        "proporcionalidade",
-        "alexandre-de-moraes",
-        "luciano-hang",
-        "gravidade-alta"
-      ],
-      "descricao": "Ação em 2022/09/06 com violações, envolvidos, fontes e gravidade alta",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www1.folha.uol.com.br/poder/2022/08/moraes-teve-reportagem-como-unica-base-para-decisao-contra-empresarios-bolsonaristas.shtml"
-      ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\dossie\\2022-09-06-busca-contra-luciano-hang-por-fake-news-eleitorais.md",
-      "id": 729
-    },
-    {
       "titulo": "Campanha de difamação e ataques virtuais contra opositores do governo durante eleições",
       "data_evento": "2022-09-12",
-      "data_iso": "2022-09-12T00:00:00.000Z",
+      "data_iso": "2022-09-12T00:00:00Z",
       "categoria": "tse",
       "tags": [
         "tse",
-        "tse",
         "redes-sociais",
-        "plataformas"
+        "plataformas",
+        "sem-padrao",
+        "ev-alleged",
+        "D10",
+        "G3"
       ],
       "descricao": "Diversos perfis coordenados por bots e MAVs (Militância em Ambiente Virtual do PT) engajaram em ataques sistemáticos contra opositores do governo, como a advogada Stefanny Papaiano, o jornalista Alexandre Garcia e o deputado Gustavo Gayer.",
       "relevancia": "media",
@@ -1847,16 +1940,18 @@
     {
       "titulo": "Shows e festivais cívicos pró-democracia",
       "data_evento": "2022-09-15",
-      "data_iso": "2022-09-15T00:00:00.000Z",
+      "data_iso": "2022-09-15T00:00:00Z",
       "categoria": "tse",
       "tags": [
-        "tse",
         "tse",
         "sao-paulo",
         "rio-de-janeiro",
         "recife",
         "grandes-capitais",
-        "usaid"
+        "usaid",
+        "sem-padrao",
+        "D10",
+        "G3"
       ],
       "descricao": "Durante o segundo semestre de 2022, grandes artistas e coletivos culturais promoveram shows gratuitos e festivais com mensagens pelo voto consciente, combate à desinformação e defesa da democracia. Os eventos incentivaram o engajamento jovem, foram transmitidos online e promovidos por ONGs e movimentos que receberam recursos internacionais. Apesar do viés suprapartidário, as mensagens eram predominantemente críticas aos candidatos conservadores.",
       "relevancia": "media",
@@ -1877,15 +1972,17 @@
     {
       "titulo": "Campanhas de combate à desinformação e incentivo ao voto promovidas por canais do YouTube e blogueiros",
       "data_evento": "2022-09-20",
-      "data_iso": "2022-09-20T00:00:00.000Z",
+      "data_iso": "2022-09-20T00:00:00Z",
       "categoria": "tse",
       "tags": [
-        "tse",
         "tse",
         "online",
         "nacional",
         "usaid",
-        "felipe-neto"
+        "felipe-neto",
+        "sem-padrao",
+        "D10",
+        "G3"
       ],
       "descricao": "Durante o período eleitoral, diversos canais do YouTube e blogueiros de grande influência participaram de campanhas de incentivo ao voto, defesa do processo eleitoral e combate à desinformação, muitas vezes em parceria com ONGs e projetos apoiados por verba internacional. Os conteúdos incluíram lives, vídeos explicativos, debates com especialistas, entrevistas com lideranças políticas e séries temáticas sobre checagem de fatos e direitos políticos. Os comunicadores progressistas concentraram esf...",
       "relevancia": "media",
@@ -1906,12 +2003,15 @@
     {
       "titulo": "Juíza de Minas Gerais atacou ministros do Supremo; para corregedor do CNJ, atitude pode ter violado deveres funcionais da magistratura.",
       "data_evento": "2022-09-21",
-      "data_iso": "2022-09-21T00:00:00.000Z",
+      "data_iso": "2022-09-21T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "cnj",
-        "stf"
+        "stf",
+        "P02",
+        "D08",
+        "G3"
       ],
       "descricao": "2022-09-21-g1-CNJ-STF",
       "relevancia": "media",
@@ -1920,11 +2020,7 @@
       "fontes": [
         "https://g1.globo.com/politica/noticia/2022/09/21/cnj-decide-investigar-juiza-que-atacou-ministros-do-stf-e-divulgou-canal-de-bolsonarista-investigado.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF",
         "CNJ"
@@ -1944,7 +2040,9 @@
         "stf",
         "P02",
         "P04",
-        "P10"
+        "P10",
+        "D01",
+        "G3"
       ],
       "descricao": "Em 23/09/2022, a juíza Ludmila Lins Grilo — aposentada compulsoriamente pelo TJMG — teve perfil bloqueado via Petição 9.935/DF, após chamar Moraes e Barroso de 'perseguidores-gerais da República' em críticas à política de máscaras durante a pandemia. O caso antecede o núcleo eleitoral do cluster e não tem conteúdo eleitoral direto.",
       "relevancia": "alta",
@@ -1970,13 +2068,17 @@
     {
       "titulo": "131 delegados federais apresentam queixa-crime contra Moraes à PGR. Servidores afirmam que o ministro do STF cometeu abuso de autoridade ao autorizar ação contra empresários.",
       "data_evento": "2022-09-26",
-      "data_iso": "2022-09-26T00:00:00.000Z",
+      "data_iso": "2022-09-26T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "alexandre-de-moraes",
         "extrapola",
-        "abuso-de-autoridade"
+        "abuso-de-autoridade",
+        "P03",
+        "D08",
+        "D12",
+        "G4"
       ],
       "descricao": "2022-09-26-r7-Alexandre Moraes-Extrapola",
       "relevancia": "media",
@@ -1985,11 +2087,7 @@
       "fontes": [
         "https://noticias.r7.com/eleicoes-2022/131-delegados-federais-apresentam-queixa-crime-contra-moraes-a-pgr-26092022"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF",
         "PGR"
@@ -2007,7 +2105,9 @@
       "categoria": "escandalos",
       "tags": [
         "escandalos",
-        "P01-B"
+        "P01-B",
+        "D07",
+        "G3"
       ],
       "descricao": "6ª Turma do STJ (Min. Olindo Menezes, relator; acompanhado por Laurita Vaz, Sebastião Reis Júnior, Rogerio Schietti Cruz e Antonio Saldanha Palheiro) mantém, em agravo regimental interposto pelo Ministério Público de Goiás, decisão monocrática anterior (jun/2022) que revogara a prisão preventiva de motorista de caminhão flagrado com 311kg de cocaína. Fundamento: 'apesar de a quantidade de droga apreendida ser expressiva, não se verifica nenhum outro elemento no caso concreto que justifique a prisão'. Réu confessara recebimento de R$50 mil para o transporte.",
       "relevancia": "alta",
@@ -2034,15 +2134,17 @@
     {
       "titulo": "Campanhas de engajamento digital e combate à desinformação lideradas por ONGs, artistas e influenciadores",
       "data_evento": "2022-09-30",
-      "data_iso": "2022-09-30T00:00:00.000Z",
+      "data_iso": "2022-09-30T00:00:00Z",
       "categoria": "tse",
       "tags": [
-        "tse",
         "tse",
         "nacional",
         "usaid",
         "felipe-neto",
-        "ongs"
+        "ongs",
+        "sem-padrao",
+        "D10",
+        "G3"
       ],
       "descricao": "Durante o período eleitoral, ONGs brasileiras financiadas com verba internacional, artistas e influenciadores digitais participaram de campanhas para mobilizar jovens e combater a desinformação, promovendo pautas progressistas e cívicas. As campanhas incluíram divulgação em redes sociais, lives, shows institucionais e ações educativas, com ênfase nas plataformas digitais. Não há comprovação de financiamento estrangeiro direto para campanhas de candidatos, mas as ações beneficiaram indiretamente ...",
       "relevancia": "media",
@@ -2063,14 +2165,16 @@
     {
       "titulo": "Ciclo de palestras universitárias sobre eleições e desinformação",
       "data_evento": "2022-09-30",
-      "data_iso": "2022-09-30T00:00:00.000Z",
+      "data_iso": "2022-09-30T00:00:00Z",
       "categoria": "tse",
       "tags": [
         "tse",
-        "tse",
         "universidades",
         "auditorios-de-centros-urbanos",
-        "usaid"
+        "usaid",
+        "sem-padrao",
+        "D10",
+        "G4"
       ],
       "descricao": "Universidades públicas receberam eventos e ciclos de palestras sobre democracia, desinformação e participação política, organizados em parceria com ONGs de fact-checking e coletivos acadêmicos. As atividades, com presença de influenciadores e autoridades eleitorais, tinham como objetivo formar multiplicadores na checagem de fatos, diálogo cívico e defesa do processo eleitoral.",
       "relevancia": "media",
@@ -2093,21 +2197,27 @@
     {
       "titulo": "Difamação eleitoral e campanhas de desinformação com perfis falsos e influenciadores",
       "data_evento": "2022-10-01",
-      "data_iso": "2022-10-01T00:00:00.000Z",
+      "data_iso": "2022-10-01T00:00:00Z",
       "categoria": "tse",
       "tags": [
         "tse",
-        "tse",
         "redes-sociais",
         "internet-nacional",
-        "plataformas"
+        "plataformas",
+        "sem-padrao",
+        "D10",
+        "G3"
       ],
       "descricao": "Perfis de fofoca e cultura pop, influenciadoras e grupos políticos promoveram campanhas para associar Jair Bolsonaro ao satanismo e outros temas negativos, visando romper vínculos do então candidato com o eleitorado evangélico. Entre os envolvidos, destacam-se os perfis Choquei, PopTime, PopOnze, QG do Pop, Fórum Pandlr, influenciadoras Bic Müller e Babi Magalhães, o deputado André Janones (Avante-MG) e o grupo Boca de Lobo. Vários perfis utilizaram imagens geradas por Inteligência Artificial. N...",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://www.ainvestigacao.com/p/pt-utiliza-robos-mavs-e-o-novo-ministerio"
+        "https://www.ainvestigacao.com/p/pt-utiliza-robos-mavs-e-o-novo-ministerio",
+        "https://www.correiobraziliense.com.br/politica/2022/10/5041816-video-antigo-de-bolsonaro-na-maconaria-viraliza-nas-redes-nesta-terca-4-10.html",
+        "https://www.congressoemfoco.com.br/noticia/11023/maconaria-aborto-e-canibalismo-bolsonaro-nas-redes-nas-ultimas-24h",
+        "https://www.aosfatos.org/noticias/falsas-ligacoes-de-lula-e-bolsonaro-com-satanismo-viralizam-e-geram-explosao-de-buscas/",
+        "https://www.cnnbrasil.com.br/politica/janones-e-obrigado-a-desmentir-fake-news-e-reage-com-ironia/"
       ],
       "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
@@ -2122,13 +2232,15 @@
     {
       "titulo": "Grandes shows e eventos culturais com viés cívico e eleitoral",
       "data_evento": "2022-10-01",
-      "data_iso": "2022-10-01T00:00:00.000Z",
+      "data_iso": "2022-10-01T00:00:00Z",
       "categoria": "tse",
       "tags": [
         "tse",
-        "tse",
         "nacional",
-        "usaid"
+        "usaid",
+        "sem-padrao",
+        "D10",
+        "G3"
       ],
       "descricao": "Artistas de renome nacional (especialmente do cenário pop e hip-hop) promoveram shows e eventos com mensagens de valorização do voto, incentivo à participação cívica e defesa da democracia. Embora os eventos fossem oficialmente suprapartidários, a maior associação se deu a pautas críticas ao conservadorismo.",
       "relevancia": "media",
@@ -2149,16 +2261,18 @@
     {
       "titulo": "Palestras e workshops sobre checagem e combate à desinformação eleitoral",
       "data_evento": "2022-10-01",
-      "data_iso": "2022-10-01T00:00:00.000Z",
+      "data_iso": "2022-10-01T00:00:00Z",
       "categoria": "tse",
       "tags": [
-        "tse",
         "tse",
         "centros-culturais",
         "campus-universitarios",
         "universidades",
         "usaid",
-        "felipe-neto"
+        "felipe-neto",
+        "sem-padrao",
+        "D10",
+        "G4"
       ],
       "descricao": "ONGs, jornalistas e fact-checkers promoveram workshops e palestras presenciais e online para estudantes, jornalistas e ativistas, com foco em ferramentas digitais de checagem e estratégias para combater conteúdos falsos nas eleições. Diversas dessas iniciativas tiveram apoio financeiro de fundos internacionais.",
       "relevancia": "media",
@@ -2179,7 +2293,7 @@
     {
       "titulo": "Campanha contra Bolsonaro e apoio a Lula nas eleições de 2022",
       "data_evento": "2022-10-02",
-      "data_iso": "2022-10-02T00:00:00.000Z",
+      "data_iso": "2022-10-02T00:00:00Z",
       "categoria": "tse",
       "tags": [
         "tse",
@@ -2195,7 +2309,10 @@
         "eleicoes",
         "influencia-politica",
         "desinformacao",
-        "apoio-partidario"
+        "apoio-partidario",
+        "sem-padrao",
+        "D10",
+        "G4"
       ],
       "descricao": "\"Durante as eleições presidenciais de 2022, Felipe Neto atuou como influenciador crítico de Jair Bolsonaro, apoiando Lula, com conexões a financiamentos estrangeiros via Instituto Vero, potencialmente configurando interferência em mobilização de eleitores.\"",
       "relevancia": "media",
@@ -2206,9 +2323,7 @@
         "https://en.wikipedia.org/wiki/2022_Brazilian_general_election",
         "https://x.com/MLucchinni/status/1957681374774628730"
       ],
-      "pessoas_envolvidas": [
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -2219,7 +2334,7 @@
     {
       "titulo": "Campanha eleitoral via Instituto Vero",
       "data_evento": "2022-10-02",
-      "data_iso": "2022-10-02T00:00:00.000Z",
+      "data_iso": "2022-10-02T00:00:00Z",
       "categoria": "tse",
       "tags": [
         "tse",
@@ -2234,7 +2349,11 @@
         "campanha-eleitoral",
         "apoio-lula",
         "interferencia",
-        "financiamento-estrangeiro"
+        "financiamento-estrangeiro",
+        "sem-padrao",
+        "D10",
+        "D02",
+        "G3"
       ],
       "descricao": "\"Instituto Vero apoiou campanhas contra Bolsonaro nas eleições de 2022, com financiamentos estrangeiros, configurando potencial interferência em mobilização eleitoral.\"",
       "relevancia": "media",
@@ -2244,9 +2363,7 @@
         "https://www.ainvestigacao.com/p/operation-uncle-joe-us-influence",
         "https://en.wikipedia.org/wiki/2022_Brazilian_general_election"
       ],
-      "pessoas_envolvidas": [
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -2257,13 +2374,15 @@
     {
       "titulo": "Mobilização de youtubers e blogueiros para campanhas de fact-checking",
       "data_evento": "2022-10-05",
-      "data_iso": "2022-10-05T00:00:00.000Z",
+      "data_iso": "2022-10-05T00:00:00Z",
       "categoria": "tse",
       "tags": [
         "tse",
-        "tse",
         "redes-sociais",
-        "plataformas"
+        "plataformas",
+        "sem-padrao",
+        "D10",
+        "G3"
       ],
       "descricao": "Influenciadores digitais e youtubers participaram de ações integradas a ONGs como Lupa, Aos Fatos e Redes Cordiais, promovendo vídeos, threads e blogs de checagem eleitoral. Em alguns casos, produziram materiais multimídia educativos e participaram de debates e entrevistas institucionais promovidos por entidades parceiras do TSE.",
       "relevancia": "media",
@@ -2286,10 +2405,9 @@
     {
       "titulo": "Mobilizações digitais por influenciadores e ONGs contra desinformação",
       "data_evento": "2022-10-10",
-      "data_iso": "2022-10-10T00:00:00.000Z",
+      "data_iso": "2022-10-10T00:00:00Z",
       "categoria": "tse",
       "tags": [
-        "tse",
         "tse",
         "grandes-cidades-sao-paulo",
         "rio-de-janeiro",
@@ -2298,7 +2416,10 @@
         "felipe-neto",
         "ongs",
         "lupa",
-        "aos-fatos"
+        "aos-fatos",
+        "sem-padrao",
+        "D10",
+        "G3"
       ],
       "descricao": "Influenciadores digitais com milhões de seguidores uniram-se a ONGs e plataformas para difundir campanhas de checagem de fatos e combater notícias falsas. A campanha incluiu uso intensivo de hashtags, vídeos virais, lives temáticas e integração com movimentos ativistas.",
       "relevancia": "media",
@@ -2321,7 +2442,7 @@
     {
       "titulo": "Remoção de conteúdo de Nikolas Ferreira sobre eleições",
       "data_evento": "2022-10-13",
-      "data_iso": "2022-10-13T00:00:00.000Z",
+      "data_iso": "2022-10-13T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -2331,7 +2452,10 @@
         "censura",
         "alexandre-de-moraes",
         "nikolas-ferreira",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "D01",
+        "G3"
       ],
       "descricao": "Ação em 2022/10/13 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -2340,10 +2464,7 @@
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2022/10/tse-censura-filme-sobre-facada-pune-canais-bolsonaristas-e-intima-carlos-em-acao-contra-fake-news.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "TSE"
       ],
@@ -2356,14 +2477,16 @@
     {
       "titulo": "Alegações públicas de interferência e censura eleitoral",
       "data_evento": "2022-10-15",
-      "data_iso": "2022-10-15T00:00:00.000Z",
+      "data_iso": "2022-10-15T00:00:00Z",
       "categoria": "tse",
       "tags": [
         "censura",
         "tse",
-        "tse",
         "nacional",
-        "usaid"
+        "usaid",
+        "sem-padrao",
+        "D00",
+        "G0"
       ],
       "descricao": "Após início da campanha eleitoral, lideranças políticas de direita e imprensa alternativa passam a alegar que ONGs beneficiadas com verbas da USAID praticaram censura seletiva e ajudaram a direcionar o debate público.",
       "relevancia": "media",
@@ -2393,7 +2516,10 @@
         "P04",
         "P04b",
         "P05",
-        "P10"
+        "P10",
+        "D01",
+        "D11",
+        "G2"
       ],
       "descricao": "Em 18/10/2022, o corregedor-geral Benedito Gonçalves determinou a desmonetização dos canais Brasil Paralelo, Foco do Brasil, Folha Política e Dr. News, atendendo pedido apresentado pela coligação de campanha de Lula, que alegava existência de 'ecossistema de desinformação'. O placar no plenário do TSE ficou 4 a 3: Moraes, Cármen Lúcia e Lewandowski votaram para confirmar; Araújo e Banhos divergiram parcialmente, liberando parte do conteúdo; Horbach votou para rejeitar a decisão por completo.",
       "relevancia": "alta",
@@ -2423,7 +2549,7 @@
     {
       "titulo": "Censura a rádio Jovem Pan",
       "data_evento": "2022-10-21",
-      "data_iso": "2022-10-21T00:00:00.000Z",
+      "data_iso": "2022-10-21T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -2434,7 +2560,10 @@
         "proporcionalidade",
         "alexandre-de-moraes",
         "radio-jovem-pan",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "D01",
+        "G2"
       ],
       "descricao": "Ação em 2022/10/21 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -2443,10 +2572,7 @@
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2022/10/tse-censura-filme-sobre-facada-pune-canais-bolsonaristas-e-intima-carlos-em-acao-contra-fake-news.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "TSE"
       ],
@@ -2464,7 +2590,9 @@
       "tags": [
         "escandalos",
         "P04",
-        "P10"
+        "P10",
+        "D01",
+        "G3"
       ],
       "descricao": "Em 22/10/2022, no âmbito do INQ 4.781/DF, foi determinado o bloqueio do perfil da ex-deputada Cristiane Brasil, no mesmo dia em que a Polícia Federal cumpriu mandado de busca e apreensão contra seu pai, Roberto Jefferson, que reagiu à operação disparando tiros e ferindo policiais.",
       "relevancia": "alta",
@@ -2496,8 +2624,10 @@
         "tse",
         "eleicoes-2022",
         "radiolao",
-        "p04",
-        "ev-confirmed"
+        "ev-confirmed",
+        "D11",
+        "D08",
+        "G3"
       ],
       "descricao": "Em coletiva no Palácio da Alvorada, o ministro das Comunicações Fábio Faria e o coordenador de campanha Fabio Wajngarten denunciaram que rádios do Norte e Nordeste teriam deixado de veicular cerca de 154 mil inserções da propaganda eleitoral de Jair Bolsonaro (PL), favorecendo Lula (PT). No mesmo despacho (Petição Cível nº 0601696-47.2022.6.00.0000), o presidente do TSE, ministro Alexandre de Moraes, deu 24 horas para apresentação de provas concretas e registrou que, não sendo comprovada, a denúncia poderia caracterizar crime eleitoral por parte de quem a apresentou — inversão do ônus que precede qualquer checagem técnica do mérito.",
       "relevancia": "alta",
@@ -2530,8 +2660,9 @@
       "tags": [
         "P02",
         "tse",
-        "p02",
-        "ev-confirmed"
+        "ev-confirmed",
+        "D08",
+        "G3"
       ],
       "descricao": "Na tarde de 25/10/2022, a Rádio JM FM (Uberaba/MG) enviou ao pool de emissoras um e-mail admitindo não ter veiculado cem inserções da campanha de Bolsonaro entre 7 e 10/10 — o mesmo tipo de falha que a denúncia da campanha tentava provar em escala nacional. O coordenador do pool, Alexandre Gomes Machado, encaminhou o e-mail à chefia (Fernando Maciel de Alencastro) e à chefe de gabinete da Secretaria-Geral da Presidência (Ludmila dos Santos Boldo Maluf), conforme exige a legislação do funcionalismo público diante de irregularidade constatada. Cerca de trinta minutos depois, sem processo formal ou justificativa escrita, foi retirado do prédio sob escolta de segurança e teve o crachá confiscado. A exoneração do cargo em comissão foi publicada no DOU em 26/10, sem motivação escrita. O TSE, em nota, atribuiu a saída inicialmente a \"alterações usuais\" na equipe da Presidência e, no dia seguinte, a \"reiteradas práticas de assédio moral, inclusive por motivação política\" — sem processo formal instaurado e notificado até aquele momento.",
       "relevancia": "alta",
@@ -2565,9 +2696,9 @@
         "P04",
         "P04b",
         "tse",
-        "p04",
-        "p04b",
-        "ev-confirmed"
+        "ev-confirmed",
+        "D11",
+        "G2"
       ],
       "descricao": "Dois dias após a denúncia, Moraes arquivou o caso classificando-o como \"frágil\" e \"sem provas suficientes\", com base em estudo do professor Miguel Freitas (PUC-Rio), que a decisão qualificou como análise \"direta e certeira\". Parte da base de dados do estudo de Freitas usou como referência um perfil apócrifo do Twitter chamado \"@desmentindobozo\". Moraes determinou ainda remessa à Procuradoria-Geral Eleitoral para apurar se a própria campanha de Bolsonaro cometera crime eleitoral ao apresentar a denúncia, e incluiu a documentação no Inquérito das Milícias Digitais (nº 4.874), sob sua própria relatoria no STF. Checagem posterior independente (projeto \"A Investigação\", jornalismo open source com equipe de 12 voluntários, método de audição humana de 168h de áudio) identificou erro material verificável no estudo de Freitas: peças de propaganda do primeiro turno foram contabilizadas como ausentes no segundo turno por falha de transmissão da emissora, não da auditoria original (Audiency) — nas 7 rádios reanalisadas, a checagem independente confirmou discrepância concreta a favor do PT (227,66% vs. 238,30% da Audiency, diferença de 2,13 p.p.), na mesma direção da denúncia original.",
       "relevancia": "alta",
@@ -2595,7 +2726,7 @@
     {
       "titulo": "Bloqueio de caminhoneiros pós-eleições",
       "data_evento": "2022-10-30",
-      "data_iso": "2022-10-30T00:00:00.000Z",
+      "data_iso": "2022-10-30T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -2605,7 +2736,10 @@
         "liberdade-de-locomocao",
         "alexandre-de-moraes",
         "caminhoneiros",
-        "gravidade-alta"
+        "gravidade-alta",
+        "sem-padrao",
+        "D08",
+        "G2"
       ],
       "descricao": "Ação em 2022/10/30 com violações, envolvidos, fontes e gravidade alta",
       "relevancia": "media",
@@ -2614,10 +2748,7 @@
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2022/11/tse-confirma-desmonetizacao-de-canais-com-conteudo-pro-bolsonaro.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "TSE"
       ],
@@ -2638,8 +2769,10 @@
         "palver",
         "democracia-em-xeque",
         "eleicoes-2022",
-        "p10",
-        "ev-confirmed"
+        "ev-confirmed",
+        "D09",
+        "D10",
+        "G2"
       ],
       "descricao": "Mensagens reveladas na Vaza Toga 3 mostram integrante do Instituto Democracia em Xeque (DX) — identificado nas mensagens como Fernando/Fabiano Garrido — coordenando com a AEED/TSE termos de busca para monitoramento de conteúdo relacionado às eleições ('urna eletrônica', 'voto impresso', 'eleições presidenciais'), inicialmente descrito como relatório específico sobre 7 de setembro mas estendido a monitoramento de rotina do processo eleitoral. A consultoria Palver — empresa de análise de redes que hoje presta serviço comercial a veículos como Folha de S.Paulo, Lupa e CNN Brasil — aparece nas mensagens fornecendo levantamentos sobre volume de menções em grupos de direita. Em 30/10/2022, dia da vitória eleitoral de Lula, mensagens do grupo, incluindo de representantes do Instituto Democracia em Xeque, celebraram o resultado nos termos de 'vitória contra a desinformação', agradecendo o 'trabalho incansável do TSE em defesa da democracia'.",
       "relevancia": "alta",
@@ -2672,7 +2805,9 @@
       "tags": [
         "escandalos",
         "P04",
-        "P10"
+        "P10",
+        "D01",
+        "G3"
       ],
       "descricao": "Em 31/10/2022 — um dia após o segundo turno das eleições — decisão na petição TSE 0601823-82.2022.6.00.0000 determinou o bloqueio do perfil do grupo B-38, associado ao Coronel Koury.",
       "relevancia": "alta",
@@ -2697,12 +2832,15 @@
     {
       "titulo": "Flávio Dino - Eu sou contra as drogas como princípio [...] não temos condições para descriminalizar....",
       "data_evento": "2022-11-01",
-      "data_iso": "2022-11-01T00:00:00.000Z",
+      "data_iso": "2022-11-01T00:00:00Z",
       "categoria": "indecoro",
       "tags": [
         "indecoro",
         "polêmica",
-        "drogas"
+        "drogas",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Frase dita por Flávio Dino em Contra descriminalização, à BBC",
       "relevancia": "media",
@@ -2711,9 +2849,7 @@
       "fontes": [
         "https://g1.globo.com/politica/noticia/2023/11/27/relembre-frases-de-flavio-dino.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Ministro"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -2724,12 +2860,14 @@
     {
       "titulo": "Luís Roberto Barroso - Perdeu, mané, não amola...",
       "data_evento": "2022-11-01",
-      "data_iso": "2022-11-01T00:00:00.000Z",
+      "data_iso": "2022-11-01T00:00:00Z",
       "categoria": "indecoro",
       "tags": [
         "indecoro",
         "polêmica",
-        "indecoro"
+        "sem-padrao",
+        "D12",
+        "G3"
       ],
       "descricao": "Frase dita por Luís Roberto Barroso em a manifestante em NY questionando urnas eletrônicas",
       "relevancia": "media",
@@ -2740,9 +2878,7 @@
         "https://www.congressoemfoco.com.br/noticia/8230/pitadas-de-psicopatia-perdeu-mane-cinco-frases-marcantes-de-barroso-novo-presidente-do-stf",
         "https://jovempan.com.br/noticias/politica/confira-falas-e-frases-polemicas-do-ministro-luis-roberto-barroso-do-stf.html"
       ],
-      "pessoas_envolvidas": [
-        "Ministro"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -2763,9 +2899,11 @@
         "vazatoga",
         "caminhoneiros",
         "eleicoes-2022",
-        "p02",
-        "p10",
-        "ev-confirmed"
+        "ev-confirmed",
+        "P14",
+        "D09",
+        "D08",
+        "G2"
       ],
       "descricao": "Mensagens de 08/11/2022, obtidas com exclusividade por Revista Oeste, mostram os juízes auxiliares Airton Vieira e Marco Antônio Vargas e o chefe da AEED, Eduardo Tagliaferro, articulando a aplicação de multas a caminhoneiros que seguiam para Brasília em protesto contra a eleição de Lula. O gabinete paralelo pediu ajuda ao tenente-coronel José Luiz Santos Silva, da Polícia Militar da Bahia, para identificar placas de veículos a multar e mapear possível vínculo dos caminhoneiros com 'financiadores' da manifestação. Em 01/11/2022, início das manifestações, o mesmo grupo já havia determinado a derrubada de grupos de Telegram que organizavam os protestos — cumprida em menos de 10 minutos, conforme confirmação de Tagliaferro ('Cumpridos!').",
       "relevancia": "alta",
@@ -2800,7 +2938,9 @@
       "tags": [
         "escandalos",
         "P04",
-        "P10"
+        "P10",
+        "D01",
+        "G3"
       ],
       "descricao": "Em 03/11/2022, decisão na petição TSE 0601811-68.2022.6.00.0000 determinou remoção de conteúdo específico do perfil do deputado federal Marcel Van Hattem, sem bloqueio total da conta — caso que se distingue dos demais do cluster por não envolver suspensão de perfil.",
       "relevancia": "alta",
@@ -2825,7 +2965,7 @@
     {
       "titulo": "Multa de R$23 milhões a caminhoneiros",
       "data_evento": "2022-11-07",
-      "data_iso": "2022-11-07T00:00:00.000Z",
+      "data_iso": "2022-11-07T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -2835,7 +2975,11 @@
         "liberdade-de-associacao",
         "alexandre-de-moraes",
         "caminhoneiros",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "P05",
+        "D08",
+        "G2"
       ],
       "descricao": "Ação em 2022/11/07 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -2844,10 +2988,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$23 milhões",
@@ -2858,12 +2999,15 @@
     {
       "titulo": "Palestra no XXII CONPPREV",
       "data_evento": "2022-11-10",
-      "data_iso": "2022-11-10T00:00:00.000Z",
+      "data_iso": "2022-11-10T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
-        "Local não especificado"
+        "Local não especificado",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -2883,13 +3027,16 @@
     {
       "titulo": "Conferência nos EUA reunirá ministros do STF, Temer e Meirelles Autoridades e empresários debatem o futuro da democracia e da economia no “Lide Brazil Conference – New York” nos 14 e 15 de novembro...",
       "data_evento": "2022-11-13",
-      "data_iso": "2022-11-13T00:00:00.000Z",
+      "data_iso": "2022-11-13T00:00:00Z",
       "categoria": "stf",
       "tags": [
         "stf",
         "lide",
         "temer",
-        "alexandre-de-moraes"
+        "alexandre-de-moraes",
+        "P10",
+        "D12",
+        "G4"
       ],
       "descricao": "Conferência nos EUA reunirá ministros do STF, Temer e Meirelles Autoridades e empresários debatem o futuro da democracia. publicação 2022-11-13, veículo…",
       "relevancia": "media",
@@ -2898,11 +3045,7 @@
       "fontes": [
         "https://www.poder360.com.br/internacional/4-ministros-do-stf-vao-a-ny-em-evento-com-merval-pereira/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -2915,26 +3058,27 @@
     {
       "titulo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), determinou o bloqueio de contas de 43 pessoas e empresas que podem ter relação com a organização de atos antidemocráticos que se espalharam pelo país após a derrota do presidente Jair Bolsonaro (PL) nas eleições.",
       "data_evento": "2022-11-17",
-      "data_iso": "2022-11-17T00:00:00.000Z",
+      "data_iso": "2022-11-17T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "censura",
         "alexandre-de-moraes",
-        "eleicoes"
+        "eleicoes",
+        "P03",
+        "P05",
+        "D08",
+        "D09",
+        "G2"
       ],
-      "descricao": "2022-11-17-valor-Censura-Alexandre Moraes",
+      "descricao": "Ministro também determinou que a Polícia Federal colha depoimentos de todos em até dez dias, além de indicar \"as diligências que entender necessárias\"",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://valor.globo.com/politica/noticia/2022/11/17/moraes-manda-bloquear-contas-de-43-pessoas-e-empresas-suspeitas-de-ligacao-com-atos-antidemocraticos.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -2952,7 +3096,9 @@
       "tags": [
         "escandalos",
         "P04",
-        "P10"
+        "P10",
+        "D01",
+        "G3"
       ],
       "descricao": "Allan dos Santos teve dois perfis bloqueados em 11/02/2022 e, posteriormente, nova ação em 20/11/2022 (petição incluindo remoção de conteúdo do Instagram e de reportagem da Folha de S.Paulo repostada por terceiro). Essa remoção específica foi revertida pelo próprio relator em 25/11/2022, cinco dias depois.",
       "relevancia": "alta",
@@ -2987,9 +3133,9 @@
         "liberdade-de-imprensa",
         "constantino",
         "fiuza",
-        "p02",
-        "p04",
-        "ev-confirmed"
+        "ev-confirmed",
+        "D01",
+        "G3"
       ],
       "descricao": "Mensagens obtidas por Revista Oeste mostram que, em 22/11/2022, o juiz auxiliar Airton Vieira compartilhou no grupo de WhatsApp do gabinete paralelo um vídeo do colunista Rodrigo Constantino (Gazeta do Povo) criticando medidas do TSE contra a chamada 'desordem informacional', e determinou: 'Vamos bloquear tudo desse cara e prever multa.' Tagliaferro, então chefe da AEED/TSE, pediu orientação sobre como justificar o relatório contra Constantino; Vieira respondeu que explicaria por telefone e reforçou: 'Bloqueio e multa pelo STF.' Em 27/12/2022, o mesmo grupo discutiu o colunista Guilherme Fiuza; Tagliaferro enviou relatório contra ele ('Esse não precisou de muito para se comprometer'), recebendo emojis de aplausos de Marco Antônio Vargas e Airton Vieira. Vargas classificou o conteúdo de Fiuza como 'vários posts golpistas'; Tagliaferro concluiu: 'Vamos mandar bala.' Os bloqueios efetivamente ocorreram em 30/12/2022 (Constantino, id_1780) e 02/01/2023 (Fiuza, id_1779) no âmbito do INQ 4.781/DF — até esta revelação, o corpus registrava apenas o resultado (bloqueio), não a ordem interna que o originou.",
       "relevancia": "alta",
@@ -3017,6 +3163,48 @@
       "id": 1883
     },
     {
+      "titulo": "Relatório contratado pela USAID põe o Brasil no topo da lista de 'aberturas democráticas' para investimento após a vitória de Lula",
+      "data_evento": "2022-11-22",
+      "data_iso": "2022-11-22T12:00:00.000Z",
+      "categoria": "crise-diplomatica",
+      "tags": [
+        "crise-diplomatica",
+        "usaid",
+        "usaid-files",
+        "eleicoes-2022",
+        "devtech",
+        "sem-padrao",
+        "D02",
+        "G3"
+      ],
+      "descricao": "Em 22/11/2022, a DevTech Systems entregou à USAID o relatório 'Democratic Openings: Country List', produzido no contrato SEGA (7200AA19D00012 / 7200AA20F00015) para o escritório DDI; a USAID o aprovou em 03/01/2023. O método cruza índices do V-Dem com uma nota qualitativa da equipe da DevTech: de 169 países, chega a 28 candidatos, retira sete já considerados democracias e aponta cinco como 'most likely and most beneficial for further USAID investment'. O Brasil abre a tabela desses cinco, com probabilidade de abertura de 0,148, índice de democracia liberal de 0,512 em 2021 e nota qualitativa 1. O texto sobre o Brasil diz que a eleição criou 'a possible tipping point' e que 'a Lula presidency is likely to move Brazil back toward a higher level of liberal democracy'; registra também que em 01/11/2022 'President Jair Bolsonaro agreed to a transition of power'. O anexo sobre o Brasil foi escrito antes do 1º turno ('On October 2, 2022, a new president will be elected'): prevê a derrota de Bolsonaro, diz que ele 'is likely to refuse to recognize defeat' e que um golpe militar é 'unlikely'; dá a queda do índice de 0,79 (2015) para 0,51 (2021) sob Temer e Bolsonaro e chama Bolsonaro de 'authoritarian President'. A capa diz que o conteúdo é de responsabilidade dos autores e não reflete necessariamente a posição da USAID. O documento é um dos 248 arquivos que o governo Trump publicou em usaid.gov em 24/11/2026 com o nome 'USAID Files'.",
+      "relevancia": "alta",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "interferencia_externa",
+      "fontes": [
+        "https://www.usaid.gov/files/wo-2-democratic-openings-fy-23-country-list-2023-01-10-b97d7fc59a9e.pdf",
+        "https://web.archive.org/web/20261125040603/https://www.usaid.gov/files/wo-2-democratic-openings-fy-23-country-list-2023-01-10-b97d7fc59a9e.pdf",
+        "https://www.gazetadopovo.com.br/mundo/relatorio-usaid-apontou-bolsonaro-concordou-transicao-poder-2022/",
+        "https://www.aosfatos.org/noticias/documento-usaid-bolsonaro-golpe/",
+        "https://www.brasilparalelo.com.br/noticias/o-que-os-usaid-files-falam-sobre-o-brasil",
+        "https://www.metropoles.com/mundo/usaid-bolsonaro-concordou-com-transicao-apos-perder-para-lula-em-2022"
+      ],
+      "pessoas_envolvidas": [
+        "DevTech Systems (Contratada; autora do relatório (equipe SEGA))",
+        "David Jacobstein (COR do contrato)"
+      ],
+      "instituicoes_envolvidas": [
+        "USAID",
+        "Bureau for Development, Democracy, and Innovation (DDI)",
+        "DevTech Systems"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\crise-diplomatica\\2022-11-22-relatorio-contratado-pela-usaid-poe-o-brasil-no-topo-da-lista-de-aberturas-democraticas-pa.md",
+      "id": 2071
+    },
+    {
       "titulo": "TSE bloqueia perfil de Flávio Gordon por petição de desinformação eleitoral; reativado 68 dias depois",
       "data_evento": "2022-11-23",
       "data_iso": "2022-11-23T12:00:00.000Z",
@@ -3025,7 +3213,9 @@
         "escandalos",
         "P04",
         "P04b",
-        "P10"
+        "P10",
+        "D01",
+        "G3"
       ],
       "descricao": "Em 23/11/2022, decisão na petição TSE 0601963-19.2022.6.00.0000 determinou o bloqueio do perfil do colunista Flávio Gordon (Gazeta do Povo/Revista Oeste) no X, sob alegação de disseminação de desinformação eleitoral. Em 30/01/2023, a mesma numeração de petição registrou decisão de reativação, mantendo remoção de publicações específicas. Após a reativação, o perfil registrou ganho de 43.700 novos seguidores, somando 231.400.",
       "relevancia": "alta",
@@ -3052,7 +3242,7 @@
     {
       "titulo": "Desmonetização de canais conservadores",
       "data_evento": "2022-11-24",
-      "data_iso": "2022-11-24T00:00:00.000Z",
+      "data_iso": "2022-11-24T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -3062,7 +3252,10 @@
         "proporcionalidade",
         "alexandre-de-moraes",
         "canais-conservadores",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "D01",
+        "G2"
       ],
       "descricao": "Ação em 2022/11/24 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -3071,10 +3264,7 @@
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2022/11/tse-confirma-desmonetizacao-de-canais-com-conteudo-pro-bolsonaro.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "TSE"
       ],
@@ -3087,12 +3277,15 @@
     {
       "titulo": "Alexandre de Moraes - A democracia foi atacada, aviltada, mas sobreviveu...",
       "data_evento": "2022-12-01",
-      "data_iso": "2022-12-01T00:00:00.000Z",
+      "data_iso": "2022-12-01T00:00:00Z",
       "categoria": "indecoro",
       "tags": [
         "indecoro",
         "polêmica",
-        "defesa democracia"
+        "defesa democracia",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Frase dita por Alexandre de Moraes em Após eleições, em conferência",
       "relevancia": "media",
@@ -3101,9 +3294,7 @@
       "fontes": [
         "https://www.bbc.com/portuguese/articles/c14zjp3l6d7o"
       ],
-      "pessoas_envolvidas": [
-        "Ministro"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -3122,8 +3313,9 @@
         "gettr",
         "allan-dos-santos",
         "liberdade-de-imprensa",
-        "p04",
-        "ev-confirmed"
+        "ev-confirmed",
+        "D01",
+        "G2"
       ],
       "descricao": "A reportagem 'A fraude exposta' (Revista Oeste, Edição 285) revelou que o gabinete paralelo de Moraes avançou contra a rede social Gettr (criada por Jason Miller, ex-assessor de Donald Trump) especificamente para dificultar a circulação de conteúdo do jornalista Allan dos Santos, então nos EUA e alvo do inquérito das fake news. Em episódio anterior já documentado nas mensagens, quando Tagliaferro questionou o que reportar sobre um alvo sem conteúdo incriminador ('Não estão falando nada, o que vamos colocar?'), Airton Vieira instruiu: 'Use sua criatividade' — instrução que a reportagem registra como tradução literal, ainda que involuntária, da máxima atribuída a Lavrenti Beria ('Mostre-me o homem e eu lhe direi o crime'). A mesma reportagem documenta que a própria Revista Oeste foi desmonetizada no YouTube por mais de um ano, sem acesso a receita publicitária na plataforma, atribuindo a medida à sua cobertura crítica do STF.",
       "relevancia": "alta",
@@ -3159,9 +3351,11 @@
         "P04",
         "vazatoga",
         "carla-zambelli",
-        "p02",
-        "p04",
-        "ev-confirmed"
+        "ev-confirmed",
+        "P14",
+        "D09",
+        "D11",
+        "G3"
       ],
       "descricao": "Mensagens do gabinete paralelo, reveladas na Vaza Toga 3, mostram Marco Antônio Vargas compartilhando publicações de Carla Zambelli no Instagram, com o grupo discutindo se as postagens configurariam critério para bloqueio de conta antes de sua diplomação como deputada federal eleita. As mensagens registram menção a preservação de conteúdo via ferramenta de verificação e a expectativa de que 'o ministro' assinaria o bloqueio da conta.",
       "relevancia": "alta",
@@ -3192,7 +3386,9 @@
       "tags": [
         "escandalos",
         "P04",
-        "P10"
+        "P10",
+        "D01",
+        "G3"
       ],
       "descricao": "Em 05/12/2022, decisão na petição TSE 0601843-73.2022.6.00.0000 determinou o bloqueio do perfil da deputada federal Carla Zambelli. Em 16/02/2023, o perfil foi reativado pela mesma numeração de petição.",
       "relevancia": "alta",
@@ -3215,9 +3411,58 @@
       "id": 1783
     },
     {
+      "titulo": "Alphabet relata ao Departamento de Estado, com a USAID presente, as lições das eleições de 2022 nos EUA e no Brasil",
+      "data_evento": "2022-12-07",
+      "data_iso": "2022-12-07T12:00:00.000Z",
+      "categoria": "crise-diplomatica",
+      "tags": [
+        "crise-diplomatica",
+        "usaid",
+        "usaid-files",
+        "google",
+        "youtube",
+        "eleicoes-2022",
+        "sem-padrao",
+        "D02",
+        "D01",
+        "G4"
+      ],
+      "descricao": "Em 07/12/2022, a vice-presidente de Trust & Safety do Google, Laurie Richardson, e o diretor do Threat Analysis Group (TAG), Shane Huntley, fizeram um briefing a cerca de vinte representantes do Departamento de Estado (GEC, DRL, INR, WHA e outros), da USAID e do DHS. A USAID estava representada por Vera Zakem (DDI/DRG). O registro da reunião, feito pelo Global Engagement Center (GEC), diz que a Alphabet viu 'fewer threats (focusing on foreign only) than expected during the 2022 U.S. and Brazil elections'. No mesmo documento, marcado '(U) External information source', o redator cita o boletim público do TAG: '76 YouTube channels' removidos numa investigação sobre operações de influência coordenada ligadas ao Brasil, com conteúdo favorável a Bolsonaro. A reunião terminou com USAID e Estado propondo parcerias de 'resilience-building' e a Alphabet sugerindo reuniões trimestrais e um exercício de red teaming com Estado e USAID. Em 09/12/2022, Alexis Frisbie (GEC) mandou o relato a Zakem; em 13/12/2022, Zakem o repassou a dez colegas da USAID, explicando que participara 'on such short notice' e que a USAID estava num processo interagências sobre o contato com empresas de tecnologia para prevenção de atrocidades. A nota de uma reunião com o YouTube em 20/04/2023, sobre Burma e Bangladesh, menciona o Brasil uma vez: o YouTube 'had a proactive and thorough approach in Brazil but still couldn't predict the level of violence'.",
+      "relevancia": "alta",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "interferencia_externa",
+      "fontes": [
+        "https://www.usaid.gov/files/12072022-alphabet-global-election-protection-efforts-and-lessons-learned-3fec5811f9a7.pdf",
+        "https://web.archive.org/web/20261125055858/https://www.usaid.gov/files/12072022-alphabet-global-election-protection-efforts-and-lessons-learned-3fec5811f9a7.pdf",
+        "https://www.usaid.gov/files/fwd-readout-12-7-alphabet-global-election-protection-lessons-learned-and-future-efforts-brief-03ba8d00e6d8.pdf",
+        "https://web.archive.org/web/20261125055806/https://www.usaid.gov/files/fwd-readout-12-7-alphabet-global-election-protection-lessons-learned-and-future-efforts-brief-03ba8d00e6d8.pdf",
+        "https://www.usaid.gov/files/notes-from-youtube-call-on-violence-and-atrocity-prevention-april-20-2023-ede56beb6bff.pdf",
+        "https://web.archive.org/web/20261125055558/https://www.usaid.gov/files/notes-from-youtube-call-on-violence-and-atrocity-prevention-april-20-2023-ede56beb6bff.pdf",
+        "https://blog.google/threat-analysis-group/tag-bulletin-q4-2022/",
+        "https://www.metropoles.com/mundo/usaid-bolsonaro-concordou-com-transicao-apos-perder-para-lula-em-2022"
+      ],
+      "pessoas_envolvidas": [
+        "Vera Zakem (Senior Technology and Policy Advisor; participante e remetente do relato)",
+        "Laurie Richardson (VP de Trust & Safety)",
+        "Shane Huntley (Diretor do Threat Analysis Group)",
+        "Alexis Frisbie (Senior Technology Advisor; autora do relato)"
+      ],
+      "instituicoes_envolvidas": [
+        "Departamento de Estado (GEC)",
+        "USAID",
+        "DHS",
+        "Alphabet / Google / YouTube"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\crise-diplomatica\\2022-12-07-alphabet-relata-ao-departamento-de-estado-com-a-usaid-presente-as-licoes-das-eleicoes-de-2.md",
+      "id": 2072
+    },
+    {
       "titulo": "Prisão de indígena José Acácio Serere por protestos",
       "data_evento": "2022-12-09",
-      "data_iso": "2022-12-09T00:00:00.000Z",
+      "data_iso": "2022-12-09T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -3227,19 +3472,19 @@
         "direitos-indigenas",
         "alexandre-de-moraes",
         "jose-acacio-serere",
-        "gravidade-alta"
+        "gravidade-alta",
+        "P03",
+        "D08",
+        "G2"
       ],
-      "descricao": "Ação em 2022/12/09 com violações, envolvidos, fontes e gravidade alta",
+      "descricao": "A pedido da PGR, o ministro Alexandre de Moraes decretou a prisão temporária, por 10 dias, do indígena José Acácio Serere Xavante, em razão de indícios de prática dos crimes de ameaça, perseguição e abolição violenta do Estado Democrático de Direito.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=498946&ori=1"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -3252,7 +3497,7 @@
     {
       "titulo": "Busca contra bolsonaristas por vandalismo em Brasília",
       "data_evento": "2022-12-12",
-      "data_iso": "2022-12-12T00:00:00.000Z",
+      "data_iso": "2022-12-12T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -3261,7 +3506,10 @@
         "presuncao-de-inocencia",
         "alexandre-de-moraes",
         "bolsonaristas",
-        "gravidade-alta"
+        "gravidade-alta",
+        "sem-padrao",
+        "D08",
+        "G2"
       ],
       "descricao": "Ação em 2022/12/12 com violações, envolvidos, fontes e gravidade alta",
       "relevancia": "media",
@@ -3270,10 +3518,7 @@
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2022/12/moraes-manda-prender-oswaldo-eustaquio-e-socio-de-canal-bolsonarista-pf-procura-dupla.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "PF"
       ],
@@ -3286,7 +3531,7 @@
     {
       "titulo": "Quebra de sigilo telemático de bolsonaristas",
       "data_evento": "2022-12-14",
-      "data_iso": "2022-12-14T00:00:00.000Z",
+      "data_iso": "2022-12-14T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -3295,19 +3540,20 @@
         "proporcionalidade",
         "alexandre-de-moraes",
         "bolsonaristas",
-        "gravidade-alta"
+        "gravidade-alta",
+        "sem-padrao",
+        "D08",
+        "D09",
+        "G2"
       ],
-      "descricao": "Ação em 2022/12/14 com violações, envolvidos, fontes e gravidade alta",
+      "descricao": "Moraes devassou gabinete de Bolsonaro com quebra de sigilo. Trocas de mensagens tratam desde dados corriqueiros até suposta demissão de Paulo Guedes.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2023/05/decisoes-de-moraes-devassaram-dia-a-dia-do-gabinete-de-bolsonaro-com-quebras-de-sigilo.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -3318,7 +3564,7 @@
     {
       "titulo": "Revogação de porte de armas de Cacique Serere",
       "data_evento": "2022-12-15",
-      "data_iso": "2022-12-15T00:00:00.000Z",
+      "data_iso": "2022-12-15T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -3328,7 +3574,10 @@
         "direitos-indigenas",
         "alexandre-de-moraes",
         "cacique-serere",
-        "gravidade-alta"
+        "gravidade-alta",
+        "P03",
+        "D08",
+        "G3"
       ],
       "descricao": "Ação em 2022/12/15 com violações, envolvidos, fontes e gravidade alta",
       "relevancia": "media",
@@ -3337,10 +3586,7 @@
       "fontes": [
         "https://www.gazetadopovo.com.br/vida-e-cidadania/acusado-de-questionar-eleicao-de-2022-cacique-serere-e-preso-novamente-a-mando-de-moraes/"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -3351,7 +3597,7 @@
     {
       "titulo": "Busca contra deputado Otoni de Paula",
       "data_evento": "2022-12-16",
-      "data_iso": "2022-12-16T00:00:00.000Z",
+      "data_iso": "2022-12-16T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -3361,7 +3607,10 @@
         "liberdade-de-expressao",
         "alexandre-de-moraes",
         "otoni-de-paula",
-        "gravidade-alta"
+        "gravidade-alta",
+        "P03",
+        "D08",
+        "G3"
       ],
       "descricao": "Ação em 2022/12/16 com violações, envolvidos, fontes e gravidade alta",
       "relevancia": "media",
@@ -3370,10 +3619,7 @@
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2025/06/stf-recebe-denuncia-contra-deputado-otoni-de-paula-por-ofensas-a-moraes.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -3386,11 +3632,14 @@
     {
       "titulo": "Ressarcimento por retenção de valores do DPVAT prescreve em 5 anos, diz STJ.",
       "data_evento": "2022-12-22",
-      "data_iso": "2022-12-22T00:00:00.000Z",
+      "data_iso": "2022-12-22T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
-        "DPVAT"
+        "DPVAT",
+        "sem-padrao",
+        "D00",
+        "G4"
       ],
       "descricao": "2022-12-22-conjur-DPVAT-",
       "relevancia": "media",
@@ -3399,11 +3648,7 @@
       "fontes": [
         "https://www.conjur.com.br/2022-dez-22/acao-ilicito-repasse-dpvat-prescreve-anos-stj"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -3414,7 +3659,7 @@
     {
       "titulo": "Prisão de Cacique Serere por incitação",
       "data_evento": "2022-12-24",
-      "data_iso": "2022-12-24T00:00:00.000Z",
+      "data_iso": "2022-12-24T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -3424,19 +3669,19 @@
         "direitos-indigenas",
         "alexandre-de-moraes",
         "cacique-serere",
-        "gravidade-alta"
+        "gravidade-alta",
+        "P03",
+        "D08",
+        "G2"
       ],
       "descricao": "Ação em 2022/12/24 com violações, envolvidos, fontes e gravidade alta",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://www.gazetadopovo.com.br/vida-e-cidadania/acusado-de-questionar-eleicao-de-2022-cacique-serere-e-preso-novamente-a-mando-de-moraes/"
+        "http://web.archive.org/web/20250105061128/https://www.gazetadopovo.com.br/vida-e-cidadania/acusado-de-questionar-eleicao-de-2022-cacique-serere-e-preso-novamente-a-mando-de-moraes/"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -3447,7 +3692,7 @@
     {
       "titulo": "Bloqueio de redes sociais de canais conservadores",
       "data_evento": "2022-12-27",
-      "data_iso": "2022-12-27T00:00:00.000Z",
+      "data_iso": "2022-12-27T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -3457,7 +3702,10 @@
         "censura",
         "alexandre-de-moraes",
         "canais-conservadores",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "D01",
+        "G2"
       ],
       "descricao": "Ação em 2022/12/27 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -3466,10 +3714,7 @@
       "fontes": [
         "https://www.bbc.com/portuguese/articles/cvgr28328359d4o"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -3480,7 +3725,7 @@
     {
       "titulo": "Tentativa de Soltura com Alvará Falso",
       "data_evento": "2022-12-28",
-      "data_iso": "2022-12-28T00:00:00.000Z",
+      "data_iso": "2022-12-28T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
@@ -3498,7 +3743,10 @@
         "inquerito-policial-aberto",
         "notificacao-ao-judiciario",
         "gravidade-alta",
-        "judiciario"
+        "judiciario",
+        "sem-padrao",
+        "D07",
+        "G3"
       ],
       "descricao": "\"Crime organizado falsifica alvará para tentar soltar ladrão condenado por roubo de ouro em aeroporto de SP.\"",
       "relevancia": "media",
@@ -3508,17 +3756,7 @@
         "https://noticias.uol.com.br/colunas/josmar-jozino/2023/01/11/sp-crime-organizado-falsifica-alvara-para-soltar-ladrao-de-745-kg-de-ouro.htm",
         "https://www.gazetadopovo.com.br/republica/breves/crime-organizado-falsifica-alvara-para-soltar-ladrao-de-ouro-em-sp/"
       ],
-      "pessoas_envolvidas": [
-        "Resumo",
-        "Setor",
-        "Localidade",
-        "Contexto Político",
-        "Dados Financeiros",
-        "Atores",
-        "Vítimas Principais",
-        "Desdobramentos",
-        "Status Atual"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$ 0, ",
@@ -3527,50 +3765,20 @@
       "id": 764
     },
     {
-      "titulo": "Busca contra Carlos Bolsonaro",
-      "data_evento": "2022-12-30",
-      "data_iso": "2022-12-30T00:00:00.000Z",
-      "categoria": "dossie",
-      "tags": [
-        "dossie",
-        "devido-processo-legal",
-        "proporcionalidade",
-        "presuncao-de-inocencia",
-        "alexandre-de-moraes",
-        "carlos-bolsonaro",
-        "gravidade-alta"
-      ],
-      "descricao": "Ação em 2022/12/30 com violações, envolvidos, fontes e gravidade alta",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www1.folha.uol.com.br/poder/2024/01/pf-intima-esperanca-es-de-bolsonaro-sobre-abin-paralela-sob-bolsonaro.shtml"
-      ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
-      "instituicoes_envolvidas": [
-        "PF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\dossie\\2022-12-30-busca-contra-carlos-bolsonaro.md",
-      "id": 765
-    },
-    {
       "titulo": "Escândalo das Joias Sauditas",
       "data_evento": "2022-12-30",
-      "data_iso": "2022-12-30T00:00:00.000Z",
+      "data_iso": "2022-12-30T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-bolsonaro",
-        "2022"
+        "2022",
+        "P05",
+        "D05",
+        "D06",
+        "G2"
       ],
-      "descricao": "Recebimento e tentativa de venda ilegal de joias pela família Bolsonaro.",
+      "descricao": "Segundo Polícia Federal, itens de alto valor foram omitidos do acervo público e vendidos para enriquecer ex-presidente. Nesta quinta-feira (17), a revista Veja revelou que um dos principais envolvidos no caso, o ex-ajudante de ordens Mauro Cid, pretende confessar a venda de joias a mando de Bolsonaro.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
@@ -3578,9 +3786,7 @@
         "https://www.bbc.com/portuguese/articles/cer7jndk8ymo",
         "https://www.brasildefato.com.br/2023/08/28/alem-das-joias-relembre-outros-casos-em-que-bolsonaro-e-alvo-de-investigacoes/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "PF"
       ],
@@ -3598,7 +3804,9 @@
       "tags": [
         "escandalos",
         "P04",
-        "P10"
+        "P10",
+        "D01",
+        "G3"
       ],
       "descricao": "Em 30/12/2022, foi determinado bloqueio multiplataforma (X, YouTube, Facebook, Instagram, Telegram, Gettr, TikTok) dos perfis de Paulo Figueiredo Filho e Rodrigo Constantino, no âmbito do INQ 4.781/DF.",
       "relevancia": "alta",

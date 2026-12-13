@@ -7,7 +7,8 @@ image:
   path: "/assets/solid/cogs.svg"
 article_id: 20070517_Navalha
 description: 2007-05-17-Brasília, DF-fraude em obras-corrupção
-tags: ['corrupcao', 'fraude-em-obras', 'corrupcao']
+tags: ["corrupcao", "fraude-em-obras", "p05", "d05", "g2"]
+permalink: /posts/2007-05-17-operacao-navalha/
 ---
 
 # Operação Navalha - Fraudes em licitações de obras públicas. - Corrupção

@@ -1,20 +1,24 @@
 {
   "total": 13,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 2010,
   "assuntos": [
     {
       "titulo": "Antes da posse - Pedro Novais",
       "data_evento": "2010-01-01",
-      "data_iso": "2010-01-01T00:00:00.000Z",
+      "data_iso": "2010-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2010"
+        "2010",
+        "P05",
+        "P11",
+        "D06",
+        "G3"
       ],
       "descricao": "Uso de verba para motel.",
       "relevancia": "media",
@@ -23,9 +27,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -36,12 +38,15 @@
     {
       "titulo": "Ataques em estados da oposição",
       "data_evento": "2010-01-01",
-      "data_iso": "2010-01-01T00:00:00.000Z",
+      "data_iso": "2010-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2010"
+        "2010",
+        "sem-padrao",
+        "D07",
+        "G3"
       ],
       "descricao": "Ataques seletivos em SP, MG, SC.",
       "relevancia": "media",
@@ -50,9 +55,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -63,12 +66,15 @@
     {
       "titulo": "Caso Jovaldo dos Santos Aguiar",
       "data_evento": "2010-01-01",
-      "data_iso": "2010-01-01T00:00:00.000Z",
+      "data_iso": "2010-01-01T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
         "judiciario",
-        "amazonas"
+        "amazonas",
+        "sem-padrao",
+        "D03",
+        "G2"
       ],
       "descricao": "Corregedor cobrou decisão de empresário e advogado✧  deixando 31 processos parados✧  e foi denunciado por não entregar decisão negociada.Jovaldo dos Santos Aguiar",
       "relevancia": "media",
@@ -77,9 +83,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$ 13 mi",
@@ -90,12 +94,15 @@
     {
       "titulo": "Congresso Compra Tvs Plasma",
       "data_evento": "2010-01-01",
-      "data_iso": "2010-01-01T00:00:00.000Z",
+      "data_iso": "2010-01-01T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "eletronicos-luxo",
-        "gastos"
+        "gastos",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2010-01-01-Brasília, DF-legislativo-tecnologia",
       "relevancia": "media",
@@ -115,12 +122,16 @@
     {
       "titulo": "Erenice Guerra",
       "data_evento": "2010-01-01",
-      "data_iso": "2010-01-01T00:00:00.000Z",
+      "data_iso": "2010-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2010"
+        "2010",
+        "P13",
+        "D12",
+        "D05",
+        "G3"
       ],
       "descricao": "Tráfico de influência na Casa Civil.",
       "relevancia": "media",
@@ -129,9 +140,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -142,12 +151,15 @@
     {
       "titulo": "Mudanças na legislação prisional",
       "data_evento": "2010-01-01",
-      "data_iso": "2010-01-01T00:00:00.000Z",
+      "data_iso": "2010-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2010"
+        "2010",
+        "sem-padrao",
+        "D07",
+        "G2"
       ],
       "descricao": "Redução da população carcerária.",
       "relevancia": "media",
@@ -156,9 +168,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -169,13 +179,16 @@
     {
       "titulo": "Operação Trânsito Livre",
       "data_evento": "2010-01-01",
-      "data_iso": "2010-01-01T00:00:00.000Z",
+      "data_iso": "2010-01-01T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
         "corrupcao-policial",
-        "trafico"
+        "trafico",
+        "sem-padrao",
+        "D07",
+        "G3"
       ],
       "descricao": "2010-01-01-Rio de Janeiro, RJ-corrupção policial-tráfico",
       "relevancia": "media",
@@ -189,18 +202,21 @@
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
-      "fonte_arquivo": "_posts\\operacoes\\2010-01-01-operacao-transito-livre.md",
+      "fonte_arquivo": "_posts\\operacoes\\2003-12-09-operacao-transito-livre.md",
       "id": 306
     },
     {
       "titulo": "PCC atua com FARC e EPP",
       "data_evento": "2010-01-01",
-      "data_iso": "2010-01-01T00:00:00.000Z",
+      "data_iso": "2010-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2010"
+        "2010",
+        "sem-padrao",
+        "D07",
+        "G3"
       ],
       "descricao": "Colaboração com guerrilheiros asilados.",
       "relevancia": "media",
@@ -209,9 +225,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -222,12 +236,15 @@
     {
       "titulo": "PCC vai investir em terrorismo",
       "data_evento": "2010-01-01",
-      "data_iso": "2010-01-01T00:00:00.000Z",
+      "data_iso": "2010-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2010"
+        "2010",
+        "sem-padrao",
+        "D07",
+        "G3"
       ],
       "descricao": "Alegações de expansão do PCC com FARC.",
       "relevancia": "media",
@@ -236,9 +253,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -256,7 +271,9 @@
         "P10",
         "dragao-onca",
         "china",
-        "soberania"
+        "soberania",
+        "D02",
+        "G0"
       ],
       "descricao": "Documento institucionaliza metas de curto e médio prazo para a parceria estratégica, criando mecanismos permanentes de consulta e coordenação além da COSBAN.",
       "relevancia": "alta",
@@ -281,12 +298,15 @@
     {
       "titulo": "Tst Compra Carros Ford Fusion",
       "data_evento": "2010-05-15",
-      "data_iso": "2010-05-15T00:00:00.000Z",
+      "data_iso": "2010-05-15T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "carros-luxo",
-        "veiculos"
+        "veiculos",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2010-05-15-Brasília, DF-judiciario-luxo",
       "relevancia": "media",
@@ -306,11 +326,14 @@
     {
       "titulo": "Impunidade Na Sociedade Brasileira",
       "data_evento": "2010-11-01",
-      "data_iso": "2010-11-01T00:00:00.000Z",
+      "data_iso": "2010-11-01T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
-        "violencia"
+        "violencia",
+        "sem-padrao",
+        "D07",
+        "G0"
       ],
       "descricao": "2010-11-01-Brasil-Homicídio-Roubo",
       "relevancia": "media",
@@ -320,14 +343,7 @@
         "https://www.scielosp.org/article/rsp/2020.v54/144/pt/",
         "https://revistapesquisa.fapesp.br/a-justica-da-impunidade/"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -338,13 +354,16 @@
     {
       "titulo": "Banco Panamericano (Grupo Silvio Santos)",
       "data_evento": "2010-11-08",
-      "data_iso": "2010-11-08T00:00:00.000Z",
+      "data_iso": "2010-11-08T00:00:00Z",
       "categoria": "bancos",
       "tags": [
         "bancos",
         "corrupcao-financeira",
         "financeiro",
-        "sp-nacional"
+        "sp-nacional",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Rombo contábil de cerca de R$ 4 bilhões devido a fraude em balanços e empréstimos irregulares.",
       "relevancia": "media",
@@ -353,9 +372,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "Banco Central"
       ],
