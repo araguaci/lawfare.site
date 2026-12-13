@@ -1,6 +1,6 @@
 ---
 import type { Evento } from '../types/evento';
-import { formatDateShort, categoriaColor, categoriaLabel } from '../types/evento';
+import { formatDateShort, categoriaVars, categoriaLabel } from '../types/evento';
 
 interface Props {
   eventos: Evento[];
@@ -13,9 +13,8 @@ const items = eventos.slice(0, maxItems);
 
 <div class="timeline" data-pagefind-ignore>
   {items.map((evt, i) => {
-    const catColor = categoriaColor(evt.categoria);
     return (
-      <div class="tl-item" style={`--cat-color: ${catColor}`}>
+      <div class="tl-item" style={categoriaVars(evt.categoria)}>
         <div class="tl-connector">
           <div class="tl-dot"></div>
           {i < items.length - 1 && <div class="tl-line"></div>}

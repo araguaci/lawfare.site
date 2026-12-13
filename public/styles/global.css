@@ -71,22 +71,23 @@
   /* Borders */
   --border:      #e2e8f0;
   --border2:     #cbd5e1;
-  --border-hover:rgba(13, 148, 136, 0.45);
+  --border-hover:rgba(14, 111, 103, 0.45);
 
   /* Text */
   --text:        #0f172a;
   --text-sec:    #334155;
-  --muted:       #64748b;
+  --muted:       #5e6d82; /* 4.8:1 on --bg3 (was #64748b, 4.3:1) */
   --text-inverse:#ffffff;
 
   /* Accents */
-  --accent:      #e11d48; /* Red Rose */
-  --accent2:     #d97706; /* Amber */
-  --accent3:     #0d9488; /* Deep Teal */
-  --accent-cyan: #0284c7; /* Deep Sky */
+  /* All >= 4.5:1 on --bg2, --bg3 and on a 12% tint of themselves; white on --accent3 is 6:1 */
+  --accent:      #be123c; /* Rose (was #e11d48) */
+  --accent2:     #a04a08; /* Amber (was #d97706, 3.0:1) */
+  --accent3:     #0e6f67; /* Deep Teal (was #0d9488, 3.7:1) */
+  --accent-cyan: #0369a1; /* Deep Sky (was #0284c7) */
   --accent-blue: #2563eb; /* Cobalt */
-  --purple:      #6366f1; /* Indigo */
-  --gold:        #d97706; /* Gold */
+  --purple:      #4f46e5; /* Indigo (was #6366f1) */
+  --gold:        #a04a08; /* Gold (was #d97706, 3.0:1) */
 
   /* Glow & Shadows */
   --hero-glow:   radial-gradient(circle at 50% -20%, rgba(13, 148, 136, 0.1), transparent 70%),
@@ -96,12 +97,19 @@
   --card-shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.04);
 
   /* Pagefind UI Overrides */
-  --pf-primary:    #0d9488;
+  --pf-primary:    #0e6f67;
   --pf-text:       #0f172a;
   --pf-bg:         #ffffff;
   --pf-border:     #cbd5e1;
   --pf-tag:        #f1f5f9;
 }
+
+/* Category and relevance tones: components set --cat-escuro/--cat-claro and
+   --rel-escuro/--rel-claro inline; the light theme uses the darker tone. */
+[style*="--cat-escuro"] { --cat-color: var(--cat-escuro); }
+[style*="--rel-escuro"] { --rel-color: var(--rel-escuro); }
+[data-theme="light"] [style*="--cat-escuro"] { --cat-color: var(--cat-claro); }
+[data-theme="light"] [style*="--rel-escuro"] { --rel-color: var(--rel-claro); }
 
 [data-theme="navy"] {
   --theme-id: 'navy';
@@ -386,7 +394,10 @@ a:hover {
   display: inline-block;
 }
 
+button, input, select, textarea { font-family: inherit; }
+
 .theme-toggle-btn {
+  font-family: var(--sans);
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -478,7 +489,7 @@ a:hover {
 }
 
 .theme-current-badge {
-  font-size: 10px;
+  font-size: 11px;
   padding: 2px 7px;
   background: var(--bg3);
   border: 1px solid var(--border);
@@ -494,6 +505,7 @@ a:hover {
 }
 
 .theme-option {
+  font-family: var(--sans);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -550,7 +562,7 @@ a:hover {
 }
 
 .theme-option-desc {
-  font-size: 10px;
+  font-size: 11px;
   color: var(--muted);
 }
 
@@ -906,7 +918,7 @@ a:hover {
 
 .filter-count {
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 11px;
   background: var(--bg);
   padding: 1px 6px;
   border-radius: var(--radius-full);
@@ -978,14 +990,14 @@ a:hover {
 }
 
 .tag-chip--active {
-  border-color: var(--purple);
-  color: var(--purple);
-  background: rgba(129, 140, 248, 0.12);
+  border-color: var(--accent3);
+  color: var(--accent3);
+  background: color-mix(in srgb, var(--accent3) 12%, transparent);
 }
 
 .tag-chip-n {
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 11px;
   opacity: 0.8;
   padding: 1px 5px;
   background: var(--bg);
@@ -1046,7 +1058,7 @@ a:hover {
 
 .card-badge-alta {
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 11px;
   font-weight: 700;
   color: var(--accent);
   background: rgba(244, 63, 94, 0.12);
@@ -1077,10 +1089,10 @@ a:hover {
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--cat-color, var(--accent3));
-  background: rgba(255, 255, 255, 0.04);
+  background: color-mix(in srgb, var(--cat-color, var(--accent3)) 8%, transparent);
   padding: 2px 8px;
   border-radius: var(--radius-xs);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid color-mix(in srgb, var(--cat-color, var(--accent3)) 22%, transparent);
   text-decoration: none;
 }
 
@@ -1090,7 +1102,7 @@ a:hover {
 }
 
 .card-tag {
-  font-size: 10px;
+  font-size: 11px;
   padding: 2px 7px;
   background: var(--bg3);
   border: 1px solid var(--border);
@@ -1140,13 +1152,13 @@ a:hover {
 
 .card-id {
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 600;
   color: var(--muted);
 }
 
 .card-pessoa {
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 500;
   padding: 2px 7px;
   background: rgba(16, 185, 129, 0.08);
@@ -1269,14 +1281,16 @@ a:hover {
   text-transform: uppercase;
   letter-spacing: 0.08em;
   padding: 3px 10px;
-  border: 1px solid;
+  border: 1px solid color-mix(in srgb, var(--cat-color, var(--accent3)) 20%, transparent);
   border-radius: var(--radius-xs);
-  background: rgba(255, 255, 255, 0.04);
+  color: var(--cat-color, var(--accent3));
+  background: color-mix(in srgb, var(--cat-color, var(--accent3)) 8%, transparent);
 }
 
 .evento-relevancia {
+  color: var(--rel-color, var(--muted));
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.08em;
 }
@@ -1660,7 +1674,7 @@ a:hover {
 .tags-catalog-n {
   flex-shrink: 0;
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 600;
   color: var(--muted);
   background: var(--bg2);
@@ -1855,7 +1869,7 @@ a:hover {
 
 .entry-kicker {
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--accent3);
@@ -1911,6 +1925,12 @@ a:hover {
   background: #080c14;
 }
 
+/* display: block above beats the [hidden] attribute; keep only the active one */
+.share-canvas[hidden],
+.share-card-img[hidden] {
+  display: none;
+}
+
 .share-actions {
   display: flex;
   flex-wrap: wrap;
@@ -1942,15 +1962,15 @@ a:hover {
   text-decoration: none;
 }
 
-.share-btn--primary {
-  color: #06281f;
-  background: #10b981;
-  border-color: transparent;
+.share-btn--primary,
+.share-btn--primary:hover {
+  color: var(--text-inverse); /* white on Editorial, page background on dark themes */
+  background: var(--accent3);
+  border-color: var(--accent3);
 }
 
 .share-btn--primary:hover {
-  color: #06281f;
-  background: #34d399;
+  filter: brightness(1.1);
 }
 
 .share-status {
@@ -2106,7 +2126,7 @@ a:hover {
 
 .guide-table th {
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--muted);

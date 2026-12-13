@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import SharePanel from '../components/SharePanel.astro';
 import data from '../data/assuntos.json';
-import { categoriaLabel, categoriaColor } from '../types/evento';
+import { categoriaLabel, categoriaVars } from '../types/evento';
 import TagFilterBar from '../components/TagFilterBar.astro';
 import { SITE_URL } from '../lib/site';
 
@@ -110,7 +110,7 @@ const jsonLd = JSON.stringify({
           <a
             href={`/categoria/${cat}/1`}
             class="home-cat-card"
-            style={`--cat-color: ${categoriaColor(cat)}`}
+            style={categoriaVars(cat)}
           >
             <span class="home-cat-name">{categoriaLabel(cat)}</span>
             <span class="home-cat-count">{count}</span>

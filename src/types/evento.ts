@@ -78,6 +78,27 @@ export function relevanciaColor(r: string): string {
   return map[r] ?? '#8a8880';
 }
 
+// Light ("Editorial") theme tones: the dark-theme tones above fall to 1.5–3.8:1 on
+// white; these keep at least 4.6:1 on --bg2, --bg3 and on an 8–12% tint of themselves. Keyed by dark tone, since several categories share one.
+const TOM_CLARO: Record<string, string> = {
+  '#ff8800': '#af3a0b', '#ff4444': '#b91c1c', '#38bdf8': '#0369a1', '#22d3a8': '#0e6f67',
+  '#818cf8': '#4338ca', '#fb923c': '#9a3412', '#f472b6': '#be185d', '#a78bfa': '#6d28d9',
+  '#ff6b6b': '#be123c', '#e879f9': '#a21caf', '#34d399': '#047152', '#facc15': '#8e5606',
+  '#ef4444': '#991b1b', '#60a5fa': '#1d4ed8', '#8a8880': '#57534e', '#f59e0b': '#a04a08',
+};
+
+/** Inline style with both tones; global.css picks --cat-color by theme. */
+export function categoriaVars(cat: string): string {
+  const escuro = categoriaColor(cat);
+  return `--cat-escuro: ${escuro}; --cat-claro: ${TOM_CLARO[escuro] ?? escuro}`;
+}
+
+/** Same for relevance: global.css picks --rel-color by theme. */
+export function relevanciaVars(r: string): string {
+  const escuro = relevanciaColor(r);
+  return `--rel-escuro: ${escuro}; --rel-claro: ${TOM_CLARO[escuro] ?? escuro}`;
+}
+
 export function categoriaColor(cat: string): string {
   const map: Record<string, string> = {
     lawfare: '#ff4444',
