@@ -67,10 +67,10 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // CSS and JS outside /_astro/ have unversioned URLs (/styles/global.css), so they go
+  // CSS and JS outside /_assets/ have unversioned URLs (/styles/global.css), so they go
   // network-first like pages and data: a deploy shows up on the next visit, the cache
-  // covers offline. /_astro/ files carry a content hash and stay cache-first.
-  const hashed = url.pathname.startsWith('/_astro/');
+  // covers offline. /_assets/ files carry a content hash and stay cache-first.
+  const hashed = url.pathname.startsWith('/_assets/');
   const code = !hashed && /\.(css|js)$/.test(url.pathname);
   const asset = /\.(png|svg|webp|woff2?|webmanifest)$/.test(url.pathname) || (hashed && /\.(css|js)$/.test(url.pathname));
   const dataFile = url.pathname.startsWith('/dados/');
