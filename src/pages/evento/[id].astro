@@ -2,7 +2,7 @@
 import type { GetStaticPaths } from 'astro';
 import Base from '../../layouts/Base.astro';
 import SharePanel from '../../components/SharePanel.astro';
-import { formatDate, formatKicker, categoriaLabel, categoriaColor, relevanciaColor, getExcerpt } from '../../types/evento';
+import { formatDate, formatKicker, categoriaLabel, categoriaColor, categoriaVars, relevanciaVars, getExcerpt } from '../../types/evento';
 import { loadFonteMarkdown } from '../../lib/loadFonteMarkdown';
 import { SITE_URL } from '../../lib/site';
 import data from '../../data/assuntos.json';
@@ -23,7 +23,6 @@ const excerpt = getExcerpt(evento.descricao, 200);
 const shareExcerpt = getExcerpt(evento.descricao, 160);
 const publicUrl = `${SITE_URL}/evento/${evento.id}`;
 const catColor = categoriaColor(evento.categoria);
-const relColor = relevanciaColor(evento.relevancia);
 const catLabel = categoriaLabel(evento.categoria);
 // Set when this URL showed another event before the ids were aligned with the timeline
 const tagsValidas = (evento.tags as string[]).filter(t => t && t !== 'N/A');
@@ -85,11 +84,11 @@ const jsonLd = JSON.stringify({
         <time datetime={evento.data_iso || evento.data_evento} class="evento-date">
           {dateFormatted}
         </time>
-        <span class="evento-cat" style={`color: ${catColor}; border-color: ${catColor}33`}>
+        <span class="evento-cat" style={categoriaVars(evento.categoria)}>
           {catLabel}
         </span>
         {evento.relevancia === 'alta' && (
-          <span class="evento-relevancia" style={`color: ${relColor}`}>
+          <span class="evento-relevancia" style={relevanciaVars(evento.relevancia)}>
             ● ALTA RELEVÂNCIA
           </span>
         )}

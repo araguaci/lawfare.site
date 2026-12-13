@@ -1,15 +1,13 @@
 ---
 import type { Evento } from '../types/evento';
 import { rotulo } from '../lib/qualificadores';
-import { formatDateShort, categoriaColor, categoriaLabel, relevanciaColor, getExcerpt } from '../types/evento';
+import { formatDateShort, categoriaVars, categoriaLabel, relevanciaVars, getExcerpt } from '../types/evento';
 
 interface Props {
   evento: Evento;
 }
 
 const { evento } = Astro.props;
-const catColor = categoriaColor(evento.categoria);
-const relColor = relevanciaColor(evento.relevancia);
 const catLabel = categoriaLabel(evento.categoria);
 const excerpt = getExcerpt(evento.descricao, 190);
 const isAlta = evento.relevancia === 'alta';
@@ -17,7 +15,7 @@ const isAlta = evento.relevancia === 'alta';
 
 <article
   class:list={['evento-card', { 'evento-card--alta': isAlta }]}
-  style={`--cat-color: ${catColor}; --rel-color: ${relColor}`}
+  style={`${categoriaVars(evento.categoria)}; ${relevanciaVars(evento.relevancia)}`}
 >
   <div class="card-left">
     <time datetime={evento.data_iso || evento.data_evento} class="card-date">
