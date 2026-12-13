@@ -1,20 +1,24 @@
 {
-  "total": 26,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "total": 24,
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 2018,
   "assuntos": [
     {
       "titulo": "Decreto dos Portos",
       "data_evento": "2018-01-01",
-      "data_iso": "2018-01-01T00:00:00.000Z",
+      "data_iso": "2018-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-temer",
-        "2018"
+        "2018",
+        "P05",
+        "D05",
+        "D12",
+        "G2"
       ],
       "descricao": "Suspeita de favorecimento a empresas portuárias em troca de propina.",
       "relevancia": "media",
@@ -24,9 +28,7 @@
         "https://en.wikipedia.org/wiki/List_of_scandals_in_Brazil",
         "https://www.cfr.org/backgrounder/brazils-corruption-fallout"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF",
         "PGR"
@@ -40,12 +42,15 @@
     {
       "titulo": "Gastos Com Mercado Gourmet La Palma Temer",
       "data_evento": "2018-01-01",
-      "data_iso": "2018-01-01T00:00:00.000Z",
+      "data_iso": "2018-01-01T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "gourmet",
-        "cartao-corporativo"
+        "cartao-corporativo",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2018-01-01-Brasília, DF-executivo-alimentacao",
       "relevancia": "media",
@@ -69,7 +74,9 @@
       "categoria": "bancos",
       "tags": [
         "bancos",
-        "P06"
+        "P06",
+        "D05",
+        "G0"
       ],
       "descricao": "Após anos de suspensão, representantes de bancos (FEBRABAN, CONSIF) e poupadores (Idec, Febrapo), com a AGU, firmaram acordo coletivo homologado pelo STF em 2018, substituindo o julgamento de mérito por uma solução negociada de correção monetária. O acordo foi aditado em 2020 para incluir o Plano Collor I e teve o prazo de adesão prorrogado sucessivamente (30 meses em 2020, mais 24 meses em 2025), alcançando ao final mais de 326 mil adesões e pagamentos superiores a R$5 bilhões — valor definido por negociação, não por decisão judicial de mérito sobre o montante integral devido.",
       "relevancia": "alta",
@@ -100,13 +107,16 @@
     {
       "titulo": "Raquel Dodge entra com ação no STF contra voto impresso em 2018 | VEJA",
       "data_evento": "2018-02-05",
-      "data_iso": "2018-02-05T00:00:00.000Z",
+      "data_iso": "2018-02-05T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "eleicoes",
         "raquel-dodge",
-        "voto-impresso"
+        "voto-impresso",
+        "sem-padrao",
+        "D11",
+        "G0"
       ],
       "descricao": "2018-02-05-veja-Eleições-Raquel Dodge",
       "relevancia": "media",
@@ -115,11 +125,7 @@
       "fontes": [
         "https://veja.abril.com.br/politica/raquel-dodge-entra-com-acao-no-stf-contra-voto-impresso-em-2018/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -130,47 +136,17 @@
       "id": 412
     },
     {
-      "titulo": "Raquel Dodge entra com ação no STF contra voto impresso em 2018 | VEJA",
-      "data_evento": "2018-02-05",
-      "data_iso": "2018-02-05T00:00:00.000Z",
-      "categoria": "stf",
-      "tags": [
-        "stf",
-        "eleicoes",
-        "raquel-dodge",
-        "voto-impresso"
-      ],
-      "descricao": "STF contra voto impresso",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://veja.abril.com.br/politica/raquel-dodge-entra-com-acao-no-stf-contra-voto-impresso-em-2018/"
-      ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\stf\\2018-02-05-raquel-dodge-entra-com-acao-no-stf-contra-voto-impresso-em-2018-veja.md",
-      "id": 413
-    },
-    {
       "titulo": "Operação Descarte",
       "data_evento": "2018-03-01",
-      "data_iso": "2018-03-01T00:00:00.000Z",
+      "data_iso": "2018-03-01T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "lavagem-de-dinheiro",
-        "lavagem-de-dinheiro",
-        "fraude-fiscal"
+        "fraude-fiscal",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "2018-03-01-São Paulo, SP-lavagem de dinheiro-fraude fiscal",
       "relevancia": "media",
@@ -198,7 +174,9 @@
         "china",
         "parana",
         "porto",
-        "P05"
+        "sem-padrao",
+        "D02",
+        "G2"
       ],
       "descricao": "Após mais de um ano de negociações, a estatal chinesa China Merchants Port Holding (CMPort) anuncia a compra de 90% do Terminal de Contêineres de Paranaguá (TCP) e da TCP Log por R$2,9 bilhões (US$925 milhões), adquirindo a fatia do fundo americano Advent e de acionistas espanhóis (Galigrain, TCB). É o primeiro investimento da CMPort na América Latina e marca o início do controle chinês sobre o segundo maior porto de contêineres do Brasil, estrategicamente posicionado para o escoamento agrícola à China.",
       "relevancia": "alta",
@@ -218,7 +196,7 @@
       "pais": "Brasil",
       "valor_envolvido": "R$ 2,9 bilhões",
       "prioridade": 2,
-      "fonte_arquivo": "_posts\\dragao-onca\\2018-03-01-id1731-cmport-adquire-tcp-paranagua.md",
+      "fonte_arquivo": "_posts\\dragao-onca\\2018-03-01-id1731-china-merchants-port-cmport-adquire-90-do-terminal-de-conteineres-de-paranagua-p.md",
       "id": 1731,
       "connections": [
         "id_1732",
@@ -229,13 +207,16 @@
     {
       "titulo": "FBI expõe ao TSE sua experiência no combate às fake news",
       "data_evento": "2018-03-05",
-      "data_iso": "2018-03-05T00:00:00.000Z",
+      "data_iso": "2018-03-05T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "eleicoes",
         "fake-news",
-        "marco-aurelio"
+        "marco-aurelio",
+        "sem-padrao",
+        "D02",
+        "G3"
       ],
       "descricao": "2018-03-05-tse-Eleições-Fake News",
       "relevancia": "media",
@@ -244,11 +225,7 @@
       "fontes": [
         "https://www.tse.jus.br/comunicacao/noticias/2018/Marco/fbi-expoe-ao-tse-sua-experiencia-no-combate-as-fake-news"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "TSE"
       ],
@@ -259,48 +236,17 @@
       "id": 415
     },
     {
-      "titulo": "FBI expõe ao TSE sua experiência no combate às fake news",
-      "data_evento": "2018-03-05",
-      "data_iso": "2018-03-05T00:00:00.000Z",
-      "categoria": "stf",
-      "tags": [
-        "stf",
-        "eleicoes",
-        "fake-news",
-        "marco-aurelio",
-        "tse"
-      ],
-      "descricao": "FBI expõe ao TSE combate às fake news",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.tse.jus.br/comunicacao/noticias/2018/Marco/fbi-expoe-ao-tse-sua-experiencia-no-combate-as-fake-news"
-      ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
-      "instituicoes_envolvidas": [
-        "TSE"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\stf\\2018-03-05-fbi-expoe-ao-tse-sua-experiencia-no-combate-as-fake-news.md",
-      "id": 416
-    },
-    {
       "titulo": "Operação Pausare",
       "data_evento": "2018-03-05",
-      "data_iso": "2018-03-05T00:00:00.000Z",
+      "data_iso": "2018-03-05T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
         "fraude-fundo-pensao",
-        "corrupcao"
+        "P05",
+        "D05",
+        "G3"
       ],
       "descricao": "2018-03-05-Rio de Janeiro, RJ-fraude fundo pensão-corrupção",
       "relevancia": "media",
@@ -319,15 +265,65 @@
       "id": 417
     },
     {
+      "titulo": "Pedra fundamental do Porto São Luís: CCCC detém 51% de TUP de R$ 1,7–2 bi, 70% financiado pelo banco estatal chinês ICBC",
+      "data_evento": "2018-03-16",
+      "data_iso": "2018-03-16T12:00:00.000Z",
+      "categoria": "dragao-onca",
+      "tags": [
+        "dragao-onca",
+        "maranhao",
+        "P10",
+        "D02",
+        "G3"
+      ],
+      "descricao": "É lançada a pedra fundamental do porto privado de São Luís (MA). A China Communications Construction Company (CCCC) comprou em 2017 51% do projeto idealizado pela WTorre; os 49% restantes ficam com a WPR (Walter Torre), a Lyon Capital e minoritários. Investimento total da ordem de R$ 1,7–2 bi, com ~70% financiados pelo ICBC (banco estatal chinês) e desvio de 3 km ligando a Estrada de Ferro Carajás (Vale) ao terminal. O projeto integrou a política de atração de investimentos do governo Flávio Dino. Em 2019 a Reuters/Xinhua noticiaram novo anúncio bilionário; em 2020 houve relato de impasse entre a CCCC e os sócios brasileiros.",
+      "relevancia": "alta",
+      "impacto_diplomatico": "Primeiro ativo logístico da CCCC no Brasil — origem do eixo CCCC que depois chega a PA, BA e SP.",
+      "tipo_escandalo": "mecanismo_sistemico",
+      "fontes": [
+        "https://www2.senado.leg.br/jspui/bitstream/id/558074/1/noticia.html",
+        "https://en.people.cn/n3/2018/0317/c90000-9438409.html",
+        "https://oimparcial.com.br/noticias/2017/04/chineses-investem-r-17-bilhoes-em-porto-privado-em-sao-luis/",
+        "https://www.aljazeera.com/economy/2019/11/14/china-reportedly-wants-to-invest-in-brazilian-port-project"
+      ],
+      "pessoas_envolvidas": [
+        "Flávio Dino",
+        "Walter Torre"
+      ],
+      "instituicoes_envolvidas": [
+        "CCCC",
+        "WPR",
+        "WTorre",
+        "Lyon Capital",
+        "ICBC",
+        "Governo do Maranhão",
+        "Vale (EFC)"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\dragao-onca\\2018-03-16-id2140-pedra-fundamental-do-porto-sao-luis-cccc-detem-51-de-tup-de-r-172-bi-70-financia.md",
+      "id": 2140,
+      "connections": [
+        "id_1654",
+        "id_1719",
+        "id_2131"
+      ],
+      "lacuna_investigativa": "Estágio físico do Porto São Luís em 2026 não localizado — nenhuma fonte recente confirma operação. Resolução do impasse societário de 2020 desconhecida. ATENÇÃO: o terminal de grãos que exporta milho à China em São Luís (TPSL) é da VLI, sem capital chinês — não confundir."
+    },
+    {
       "titulo": "“Enfia essa pergunta na bunda”, diz Gilmar Mendes a repórter. O repórter questionou quem foi o responsável por custear as despesas de passagem aérea do ministro para Portugal",
       "data_evento": "2018-03-29",
-      "data_iso": "2018-03-29T00:00:00.000Z",
+      "data_iso": "2018-03-29T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "extrapola",
         "gilmar-mendes",
-        "eleicoes"
+        "eleicoes",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "2018-03-29-metropoles-Extrapola-Gilmar Mendes",
       "relevancia": "media",
@@ -336,47 +332,13 @@
       "fontes": [
         "https://www.metropoles.com/brasil/justica/enfia-essa-pergunta-na-bunda-diz-gilmar-mendes-a-reporter"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
       "fonte_arquivo": "_posts\\lawfare\\2018-03-29-enfia-essa-pergunta-na-bunda.md",
       "id": 418
-    },
-    {
-      "titulo": "“Enfia essa pergunta na bunda”, diz Gilmar Mendes a repórter. O repórter questionou quem foi o responsável por custear as despesas de passagem aérea do ministro para Portugal",
-      "data_evento": "2018-03-29",
-      "data_iso": "2018-03-29T00:00:00.000Z",
-      "categoria": "stf",
-      "tags": [
-        "stf",
-        "extrapola",
-        "gilmar-mendes",
-        "indecoro"
-      ],
-      "descricao": "indecoro Gilmar Mendes",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.metropoles.com/brasil/justica/enfia-essa-pergunta-na-bunda-diz-gilmar-mendes-a-reporter"
-      ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\stf\\2018-03-29-enfia-essa-pergunta-na-bunda.md",
-      "id": 419
     },
     {
       "titulo": "Comandante do Exército publica no Twitter recado ao STF na véspera do julgamento do HC de Lula; em 2021 relata que o texto foi discutido com o Alto Comando",
@@ -388,7 +350,10 @@
         "caserna-poder",
         "tutela-militar",
         "t-273",
-        "ciclos-do-brasil"
+        "ciclos-do-brasil",
+        "sem-padrao",
+        "D04",
+        "G1"
       ],
       "descricao": "Em 03/04/2018, véspera do julgamento do habeas corpus preventivo de Luiz Inácio Lula da Silva pelo plenário do STF, o comandante do Exército, general Eduardo Villas Bôas, publicou no Twitter mensagem afirmando que o Exército 'julga compartilhar o anseio de todos os cidadãos de bem de repúdio à impunidade' e que 'se mantém atento às suas missões institucionais'. O HC foi negado por 6 a 5 no dia seguinte. Em fevereiro de 2021, no livro-depoimento 'General Villas Bôas: conversa com o comandante' (org. Celso Castro, FGV Editora), o general relatou que o texto foi elaborado com integrantes do Alto Comando do Exército. O ministro Edson Fachin classificou a revelação como 'intolerável e inaceitável'. Registro relevante para a série porque é a primeira manifestação pública documentada de comandante em exercício dirigida a julgamento do STF na Nova República.",
       "relevancia": "alta",
@@ -425,7 +390,11 @@
         "impunidade",
         "receita-federal",
         "decano",
-        "gravidade-alta"
+        "gravidade-alta",
+        "P02",
+        "D08",
+        "D12",
+        "G2"
       ],
       "descricao": "Sistema automatizado da Receita identificou variação patrimonial inexplicada de R$ 700 mil de Gilmar e indícios de lavagem de dinheiro de Guiomar (declarou receber R$ 2,7 mi; escritório Bermudes declarou pagar R$ 40 mil — 70x menos). Gilmar acionou Toffoli; Moraes suspendeu investigações e afastou auditores. Em 2025, PF abriu inquérito contra os 4 servidores — com tornozeleira.",
       "relevancia": "alta",
@@ -459,13 +428,15 @@
     {
       "titulo": "Operação Tira-Teima",
       "data_evento": "2018-05-09",
-      "data_iso": "2018-05-09T00:00:00.000Z",
+      "data_iso": "2018-05-09T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
         "fraude-sindical",
-        "corrupcao"
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "2018-05-09-Brasília, DF-fraude sindical-corrupção",
       "relevancia": "media",
@@ -485,12 +456,15 @@
     {
       "titulo": "Stj Compra Carros Ford Fusion",
       "data_evento": "2018-06-01",
-      "data_iso": "2018-06-01T00:00:00.000Z",
+      "data_iso": "2018-06-01T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "carros-luxo",
-        "veiculos"
+        "veiculos",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2018-06-01-Brasília, DF-judiciario-luxo",
       "relevancia": "media",
@@ -510,13 +484,16 @@
     {
       "titulo": "Declaração em sessão do STF",
       "data_evento": "2018-06-06",
-      "data_iso": "2018-06-06T00:00:00.000Z",
+      "data_iso": "2018-06-06T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "brasilia",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -547,7 +524,10 @@
         "lava-jato",
         "decano",
         "decisao-judicial",
-        "gravidade-alta"
+        "gravidade-alta",
+        "P03",
+        "D07",
+        "G2"
       ],
       "descricao": "Em 30 dias, Gilmar Mendes concedeu habeas corpus monocráticos determinando a soltura de 21 presos da Lava Jato no Rio. Uma soltura a cada 1,4 dias. Nenhuma decisão passou pelo plenário ou turma do STF. O uso mais extensivo documentado do instrumento monocrático como mecanismo de esvaziamento em massa de operação anticorrupção.",
       "relevancia": "alta",
@@ -578,15 +558,20 @@
       "categoria": "impunidade",
       "tags": [
         "impunidade",
-        "p01",
-        "p05"
+        "P01",
+        "P05",
+        "D00",
+        "D07",
+        "G1"
       ],
       "descricao": "TÜV SÜD Bureau de Inspeção Ltda. atestou estabilidade da B1 em junho e repetiu a manobra em setembro de 2018, adotando ad hoc fator de segurança mínimo de 1,05 (padrão exigido: 1,30) sem intervenção estrutural relevante entre as duas emissões. Em novembro de 2018, a Vale apresentou esses laudos ao Ministério Público de Brumadinho pedindo arquivamento do inquérito sobre a segurança da B1 — pedido acatado.",
       "relevancia": "alta",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "abuso_processual",
       "fontes": [
-        "https://www.ainvestigacao.com/p/o-negocio-da-lama-a-venda-bilionaria"
+        "https://www.ainvestigacao.com/p/o-negocio-da-lama-a-venda-bilionaria",
+        "https://www.folhavitoria.com.br/politica/brumadinho-nao-poderia-ter-recebido-aval-afirma-pf/",
+        "https://agenciabrasil.ebc.com.br/geral/noticia/2019-05/geologo-assinou-estabilidade-da-barragem-de-brumadinho-sem-capacitacao"
       ],
       "pessoas_envolvidas": [
         "TÜV SÜD Bureau de Inspeção Ltda. (Emissora dos laudos de estabilidade)"
@@ -605,13 +590,16 @@
     {
       "titulo": "Semanalmente, juízes do Supremo decidem sozinhos sobre aplicação da Constituição.",
       "data_evento": "2018-09-20",
-      "data_iso": "2018-09-20T00:00:00.000Z",
+      "data_iso": "2018-09-20T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "extrapola",
         "inconstitucional",
-        "constituicao"
+        "constituicao",
+        "P03",
+        "D04",
+        "G2"
       ],
       "descricao": "2018-09-20-apublica-Extrapola-Inconstitucional",
       "relevancia": "media",
@@ -620,11 +608,7 @@
       "fontes": [
         "https://apublica.org/2018/09/semanalmente-juizes-do-supremo-decidem-sozinhos-sobre-aplicacao-da-constituicao/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -635,26 +619,25 @@
     {
       "titulo": "Semanalmente, juízes do Supremo decidem sozinhos sobre aplicação da Constituição.",
       "data_evento": "2018-09-20",
-      "data_iso": "2018-09-20T00:00:00.000Z",
+      "data_iso": "2018-09-20T00:00:00Z",
       "categoria": "stf",
       "tags": [
         "stf",
         "extrapola",
         "inconstitucional",
-        "constituicao"
+        "constituicao",
+        "P03",
+        "D04",
+        "G2"
       ],
-      "descricao": "juízes do Supremo decidem sozinhos sobre aplicação da Constituição",
+      "descricao": "Levantamento da Agência Pública publicado em 20/09/2018 identificou 73 processos de controle de constitucionalidade, 51 ADIs e 22 ADPFs, em que ministros do STF decidiram liminares individualmente durante o expediente normal desde 2017, em média uma por semana. Só seis das 73 liminares foram negadas. Alexandre de Moraes respondeu por 25 decisões, Luís Roberto Barroso por 12, Gilmar Mendes por 11, Edson Fachin por 6, Luiz Fux e Ricardo Lewandowski por 5 cada, Dias Toffoli e Rosa Weber por 4 cada e Celso de Mello por 1. Especialistas ouvidos pela reportagem afirmam que a prática contraria a Constituição; o STF, em nota, citou o art. 10 da Lei 9.868/1999 e o Regimento Interno. A reportagem cita a ADI 4.917, sobre royalties do petróleo, com liminar concedida por Cármen Lúcia em 2013 e ainda sem julgamento em plenário. Em 2017, quase 90% dos 126.535 julgamentos do STF foram decisões monocráticas.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://apublica.org/2018/09/semanalmente-juizes-do-supremo-decidem-sozinhos-sobre-aplicacao-da-constituicao/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -665,12 +648,15 @@
     {
       "titulo": "Soltura Indevida De Leomar Oliveira Barbosa",
       "data_evento": "2018-10-01",
-      "data_iso": "2018-10-01T00:00:00.000Z",
+      "data_iso": "2018-10-01T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
         "fernandinho-beira-mar",
-        "bolivia"
+        "bolivia",
+        "sem-padrao",
+        "D07",
+        "G3"
       ],
       "descricao": "2018-10-01-Formosa, GO-Trafico de Drogas-Comando Vermelho",
       "relevancia": "media",
@@ -680,14 +666,7 @@
         "https://www.jornalopcao.com.br/ultimas-noticias/na-lista-dos-mais-procurados-braco-direito-de-fernandinho-beira-mar-foi-solto-apos-erro-da-justica-federal-em-goias-687520/",
         "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2018/07/14/ex-braco-direito-de-fernandinho-beira-mar-e-solto-apos-erro.htm"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "PF"
       ],
@@ -698,26 +677,73 @@
       "id": 425
     },
     {
+      "titulo": "PGR denuncia o ministro do TCU Aroldo Cedraz e o filho, advogado Tiago Cedraz, por tráfico de influência em processos de Angra 3; 2ª Turma do STF rejeita a denúncia em 2019",
+      "data_evento": "2018-10-10",
+      "data_iso": "2018-10-10T12:00:00.000Z",
+      "categoria": "escandalos",
+      "tags": [
+        "escandalos",
+        "P13",
+        "P13-C",
+        "parentes-de-ministros",
+        "escritorios-de-familia",
+        "tcu",
+        "cedraz",
+        "angra-3",
+        "lava-jato",
+        "D03",
+        "D12",
+        "G2"
+      ],
+      "descricao": "Em 10/10/2018, a PGR (Raquel Dodge) denunciou o ministro do TCU Aroldo Cedraz, seu filho, o advogado Tiago Cedraz, e mais dois por tráfico de influência: teriam negociado e recebido R$ 2,2 milhões da UTC Engenharia para influir em processos do TCU sobre contratos de R$ 3,2 bilhões da usina Angra 3. A base foi a delação de Ricardo Pessoa (UTC), que relatou pagamentos de R$ 1 milhão e mensalidades de R$ 50 mil a Tiago. Segundo a PGR, Aroldo pediu vista em novembro de 2012 de processo de interesse da UTC. Em 2015, o TCU, presidido por Aroldo, recusou abrir investigação interna sobre o filho, apesar de cobrança de auditores; Aroldo também nomeou o concunhado de Tiago para chefiar a secretaria do TCU de processos de energia elétrica. O relator Edson Fachin votou pelo recebimento e pelo afastamento do ministro; em 10/09/2019, a 2ª Turma, por maioria, rejeitou a denúncia por inépcia.",
+      "relevancia": "alta",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "chokepoint_judicial",
+      "fontes": [
+        "https://www.congressoemfoco.com.br/corrupcao/pgr-denuncia-ministro-do-tcu-seu-filho-e-outros-dois-por-trafico-de-influencia",
+        "https://www.conjur.com.br/?p=426705",
+        "https://www.gazetadopovo.com.br/vida-publica/tcu-nao-abrira-investigacao-para-apurar-denuncias-contra-filho-do-presidente-da-corte-6ua74eb0ek36zr90e9tjuo1lc",
+        "https://www.folhavitoria.com.br/politica/cedraz-nomeou-concunhado-de-filho-no-tcu/"
+      ],
+      "pessoas_envolvidas": [
+        "Aroldo Cedraz (Ministro do TCU; denunciado)",
+        "Tiago Cedraz (Advogado; filho do ministro; denunciado)",
+        "Ricardo Pessoa (Delator)",
+        "Edson Fachin (Relator; votou pelo recebimento)"
+      ],
+      "instituicoes_envolvidas": [
+        "TCU",
+        "PGR",
+        "STF (2ª Turma)",
+        "Eletronuclear"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\escandalos\\2018-10-10-pgr-denuncia-o-ministro-do-tcu-aroldo-cedraz-e-o-filho-advogado-tiago-cedraz-por-trafico-d.md",
+      "id": 2096
+    },
+    {
       "titulo": "Fux revoga auxílio-moradia para juízes após sanção de reajuste para STF.",
       "data_evento": "2018-11-26",
-      "data_iso": "2018-11-26T00:00:00.000Z",
+      "data_iso": "2018-11-26T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
-        "luiz-fux"
+        "luiz-fux",
+        "P05",
+        "P11",
+        "D06",
+        "G2"
       ],
-      "descricao": "2018-11-26-conjur-Luiz Fux-",
+      "descricao": "O ministro Luiz Fux, do Supremo Tribunal Federal, revogou nesta segunda-feira (26/11) as liminares que concedeu em 2014 garantindo o pagamento de auxílio-moradia a magistrados. A decisão acontece após o presidente Michel Temer sancionar o reajuste de 16,3% dos salários do STF — que faz com que o salário dos magistrados passe de R$ 33,7 mil […]",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.conjur.com.br/2018-nov-26/fux-revoga-auxilio-moradia-juizes-reajuste-stf"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -728,44 +754,17 @@
       "id": 426
     },
     {
-      "titulo": "Fux revoga auxílio-moradia.",
-      "data_evento": "2018-11-26",
-      "data_iso": "2018-11-26T00:00:00.000Z",
-      "categoria": "stf",
-      "tags": [
-        "stf",
-        "luiz-fux"
-      ],
-      "descricao": "Fux revoga auxílio-moradia para juízes após sanção de reajuste para STF.",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.conjur.com.br/2018-nov-26/fux-revoga-auxilio-moradia-juizes-reajuste-stf"
-      ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\stf\\2018-11-26-fux-revoga-auxilio-moradia-para-juizes-apos-sancao-de-reajuste-para-stf.md",
-      "id": 427
-    },
-    {
       "titulo": "Pmdf Licita Viaturas Dodge Journey",
       "data_evento": "2018-12-06",
-      "data_iso": "2018-12-06T00:00:00.000Z",
+      "data_iso": "2018-12-06T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "viaturas-luxo",
-        "veiculos"
+        "veiculos",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2018-12-06-Brasília, DF-militar-luxo",
       "relevancia": "media",
@@ -789,8 +788,11 @@
       "categoria": "escandalos",
       "tags": [
         "escandalos",
-        "p05",
-        "p10"
+        "P05",
+        "P10",
+        "D00",
+        "D05",
+        "G3"
       ],
       "descricao": "No mesmo dia, o COPAM/MG concedeu a Licença Ambiental Concomitante (LAC1) autorizando a Vale a comercializar rejeitos das Barragens I (B1) e VI como pellet feed fines, e a Vale anunciou ao mercado a aquisição da New Steel Global N.V. — holding constituída na Holanda em 07/03/2018, nove meses antes — por US$500 milhões, pagos ao Hankoe FIP (controlado pela Lorinvest/grupo Lorentzen, administrado pelo BTG Pactual).",
       "relevancia": "alta",

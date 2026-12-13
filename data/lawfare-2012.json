@@ -1,21 +1,24 @@
 {
   "total": 14,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 2012,
   "assuntos": [
     {
       "titulo": "Caso Edgard Antônio Lippmann Júnior",
       "data_evento": "2012-01-01",
-      "data_iso": "2012-01-01T00:00:00.000Z",
+      "data_iso": "2012-01-01T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
         "judiciario",
         "rio-grande-do-sul",
-        "venda-de-sentencas"
+        "venda-de-sentencas",
+        "P05",
+        "D03",
+        "G3"
       ],
       "descricao": "Desembargador recebeu três aposentadorias compulsórias por venda de sentenças✧  incluindo decisão para urgência no pagamento de dívida do governo.Edgard Antônio Lippmann Júnior",
       "relevancia": "media",
@@ -24,9 +27,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$ 35 mi",
@@ -37,12 +38,15 @@
     {
       "titulo": "Caso Rosemary",
       "data_evento": "2012-01-01",
-      "data_iso": "2012-01-01T00:00:00.000Z",
+      "data_iso": "2012-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2012"
+        "2012",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Influência indevida.",
       "relevancia": "media",
@@ -51,9 +55,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -64,12 +66,15 @@
     {
       "titulo": "Em 2012 - Mário Negromonte",
       "data_evento": "2012-01-01",
-      "data_iso": "2012-01-01T00:00:00.000Z",
+      "data_iso": "2012-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2012"
+        "2012",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Ligações com lobistas.",
       "relevancia": "media",
@@ -79,9 +84,7 @@
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710",
         "https://www.em.com.br/app/noticia/politica/2016/10/16/interna_politica,814605/investigacoes-ja-atingem-18-ministros-da-era-petista.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -92,12 +95,15 @@
     {
       "titulo": "Exército Compra Cavalo Puro Sangue",
       "data_evento": "2012-01-01",
-      "data_iso": "2012-01-01T00:00:00.000Z",
+      "data_iso": "2012-01-01T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "animais-luxo",
-        "gastos-polemicos"
+        "gastos-polemicos",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2012-01-01-Brasília, DF-militar-luxo",
       "relevancia": "media",
@@ -117,23 +123,25 @@
     {
       "titulo": "Fernando Pimentel",
       "data_evento": "2012-01-01",
-      "data_iso": "2012-01-01T00:00:00.000Z",
+      "data_iso": "2012-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2012"
+        "2012",
+        "P13",
+        "D12",
+        "G2"
       ],
       "descricao": "Tráfico de influência em consultoria.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
+        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710",
+        "https://pt.wikipedia.org/wiki/Fernando_Pimentel"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -144,12 +152,15 @@
     {
       "titulo": "Legalização de contratos do mensalão",
       "data_evento": "2012-01-01",
-      "data_iso": "2012-01-01T00:00:00.000Z",
+      "data_iso": "2012-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2012"
+        "2012",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Nomeação de Ana Arraes no TCU.",
       "relevancia": "media",
@@ -158,9 +169,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "TCU"
       ],
@@ -173,13 +182,16 @@
     {
       "titulo": "Operação Cavalo De Troia",
       "data_evento": "2012-01-01",
-      "data_iso": "2012-01-01T00:00:00.000Z",
+      "data_iso": "2012-01-01T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "fraude",
         "fraude-cibernetica",
-        "corrupcao"
+        "corrupcao",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "2012-01-01-São Paulo, SP-fraude cibernética-corrupção",
       "relevancia": "media",
@@ -193,18 +205,21 @@
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
-      "fonte_arquivo": "_posts\\operacoes\\2012-01-01-operacao-cavalo-de-troia.md",
+      "fonte_arquivo": "_posts\\operacoes\\2012-11-05-operacao-cavalo-de-troia.md",
       "id": 332
     },
     {
       "titulo": "Outro em 2012 - Rosemary Noronha",
       "data_evento": "2012-01-01",
-      "data_iso": "2012-01-01T00:00:00.000Z",
+      "data_iso": "2012-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2012"
+        "2012",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Tráfico de influência.",
       "relevancia": "media",
@@ -213,9 +228,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -226,12 +239,15 @@
     {
       "titulo": "Rosemary Novoa de Noronha e José Weber Holanda",
       "data_evento": "2012-01-01",
-      "data_iso": "2012-01-01T00:00:00.000Z",
+      "data_iso": "2012-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2012"
+        "2012",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Propinas em agências reguladoras (Operação Porto Seguro).",
       "relevancia": "media",
@@ -240,9 +256,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -253,12 +267,15 @@
     {
       "titulo": "Tese de Toffoli no STF",
       "data_evento": "2012-01-01",
-      "data_iso": "2012-01-01T00:00:00.000Z",
+      "data_iso": "2012-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2012"
+        "2012",
+        "sem-padrao",
+        "D08",
+        "G2"
       ],
       "descricao": "Punição apenas para crimes de sangue.",
       "relevancia": "media",
@@ -267,9 +284,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -282,20 +297,24 @@
     {
       "titulo": "Operação Monte Carlo",
       "data_evento": "2012-02-09",
-      "data_iso": "2012-02-09T00:00:00.000Z",
+      "data_iso": "2012-02-09T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
         "jogo-ilegal",
-        "corrupcao"
+        "sem-padrao",
+        "D05",
+        "D07",
+        "G2"
       ],
-      "descricao": "2012-02-09-Goiânia, GO-jogo ilegal-corrupção",
+      "descricao": "A Operação Monte Carlo foi o nome que deu-se à operação deflagrada pela Departamento da Polícia Federal brasileira para desarticular uma organização que explorava máquinas caça-níqueis e jogos de azar no estado de Goiás. Entre as apreensões feitas, constam uma frota de vinte e dois veículos, uma grande quantia de dinheiro, além de armas e joias.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "N/A"
+        "N/A",
+        "https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Monte_Carlo"
       ],
       "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
@@ -304,7 +323,7 @@
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
-      "fonte_arquivo": "_posts\\operacoes\\2012-02-09-operacao-monte-carlo.md",
+      "fonte_arquivo": "_posts\\operacoes\\2012-02-29-operacao-monte-carlo.md",
       "id": 336
     },
     {
@@ -317,7 +336,9 @@
         "P10",
         "dragao-onca",
         "china",
-        "soberania"
+        "soberania",
+        "D02",
+        "G0"
       ],
       "descricao": "Governo Dilma assina o Plano Decenal de Cooperação, cobrindo ciência, tecnologia, inovação, cooperação econômica e intercâmbio entre os povos, para o período 2012-2021, junto com memorando para centros culturais recíprocos.",
       "relevancia": "alta",
@@ -342,13 +363,15 @@
     {
       "titulo": "Operação Porto Seguro",
       "data_evento": "2012-11-22",
-      "data_iso": "2012-11-22T00:00:00.000Z",
+      "data_iso": "2012-11-22T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
         "fraude-administrativa",
-        "corrupcao"
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "2012-11-22-Brasília, DF-fraude administrativa-corrupção",
       "relevancia": "media",
@@ -364,18 +387,21 @@
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
-      "fonte_arquivo": "_posts\\operacoes\\2012-11-22-operacao-porto-seguro.md",
+      "fonte_arquivo": "_posts\\operacoes\\2012-11-23-operacao-porto-seguro.md",
       "id": 337
     },
     {
       "titulo": "Liberação De Sidney Rodrigo Aparecido Piovesan",
       "data_evento": "2012-12-01",
-      "data_iso": "2012-12-01T00:00:00.000Z",
+      "data_iso": "2012-12-01T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
         "lider-pcc",
-        "reducao-pena"
+        "reducao-pena",
+        "sem-padrao",
+        "D07",
+        "G3"
       ],
       "descricao": "2012-12-01-São Paulo, SP-Trafico de Drogas-Execuções",
       "relevancia": "media",
@@ -385,14 +411,7 @@
         "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2024/02/24/stf-mantem-ordem-de-prisao-contra-membro-do-pcc-que-planejou-atacar-moro.htm",
         "https://www.facebook.com/recordoficial/videos/cidade-alerta-l%C3%ADder-do-pcc-%C3%A9-solto-mesmo-com-ordem-judicial/1430259584121788/"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],

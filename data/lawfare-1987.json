@@ -1,20 +1,23 @@
 {
   "total": 2,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 1987,
   "assuntos": [
     {
       "titulo": "Escândalo da Administração de Orestes Quércia",
       "data_evento": "1987-01-01",
-      "data_iso": "1987-01-01T00:00:00.000Z",
+      "data_iso": "1987-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-sarney",
-        "1987"
+        "1987",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Corrupção no governo de São Paulo.",
       "relevancia": "media",
@@ -23,9 +26,7 @@
       "fontes": [
         "https://www.metropoles.com/brasil/politica-brasil/esquema-de-corrupcao-da-odebrecht-existia-desde-o-governo-sarney"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -36,12 +37,16 @@
     {
       "titulo": "Escândalo do Ministério das Comunicações",
       "data_evento": "1987-01-01",
-      "data_iso": "1987-01-01T00:00:00.000Z",
+      "data_iso": "1987-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-sarney",
-        "1987"
+        "1987",
+        "P05",
+        "D11",
+        "D05",
+        "G2"
       ],
       "descricao": "Concessões de rádios e TVs em troca de apoio político.",
       "relevancia": "media",
@@ -50,9 +55,7 @@
       "fontes": [
         "https://www.metropoles.com/brasil/politica-brasil/esquema-de-corrupcao-da-odebrecht-existia-desde-o-governo-sarney"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",

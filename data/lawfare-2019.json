@@ -1,20 +1,23 @@
 {
-  "total": 59,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "total": 56,
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 2019,
   "assuntos": [
     {
       "titulo": "Gastos Com Mercado Gourmet La Palma",
       "data_evento": "2019-01-01",
-      "data_iso": "2019-01-01T00:00:00.000Z",
+      "data_iso": "2019-01-01T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "gourmet",
-        "cartao-corporativo"
+        "cartao-corporativo",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2019-01-01-Brasília, DF-executivo-alimentacao",
       "relevancia": "media",
@@ -34,13 +37,15 @@
     {
       "titulo": "Operação Alerta Mínimo",
       "data_evento": "2019-01-01",
-      "data_iso": "2019-01-01T00:00:00.000Z",
+      "data_iso": "2019-01-01T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "ambiental",
         "mineracao-ilegal",
-        "ambiental"
+        "sem-padrao",
+        "D00",
+        "G3"
       ],
       "descricao": "2019-01-01-Manaus, AM-mineração ilegal-ambiental",
       "relevancia": "media",
@@ -56,19 +61,22 @@
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
-      "fonte_arquivo": "_posts\\operacoes\\2019-01-01-operacao-alerta-minimo.md",
+      "fonte_arquivo": "_posts\\operacoes\\2019-09-27-operacao-alerta-minimo.md",
       "id": 430
     },
     {
       "titulo": "Operação Efeito Colateral",
       "data_evento": "2019-01-01",
-      "data_iso": "2019-01-01T00:00:00.000Z",
+      "data_iso": "2019-01-01T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "fraude",
         "fraude-saude",
-        "corrupcao"
+        "corrupcao",
+        "P05",
+        "D05",
+        "G3"
       ],
       "descricao": "2019-01-01-São Paulo, SP-fraude saúde-corrupção",
       "relevancia": "media",
@@ -82,30 +90,32 @@
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
-      "fonte_arquivo": "_posts\\operacoes\\2019-01-01-operacao-efeito-colateral.md",
+      "fonte_arquivo": "_posts\\operacoes\\2018-03-20-operacao-efeito-colateral.md",
       "id": 431
     },
     {
       "titulo": "Operação Faroeste",
       "data_evento": "2019-01-01",
-      "data_iso": "2019-01-01T00:00:00.000Z",
+      "data_iso": "2019-01-01T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
         "judiciario",
         "ba",
-        "venda-de-sentencas"
+        "venda-de-sentencas",
+        "sem-padrao",
+        "D03",
+        "G2"
       ],
       "descricao": "Esquema de grilagem de terras e venda de sentenças envolvendo desembargadores do TJ‑BA✧  advogados e servidores públicos.Desembargadores Maria do Socorro Barreto Santiago✧  Ilona Reis✧  Lígia Cunha✧  José Olegário Monção✧  Maria da Graça Osórioprodutores rurais✧  advogados✧  servidoras e servidores do MP‑BA",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "N/A"
+        "N/A",
+        "https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Faroeste"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -116,12 +126,16 @@
     {
       "titulo": "Vaza Jato Vazamento de Mensagens da Lava Jato",
       "data_evento": "2019-01-01",
-      "data_iso": "2019-01-01T00:00:00.000Z",
+      "data_iso": "2019-01-01T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
         "judiciario",
-        "pr"
+        "pr",
+        "P02",
+        "D08",
+        "D12",
+        "G2"
       ],
       "descricao": "Vazamento de conversas mostrando colaboração imprópria entre juiz e procuradores✧  sugerindo parcialidade.Juiz Sergio Moro✧  procurador Deltan Dallagnol✧  equipe da Lava Jato.",
       "relevancia": "media",
@@ -130,9 +144,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -149,8 +161,10 @@
       "categoria": "operacoes",
       "tags": [
         "operacoes",
-        "p01",
-        "p05"
+        "P01",
+        "P05",
+        "D00",
+        "G0"
       ],
       "descricao": "Laudo da Polícia Federal (concluído em 2021) qualificou como 'atropelo' a segunda campanha de perfurações na B1, iniciada em 20/01/2019 — 18 dias após a liberação antitruste da compra da New Steel pelo CADE (02/01/2019) — para caracterizar rejeitos e instalar instrumentos de pressão. Perfuração a 68 metros de profundidade atingiu camada de rejeitos saturados; fluido de resfriamento elevou pressão de poros, iniciando liquefação que rompeu o talude em menos de 30 segundos, matando 272 pessoas.",
       "relevancia": "alta",
@@ -173,13 +187,17 @@
     {
       "titulo": "Declarações sobre Lava-Jato",
       "data_evento": "2019-02-26",
-      "data_iso": "2019-02-26T00:00:00.000Z",
+      "data_iso": "2019-02-26T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "rio-de-janeiro",
-        "brasil"
+        "brasil",
+        "P02",
+        "P04",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -199,7 +217,7 @@
     {
       "titulo": "Dias Toffoli instaura, por meio de Portaria nº 69 do Gabinete da Presidência do STF, o Inquérito das Fake News e designa Alexandre de Moraes como seu condutor",
       "data_evento": "2019-03-14",
-      "data_iso": "2019-03-14T00:00:00.000Z",
+      "data_iso": "2019-03-14T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -212,19 +230,21 @@
         "dias-toffoli",
         "alexandre-de-moraes",
         "stf",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "P02",
+        "D04",
+        "D08",
+        "G1"
       ],
-      "descricao": "Ação em 2019/03/14 com violações, envolvidos, fontes e gravidade media",
+      "descricao": "Em 14/03/2019, o presidente do STF, Dias Toffoli, abriu de ofício, pela Portaria nº 69, inquérito para apurar notícias fraudulentas, ameaças e ofensas contra ministros e o tribunal, e designou Alexandre de Moraes como relator, sem sorteio.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://g1.globo.com/politica/noticia/2019/03/14/toffoli-anuncia-inquerito-para-apurar-noticias-fraudulentas-que-ofendam-a-honra-do-stf.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -237,64 +257,33 @@
     {
       "titulo": "Em 14 de março de 2019, o ministro Dias Toffoli abriu o Inquérito das Fake News e o deixou a cargo de Alexandre de Moraes.",
       "data_evento": "2019-03-14",
-      "data_iso": "2019-03-14T00:00:00.000Z",
+      "data_iso": "2019-03-14T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "conjur",
         "toffoli",
-        "fake-news"
+        "fake-news",
+        "P03",
+        "P02",
+        "D04",
+        "D08",
+        "G1"
       ],
-      "descricao": "2019-03-14-conjur-Conjur-Toffoli",
+      "descricao": "O presidente do Supremo Tribunal Federal, ministro Dias Toffoli, anunciou nesta quinta-feira (14/3) a abertura de inquérito para apurar a existência de crime na divulgação de notícias fraudulentas e declarações difamatórias aos ministros. O inquérito será presidido pelo ministro Alexandre de Moraes e correrá sob sigilo. Wilson Dias/Agência BrasilToffoli anuncia abertura de inquérito para apurar ameaças […]",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.conjur.com.br/2019-mar-14/toffoli-abre-inquerito-apurar-ameacas-ministros-tribunal/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
       "fonte_arquivo": "_posts\\lawfare\\2019-03-14-em-14-de-marco-de-2019.md",
       "id": 436
-    },
-    {
-      "titulo": "Dias Toffoli abriu o Inquérito das Fake News.",
-      "data_evento": "2019-03-14",
-      "data_iso": "2019-03-14T00:00:00.000Z",
-      "categoria": "stf",
-      "tags": [
-        "stf",
-        "conjur",
-        "toffoli",
-        "fake-news",
-        "governo-federal",
-        "inquerito"
-      ],
-      "descricao": "Em 14 de março de 2019, o ministro Dias Toffoli abriu o Inquérito das Fake News e o deixou a cargo de Alexandre de Moraes.",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.conjur.com.br/2019-mar-14/toffoli-abre-inquerito-apurar-ameacas-ministros-tribunal/"
-      ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\stf\\2019-03-14-em-14-de-marco-de-2019.md",
-      "id": 437
     },
     {
       "titulo": "Toffoli abre de ofício o INQ 4.781/DF após ofensas de procurador da Lava Jato ao Judiciário",
@@ -305,7 +294,10 @@
         "escandalos",
         "P02",
         "P03",
-        "P10"
+        "P10",
+        "D04",
+        "D08",
+        "G1"
       ],
       "descricao": "O então presidente do STF, Dias Toffoli, instaurou de ofício o Inquérito 4.781/DF em 14/03/2019 (Portaria GP nº 69/2019), com relatoria de Alexandre de Moraes, motivado por manifestações do procurador da República Diogo Castor de Mattos (Operação Lava Jato) consideradas ofensivas ao Judiciário. O escopo original — apurar notícias fraudulentas, ameaças e infrações contra a honorabilidade do STF — antecede em mais de um ano a pandemia e em mais de três anos o ciclo eleitoral de 2022, que posteriormente se tornariam os focos de maior expansão do inquérito.",
       "relevancia": "alta",
@@ -332,14 +324,17 @@
     {
       "titulo": "Almoço com Maia",
       "data_evento": "2019-03-21",
-      "data_iso": "2019-03-21T00:00:00.000Z",
+      "data_iso": "2019-03-21T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "residencia-oficial-de-rodrigo-maia",
         "brasilia",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G3"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -357,15 +352,62 @@
       "id": 438
     },
     {
+      "titulo": "Justiça Federal condena Danilo Gentili a 6 meses e 28 dias de detenção por injúria contra Maria do Rosário; Turma Recursal anula a sentença em 2021",
+      "data_evento": "2019-04-10",
+      "data_iso": "2019-04-10T12:00:00.000Z",
+      "categoria": "justica",
+      "tags": [
+        "justica",
+        "P06",
+        "P06-C",
+        "humor-alvo-penal",
+        "danilo-gentili",
+        "injuria",
+        "liberdade-de-expressao",
+        "D01",
+        "D08",
+        "G4"
+      ],
+      "descricao": "Em 10/04/2019, a juíza federal Maria Isabel do Prado, da 5ª Vara Federal Criminal de São Paulo, condenou o humorista Danilo Gentili a 6 meses e 28 dias de detenção, em regime inicial semiaberto, por injúria contra a deputada federal Maria do Rosário (PT-RS), em ação penal proposta pela parlamentar. O fato: em 2016, Gentili publicou vídeo em que rasga uma notificação extrajudicial da Câmara dos Deputados, enviada a pedido da deputada para retirar mensagens dele do Twitter, esfrega o papel nas partes íntimas e o devolve pelos Correios, dizendo 'eu pago o seu salário. Então eu decido se você cala ou não a boca, nunca o contrário'. Gentili recorreu em liberdade. Pelo mesmo vídeo já havia sido condenado no cível pela Justiça do Rio Grande do Sul (indenização mantida pelo TJ-RS). Em 06/04/2021, a 2ª Turma Recursal do Juizado Especial Federal de São Paulo anulou a sentença por unanimidade, por violação do contraditório, com parecer favorável do MPF.",
+      "relevancia": "alta",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "perseguicao_processual",
+      "fontes": [
+        "https://www.oliberal.com/justica-condena-danilo-gentili-por-injuria-contra-deputada-federal-1.112436",
+        "https://www.metropoles.com/brasil/danilo-gentili-e-condenado-a-6-meses-em-caso-contra-maria-do-rosario",
+        "https://www.conjur.com.br/?p=432003",
+        "https://www.gazetadopovo.com.br/vida-e-cidadania/justica-anula-condenacao-danilo-gentili-processo-movido-pela-deputada-maria-do-rosario/"
+      ],
+      "pessoas_envolvidas": [
+        "Danilo Gentili (Réu; humorista e apresentador)",
+        "Maria do Rosário (Querelante; deputada federal)",
+        "Maria Isabel do Prado (Juíza federal sentenciante)"
+      ],
+      "instituicoes_envolvidas": [
+        "Justiça Federal de São Paulo",
+        "Turmas Recursais do JEF da 3ª Região",
+        "Câmara dos Deputados",
+        "MPF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\justica\\2019-04-10-justica-federal-condena-danilo-gentili-a-6-meses-e-28-dias-de-detencao-por-injuria-contra-.md",
+      "id": 2074
+    },
+    {
       "titulo": "O amigo do amigo de meu pai.",
       "data_evento": "2019-04-11",
-      "data_iso": "2019-04-11T00:00:00.000Z",
+      "data_iso": "2019-04-11T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "odebrecht",
         "toffoli",
-        "lava-jato"
+        "lava-jato",
+        "sem-padrao",
+        "D12",
+        "G3"
       ],
       "descricao": "2019-04-11-crusoe-Odebrecht-Toffoli",
       "relevancia": "media",
@@ -374,11 +416,7 @@
       "fontes": [
         "https://crusoe.uol.com.br/edicoes/50/o-amigo-do-amigo-de-meu-pai/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -389,13 +427,16 @@
     {
       "titulo": "O amigo do amigo de meu pai.",
       "data_evento": "2019-04-11",
-      "data_iso": "2019-04-11T00:00:00.000Z",
+      "data_iso": "2019-04-11T00:00:00Z",
       "categoria": "stf",
       "tags": [
         "stf",
         "odebrecht",
         "toffoli",
-        "lava-jato"
+        "lava-jato",
+        "sem-padrao",
+        "D12",
+        "G3"
       ],
       "descricao": "O amigo do amigo de meu pai. publicação 2019-04-11, veículo crusoe. Temas: Odebrecht, Toffoli, Lava Jato.",
       "relevancia": "media",
@@ -404,11 +445,7 @@
       "fontes": [
         "https://crusoe.uol.com.br/edicoes/50/o-amigo-do-amigo-de-meu-pai/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -419,7 +456,7 @@
     {
       "titulo": "Censura a reportagem da Crusoé ligando Toffoli à Odebrecht por citar Amigo do amigo do meu pai",
       "data_evento": "2019-04-15",
-      "data_iso": "2019-04-15T00:00:00.000Z",
+      "data_iso": "2019-04-15T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -431,7 +468,10 @@
         "alexandre-de-moraes",
         "revista-crusoe",
         "dias-toffoli",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "D01",
+        "G3"
       ],
       "descricao": "Ação em 2019/04/15 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -440,10 +480,7 @@
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2019/04/ministro-do-stf-censura-sites-e-manda-tirar-do-ar-reportagem-sobre-toffoli.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -456,7 +493,7 @@
     {
       "titulo": "Buscas e bloqueio de redes sociais no Inquérito das Fake News contra candidatos e internautas que criticaram o STF",
       "data_evento": "2019-04-16",
-      "data_iso": "2019-04-16T00:00:00.000Z",
+      "data_iso": "2019-04-16T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -466,19 +503,20 @@
         "separacao-de-poderes",
         "alexandre-de-moraes",
         "candidatos-e-internautas",
-        "gravidade-alta"
+        "gravidade-alta",
+        "P03",
+        "D01",
+        "D08",
+        "G2"
       ],
-      "descricao": "Ação em 2019/04/16 com violações, envolvidos, fontes e gravidade alta",
+      "descricao": "Ação foi determinada em inquérito que apura fake news, ameaças e ofensas contra ministros",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2019/04/alexandre-de-moraes-manda-bloquear-redes-sociais-de-7-suspeitos-de-atacar-o-stf.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -491,26 +529,26 @@
     {
       "titulo": "Em 16 de abril de 2019, o ministro Alexandre de Moraes contrariou Raquel Dodge e manteve o inquérito das Fake News.",
       "data_evento": "2019-04-16",
-      "data_iso": "2019-04-16T00:00:00.000Z",
+      "data_iso": "2019-04-16T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "alexandre-de-moraes",
         "governo-federal",
-        "fake-news"
+        "fake-news",
+        "P03",
+        "D04",
+        "D08",
+        "G2"
       ],
-      "descricao": "2019-04-16-dcomercio-Alexandre Moraes-Governo Federal",
+      "descricao": "Ministro Alexandre de Moraes negou arquivar o inquérito que investiga supostas fake news contra membros da Corte, como determinou a procuradora-geral Raquel Dodge",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://dcomercio.com.br/categoria/brasil/stf-confronta-decisao-de-dodge"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -521,49 +559,18 @@
       "id": 443
     },
     {
-      "titulo": "Em 16 de abril de 2019, o ministro Alexandre de Moraes contrariou Raquel Dodge e manteve o inquérito das Fake News.",
+      "titulo": "Ministro do STF manda bloquear redes sociais de general e outros investigados: ´Subversão da ordem´. Determinação de Alexandre de Moraes leva em conta ´graves ofensas´ ao Supremo.",
       "data_evento": "2019-04-16",
-      "data_iso": "2019-04-16T00:00:00.000Z",
-      "categoria": "stf",
-      "tags": [
-        "stf",
-        "alexandre-de-moraes",
-        "governo-federal",
-        "fake-news",
-        "contrariou",
-        "inquerito"
-      ],
-      "descricao": "Em 16 de abril de 2019, o ministro Alexandre de Moraes contrariou Raquel Dodge e manteve o inquérito das Fake News. publicação 2019-04-16, veículo…",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://dcomercio.com.br/categoria/brasil/stf-confronta-decisao-de-dodge"
-      ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\stf\\2019-04-16-em-16-de-abril-de-2019.md",
-      "id": 444
-    },
-    {
-      "titulo": ">",
-      "data_evento": "2019-04-16",
-      "data_iso": "2019-04-16T00:00:00.000Z",
+      "data_iso": "2019-04-16T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "alexandre-de-moraes",
         "extrapola",
-        "abuso-de-autoridade"
+        "abuso-de-autoridade",
+        "P03",
+        "D00",
+        "G3"
       ],
       "descricao": "2019-04-16-oglobo-Alexandre Moraes-Extrapola",
       "relevancia": "media",
@@ -572,11 +579,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/ministro-do-stf-manda-bloquear-redes-sociais-de-general-outros-investigados-subversao-da-ordem-23603050"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -587,43 +590,9 @@
       "id": 445
     },
     {
-      "titulo": "Ministro do STF manda bloquear redes sociais.",
-      "data_evento": "2019-04-16",
-      "data_iso": "2019-04-16T00:00:00.000Z",
-      "categoria": "stf",
-      "tags": [
-        "stf",
-        "alexandre-de-moraes",
-        "extrapola",
-        "abuso-de-autoridade",
-        "eleicoes",
-        "bloqueio"
-      ],
-      "descricao": "Ministro do STF manda bloquear redes sociais. publicação 2019-04-16, veículo oglobo. Temas: Alexandre Moraes, Extrapola, Abuso de Autoridade, Eleições.",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://oglobo.globo.com/politica/ministro-do-stf-manda-bloquear-redes-sociais-de-general-outros-investigados-subversao-da-ordem-23603050"
-      ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\stf\\2019-04-16-ministro-do-stf-manda-bloquear-redes-sociais-de-general-e-outros-investigados-subversao-da-ordem.md",
-      "id": 446
-    },
-    {
       "titulo": "PGR promove o arquivamento do Inquérito nos autos; Moraes ignora a jurisprudência do STF e rejeita o arquivamento",
       "data_evento": "2019-04-16",
-      "data_iso": "2019-04-16T00:00:00.000Z",
+      "data_iso": "2019-04-16T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -635,19 +604,20 @@
         "proibicao-de-juiz-de-excecao",
         "alexandre-de-moraes",
         "pgr",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "D04",
+        "D08",
+        "G2"
       ],
-      "descricao": "Ação em 2019/04/16 com violações, envolvidos, fontes e gravidade media",
+      "descricao": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal, negou o arquivamento do inquérito que apura ameaças e ofensas contra ministros e o tribunal. Nesta terça-feira (16/4), a procuradora-geral da República, Raquel Dodge, enviou manifestação ao relator \"promovendo o arquivamento\" da investigação. De acordo com o ministro, o pedido foi genérico. Nelson Jr. / SCO STFNão […]",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.conjur.com.br/2019-abr-16/alexandre-rejeita-arquivamento-inquerito-ameacas-stf/"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF",
         "PGR"
@@ -661,12 +631,15 @@
     {
       "titulo": "Stf Licita Lagostas",
       "data_evento": "2019-04-26",
-      "data_iso": "2019-04-26T00:00:00.000Z",
+      "data_iso": "2019-04-26T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "refeicoes-luxo",
-        "licitacao"
+        "licitacao",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2019-04-26-Brasília, DF-judiciario-alimentacao",
       "relevancia": "media",
@@ -683,17 +656,23 @@
       "valor_envolvido": "R$ 1,1 mi",
       "prioridade": 2,
       "fonte_arquivo": "_posts\\extravagancia\\2019-04-26-stf-licita-lagostas.md",
-      "id": 448
+      "id": 448,
+      "connections": [
+        "id_449"
+      ]
     },
     {
       "titulo": "Stf Licita Vinhos Premiados",
       "data_evento": "2019-04-26",
-      "data_iso": "2019-04-26T00:00:00.000Z",
+      "data_iso": "2019-04-26T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "bebidas-luxo",
-        "licitacao"
+        "licitacao",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2019-04-26-Brasília, DF-judiciario-alimentacao",
       "relevancia": "media",
@@ -710,18 +689,25 @@
       "valor_envolvido": "R$ 1,1 mi",
       "prioridade": 2,
       "fonte_arquivo": "_posts\\extravagancia\\2019-04-26-stf-licita-vinhos-premiados.md",
-      "id": 449
+      "id": 449,
+      "connections": [
+        "id_448"
+      ]
     },
     {
       "titulo": "Operação Disfarces de Mamom (Banco Paulista)",
       "data_evento": "2019-05-08",
-      "data_iso": "2019-05-08T00:00:00.000Z",
+      "data_iso": "2019-05-08T00:00:00Z",
       "categoria": "bancos",
       "tags": [
         "bancos",
         "corrupcao-financeira",
         "financeiro",
-        "sp-nacional"
+        "sp-nacional",
+        "P10",
+        "D05",
+        "D07",
+        "G2"
       ],
       "descricao": "Lavagem de aproximadamente R$ 48 milhões via contratos falsos entre Odebrecht e empresa financeira.",
       "relevancia": "media",
@@ -730,9 +716,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "PF"
       ],
@@ -745,13 +729,16 @@
     {
       "titulo": "Corte no orçamento de universidades será julgado por Plenário do STF.",
       "data_evento": "2019-05-10",
-      "data_iso": "2019-05-10T00:00:00.000Z",
+      "data_iso": "2019-05-10T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "celso-de-mello",
         "governo-federal",
-        "pdt"
+        "pdt",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2019-05-10-diariodonordeste-Celso de Mello-Governo Federal",
       "relevancia": "media",
@@ -760,11 +747,7 @@
       "fontes": [
         "https://diariodonordeste.verdesmares.com.br/ultima-hora/pais/corte-no-orcamento-de-universidades-sera-julgado-por-plenario-do-stf-1.2097921?page=8"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -777,13 +760,16 @@
     {
       "titulo": "Corte no orçamento de universidades será julgado por Plenário do STF.",
       "data_evento": "2019-05-10",
-      "data_iso": "2019-05-10T00:00:00.000Z",
+      "data_iso": "2019-05-10T00:00:00Z",
       "categoria": "stf",
       "tags": [
         "stf",
         "celso-de-mello",
         "governo-federal",
-        "pdt"
+        "pdt",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "Corte no orçamento de universidades será julgado por Plenário do STF. publicação 2019-05-10, veículo diariodonordeste. Temas: Celso de Mello, Governo…",
       "relevancia": "media",
@@ -792,11 +778,7 @@
       "fontes": [
         "https://diariodonordeste.verdesmares.com.br/ultima-hora/pais/corte-no-orcamento-de-universidades-sera-julgado-por-plenario-do-stf-1.2097921?page=8"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -809,13 +791,16 @@
     {
       "titulo": "Em 10 de maio de 2019, a ministra Rosa Weber deu cinco dias para Bolsonaro explicar o decreto que facilitou o porte de armas.",
       "data_evento": "2019-05-10",
-      "data_iso": "2019-05-10T00:00:00.000Z",
+      "data_iso": "2019-05-10T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "rosa-weber",
         "governo-federal",
-        "explicar"
+        "explicar",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2019-05-10-g1-Rosa Weber-Governo Federal",
       "relevancia": "media",
@@ -824,11 +809,7 @@
       "fontes": [
         "https://g1.globo.com/politica/noticia/2019/05/10/rosa-weber-da-cinco-dias-para-bolsonaro-explicar-decreto-que-facilitou-porte-de-armas.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -837,47 +818,17 @@
       "id": 453
     },
     {
-      "titulo": "Em 10 de maio de 2019, a ministra Rosa Weber deu cinco dias para Bolsonaro explicar o decreto que facilitou o porte de armas.",
-      "data_evento": "2019-05-10",
-      "data_iso": "2019-05-10T00:00:00.000Z",
-      "categoria": "stf",
-      "tags": [
-        "stf",
-        "rosa-weber",
-        "governo-federal",
-        "explicar",
-        "decreto",
-        "prazo",
-        "bolsonaro"
-      ],
-      "descricao": "Rosa Weber deu prazo a Bolsonaro para explicar decreto sobre porte de armas. Registro de 10/05/2019 no g1, com repercussão no STF e no governo federal.",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://g1.globo.com/politica/noticia/2019/05/10/rosa-weber-da-cinco-dias-para-bolsonaro-explicar-decreto-que-facilitou-porte-de-armas.ghtml"
-      ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\stf\\2019-05-10-em-10-de-maio-de-2019.md",
-      "id": 454
-    },
-    {
       "titulo": "Gastos Com Padaria No Rj",
       "data_evento": "2019-06-01",
-      "data_iso": "2019-06-01T00:00:00.000Z",
+      "data_iso": "2019-06-01T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "cartao-corporativo",
-        "padaria"
+        "padaria",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2019-06-01-Rio de Janeiro, RJ-executivo-alimentacao",
       "relevancia": "media",
@@ -897,25 +848,24 @@
     {
       "titulo": "Em 12 de junho de 2019, após ação do PT, o STF formou maioria e cancelou a Extinção de Conselhos promovida pelo Governo Bolsonaro.",
       "data_evento": "2019-06-12",
-      "data_iso": "2019-06-12T00:00:00.000Z",
+      "data_iso": "2019-06-12T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
-        "extinsao"
+        "extinsao",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2019-06-12-conjur-Governo Federal-Extinsão",
+      "descricao": "O plenário do Supremo Tribunal Federal retomou, em sessão desta quarta-feira (12/6), a análise da Ação Direta de Inconstitucionalidade que questiona dispositivos do Decreto 9.759/2019, assinado pelo presidente da República, Jair Bolsonaro, que extinguiu conselhos da administração pública federal. Rosinei Coutinho/SCO/STFRosinei Coutinho/SCO/STFSTF retoma julgamento sobre decreto que extingue conselhos.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.conjur.com.br/2019-jun-12/stf-forma-maioria-derrubar-decreto-extingue-conselhos"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -926,96 +876,33 @@
       "id": 456
     },
     {
-      "titulo": "Em 12 de junho de 2019, após ação do PT, o STF formou maioria e cancelou a Extinção de Conselhos promovida pelo Governo Bolsonaro.",
-      "data_evento": "2019-06-12",
-      "data_iso": "2019-06-12T00:00:00.000Z",
-      "categoria": "stf",
-      "tags": [
-        "stf",
-        "governo-federal",
-        "extinsao"
-      ],
-      "descricao": "Em 12 de junho de 2019, após ação do PT, o STF formou maioria e cancelou a Extinção de Conselhos promovida pelo Governo . publicação 2019-06-12, veículo…",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.conjur.com.br/2019-jun-12/stf-forma-maioria-derrubar-decreto-extingue-conselhos"
-      ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\stf\\2019-06-12-em-12-de-junho-de-2019.md",
-      "id": 457
-    },
-    {
       "titulo": "Em 24 de junho de 2019, o ministro Barroso suspendeu MP de Bolsonaro que transferia a demarcação de terras da FUNAI para o Ministério da Agricultura.",
       "data_evento": "2019-06-24",
-      "data_iso": "2019-06-24T00:00:00.000Z",
+      "data_iso": "2019-06-24T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "barroso",
         "governo-federal",
-        "funai"
+        "funai",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2019-06-24-veja-Barroso-Governo Federal",
+      "descricao": "Barroso suspende MP de Bolsonaro sobre demarcação de terras indígenas. Liminar foi concedida em ações movidas por Rede, PT e PDT; presidente havia revertido decisão do Congresso de devolver prerrogativa à pasta da Justiça.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://veja.abril.com.br/politica/barroso-suspende-mp-de-bolsonaro-sobre-demarcacao-de-terras-indigenas/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
       "fonte_arquivo": "_posts\\lawfare\\2019-06-24-em-24-de-junho-de-2019.md",
       "id": 458
-    },
-    {
-      "titulo": "Em 24 de junho de 2019, Barroso suspende MP de Bolsonaro sobre demarcação de terras indígenas.",
-      "data_evento": "2019-06-24",
-      "data_iso": "2019-06-24T00:00:00.000Z",
-      "categoria": "stf",
-      "tags": [
-        "stf",
-        "barroso",
-        "governo-federal",
-        "funai",
-        "demarcacao"
-      ],
-      "descricao": "Em 24 de junho de 2019, Barroso suspende MP de Bolsonaro sobre demarcação de terras indígenas. publicação 2019-06-24, veículo veja. Temas: Barroso, Governo…",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://veja.abril.com.br/politica/barroso-suspende-mp-de-bolsonaro-sobre-demarcacao-de-terras-indigenas/"
-      ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\stf\\2019-06-24-em-24-de-junho-de-2019.md",
-      "id": 459
     },
     {
       "titulo": "Vice-presidente Mourão declara que Brasil não restringirá a Huawei no 5G, desafiando pressão dos EUA",
@@ -1027,7 +914,9 @@
         "P04b",
         "dragao-onca",
         "china",
-        "soberania"
+        "soberania",
+        "D02",
+        "G0"
       ],
       "descricao": "Já no governo Bolsonaro — eleito com retórica de campanha crítica à China —, o vice-presidente Hamilton Mourão declara publicamente que o país não vai impedir a Huawei de atuar na futura rede 5G brasileira, contrariando pressão direta do governo Trump.",
       "relevancia": "alta",
@@ -1057,7 +946,10 @@
       "tags": [
         "operacoes",
         "P08",
-        "operacao-rejeito"
+        "operacao-rejeito",
+        "D00",
+        "D05",
+        "G3"
       ],
       "descricao": "PF identifica empresas que simulavam obras de terraplanagem em terrenos urbanos de Nova Lima enquanto extraíam ilegalmente minério de ferro para revenda a siderúrgicas. Mesmo estratagema replicado em mai/2021 e confirmado no 3º manuscrito apreendido em 2025.",
       "relevancia": "alta",
@@ -1078,15 +970,59 @@
       "id": 1552
     },
     {
+      "titulo": "Missão de Renan Filho à China: GSPak anuncia fábrica de R$ 187 mi e governador fala em 'criar uma comunidade chinesa em Alagoas'",
+      "data_evento": "2019-07-22",
+      "data_iso": "2019-07-22T12:00:00.000Z",
+      "categoria": "dragao-onca",
+      "tags": [
+        "dragao-onca",
+        "alagoas",
+        "P05",
+        "D02",
+        "G3"
+      ],
+      "descricao": "No 'Alagoas Business Summit', realizado em Pequim (22/07) e Xangai (25/07) durante missão oficial de cinco dias, a fabricante chinesa de embalagens longa-vida GSPak anuncia fábrica de R$ 187 mi no polo de Marechal Deodoro/Rio Largo, com cerca de 400 empregos, e pede ao estado incentivo locacional (terreno cedido a preço simbólico). O governo anuncia ainda ampliação da planta da ZTT (fibra óptica, presente em Marechal Deodoro desde 2015) e tratativas com GDH Supertime Malting e CPIC. O governador Renan Filho declara que a ideia é 'criar uma grande comunidade chinesa em Alagoas'.",
+      "relevancia": "alta",
+      "impacto_diplomatico": "Anúncios de intenção; instalação efetiva da GSPak não verificada nas fontes.",
+      "tipo_escandalo": "mecanismo_sistemico",
+      "fontes": [
+        "https://www.tnh1.com.br/noticia/nid/grupo-chines-anuncia-investimento-em-alagoas/",
+        "https://www.tnh1.com.br/noticia/nid/mais-duas-empresas-chinesas-estudam-investir-em-alagoas/",
+        "https://www.tribunadosertao.com.br/blogs/kleverson-levy/2019/07/22/142336-missao-china-esperar-que-equipe-de-rf-traga-bons-resultados-para-alagoas"
+      ],
+      "pessoas_envolvidas": [
+        "Renan Filho"
+      ],
+      "instituicoes_envolvidas": [
+        "Governo de Alagoas",
+        "GSPak",
+        "ZTT",
+        "GDH Supertime Malting",
+        "CPIC"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\dragao-onca\\2019-07-22-id2151-missao-de-renan-filho-a-china-gspak-anuncia-fabrica-de-r-187-mi-e-governador-fal.md",
+      "id": 2151,
+      "connections": [
+        "id_2152",
+        "id_2153"
+      ],
+      "lacuna_investigativa": "Se a fábrica da GSPak foi construída e se o terreno foi de fato cedido a preço simbólico. Custo da missão: blog regional afirma que superou meio milhão de reais (ev-alleged, sem documento público localizado)."
+    },
+    {
       "titulo": "Operação Spoofing",
       "data_evento": "2019-07-23",
-      "data_iso": "2019-07-23T00:00:00.000Z",
+      "data_iso": "2019-07-23T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "cibercrime",
-        "cibercrime",
-        "vazamento-dados"
+        "vazamento-dados",
+        "sem-padrao",
+        "D09",
+        "G3"
       ],
       "descricao": "2019-07-23-Araraquara, SP-cibercrime-vazamento dados",
       "relevancia": "media",
@@ -1107,26 +1043,25 @@
     {
       "titulo": "Em 30 de julho de 2019, o ministro Dias Toffoli proibiu o Governo Federal de bloquear verbas de Goiás em cobrança de dívidas do estado para com a União.",
       "data_evento": "2019-07-30",
-      "data_iso": "2019-07-30T00:00:00.000Z",
+      "data_iso": "2019-07-30T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "toffoli",
         "governo-federal",
-        "dividas"
+        "dividas",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2019-07-30-podergoias-Toffoli-Governo Federal",
+      "descricao": "Dias Toffoli proíbe Bolsonaro de bloquear verbas de Goiás e dá prazo de 5 dias para Caiado apresentar solução. Ministro do STF diz que Caiado fundamenta sua argumentação, essencialmente, na expectativa de adesão ao Regime de Recuperação Fiscal.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.podergoias.com.br/materia/989/dias-toffoli-proibe-bolsonaro-de-bloquear-verbas-de-goias-e-da-prazo-de-5-dias-para-caiado-apresentar-solucao"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1137,13 +1072,16 @@
     {
       "titulo": "Em 1º de agosto de 2019, o ministro Barroso deu prazo de 15 dias para Bolsonaro explicar sua fala sobre o pai de Felipe Santa Cruz, presidente da OAB.",
       "data_evento": "2019-08-01",
-      "data_iso": "2019-08-01T00:00:00.000Z",
+      "data_iso": "2019-08-01T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "oab",
-        "barroso"
+        "barroso",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2019-08-01-poder360-Governo Federal-OAB",
       "relevancia": "media",
@@ -1152,11 +1090,7 @@
       "fontes": [
         "https://www.poder360.com.br/justica/barroso-da-15-dias-para-bolsonaro-explicar-caso-queira-fala-sobre-pai-de-presidente-da-oab/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1167,12 +1101,15 @@
     {
       "titulo": "Soltura De Odemir Francisco Dos Santos",
       "data_evento": "2019-08-01",
-      "data_iso": "2019-08-01T00:00:00.000Z",
+      "data_iso": "2019-08-01T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
         "cupula-pcc",
-        "segundo-escalao"
+        "segundo-escalao",
+        "P03",
+        "D07",
+        "G3"
       ],
       "descricao": "2019-08-01-Brasil-PCC-Lavagem Dinheiro",
       "relevancia": "media",
@@ -1182,14 +1119,7 @@
         "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2019/10/23/marco-aurelio-determina-soltura-de-suspeito-de-comandar-o-pcc-em-sc.htm",
         "https://www.gazetadopovo.com.br/ideias/seis-traficantes-pcc-soltos-justica-brasileira/"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1207,7 +1137,10 @@
       "tags": [
         "stf",
         "P02",
-        "P05"
+        "P05",
+        "D04",
+        "D05",
+        "G2"
       ],
       "descricao": "Alexandre de Moraes, relator do INQ 4.781, determinou a suspensão imediata de todos os procedimentos investigatórios instaurados pela Receita Federal com base na Nota Copes nº 48/2018, que alcançava 133 contribuintes — entre eles ministros do STF e cônjuges, incluindo Roberta Rangel, esposa do então presidente da Corte, Dias Toffoli. A decisão também determinou o afastamento cautelar de dois auditores fiscais (Wilson Nelson da Silva e Luciano Francisco Castro) sob acusação de quebra indevida de sigilo. Fundamentação citada: 'graves indícios de ilegalidade no direcionamento das apurações em andamento'.",
       "relevancia": "alta",
@@ -1236,13 +1169,16 @@
     {
       "titulo": "Em 05 de agosto de 2019, a ministra Rosa Weber deu prazo de 15 dias para Bolsonaro explicar declarações sobre Dilma Rousseff.",
       "data_evento": "2019-08-05",
-      "data_iso": "2019-08-05T00:00:00.000Z",
+      "data_iso": "2019-08-05T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "rosa-weber",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2019-08-05-veja-Governo Federal-Rosa Weber",
       "relevancia": "media",
@@ -1251,11 +1187,7 @@
       "fontes": [
         "https://veja.abril.com.br/politica/stf-da-15-dias-para-bolsonaro-explicar-declaracoes-sobre-dilma/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1275,7 +1207,9 @@
         "P10",
         "dragao-onca",
         "china",
-        "soberania"
+        "soberania",
+        "D02",
+        "G0"
       ],
       "descricao": "Governo de São Paulo abre escritório de representação comercial em Xangai e anuncia acordos genéricos de cooperação, incluindo transferência de tecnologia entre o Instituto Butantan e a Sinovac Biotech — sem qualquer menção a vacina contra coronavírus, doença ainda inexistente como problema de saúde pública global.",
       "relevancia": "alta",
@@ -1300,15 +1234,60 @@
       "id": 1648
     },
     {
+      "titulo": "State Grid conclui o linhão Xingu–Rio (2.539 km), maior da América Latina, ligando Belo Monte (PA) a Paracambi (RJ)",
+      "data_evento": "2019-08-23",
+      "data_iso": "2019-08-23T12:00:00.000Z",
+      "categoria": "dragao-onca",
+      "tags": [
+        "dragao-onca",
+        "para",
+        "P10",
+        "D02",
+        "G2"
+      ],
+      "descricao": "A Xingu Rio Transmissora de Energia (XRTE), subsidiária integral da State Grid, conclui testes do segundo linhão de Belo Monte em ultra-alta tensão (UHVDC), com 2.539 km atravessando 5 estados e 81 cidades até Paracambi (RJ), antecipando a operação em cerca de quatro meses. O empreendimento é enquadrado pela China na Iniciativa Cinturão e Rota. Em outubro de 2019, em visita à China, o presidente Jair Bolsonaro entregou à State Grid o termo de liberação da operação. A State Grid já soma mais de 16 mil km de linhas no Brasil.",
+      "relevancia": "alta",
+      "impacto_diplomatico": "Os dois circuitos de escoamento de Belo Monte passam a ter a State Grid como controladora ou majoritária.",
+      "tipo_escandalo": "mecanismo_sistemico",
+      "fontes": [
+        "https://www.moneytimes.com.br/chinesa-state-grid-conclui-testes-de-linhao-de-transmissao-da-usina-de-belo-monte/",
+        "https://www.nsenergybusiness.com/?p=245226",
+        "https://ihu.unisinos.br/78-noticias/594059-a-china-no-brasil",
+        "https://licenciamento.ibama.gov.br/LinhadeTransmissao/Sistema%20de%20Transmiss%C3%A3o%20Xingu%20Rio/RIMA/RIMA_xingu-rio_web.pdf"
+      ],
+      "pessoas_envolvidas": [
+        "Jair Bolsonaro"
+      ],
+      "instituicoes_envolvidas": [
+        "State Grid Corporation of China",
+        "Xingu Rio Transmissora (XRTE)",
+        "Aneel"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\dragao-onca\\2019-08-23-id2143-state-grid-conclui-o-linhao-xingurio-2539-km-maior-da-america-latina-ligando-bel.md",
+      "id": 2143,
+      "connections": [
+        "id_2142",
+        "id_1647"
+      ],
+      "analise": "ev-inference: simetria obrigatória — o mesmo governo cuja base acusava a China de espionagem via 5G (id_1651) entrega pessoalmente à estatal chinesa a liberação do maior linhão do país. A relação estrutural com o capital chinês atravessa governos de campos opostos (tese central do corpus)."
+    },
+    {
       "titulo": "Entrevista ao Correio Braziliense",
       "data_evento": "2019-09-03",
-      "data_iso": "2019-09-03T00:00:00.000Z",
+      "data_iso": "2019-09-03T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "brasilia",
-        "brasil"
+        "brasil",
+        "P02",
+        "P04",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -1328,13 +1307,16 @@
     {
       "titulo": "Programa de entrevistas UOL e Folha",
       "data_evento": "2019-09-14",
-      "data_iso": "2019-09-14T00:00:00.000Z",
+      "data_iso": "2019-09-14T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "brasilia",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -1354,13 +1336,16 @@
     {
       "titulo": "Entrevista a Folha e UOL",
       "data_evento": "2019-09-15",
-      "data_iso": "2019-09-15T00:00:00.000Z",
+      "data_iso": "2019-09-15T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "brasilia",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -1380,7 +1365,7 @@
     {
       "titulo": "Busca e apreensão contra ex-PGR Rodrigo Janot",
       "data_evento": "2019-09-27",
-      "data_iso": "2019-09-27T00:00:00.000Z",
+      "data_iso": "2019-09-27T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -1390,7 +1375,11 @@
         "separacao-de-poderes",
         "alexandre-de-moraes",
         "rodrigo-janot",
-        "gravidade-alta"
+        "gravidade-alta",
+        "P03",
+        "P02",
+        "D08",
+        "G2"
       ],
       "descricao": "Ação em 2019/09/27 com violações, envolvidos, fontes e gravidade alta",
       "relevancia": "media",
@@ -1399,10 +1388,7 @@
       "fontes": [
         "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=424894"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF",
         "PGR"
@@ -1414,15 +1400,19 @@
       "id": 468
     },
     {
-      "titulo": ">",
+      "titulo": "Em 28 de outubro de 2019, Gilmar Mendes e a Lava Jato: “Deu-se poder para gente muito chinfrim, mequetrefe”.",
       "data_evento": "2019-09-28",
-      "data_iso": "2019-09-28T00:00:00.000Z",
+      "data_iso": "2019-09-28T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "gilmar-mendes",
         "lava-jato",
-        "sergio-moro"
+        "sergio-moro",
+        "P02",
+        "P04",
+        "D12",
+        "G4"
       ],
       "descricao": "2019-09-28-elpais-Gilmar Mendes-Lava Jato",
       "relevancia": "media",
@@ -1431,11 +1421,7 @@
       "fontes": [
         "https://brasil.elpais.com/brasil/2020-08-01/pressionado-por-stf-facebook-bloqueia-globalmente-contas-de-apoiadores-de-bolsonaro.html?ssm=TW_CC"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1448,12 +1434,16 @@
     {
       "titulo": "Laranja do PSL",
       "data_evento": "2019-10-01",
-      "data_iso": "2019-10-01T00:00:00.000Z",
+      "data_iso": "2019-10-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-bolsonaro",
-        "2019"
+        "2019",
+        "P05",
+        "D11",
+        "D05",
+        "G2"
       ],
       "descricao": "Uso de candidaturas laranjas para desvio de fundos eleitorais.",
       "relevancia": "media",
@@ -1461,12 +1451,10 @@
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://mst.org.br/2022/10/06/17-escandalos-de-corrupcao-do-governo-bolsonaro/",
-        "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2022/06/22/governo-bolsonaro-acumula-escandalos-de-corrupcao-confira-os-principais.htm",
+        "http://web.archive.org/web/20260507213706/https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2022/06/22/governo-bolsonaro-acumula-escandalos-de-corrupcao-confira-os-principais.htm",
         "https://www.cartacapital.com.br/politica/governo-bolsonaro-acumula-escandalos-de-corrupcao-confira-os-principais/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1484,7 +1472,9 @@
         "china",
         "parana",
         "porto",
-        "P05"
+        "sem-padrao",
+        "D02",
+        "G4"
       ],
       "descricao": "O governador Carlos Massa Ratinho Júnior inaugura as obras de ampliação do Terminal de Contêineres de Paranaguá (TCP), elevando a capacidade em 66% (1,5mi para 2,5mi TEUs/ano). Investimento de R$550 milhões, com outros R$548 milhões contratualmente previstos até 2048. Cerimônia conta com presença da ministra-conselheira de Comércio da China, Shao Yingjun, do vice-presidente do China Merchants Group, Deng Renjie, e do diretor da China Merchants Ports, Bai Jing Tao — estabelecendo relação direta e pessoal entre o governador e a estatal chinesa.",
       "relevancia": "media",
@@ -1506,7 +1496,7 @@
       "pais": "Brasil",
       "valor_envolvido": "R$ 550 milhões (+ R$548mi contratados até 2048)",
       "prioridade": 2,
-      "fonte_arquivo": "_posts\\dragao-onca\\2019-10-10-id1732-ratinho-inaugura-expansao-tcp.md",
+      "fonte_arquivo": "_posts\\dragao-onca\\2019-10-10-id1732-ratinho-jr-inaugura-expansao-do-tcp-ao-lado-de-autoridades-chinesas.md",
       "id": 1732,
       "connections": [
         "id_1731",
@@ -1517,25 +1507,24 @@
     {
       "titulo": "Em 21 de outubro de 2019, o ministro Gilmar Mendes suspendeu a medida provisória que dispensava publicação de editais na grande imprensa.",
       "data_evento": "2019-10-21",
-      "data_iso": "2019-10-21T00:00:00.000Z",
+      "data_iso": "2019-10-21T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
-        "gilmar-mendes"
+        "gilmar-mendes",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2019-10-21-senado-Governo Federal-Gilmar Mendes",
+      "descricao": "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), suspendeu a eficácia da Medida Provisória (MP) 896/2019 , que dispensa os órgãos da administração pública de publicar editais de licitação, tomadas de preços, concursos e leilões em jornais de grande circulação. A decisão foi tomada no exame de uma medida cautelar na Ação Direta de Inconstitucionalidade (ADI 6229), na sexta-feira (18).",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www12.senado.leg.br/noticias/materias/2019/10/21/gilmar-mendes-suspende-mp-que-dispensa-publicacao-de-editais-na-grande-imprensa"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "Senado"
       ],
@@ -1552,14 +1541,19 @@
       "categoria": "stf",
       "tags": [
         "stf",
-        "P01"
+        "P01",
+        "D07",
+        "D08",
+        "G1"
       ],
       "descricao": "Por 6 votos a 5, o plenário do STF julgou as ADCs 43, 44 e 54 e declarou inconstitucional a execução provisória da pena antes do trânsito em julgado, revertendo jurisprudência própria fixada em 2016 (HC 126.292). Voto decisivo: Dias Toffoli, então presidente. Votaram pela inconstitucionalidade da prisão antecipada: Toffoli, Marco Aurélio Mello (relator), Rosa Weber, Ricardo Lewandowski, Gilmar Mendes e Celso de Mello. Votaram contra: Alexandre de Moraes, Edson Fachin, Luís Roberto Barroso, Luiz Fux e Cármen Lúcia. Impacto estimado pelo CNJ à época: cerca de 5 mil presos, incluindo condenados da Operação Lava Jato.",
       "relevancia": "alta",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "chokepoint_judicial",
       "fontes": [
-        "N/A"
+        "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=429359",
+        "https://www.cnj.jus.br/nota-sobre-julgamento-das-adcs-43-44-e-54-pelo-stf/",
+        "https://www.migalhas.com.br/quentes/314723/stf-volta-a-proibir-prisao-em-2--instancia--placar-foi-6-a-5"
       ],
       "pessoas_envolvidas": [
         "Dias Toffoli (Presidente do STF — voto decisivo pela inconstitucionalidade)",
@@ -1581,11 +1575,13 @@
       "categoria": "dragao-onca",
       "tags": [
         "bancos",
-        "P05",
         "P10",
         "dragao-onca",
         "china",
-        "soberania"
+        "soberania",
+        "D02",
+        "D05",
+        "G3"
       ],
       "descricao": "Governador Helder Barbalho assina em Brasília protocolo de intenções para estudos de viabilidade da Ferrovia do Pará com a China Communications Construction Company (CCCC) e a Concremat, ligando Marabá a Barcarena (492km). Primeira etapa prevista até 2026. Traçado cruza 23 municípios, incluindo territórios tradicionais, agroextrativistas e quilombolas não consultados previamente.",
       "relevancia": "alta",
@@ -1613,7 +1609,7 @@
     {
       "titulo": "Operação Faroeste - Fase Inicial",
       "data_evento": "2019-11-19",
-      "data_iso": "2019-11-19T00:00:00.000Z",
+      "data_iso": "2019-11-19T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
@@ -1631,7 +1627,10 @@
         "buscas-e-apreensoes",
         "afastamento-de-magistrados",
         "gravidade-alta",
-        "judiciario"
+        "judiciario",
+        "sem-padrao",
+        "D03",
+        "G2"
       ],
       "descricao": "\"PF deflagra Operação Faroeste contra esquema de venda de sentenças no TJ-BA envolvendo desembargadores e juízes.\"",
       "relevancia": "media",
@@ -1641,17 +1640,7 @@
         "https://agenciabrasil.ebc.com.br/geral/noticia/2019-11/desembargadores-e-juizes-sao-alvos-de-operacao-da-pf-na-bahia",
         "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2019/11/19/policia-federal-operacao-faroeste-vendas-de-decisoes-judiciais.htm"
       ],
-      "pessoas_envolvidas": [
-        "Resumo",
-        "Setor",
-        "Localidade",
-        "Contexto Político",
-        "Dados Financeiros",
-        "Atores",
-        "Vítimas Principais",
-        "Desdobramentos",
-        "Status Atual"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "PF"
       ],
@@ -1664,13 +1653,16 @@
     {
       "titulo": "Operação Faroeste",
       "data_evento": "2019-11-19",
-      "data_iso": "2019-11-19T00:00:00.000Z",
+      "data_iso": "2019-11-19T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
         "corrupcao-judicial",
-        "grilagem-terras"
+        "grilagem-terras",
+        "sem-padrao",
+        "D03",
+        "G2"
       ],
       "descricao": "2019-11-19-Salvador, BA-corrupção judicial-grilagem terras",
       "relevancia": "media",
@@ -1691,13 +1683,16 @@
     {
       "titulo": "Em 27 de novembro de 2019, a ministra Cármen Lúcia deu cinco dias de prazo para Bolsonaro explicar o Programa Verde Amarelo.",
       "data_evento": "2019-11-27",
-      "data_iso": "2019-11-27T00:00:00.000Z",
+      "data_iso": "2019-11-27T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "carmen-lucia",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2019-11-27-poder360-Governo Federal-Cármen Lúcia",
       "relevancia": "media",
@@ -1706,11 +1701,7 @@
       "fontes": [
         "https://www.poder360.com.br/justica/carmen-lucia-cobra-explicacoes-de-bolsonaro-sobre-programa-verde-amarelo/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1721,11 +1712,14 @@
     {
       "titulo": "Valor devolvido pela Lava Jato já ultrapassa os R$ 4 bilhões.",
       "data_evento": "2019-12-02",
-      "data_iso": "2019-12-02T00:00:00.000Z",
+      "data_iso": "2019-12-02T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
-        "lava-jato"
+        "lava-jato",
+        "sem-padrao",
+        "D05",
+        "G0"
       ],
       "descricao": "2019-12-02-mpf-Lava Jato-",
       "relevancia": "media",
@@ -1734,11 +1728,7 @@
       "fontes": [
         "https://www.mpf.mp.br/pr/sala-de-imprensa/noticias-pr/valor-devolvido-pela-lava-jato-ja-ultrapassa-os-r-4-bilhoes"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "PF"
       ],
@@ -1751,13 +1741,16 @@
     {
       "titulo": "Em 13 de dezembro de 2019, a ministra Rosa Weber deu prazo de 10 dias para Bolsonaro explicar a fala sobre Glenn Greenwald.",
       "data_evento": "2019-12-13",
-      "data_iso": "2019-12-13T00:00:00.000Z",
+      "data_iso": "2019-12-13T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "rosa-weber",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2019-12-13-forum-Governo Federal-Rosa Weber",
       "relevancia": "media",
@@ -1766,11 +1759,7 @@
       "fontes": [
         "https://revistaforum.com.br/politica/rosa-weber-da-prazo-de-dez-dias-para-bolsonaro-se-explicar-sobre-ofensa-a-glenn/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1781,7 +1770,7 @@
     {
       "titulo": "Primeira prorrogação do inquérito das fake news por 180 dias",
       "data_evento": "2019-12-16",
-      "data_iso": "2019-12-16T00:00:00.000Z",
+      "data_iso": "2019-12-16T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -1790,7 +1779,12 @@
         "proporcionalidade",
         "razoavel-duracao-do-processo",
         "alexandre-de-moraes",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "P06",
+        "D04",
+        "D08",
+        "G2"
       ],
       "descricao": "Ação em 2019/12/16 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -1799,10 +1793,7 @@
       "fontes": [
         "https://www.gazetadopovo.com.br/republica/alexandre-de-moraes-investigacao-empresarios/"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1813,25 +1804,24 @@
     {
       "titulo": "Em 20 de dezembro de 2019, o STF suspendeu a MP de Bolsonaro que previa o fim do seguro DPVAT.",
       "data_evento": "2019-12-20",
-      "data_iso": "2019-12-20T00:00:00.000Z",
+      "data_iso": "2019-12-20T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
-        "dpvat"
+        "dpvat",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2019-12-20-estradas-Governo Federal-DPVAT",
+      "descricao": "STF suspende MP de Bolsonaro sobre o fim do Seguro DPVAT. Decisão foi em decorrência de uma Ação Direta de Inconstitucionalidade apresentada pelo partido Rede Sustentabilidade O bom senso prevaleceu. O Supremo.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://estradas.com.br/stf-suspende-mp-de-bolsonaro-sobre-o-fim-do-seguro-dpvat/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],

@@ -1,20 +1,23 @@
 {
-  "total": 26,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "total": 24,
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 2003,
   "assuntos": [
     {
       "titulo": "Abuso de Medidas Provisórias no Governo Lula entre 2003 e 2004",
       "data_evento": "2003-01-01",
-      "data_iso": "2003-01-01T00:00:00.000Z",
+      "data_iso": "2003-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2003"
+        "2003",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
       "descricao": "Excesso de MPs.",
       "relevancia": "media",
@@ -23,9 +26,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -34,41 +35,17 @@
       "id": 149
     },
     {
-      "titulo": "Abuso de Medidas Provisórias no Governo Lula",
-      "data_evento": "2003-01-01",
-      "data_iso": "2003-01-01T00:00:00.000Z",
-      "categoria": "escandalos",
-      "tags": [
-        "escandalos",
-        "governo-lula",
-        "2003-2004"
-      ],
-      "descricao": "Excesso de MPs.",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
-      ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\escandalos\\2003-01-01-abuso-de-medidas-provisorias-no-governo-lula.md",
-      "id": 150
-    },
-    {
       "titulo": "Caso José Eduardo Dutra",
       "data_evento": "2003-01-01",
-      "data_iso": "2003-01-01T00:00:00.000Z",
+      "data_iso": "2003-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2003"
+        "2003",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Irregularidades na Petrobras.",
       "relevancia": "media",
@@ -77,9 +54,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -90,12 +65,15 @@
     {
       "titulo": "Caso Pinheiro Landim",
       "data_evento": "2003-01-01",
-      "data_iso": "2003-01-01T00:00:00.000Z",
+      "data_iso": "2003-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2003"
+        "2003",
+        "sem-padrao",
+        "D03",
+        "G2"
       ],
       "descricao": "Acusações de propina.",
       "relevancia": "media",
@@ -104,9 +82,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -117,24 +93,29 @@
     {
       "titulo": "CPI do Banestado",
       "data_evento": "2003-01-01",
-      "data_iso": "2003-01-01T00:00:00.000Z",
+      "data_iso": "2003-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2003"
+        "2003",
+        "P06",
+        "P06-B",
+        "P10",
+        "D05",
+        "D11",
+        "G2"
       ],
-      "descricao": "Evasão fiscal.",
+      "descricao": "O escândalo do Banestado envolveu remessas ilegais de divisas, pelo sistema financeiro público brasileiro, para o exterior, na segunda metade da década de 1990. Ocorreram uma investigação federal e a instauração de uma Comissão Parlamentar de Inquérito em 2003.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://en.wikipedia.org/wiki/List_of_scandals_in_Brazil",
-        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
+        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710",
+        "https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_do_Banestado"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -145,12 +126,15 @@
     {
       "titulo": "Escândalo da Suposta Ligação do PT com a FARC",
       "data_evento": "2003-01-01",
-      "data_iso": "2003-01-01T00:00:00.000Z",
+      "data_iso": "2003-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2003"
+        "2003",
+        "sem-padrao",
+        "D02",
+        "G3"
       ],
       "descricao": "Apoio a guerrilha.",
       "relevancia": "media",
@@ -159,9 +143,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -172,12 +154,15 @@
     {
       "titulo": "Escândalo da Suposta Ligação do PT com o MST",
       "data_evento": "2003-01-01",
-      "data_iso": "2003-01-01T00:00:00.000Z",
+      "data_iso": "2003-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2003"
+        "2003",
+        "sem-padrao",
+        "D00",
+        "G3"
       ],
       "descricao": "Financiamento ilegal.",
       "relevancia": "media",
@@ -186,9 +171,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -199,12 +182,15 @@
     {
       "titulo": "Escândalo de Corrupção dos Ministros no Governo Lula",
       "data_evento": "2003-01-01",
-      "data_iso": "2003-01-01T00:00:00.000Z",
+      "data_iso": "2003-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2003-2010"
+        "2003-2010",
+        "sem-padrao",
+        "D05",
+        "G2"
       ],
       "descricao": "Múltiplos casos.",
       "relevancia": "media",
@@ -216,9 +202,7 @@
         "https://www.infomoney.com.br/colunistas/terraco-economico/dissimulacao-displicencia-e-corrupcao-o-ano-a-ano-de-lula-na-presidencia/",
         "https://revistaoeste.com/politica/os-presos-nos-governos-do-pt/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -229,12 +213,15 @@
     {
       "titulo": "Escândalo do DNIT",
       "data_evento": "2003-01-01",
-      "data_iso": "2003-01-01T00:00:00.000Z",
+      "data_iso": "2003-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2003"
+        "2003",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Corrupção em obras.",
       "relevancia": "media",
@@ -243,9 +230,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$ 5\n",
@@ -254,41 +239,17 @@
       "id": 157
     },
     {
-      "titulo": "Escândalo do Proprinoduto",
-      "data_evento": "2003-01-01",
-      "data_iso": "2003-01-01T00:00:00.000Z",
-      "categoria": "escandalos",
-      "tags": [
-        "escandalos",
-        "governo-lula",
-        "2003"
-      ],
-      "descricao": "Desvios em obras no RJ.",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
-      ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\escandalos\\2003-01-01-escandalo-do-proprinoduto.md",
-      "id": 158
-    },
-    {
       "titulo": "Escândalo dos Gafanhotos",
       "data_evento": "2003-01-01",
-      "data_iso": "2003-01-01T00:00:00.000Z",
+      "data_iso": "2003-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2003"
+        "2003",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Desvios agrícolas.",
       "relevancia": "media",
@@ -297,9 +258,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -310,12 +269,16 @@
     {
       "titulo": "Escândalo dos Gastos Públicos dos Ministros",
       "data_evento": "2003-01-01",
-      "data_iso": "2003-01-01T00:00:00.000Z",
+      "data_iso": "2003-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2003"
+        "2003",
+        "P05",
+        "P11",
+        "D06",
+        "G2"
       ],
       "descricao": "Gastos excessivos.",
       "relevancia": "media",
@@ -324,9 +287,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -337,23 +298,28 @@
     {
       "titulo": "Escândalo dos Grampos Contra Políticos da Bahia",
       "data_evento": "2003-01-01",
-      "data_iso": "2003-01-01T00:00:00.000Z",
+      "data_iso": "2003-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2003"
+        "2003",
+        "P14",
+        "D09",
+        "D08",
+        "G2"
       ],
-      "descricao": "Gravações ilegais.",
+      "descricao": "Grampos telefônicos ilegais feitos na Bahia em 2002 e revelados no início de 2003 atingiram, entre outros, os deputados federais Geddel Vieira Lima, Benito Gama e Nelson Pellegrino, o prefeito de Maragogipe, Raimundo Gabriel de Oliveira, e Adriana Barreto, Plácido Faria e César Faria. Segundo o Bahia Notícias (29/07/2008), as escutas teriam sido feitas para favorecer o senador Antônio Carlos Magalhães, contra quem senadores apresentaram representação no Conselho de Ética do Senado. Em julho de 2008, o Ministério Público Federal propôs ação penal na 17ª Vara Federal contra o delegado da Polícia Civil Valdir Gomes Barbosa, ex-assessor técnico da Secretaria de Segurança Pública da Bahia, e contra Alan Farias, e pediu o arquivamento em relação a seis outros indiciados pela Polícia Federal. O inquérito contra a ex-secretária de Segurança Pública Kátia Alves foi arquivado.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
+        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710",
+        "https://noticias.stf.jus.br/?p=3730",
+        "https://noticias.stf.jus.br/?p=5213",
+        "https://www.bahianoticias.com.br/noticia/22793-grampo-telefonico-mpf-denuncia-valdir-barbosa-e-alan-farias"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -364,12 +330,15 @@
     {
       "titulo": "Governo Lula Compra Carros Blindados",
       "data_evento": "2003-01-01",
-      "data_iso": "2003-01-01T00:00:00.000Z",
+      "data_iso": "2003-01-01T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "carros-blindados",
-        "veiculos"
+        "veiculos",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2003-01-01-Brasília, DF-executivo-luxo",
       "relevancia": "media",
@@ -389,12 +358,15 @@
     {
       "titulo": "Irregularidades do Fome Zero",
       "data_evento": "2003-01-01",
-      "data_iso": "2003-01-01T00:00:00.000Z",
+      "data_iso": "2003-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2003"
+        "2003",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Desvios em programa social.",
       "relevancia": "media",
@@ -403,9 +375,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -416,12 +386,15 @@
     {
       "titulo": "Lei de Responsabilidade Fiscal (Recuos)",
       "data_evento": "2003-01-01",
-      "data_iso": "2003-01-01T00:00:00.000Z",
+      "data_iso": "2003-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2003-2004"
+        "2003-2004",
+        "sem-padrao",
+        "D11",
+        "G2"
       ],
       "descricao": "Descumprimento da LRF.",
       "relevancia": "media",
@@ -430,9 +403,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -443,23 +414,25 @@
     {
       "titulo": "Lei de Responsabilidade Fiscal",
       "data_evento": "2003-01-01",
-      "data_iso": "2003-01-01T00:00:00.000Z",
+      "data_iso": "2003-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2003"
+        "2003",
+        "sem-padrao",
+        "D11",
+        "G2"
       ],
       "descricao": "Recuos no cumprimento.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
+        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710",
+        "https://pt.wikipedia.org/wiki/Lei_de_Responsabilidade_Fiscal"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -470,12 +443,15 @@
     {
       "titulo": "Licitação Para a Compra de Gêneros Básicos",
       "data_evento": "2003-01-01",
-      "data_iso": "2003-01-01T00:00:00.000Z",
+      "data_iso": "2003-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2003"
+        "2003",
+        "P05",
+        "D05",
+        "G3"
       ],
       "descricao": "Superfaturamento.",
       "relevancia": "media",
@@ -484,9 +460,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -497,12 +471,15 @@
     {
       "titulo": "Operação Anaconda",
       "data_evento": "2003-01-01",
-      "data_iso": "2003-01-01T00:00:00.000Z",
+      "data_iso": "2003-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2003"
+        "2003",
+        "sem-padrao",
+        "D03",
+        "G3"
       ],
       "descricao": "Fraudes no Judiciário.",
       "relevancia": "media",
@@ -511,9 +488,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -524,38 +499,44 @@
     {
       "titulo": "Operação Banestado",
       "data_evento": "2003-01-01",
-      "data_iso": "2003-01-01T00:00:00.000Z",
+      "data_iso": "2003-01-01T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "lavagem-de-dinheiro",
         "evasao-de-divisas",
-        "lavagem-de-dinheiro"
+        "P10",
+        "D05",
+        "G2"
       ],
-      "descricao": "2003-01-01-Foz do Iguaçu, PR-evasão de divisas-lavagem de dinheiro",
+      "descricao": "O escândalo do Banestado envolveu remessas ilegais de divisas, pelo sistema financeiro público brasileiro, para o exterior, na segunda metade da década de 1990. Ocorreram uma investigação federal e a instauração de uma Comissão Parlamentar de Inquérito em 2003.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "N/A"
+        "N/A",
+        "https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_do_Banestado"
       ],
       "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
-      "fonte_arquivo": "_posts\\operacoes\\2003-01-01-operacao-banestado.md",
+      "fonte_arquivo": "_posts\\operacoes\\2003-07-01-operacao-banestado.md",
       "id": 168
     },
     {
       "titulo": "Privatização das Estatais no Primeiro Ano do Governo Lula",
       "data_evento": "2003-01-01",
-      "data_iso": "2003-01-01T00:00:00.000Z",
+      "data_iso": "2003-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2003"
+        "2003",
+        "sem-padrao",
+        "D00",
+        "G3"
       ],
       "descricao": "Continuação de privatizações.",
       "relevancia": "media",
@@ -564,9 +545,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -577,12 +556,15 @@
     {
       "titulo": "Sistema Criminal Brasileiro E Impunidade",
       "data_evento": "2003-01-01",
-      "data_iso": "2003-01-01T00:00:00.000Z",
+      "data_iso": "2003-01-01T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
         "sistema-falho",
-        "homicidas-confessos"
+        "homicidas-confessos",
+        "sem-padrao",
+        "D07",
+        "G0"
       ],
       "descricao": "2003-01-01-Brasil-Homicídio-Impunidade",
       "relevancia": "media",
@@ -592,14 +574,7 @@
         "https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1039&context=laii_research",
         "https://revistapesquisa.fapesp.br/wp-content/uploads/2003/06/20-pol.p%25C3%25BAb.1.pdf"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -610,12 +585,16 @@
     {
       "titulo": "Várias Aberturas de Licitações da Presidência Para a Compra de Artigos de Luxo",
       "data_evento": "2003-01-01",
-      "data_iso": "2003-01-01T00:00:00.000Z",
+      "data_iso": "2003-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2003"
+        "2003",
+        "P05",
+        "P11",
+        "D06",
+        "G2"
       ],
       "descricao": "Gastos luxuosos.",
       "relevancia": "media",
@@ -624,9 +603,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -644,7 +621,9 @@
         "P10",
         "dragao-onca",
         "china",
-        "soberania"
+        "soberania",
+        "D02",
+        "G0"
       ],
       "descricao": "Em seu discurso de posse na Presidência, Luiz Inácio Lula da Silva menciona explicitamente a prioridade de estreitamento de relações com China, Japão e Índia como eixo de política externa do novo governo.",
       "relevancia": "alta",
@@ -675,7 +654,9 @@
         "P10",
         "dragao-onca",
         "china",
-        "soberania"
+        "soberania",
+        "D02",
+        "G0"
       ],
       "descricao": "Presidente Lula profere discurso de abertura de seminário no BNDES definindo a aproximação com a China como \"salto necessário\" para a política externa e econômica brasileira.",
       "relevancia": "alta",
@@ -700,13 +681,16 @@
     {
       "titulo": "Operação Anaconda",
       "data_evento": "2003-10-30",
-      "data_iso": "2003-10-30T00:00:00.000Z",
+      "data_iso": "2003-10-30T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
         "corrupcao-judicial",
-        "venda-de-sentencas"
+        "venda-de-sentencas",
+        "sem-padrao",
+        "D03",
+        "G3"
       ],
       "descricao": "2003-10-30-São Paulo, SP-corrupção judicial-venda de sentenças",
       "relevancia": "media",

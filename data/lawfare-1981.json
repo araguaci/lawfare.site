@@ -1,20 +1,23 @@
 {
   "total": 2,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 1981,
   "assuntos": [
     {
       "titulo": "Caso Capemi",
       "data_evento": "1981-01-01",
-      "data_iso": "1981-01-01T00:00:00.000Z",
+      "data_iso": "1981-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-joao-figueiredo",
-        "1981"
+        "1981",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Desvio de recursos de fundo de pensão para compra superfaturada de madeira na Amazônia.",
       "relevancia": "media",
@@ -23,11 +26,10 @@
       "fontes": [
         "https://www.estadao.com.br/150-anos/150-momentos/escandalo-capemi-revelou-esquema-de-corrupcao-que-abalou-o-governo-figueiredo/",
         "https://www.brasildefato.com.br/2019/04/24/casos-de-corrupcao-da-ditadura-continuam-a-aparecer-decadas-apos-a-redemocratizacao/",
-        "https://noticias.uol.com.br/politica/ultimas-noticias/2015/04/01/conheca-dez-historias-de-corrupcao-durante-a-ditadura-militar.htm"
+        "https://noticias.uol.com.br/politica/ultimas-noticias/2015/04/01/conheca-dez-historias-de-corrupcao-durante-a-ditadura-militar.htm",
+        "https://pt.wikipedia.org/wiki/Agropecu%C3%A1ria_Capemi"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "Câmara"
       ],
@@ -40,12 +42,15 @@
     {
       "titulo": "Crime da Mala",
       "data_evento": "1981-01-01",
-      "data_iso": "1981-01-01T00:00:00.000Z",
+      "data_iso": "1981-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-joao-figueiredo",
-        "1981"
+        "1981",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Assassinato ligado a contrabando e corrupção.",
       "relevancia": "media",
@@ -56,9 +61,7 @@
         "https://www.brasildefato.com.br/2019/04/24/casos-de-corrupcao-da-ditadura-continuam-a-aparecer-decadas-apos-a-redemocratizacao/",
         "https://noticias.uol.com.br/politica/ultimas-noticias/2015/04/01/conheca-dez-historias-de-corrupcao-durante-a-ditadura-militar.htm"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",

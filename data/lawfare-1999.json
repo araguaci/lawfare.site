@@ -1,33 +1,35 @@
 {
   "total": 11,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 1999,
   "assuntos": [
     {
       "titulo": "Caso Marka/FonteCindam",
       "data_evento": "1999-01-01",
-      "data_iso": "1999-01-01T00:00:00.000Z",
+      "data_iso": "1999-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "1999"
+        "1999",
+        "P05",
+        "D05",
+        "G2"
       ],
-      "descricao": "Prejuízos cambiais.",
+      "descricao": "O Escândalo do Banco Marka ocorreu durante a desvalorização cambial no início do segundo governo de Fernando Henrique Cardoso, no qual onde levou a falência.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://en.wikipedia.org/wiki/List_of_scandals_in_Brazil",
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
-        "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
+        "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/",
+        "https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_do_Banco_Marka"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$ 1\n",
@@ -38,25 +40,27 @@
     {
       "titulo": "Escândalo da Desvalorização do Real",
       "data_evento": "1999-01-01",
-      "data_iso": "1999-01-01T00:00:00.000Z",
+      "data_iso": "1999-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "1999"
+        "1999",
+        "sem-padrao",
+        "D05",
+        "G2"
       ],
-      "descricao": "Especulação cambial.",
+      "descricao": "O Escândalo do Banco Marka ocorreu durante a desvalorização cambial no início do segundo governo de Fernando Henrique Cardoso, no qual onde levou a falência.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://en.wikipedia.org/wiki/List_of_scandals_in_Brazil",
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
-        "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
+        "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/",
+        "https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_do_Banco_Marka"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "Banco Central"
       ],
@@ -69,12 +73,15 @@
     {
       "titulo": "Escândalo da Encol",
       "data_evento": "1999-01-01",
-      "data_iso": "1999-01-01T00:00:00.000Z",
+      "data_iso": "1999-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "1999"
+        "1999",
+        "sem-padrao",
+        "D00",
+        "G3"
       ],
       "descricao": "Falência fraudulenta de construtora.",
       "relevancia": "media",
@@ -85,9 +92,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -98,12 +103,15 @@
     {
       "titulo": "Escândalo da Mesbla",
       "data_evento": "1999-01-01",
-      "data_iso": "1999-01-01T00:00:00.000Z",
+      "data_iso": "1999-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "1999"
+        "1999",
+        "sem-padrao",
+        "D00",
+        "G3"
       ],
       "descricao": "Irregularidades em varejo.",
       "relevancia": "media",
@@ -114,9 +122,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -127,12 +133,15 @@
     {
       "titulo": "Escândalo da Previdência",
       "data_evento": "1999-01-01",
-      "data_iso": "1999-01-01T00:00:00.000Z",
+      "data_iso": "1999-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "1999"
+        "1999",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Desvios na previdência.",
       "relevancia": "media",
@@ -143,9 +152,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "INSS"
       ],
@@ -158,12 +165,15 @@
     {
       "titulo": "Escândalo do Mappin",
       "data_evento": "1999-01-01",
-      "data_iso": "1999-01-01T00:00:00.000Z",
+      "data_iso": "1999-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "1999"
+        "1999",
+        "sem-padrao",
+        "D00",
+        "G3"
       ],
       "descricao": "Fraudes em varejo.",
       "relevancia": "media",
@@ -174,9 +184,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -187,12 +195,15 @@
     {
       "titulo": "Escândalo dos Bancos",
       "data_evento": "1999-01-01",
-      "data_iso": "1999-01-01T00:00:00.000Z",
+      "data_iso": "1999-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "1999"
+        "1999",
+        "sem-padrao",
+        "D05",
+        "G2"
       ],
       "descricao": "Fraudes bancárias.",
       "relevancia": "media",
@@ -203,9 +214,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -216,12 +225,15 @@
     {
       "titulo": "Escândalo dos Fiscais de São Paulo",
       "data_evento": "1999-01-01",
-      "data_iso": "1999-01-01T00:00:00.000Z",
+      "data_iso": "1999-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "1999"
+        "1999",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Máfia dos fiscais.",
       "relevancia": "media",
@@ -232,9 +244,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -245,20 +255,23 @@
     {
       "titulo": "Operação Marka",
       "data_evento": "1999-01-01",
-      "data_iso": "1999-01-01T00:00:00.000Z",
+      "data_iso": "1999-01-01T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "fraude-financeira",
-        "fraude-financeira",
-        "evasao-de-divisas"
+        "evasao-de-divisas",
+        "P05",
+        "D05",
+        "G2"
       ],
-      "descricao": "1999-01-01-São Paulo, SP-fraude financeira-evasão de divisas",
+      "descricao": "O Escândalo do Banco Marka ocorreu durante a desvalorização cambial no início do segundo governo de Fernando Henrique Cardoso, no qual onde levou a falência.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "N/A"
+        "N/A",
+        "https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_do_Banco_Marka"
       ],
       "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
@@ -267,30 +280,32 @@
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
-      "fonte_arquivo": "_posts\\operacoes\\1999-01-01-operacao-marka.md",
+      "fonte_arquivo": "_posts\\operacoes\\1999-01-13-operacao-marka.md",
       "id": 111
     },
     {
       "titulo": "Caso Marka-FonteCindam",
       "data_evento": "1999-01-13",
-      "data_iso": "1999-01-13T00:00:00.000Z",
+      "data_iso": "1999-01-13T00:00:00Z",
       "categoria": "bancos",
       "tags": [
         "bancos",
         "corrupcao-financeira",
         "financeiro",
-        "nacional"
+        "nacional",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Manipulação cambial durante a desvalorização do real, com ajuda do Banco Central, causando prejuízo de R$ 1,5 bilhão aos cofres públicos.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "N/A"
+        "N/A",
+        "https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_do_Banco_Marka"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -301,12 +316,15 @@
     {
       "titulo": "Escândalo da Pane DDD do Sistema Telefônico Privatizado",
       "data_evento": "1999-07-01",
-      "data_iso": "1999-07-01T00:00:00.000Z",
+      "data_iso": "1999-07-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "1999"
+        "1999",
+        "sem-padrao",
+        "D00",
+        "G3"
       ],
       "descricao": "Falha no sistema telefônico.",
       "relevancia": "media",
@@ -317,9 +335,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",

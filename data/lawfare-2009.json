@@ -1,20 +1,23 @@
 {
-  "total": 9,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "total": 10,
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 2009,
   "assuntos": [
     {
       "titulo": "Escândalo da Renascer em Cristo",
       "data_evento": "2009-01-01",
-      "data_iso": "2009-01-01T00:00:00.000Z",
+      "data_iso": "2009-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2009"
+        "2009",
+        "sem-padrao",
+        "D00",
+        "G3"
       ],
       "descricao": "Fraudes em igreja.",
       "relevancia": "media",
@@ -23,9 +26,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -36,12 +37,15 @@
     {
       "titulo": "Judiciário Gasta Com Viagens De Luxo",
       "data_evento": "2009-01-01",
-      "data_iso": "2009-01-01T00:00:00.000Z",
+      "data_iso": "2009-01-01T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "viagens-luxo",
-        "gastos"
+        "gastos",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2009-01-01-Brasília, DF-judiciario-viagens",
       "relevancia": "media",
@@ -61,14 +65,16 @@
     {
       "titulo": "Lula - …comportamentos irracionais de gente branca, de olhos azuis....",
       "data_evento": "2009-01-01",
-      "data_iso": "2009-01-01T00:00:00.000Z",
+      "data_iso": "2009-01-01T00:00:00Z",
       "categoria": "indecoro",
       "tags": [
         "indecoro",
         "lula",
-        "lula",
         "racismo",
-        "estereótipo racial"
+        "estereótipo racial",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Frase dita por lula em Coletiva com Gordon Brown (Londres)",
       "relevancia": "media",
@@ -77,7 +83,9 @@
       "fontes": [
         "https://oglobo.globo.com/politica/relembre-as-50-frases-mais-polemicas-de-lula-durante-os-oito-anos-de-mandato-2903171"
       ],
-      "pessoas_envolvidas": [],
+      "pessoas_envolvidas": [
+        "Lula"
+      ],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -96,7 +104,9 @@
         "P11",
         "dragao-onca",
         "china",
-        "soberania"
+        "soberania",
+        "D02",
+        "G0"
       ],
       "descricao": "Pela primeira vez na história, a China supera os Estados Unidos como maior parceiro comercial do Brasil — posição que mantém ininterruptamente até 2026 (17º ano consecutivo).",
       "relevancia": "alta",
@@ -118,15 +128,20 @@
     {
       "titulo": "Operação Castelo De Areia",
       "data_evento": "2009-03-25",
-      "data_iso": "2009-03-25T00:00:00.000Z",
+      "data_iso": "2009-03-25T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
         "corrupcao-construcao",
-        "doacoes-ilegais"
+        "doacoes-ilegais",
+        "P01",
+        "P06",
+        "D05",
+        "D08",
+        "G2"
       ],
-      "descricao": "2009-03-25-São Paulo, SP-corrupção construção-doações ilegais",
+      "descricao": "A Operação Castelo de Areia foi uma operação da Polícia Federal do Brasil (PF) em 2009 que investigou supostos crimes financeiros e lavagem de dinheiro, tendo como centro as operações do Grupo Camargo Corrêa. Por investigar esquema de corrupção envolvendo políticos e empreiteiras é considerada antecessora da Operação Lava Jato.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
@@ -147,12 +162,15 @@
     {
       "titulo": "Fenômeno Da Chacina E Crime Organizado",
       "data_evento": "2009-05-01",
-      "data_iso": "2009-05-01T00:00:00.000Z",
+      "data_iso": "2009-05-01T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
         "crimes-interpessoais",
-        "estatais"
+        "estatais",
+        "sem-padrao",
+        "D07",
+        "G0"
       ],
       "descricao": "2009-05-01-Brasil-Chacinas-Crime Organizado",
       "relevancia": "media",
@@ -162,14 +180,7 @@
         "https://www.observatoriodeseguranca.org/pesquisas-e-estudos/da-violencia-aos-massacres-reflexoes-sobre-o-fenomeno-das-chacinas-no-brasil/",
         "https://www.scielo.br/j/cm/a/7MqZLn7r9pSvd66qfjtLMwP/?lang=pt&format=pdf"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -184,7 +195,9 @@
       "categoria": "escandalos",
       "tags": [
         "escandalos",
-        "P06"
+        "P06",
+        "D04",
+        "G3"
       ],
       "descricao": "A Confederação Nacional do Sistema Financeiro (CONSIF) ajuizou a ADPF 165 em 2009, contestando a constitucionalidade dos Planos Cruzado, Bresser (1987), Verão (1989), Collor I (1990) e Collor II (1991) e o direito de poupadores a diferenças de correção monetária (expurgos inflacionários) resultantes desses planos. A petição foi assinada pelo ex-Ministro da Justiça Márcio Tomaz Bastos, além de Sérgio Bermudes e Arnoldo Wald — contratados pela FEBRABAN e CONSIF entre os escritórios mais caros do país à época. No momento do ajuizamento, a jurisprudência consolidada em STF, STJ, TRFs e TJs já era favorável aos poupadores em ações individuais.",
       "relevancia": "alta",
@@ -210,15 +223,59 @@
       "id": 1812
     },
     {
+      "titulo": "Lula indica ao STF José Antonio Dias Toffoli, advogado-geral da União, ex-advogado do PT e de suas campanhas presidenciais; Senado aprova por 58 a 9",
+      "data_evento": "2009-09-17",
+      "data_iso": "2009-09-17T12:00:00.000Z",
+      "categoria": "stf",
+      "tags": [
+        "stf",
+        "P13",
+        "P13-B",
+        "indicacao-judicial",
+        "nomeacao-de-confianca",
+        "toffoli",
+        "D12",
+        "G2"
+      ],
+      "descricao": "Em 17/09/2009, Lula indicou o advogado-geral da União, José Antonio Dias Toffoli, 41 anos, para a vaga aberta com a morte de Menezes Direito. Toffoli foi assessor da liderança do PT na Câmara, advogado do partido nas campanhas presidenciais de Lula em 1998, 2002 e 2006, subchefe da Casa Civil e consultor jurídico da CUT. Fora reprovado em dois concursos para juiz em São Paulo (1994 e 1995) e tinha condenação em primeira instância no Amapá. Segundo o ConJur, era considerado o único nome das relações pessoais do presidente entre as indicações de Lula ao STF até então. A AGU publicou nota tratando-o como ministro antes da sabatina. Na CCJ, Toffoli disse que a ligação com o PT e Lula era 'página virada'. O Senado aprovou o nome em 30/09/2009 por 58 votos a 9, com 3 abstenções. Posse em 23/10/2009.",
+      "relevancia": "alta",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "mecanismo_sistemico",
+      "fontes": [
+        "https://www.conjur.com.br/?p=537150",
+        "https://www.congressoemfoco.com.br/noticia/73163/plenario-do-senado-confirma-toffoli-no-supremo",
+        "https://www.conjur.com.br/2009-set-30/toffoli-aprovado-folga-senado-ministro-supremo",
+        "https://www.congressoemfoco.com.br/noticia/3971/jornais-indicado-por-lula-ao-stf-tem-condenacao"
+      ],
+      "pessoas_envolvidas": [
+        "Luiz Inácio Lula da Silva (Presidente; indicou)",
+        "José Antonio Dias Toffoli (Indicado; advogado-geral da União, ex-advogado do PT)",
+        "Alvaro Dias (Senador; questionou o vínculo partidário e as reprovações)"
+      ],
+      "instituicoes_envolvidas": [
+        "Presidência da República",
+        "Senado Federal",
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\stf\\2009-09-17-lula-indica-ao-stf-jose-antonio-dias-toffoli-advogado-geral-da-uniao-ex-advogado-do-pt-e-d.md",
+      "id": 2085
+    },
+    {
       "titulo": "Operação Caixa De Pandora",
       "data_evento": "2009-11-27",
-      "data_iso": "2009-11-27T00:00:00.000Z",
+      "data_iso": "2009-11-27T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
         "corrupcao-politica",
-        "compra-de-votos"
+        "compra-de-votos",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "2009-11-27-Brasília, DF-corrupção política-compra de votos",
       "relevancia": "media",
@@ -239,11 +296,14 @@
     {
       "titulo": "Delação No Brasil E Impunidade",
       "data_evento": "2009-12-21",
-      "data_iso": "2009-12-21T00:00:00.000Z",
+      "data_iso": "2009-12-21T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "delacao",
-        "impunidade"
+        "impunidade",
+        "sem-padrao",
+        "D07",
+        "G0"
       ],
       "descricao": "2009-12-21-Brasil-Corrupção-Crime Organizado",
       "relevancia": "media",
@@ -253,14 +313,7 @@
         "https://www.repositoriodigital.univag.com.br/index.php/rep/article/view/1122/1077",
         "https://www.cgu.gov.br/assuntos/acordo-leniencia/lei-anticorrupcao"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",

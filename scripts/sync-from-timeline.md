@@ -48,29 +48,37 @@ O caminho do timeline é, por padrão, a pasta irmã `../lawfare-timeline`. Para
 
 ## Regras do sync
 
-O timeline é o dono dos ids. Para cada id do timeline:
+O timeline é o dono dos ids **e do conteúdo** (desde dez/2026). Para cada id do timeline, a ficha do site passa a ser a do timeline, com todos os campos: título, data, categoria, tags (padrões P, dimensões D, gravidade G, `sem-padrao`), descrição, fontes, pessoas e instituições. Assim as correções das auditorias do timeline chegam ao site.
 
-| Situação no site | O que acontece |
+Duas exceções:
+
+- **Descrição:** se a do timeline estiver vazia ou estragada (`>`, `|`, `>-`, `|-`) e a do site estiver boa, fica a do site.
+- **Tags locais:** as tags de [`src/data/tags-locais.json`](../src/data/tags-locais.json) são acrescentadas às fichas listadas ali. Hoje só `usaid` em 4 estudos. Prefira levar a tag ao timeline.
+
+Fichas do site que não estão no timeline:
+
+| Situação | O que acontece |
 |---|---|
-| Mesmo evento (mesmo `fonte_arquivo`, ou mesmo título + data normalizados) | O sync mantém a versão do site, com as limpezas locais. |
-| Id ausente | O sync adiciona a ficha do timeline e copia o `.md` para `public/_posts`. |
-| Outro evento no mesmo id | A ficha do timeline ocupa o id. A ficha do site vai para o id que tem no timeline, e a troca fica registrada em `src/data/id-changes.json`. |
+| Duplicata marcada no timeline (`meta.duplicata_de`) | Sai do site; `/evento/<id>` redireciona para a canônica. |
+| Fundida em outra (registro de fusão do timeline) | Sai do site; redireciona para a ficha que ficou. |
+| Removida do timeline (registro de remoção) | Sai do site e fica listada em `src/data/removidas.json`. O endereço antigo deixa de existir. |
+| Achada no timeline com outro id | Sai do id antigo, que redireciona para o novo. |
+| Sem par nenhum | Fica no site e aparece como órfã no relatório. |
 
-A página `/evento/[id]` lê o `id-changes.json` e mostra o aviso "Este endereço exibia antes…" com um link para o novo id.
+Os registros de fusão e remoção lidos estão em `REGISTROS_TIMELINE`, no início do script (arquivos de `_data/classificacao-padroes/` do timeline). Uma remoção nova no timeline precisa de registro lá e de uma linha nessa lista; sem isso, a ficha vira órfã e continua no site.
 
-Outros casos:
+Os redirecionamentos ficam em `src/data/redirects.json` e são lidos pelo `astro.config.mjs`. O `src/data/id-changes.json` guarda o histórico antigo de trocas de id (out/2026) e continua mostrando o aviso na página `/evento/[id]`.
 
-- **Recorte do acervo:** eventos com data anterior a `1979-01-01` ficam de fora (ids 1–12 do timeline, textos de 1855 e 1900). Entradas com data `0001` também ficam de fora, porque são páginas de tag.
-- **Órfãs:** fichas que só existem no site são mantidas e aparecem como aviso.
-- **Proteção contra perda de fichas:** se uma ficha do site perderia seu id e não tem par no timeline, o sync para com erro e não grava nada. Nesse caso, recupere a ficha no `lawfare.json` do timeline e rode de novo. Foi assim que o evento do Barroso, hoje #2008, foi recuperado.
-- **Reparo de campos:** nas fichas mantidas, `descricao` e `fontes` vêm do timeline apenas quando a versão do site está estragada e a do timeline está boa. Estragada quer dizer descrição `>`, `|`, `>-`, `|-` ou vazia, ou fontes sem nenhum link http. Os demais campos do site não são tocados.
+- **Recorte do acervo:** eventos com data anterior a `1979-01-01` ficam de fora. Entradas com data `0001` também, porque são páginas de tag.
+- **Proteção contra colisão de ids:** se o mesmo id tem títulos diferentes nos dois lados, a ficha do site não aparece em outro id do timeline e não há registro de fusão para esse id, o sync para com erro e não grava nada. Foi uma colisão assim que apagou Alckmin e Bornhausen (hoje #2166 e #2167) no timeline em jul/2026.
+- **Posts:** o `.md` de cada ficha é copiado do timeline para `public/_posts` quando falta ou mudou.
 
 ### Arquivos gravados
 
 - `src/data/assuntos.json` — lido pelas páginas
 - `data/lawfare-full.json`, `lawfare-full.json` (raiz), `data/index.json`, `data/lawfare-AAAA.json`
-- `src/data/id-changes.json`
-- `public/_posts/*.md` — só das fichas adicionadas ou substituídas
+- `src/data/redirects.json`, `src/data/removidas.json`, `src/data/id-changes.json`
+- `public/_posts/*.md`
 
 ## Erros que o processo evita
 
@@ -85,9 +93,8 @@ Outros casos:
 
 - Ids novos são distribuídos **somente** sobre `lawfare-timeline/_data/lawfare.json`. O `lawfare-full.json` de abril/2026 do timeline está obsoleto e não deve ser usado para gerar ids.
 - Não edite à mão os ids em `src/data/assuntos.json`. Corrija no timeline e rode o sync.
-- Correções de conteúdo feitas no timeline, fora `descricao` e `fontes` estragadas, **não** chegam a fichas que o site já tem. Para levá-las, edite o site também.
+- Correções de conteúdo vão para o timeline; o sync as traz para o site. Não edite fichas à mão no site: a próxima sincronização sobrescreve.
 
-## Pendências conhecidas (out/2026)
+## Histórico
 
-- Pares duplicados nos dois repositórios: #1827/#1970, #1828/#1971 e #1849/#1856. Há ainda 56 grupos de títulos quase iguais.
-- 257 eventos do site continuam sem fonte http. São posts que só têm links de busca ou que não têm arquivo `.md`.
+- **2026-12-13:** o sync passou a trazer todos os campos do timeline, depois da auditoria Candeia (dez/2026). O site foi de 1.905 para 2.004 fichas: 157 novas (até a #2176), 36 duplicatas e 2 fusões viraram redirecionamentos, a #1971 redireciona para a #1828 e 19 fichas de dossiê removidas no timeline em 30/11/2026 (fatos falsos, sem lastro ou sem fonte) saíram do site.

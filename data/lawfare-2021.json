@@ -1,21 +1,23 @@
 {
   "total": 106,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 2021,
   "assuntos": [
     {
       "titulo": "Operação Boeman",
       "data_evento": "2021-01-01",
-      "data_iso": "2021-01-01T00:00:00.000Z",
+      "data_iso": "2021-01-01T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "ambiental",
         "desmatamento",
-        "ambiental"
+        "sem-padrao",
+        "D00",
+        "G3"
       ],
       "descricao": "2021-01-01-Belém, PA-desmatamento-ambiental",
       "relevancia": "media",
@@ -31,29 +33,31 @@
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
-      "fonte_arquivo": "_posts\\operacoes\\2021-01-01-operacao-boeman.md",
+      "fonte_arquivo": "_posts\\operacoes\\2020-09-23-operacao-boeman.md",
       "id": 581
     },
     {
       "titulo": "Operação Expresso 150",
       "data_evento": "2021-01-01",
-      "data_iso": "2021-01-01T00:00:00.000Z",
+      "data_iso": "2021-01-01T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
         "judiciario",
-        "ceara"
+        "ceara",
+        "sem-padrao",
+        "D03",
+        "G2"
       ],
       "descricao": "Investigação sobre esquema de venda de liminares no Tribunal de Justiça do Ceará.Quatro desembargadoresJuízesAdvogados",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "N/A"
+        "N/A",
+        "https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Expresso_150"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -64,23 +68,25 @@
     {
       "titulo": "Operação Faroeste",
       "data_evento": "2021-01-01",
-      "data_iso": "2021-01-01T00:00:00.000Z",
+      "data_iso": "2021-01-01T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
         "judiciario",
-        "bahia"
+        "bahia",
+        "sem-padrao",
+        "D03",
+        "G2"
       ],
       "descricao": "Investigação que levou seis desembargadores do Tribunal de Justiça da Bahia a se tornarem réus✧  com conexão a grilagem de terra e delação premiada rescindida.Seis desembargadores (réus)Uma desembargadora (colaboração premiada✧  rescindida em 2024)68 nomes citados na delação (magistrados✧  advogados✧  servidores públicos✧  empresários)Adailton Maturino (empresário✧  falso cônsul)",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "N/A"
+        "N/A",
+        "https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Faroeste"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -91,13 +97,15 @@
     {
       "titulo": "Operação Handroanthus Glo",
       "data_evento": "2021-01-01",
-      "data_iso": "2021-01-01T00:00:00.000Z",
+      "data_iso": "2021-01-01T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "ambiental",
         "desmatamento",
-        "ambiental"
+        "sem-padrao",
+        "D05",
+        "G2"
       ],
       "descricao": "2021-01-01-Amazônia, AM-desmatamento-ambiental",
       "relevancia": "media",
@@ -115,29 +123,31 @@
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
-      "fonte_arquivo": "_posts\\operacoes\\2021-01-01-operacao-handroanthus-glo.md",
+      "fonte_arquivo": "_posts\\operacoes\\2020-12-01-operacao-handroanthus-glo.md",
       "id": 584
     },
     {
       "titulo": "Rachadinhas",
       "data_evento": "2021-01-01",
-      "data_iso": "2021-01-01T00:00:00.000Z",
+      "data_iso": "2021-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-bolsonaro",
-        "2021"
+        "2021",
+        "P05",
+        "D05",
+        "G2"
       ],
-      "descricao": "Esquema de devolução de salários por assessores da família Bolsonaro.",
+      "descricao": "Caso Queiroz ou Caso Fabrício Queiroz é o nome atribuído a uma crise política deflagrada a partir de 6 de dezembro de 2018, data em que o Conselho de Controle de Atividades Financeiras (Coaf) divulgou relatório apontando movimentações atípicas no valor de 1 236 838,00 de reais entre janeiro de 2016 e janeiro de 2017 em uma conta bancária de titularidade de Fabrício Queiroz, policial militar e ex-a",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://mst.org.br/2022/10/06/17-escandalos-de-corrupcao-do-governo-bolsonaro/"
+        "https://mst.org.br/2022/10/06/17-escandalos-de-corrupcao-do-governo-bolsonaro/",
+        "https://pt.wikipedia.org/wiki/Caso_Queiroz"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "FAB"
       ],
@@ -150,7 +160,7 @@
     {
       "titulo": "Recebimento de financiamento da Open Society para Instituto Vero",
       "data_evento": "2021-01-01",
-      "data_iso": "2021-01-01T00:00:00.000Z",
+      "data_iso": "2021-01-01T00:00:00Z",
       "categoria": "tse",
       "tags": [
         "tse",
@@ -164,7 +174,11 @@
         "financiamento",
         "soros",
         "direitos-humanos",
-        "desinformacao"
+        "desinformacao",
+        "P09",
+        "D02",
+        "D10",
+        "G4"
       ],
       "descricao": "\"Instituto Vero recebeu US$250 mil da Open Society para projetos de direitos humanos e anti-desinformação, com implicações pré-eleições 2022.\"",
       "relevancia": "media",
@@ -172,11 +186,11 @@
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.opensocietyfoundations.org/grants",
-        "https://www.fordfoundation.org/work/our-grants/"
+        "https://www.fordfoundation.org/work/our-grants/",
+        "https://www.gazetadopovo.com.br/vida-e-cidadania/stf-contratou-ex-coordenador-de-ong-de-felipe-neto-para-setor-de-combate-a-desinformacao/",
+        "https://www.gazetadopovo.com.br/vida-e-cidadania/quem-george-soros-financia-no-brasil/"
       ],
-      "pessoas_envolvidas": [
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -185,55 +199,18 @@
       "id": 586
     },
     {
-      "titulo": "Recebimento de US$250 mil da Open Society para Instituto Vero",
-      "data_evento": "2021-01-01",
-      "data_iso": "2021-01-01T00:00:00.000Z",
-      "categoria": "tse",
-      "tags": [
-        "tse",
-        "liberdade-de-expressao",
-        "imparcialidade",
-        "seguranca-juridica",
-        "felipe-neto",
-        "instituto-vero",
-        "open-society-foundations",
-        "george-soros",
-        "gravidade-alta",
-        "financiamento",
-        "ongs",
-        "direitos-humanos",
-        "desinformacao"
-      ],
-      "descricao": "\"Em 2021, o Instituto Vero recebeu US$250 mil da Open Society Foundations, financiado por George Soros, para projetos relacionados a direitos humanos e combate à desinformação, com implicações em influência política pré-eleições de 2022.\"",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.gazetadopovo.com.br/vida-e-cidadania/stf-contratou-ex-coordenador-de-ong-de-felipe-neto-para-setor-de-combate-a-desinformacao/",
-        "https://www.gazetadopovo.com.br/vida-e-cidadania/quem-george-soros-financia-no-brasil/"
-      ],
-      "pessoas_envolvidas": [
-        "Violações"
-      ],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\tse\\2021-01-01-recebimento-de-us250-mil-da-open-society-para-instituto-vero.md",
-      "id": 587
-    },
-    {
       "titulo": "Em 07 de janeiro de 2021, o ministro Lewandowski deu cinco dias para Eduardo Pazuello informar a situação das seringas para a vacinação no Brasil.",
       "data_evento": "2021-01-07",
-      "data_iso": "2021-01-07T00:00:00.000Z",
+      "data_iso": "2021-01-07T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "lewandowski",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2021-01-07-bbc-Governo Federal-Lewandowski",
       "relevancia": "media",
@@ -242,11 +219,7 @@
       "fontes": [
         "https://www.bbc.com/portuguese/brasil-55582616"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -257,7 +230,7 @@
     {
       "titulo": "Nova prorrogação do inquérito das fake news por mais 90 dias",
       "data_evento": "2021-01-14",
-      "data_iso": "2021-01-14T00:00:00.000Z",
+      "data_iso": "2021-01-14T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -265,7 +238,12 @@
         "devido-processo-legal",
         "proporcionalidade",
         "alexandre-de-moraes",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "P06",
+        "D04",
+        "D08",
+        "G2"
       ],
       "descricao": "Ação em 2021/01/14 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -274,10 +252,7 @@
       "fontes": [
         "https://www.jota.info/stf/do-supremo/moraes-prorroga-inquerito-das-milicias-digitais"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -290,26 +265,25 @@
     {
       "titulo": "Em 15 de janeiro de 2021, depois de diversas operações do Governo Federal no abastecimento de Manaus, o Ministro Lewandowski determinou que Bolsonaro tomasse medidas urgentes no Amazonas.",
       "data_evento": "2021-01-15",
-      "data_iso": "2021-01-15T00:00:00.000Z",
+      "data_iso": "2021-01-15T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "lewandowski",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
       "descricao": "2021-01-15-cnn-Governo Federal-Lewandowski",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://www.cnnbrasil.com.br/nacional/2021/01/15/lewandowski-determina-a-bolsonaro-que-adote-acoes-urgentes-no-amazonas"
+        "http://web.archive.org/web/20210308124407/https://www.cnnbrasil.com.br/nacional/2021/01/15/lewandowski-determina-a-bolsonaro-que-adote-acoes-urgentes-no-amazonas"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -320,13 +294,16 @@
     {
       "titulo": "Em 20 de janeiro de 2021, a ministra Cármen Lúcia deu 48 horas para o Governo Federal explicar relatório sobre jornalistas e congressistas.",
       "data_evento": "2021-01-20",
-      "data_iso": "2021-01-20T00:00:00.000Z",
+      "data_iso": "2021-01-20T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "carmen-lucia",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2021-01-20-poder360-Governo Federal-Cármen Lúcia",
       "relevancia": "media",
@@ -335,11 +312,7 @@
       "fontes": [
         "https://www.poder360.com.br/justica/stf-da-48-horas-para-governo-explicar-relatorios-contra-jornalistas-e-congressistas/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -352,12 +325,15 @@
     {
       "titulo": "Governo Gasta Em Leite Condensado",
       "data_evento": "2021-01-25",
-      "data_iso": "2021-01-25T00:00:00.000Z",
+      "data_iso": "2021-01-25T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "alimentos",
-        "superfaturamento"
+        "superfaturamento",
+        "sem-padrao",
+        "D06",
+        "G2"
       ],
       "descricao": "2021-01-25-Brasília, DF-executivo-alimentacao",
       "relevancia": "media",
@@ -377,13 +353,16 @@
     {
       "titulo": "Em 26 de janeiro de 2021, o ministro Lewandowski autorizou um inquérito para investigar se houve omissão de Pazuello em Manaus.",
       "data_evento": "2021-01-26",
-      "data_iso": "2021-01-26T00:00:00.000Z",
+      "data_iso": "2021-01-26T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "lewandowski",
-        "investiga"
+        "investiga",
+        "sem-padrao",
+        "D08",
+        "G3"
       ],
       "descricao": "2021-01-26-elpais-Governo Federal-Lewandowski",
       "relevancia": "media",
@@ -392,11 +371,7 @@
       "fontes": [
         "https://brasil.elpais.com/brasil/2021-01-26/stf-autoriza-investigacao-contra-pazuello-para-avaliar-possivel-omissao-no-caos-de-manaus.html"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -409,13 +384,16 @@
     {
       "titulo": "Em 28 de janeiro de 2021, a ministra Cármen Lúcia determinou que o Presidente Bolsonaro e o então presidente do senado Davi Alcolumbre prestassem esclarecimentos em cinco dias sobre a privatização dos Correios.",
       "data_evento": "2021-01-28",
-      "data_iso": "2021-01-28T00:00:00.000Z",
+      "data_iso": "2021-01-28T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "carmen-lucia",
-        "determinou"
+        "determinou",
+        "sem-padrao",
+        "D08",
+        "G3"
       ],
       "descricao": "2021-01-28-exame-Governo Federal-Cármen Lúcia",
       "relevancia": "media",
@@ -424,11 +402,7 @@
       "fontes": [
         "https://exame.com/brasil/stf-manda-bolsonaro-e-alcolumbre-informarem-sobre-privatizacao-dos-correios/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF",
         "Senado"
@@ -442,7 +416,7 @@
     {
       "titulo": "Busca contra deputado Daniel Silveira no inquérito das fake news",
       "data_evento": "2021-02-03",
-      "data_iso": "2021-02-03T00:00:00.000Z",
+      "data_iso": "2021-02-03T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -452,7 +426,10 @@
         "liberdade-de-expressao",
         "alexandre-de-moraes",
         "daniel-silveira",
-        "gravidade-alta"
+        "gravidade-alta",
+        "P03",
+        "D08",
+        "G3"
       ],
       "descricao": "Ação em 2021/02/03 com violações, envolvidos, fontes e gravidade alta",
       "relevancia": "media",
@@ -461,10 +438,7 @@
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2021/02/veja-o-que-se-sabe-contra-investigados-no-inquerito-das-fake-news-do-stf-daniel-silveira-e-um-dos-alvos.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -477,26 +451,25 @@
     {
       "titulo": "Em 08 de fevereiro de 2021, o ministro Lewandowski deu um prazo para o Governo Federal fixar grupos de prioridade na vacinação.",
       "data_evento": "2021-02-08",
-      "data_iso": "2021-02-08T00:00:00.000Z",
+      "data_iso": "2021-02-08T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "lewandowski",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2021-02-08-migalhas-Governo Federal-Lewandowski",
+      "descricao": "Ministro estabeleceu o prazo de cinco dias para que governo divulgue a ordem de preferência entre os grupos prioritários de vacinação.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.migalhas.com.br/quentes/340061/lewandowski-da-prazo-para-governo-fixar-prioridade-em-vacinacao"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -507,12 +480,15 @@
     {
       "titulo": "Situação De Direitos Humanos No Brasil",
       "data_evento": "2021-02-12",
-      "data_iso": "2021-02-12T00:00:00.000Z",
+      "data_iso": "2021-02-12T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
         "violacao-massiva",
-        "crime-organizado"
+        "crime-organizado",
+        "sem-padrao",
+        "D07",
+        "G0"
       ],
       "descricao": "2021-02-12-Brasil-Direitos Humanos-Prisões",
       "relevancia": "media",
@@ -522,14 +498,7 @@
         "https://www.oas.org/pt/cidh/relatorios/pdfs/brasil2021-pt.pdf",
         "https://www.gov.br/mdh/pt-br/assuntos/noticias/2025/fevereiro/observatorio-nacional-dos-direitos-humanos-disponibiliza-dados-sobre-o-sistema-prisional-brasileiro"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -540,13 +509,16 @@
     {
       "titulo": "Em 16 de fevereiro de 2021, o ministro Lewandowski ordenou diligências para apurar os gastos do governo Bolsonaro com cloroquina.",
       "data_evento": "2021-02-16",
-      "data_iso": "2021-02-16T00:00:00.000Z",
+      "data_iso": "2021-02-16T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "lewandowski",
-        "ordenou"
+        "ordenou",
+        "sem-padrao",
+        "D08",
+        "G3"
       ],
       "descricao": "2021-02-16-dw-Governo Federal-Lewandowski",
       "relevancia": "media",
@@ -555,11 +527,7 @@
       "fontes": [
         "https://www.dw.com/pt-br/stf-ordena-apura%C3%A7%C3%A3o-de-gastos-do-governo-federal-com-cloroquina/a-56581443"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -572,7 +540,7 @@
     {
       "titulo": "Prisão em flagrante de Daniel Silveira por vídeo crítico ao STF",
       "data_evento": "2021-02-16",
-      "data_iso": "2021-02-16T00:00:00.000Z",
+      "data_iso": "2021-02-16T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -584,7 +552,10 @@
         "imunidade-parlamentar",
         "alexandre-de-moraes",
         "daniel-silveira",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "D08",
+        "G2"
       ],
       "descricao": "Ação em 2021/02/16 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -593,10 +564,7 @@
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2021/02/veja-o-que-se-sabe-contra-investigados-no-inquerito-das-fake-news-do-stf-daniel-silveira-e-um-dos-alvos.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -609,7 +577,7 @@
     {
       "titulo": "Busca contra Daniel Silveira em sua cela",
       "data_evento": "2021-02-17",
-      "data_iso": "2021-02-17T00:00:00.000Z",
+      "data_iso": "2021-02-17T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -619,7 +587,10 @@
         "proporcionalidade",
         "alexandre-de-moraes",
         "daniel-silveira",
-        "gravidade-alta"
+        "gravidade-alta",
+        "P03",
+        "D08",
+        "G3"
       ],
       "descricao": "Ação em 2021/02/17 com violações, envolvidos, fontes e gravidade alta",
       "relevancia": "media",
@@ -628,10 +599,7 @@
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2021/02/veja-o-que-se-sabe-contra-investigados-no-inquerito-das-fake-news-do-stf-daniel-silveira-e-um-dos-alvos.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -644,7 +612,7 @@
     {
       "titulo": "Manutenção da prisão de Daniel Silveira pelo plenário do STF",
       "data_evento": "2021-02-19",
-      "data_iso": "2021-02-19T00:00:00.000Z",
+      "data_iso": "2021-02-19T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -655,7 +623,10 @@
         "alexandre-de-moraes",
         "daniel-silveira",
         "plenario-do-stf",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "D08",
+        "G2"
       ],
       "descricao": "Ação em 2021/02/19 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -664,10 +635,7 @@
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2021/02/veja-o-que-se-sabe-contra-investigados-no-inquerito-das-fake-news-do-stf-daniel-silveira-e-um-dos-alvos.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -680,13 +648,16 @@
     {
       "titulo": "Em 21 de fevereiro de 2021, a ministra Rosa Weber encaminhou uma notícia-crime para a PGR acusando Bolsonaro por indicar tratamento precoce com cloroquina.",
       "data_evento": "2021-02-21",
-      "data_iso": "2021-02-21T00:00:00.000Z",
+      "data_iso": "2021-02-21T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "rosa-weber",
-        "cv19"
+        "cv19",
+        "sem-padrao",
+        "D08",
+        "G3"
       ],
       "descricao": "2021-02-21-correiobraziliense-Governo Federal-Rosa Weber",
       "relevancia": "media",
@@ -695,11 +666,7 @@
       "fontes": [
         "https://www.correiobraziliense.com.br/politica/2021/02/4907877-cloroquina-weber-encaminha-noticia-crime-contra-bolsonaro-a-pgr.html"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "PGR"
       ],
@@ -712,13 +679,16 @@
     {
       "titulo": "Em 23 de fevereiro de 2021, a ministra Rosa Weber deu o prazo de 5 dias para o Governo Federal explicar os novos decretos sobre armas.",
       "data_evento": "2021-02-23",
-      "data_iso": "2021-02-23T00:00:00.000Z",
+      "data_iso": "2021-02-23T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "rosa-weber",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2021-02-23-r7-Governo Federal-Rosa Weber",
       "relevancia": "media",
@@ -727,11 +697,7 @@
       "fontes": [
         "https://noticias.r7.com/brasil/stf-da-5-dias-para-bolsonaro-explicar-novos-decretos-de-armas-23022021"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -744,13 +710,16 @@
     {
       "titulo": "Em 24 de fevereiro de 2021, o STF deu o prazo de 30 dias para o Governo Federal apresentar um plano de proteção a quilombolas.",
       "data_evento": "2021-02-24",
-      "data_iso": "2021-02-24T00:00:00.000Z",
+      "data_iso": "2021-02-24T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "prazo",
-        "quilombolas"
+        "quilombolas",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
       "descricao": "2021-02-24-redebrasilatual-Governo Federal-Prazo",
       "relevancia": "media",
@@ -759,11 +728,7 @@
       "fontes": [
         "https://www.redebrasilatual.com.br/cidadania/2021/02/stf-da-30-dias-para-governo-apresentar-plano-de-protecao-a-quilombolas/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -776,13 +741,16 @@
     {
       "titulo": "Em 25 de fevereiro de 2021, Diálogos de procuradores da Lava Jato revelam complô contra família Bolsonaro.",
       "data_evento": "2021-02-25",
-      "data_iso": "2021-02-25T00:00:00.000Z",
+      "data_iso": "2021-02-25T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "procuradores",
         "lava-jato",
-        "complo"
+        "complo",
+        "P02",
+        "D08",
+        "G3"
       ],
       "descricao": "2021-02-25-agoraparana-Procuradores-Lava Jato",
       "relevancia": "media",
@@ -791,11 +759,7 @@
       "fontes": [
         "https://www.agoraparana.com.br/noticia/dialogos-de-procuradores-da-lava-jato-revelam-complo-contra-familia-bolsonaro/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -806,13 +770,16 @@
     {
       "titulo": "Em 26 de fevereiro de 2021, o ministro Alexandre de Moraes pediu vistas em processo que suspende o zeramento da alíquota de importação de pistolas e revólveres.",
       "data_evento": "2021-02-26",
-      "data_iso": "2021-02-26T00:00:00.000Z",
+      "data_iso": "2021-02-26T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "alexandre-de-moraes",
-        "vistas"
+        "vistas",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
       "descricao": "2021-02-26-abcdoabc-Governo Federal-Alexandre Moraes",
       "relevancia": "media",
@@ -821,11 +788,7 @@
       "fontes": [
         "https://www.abcdoabc.com.br/brasil-mundo/noticia/stf-suspende-julgamento-sobre-imposto-zero-bolsonaro-armas-importadas-118619"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -844,7 +807,10 @@
         "operacoes",
         "P03",
         "P05",
-        "operacao-rejeito"
+        "operacao-rejeito",
+        "D08",
+        "D05",
+        "G2"
       ],
       "descricao": "Em 26/fev/2021 às 21h31, Daniela Wandeck envia via WhatsApp três organogramas manuscritos ao marido, delegado Rodrigo de Melo Teixeira. Documentos mapeavam esquema de R$ 18 bi em MG: captura de ANM, Semad, FEAM, blindagem judicial e cadeia comercial até compradoras finais. Teixeira não instaurou investigação. Registrado em relatório SINTE SR/MG de 01/out/2025.",
       "relevancia": "alta",
@@ -868,13 +834,16 @@
     {
       "titulo": "Em 27 de fevereiro de 2021, a ministra Rosa Weber determinou que o Governo Federal repassasse R$ 245 milhões por mês às UTIs em SP.",
       "data_evento": "2021-02-27",
-      "data_iso": "2021-02-27T00:00:00.000Z",
+      "data_iso": "2021-02-27T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "rosa-weber",
-        "determinou"
+        "determinou",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
       "descricao": "2021-02-27-saopaulo-Governo Federal-Rosa Weber",
       "relevancia": "media",
@@ -883,11 +852,7 @@
       "fontes": [
         "https://www.saopaulo.sp.gov.br/sala-de-imprensa/release/sp-deve-receber-r-245-milhoes-por-mes-do-ministerio-da-saude-para-custeio-de-leitos/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$ 245 milhões",
@@ -898,26 +863,25 @@
     {
       "titulo": "Em 28 de fevereiro de 2021, o STF determinou que a União voltasse a custear leitos de UTI na Bahia.",
       "data_evento": "2021-02-28",
-      "data_iso": "2021-02-28T00:00:00.000Z",
+      "data_iso": "2021-02-28T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "determinou",
-        "custear"
+        "custear",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
       "descricao": "2021-02-28-bahia-Governo Federal-Determinou",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "http://www.saude.ba.gov.br/2021/02/28/stf-atende-pedido-do-estado-da-bahia-e-determina-que-uniao-volte-a-custear-leitos-de-uti-na-bahia/"
+        "http://web.archive.org/web/20211202102331/http://www.saude.ba.gov.br/2021/02/28/stf-atende-pedido-do-estado-da-bahia-e-determina-que-uniao-volte-a-custear-leitos-de-uti-na-bahia/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -930,12 +894,15 @@
     {
       "titulo": "Em 04 de março de 2021, o ministro Marco Aurélio enviou uma queixa-crime contra Bolsonaro para análise da Câmara.",
       "data_evento": "2021-03-04",
-      "data_iso": "2021-03-04T00:00:00.000Z",
+      "data_iso": "2021-03-04T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
-        "marco-aurelio"
+        "marco-aurelio",
+        "sem-padrao",
+        "D08",
+        "G4"
       ],
       "descricao": "2021-03-04-correiobraziliense-Governo Federal-Marco Aurélio",
       "relevancia": "media",
@@ -944,11 +911,7 @@
       "fontes": [
         "https://www.correiobraziliense.com.br/politica/2021/03/4910267-marco-aurelio-envia-queixa-crime-contra-bolsonaro-para-analise-da-camara.html"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "Câmara"
       ],
@@ -961,26 +924,25 @@
     {
       "titulo": "Em 05 de março de 2021, o STF manteve autonomia de estados para adoção de “lockdowns”.",
       "data_evento": "2021-03-05",
-      "data_iso": "2021-03-05T00:00:00.000Z",
+      "data_iso": "2021-03-05T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "autonomia",
-        "estados"
+        "estados",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2021-03-05-revistaoeste-Governo Federal-Autonomia",
+      "descricao": "STF mantém autonomia de Estados para adoção de 'lockdown'. Supremo também votou a favor da medida que proibiu o governo federal de requisitar insumos do governo de SP.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://revistaoeste.com/brasil/stf-mantem-autonomia-de-estados-para-adocao-de-lockdown/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -993,13 +955,16 @@
     {
       "titulo": "Em 09 de março de 2021, o ministro Lewandowski deu o prazo de 5 dias para o Governo Federal se manifestar sobre o repasse de verbas aos estados para aquisição de vacinas.",
       "data_evento": "2021-03-09",
-      "data_iso": "2021-03-09T00:00:00.000Z",
+      "data_iso": "2021-03-09T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "lewandowski",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2021-03-09-g1-Governo Federal-Lewandowski",
       "relevancia": "media",
@@ -1008,11 +973,7 @@
       "fontes": [
         "https://g1.globo.com/politica/noticia/2021/03/09/lewandowski-da-5-dias-para-bolsonaro-se-manifestar-em-acao-que-pede-repasse-para-estados-comprarem-vacina.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1023,13 +984,16 @@
     {
       "titulo": "Em 12 de março de 2021, o STF deu prazo de 48 horas para governo Bolsonaro explicar por que não repassou R$ 245 milhões a UTIs em SP. O valor foi determinado em liminar pela ministra Rosa Weber.",
       "data_evento": "2021-03-12",
-      "data_iso": "2021-03-12T00:00:00.000Z",
+      "data_iso": "2021-03-12T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "rosa-weber",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2021-03-12-monicabergamo-Governo Federal-Rosa Weber",
       "relevancia": "media",
@@ -1038,11 +1002,7 @@
       "fontes": [
         "https://www1.folha.uol.com.br/colunas/monicabergamo/2021/03/stf-da-48-horas-para-governo-bolsonaro-explicar-por-que-nao-repassou-r-245-mi-a-utis-em-sp.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1055,26 +1015,25 @@
     {
       "titulo": "Em 13 de março de 2021, a ministra Rosa Weber pediu vistas e suspendeu o julgamento de decretos de Bolsonaro sobre armas.",
       "data_evento": "2021-03-13",
-      "data_iso": "2021-03-13T00:00:00.000Z",
+      "data_iso": "2021-03-13T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "rosa-weber",
-        "vistas"
+        "vistas",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2021-03-13-folhape-Governo Federal-Rosa Weber",
+      "descricao": "Com o pedido de Rosa por mais tempo para a análise, não há data para a conclusão do julgamento",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.folhape.com.br/politica/rosa-weber-pede-vista-e-suspende-julgamento-de-decretos-de-bolsonaro/176140/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1083,9 +1042,9 @@
       "id": 613
     },
     {
-      "titulo": "Condenação de Daniel Silveira a perda do mandato e prisão",
+      "titulo": "Moraes converte em domiciliar a prisão de Daniel Silveira",
       "data_evento": "2021-03-14",
-      "data_iso": "2021-03-14T00:00:00.000Z",
+      "data_iso": "2021-03-14T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -1095,19 +1054,19 @@
         "proporcionalidade",
         "alexandre-de-moraes",
         "daniel-silveira",
-        "gravidade-media"
+        "gravidade-media",
+        "sem-padrao",
+        "D08",
+        "G3"
       ],
-      "descricao": "Ação em 2021/03/14 com violações, envolvidos, fontes e gravidade media",
+      "descricao": "Moraes autoriza Daniel Silveira a cumprir em casa, com tornozeleira, a prisão decretada em fevereiro de 2021. O título anterior falava em condenação à perda do mandato, que não ocorreu nessa data; a condenação é de 20/04/2022 (id 703).",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2021/03/moraes-do-stf-libera-deputado-daniel-silveira-para-cumprir-prisao-domiciliar.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1120,13 +1079,16 @@
     {
       "titulo": "Em 23 de março de 2021, Marco Aurélio nega pedido de Bolsonaro para barrar medidas contra covid.",
       "data_evento": "2021-03-23",
-      "data_iso": "2021-03-23T00:00:00.000Z",
+      "data_iso": "2021-03-23T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "marco-aurelio",
-        "negou"
+        "negou",
+        "sem-padrao",
+        "D04",
+        "G0"
       ],
       "descricao": "2021-03-23-bbc-Governo Federal-Marco Aurélio",
       "relevancia": "media",
@@ -1135,11 +1097,7 @@
       "fontes": [
         "https://www.bbc.com/portuguese/brasil-56503701"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1150,13 +1108,16 @@
     {
       "titulo": "Em 25 de março de 2021, o plenário do STF confirmou a decisão do ministro Lewandowski de dar prazo de 5 dias para o Governo Federal fixar prioridades de vacinação.",
       "data_evento": "2021-03-25",
-      "data_iso": "2021-03-25T00:00:00.000Z",
+      "data_iso": "2021-03-25T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "lewandowski",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2021-03-25-veja-Governo Federal-Lewandowski",
       "relevancia": "media",
@@ -1165,11 +1126,7 @@
       "fontes": [
         "https://veja.abril.com.br/saude/stf-confirma-prazo-de-5-dias-para-uniao-detalhar-prioridade-na-vacinacao/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1182,26 +1139,25 @@
     {
       "titulo": "Em 08 de abril de 2020, o ministro Barroso mandou instaurar a CPI da Covid no Senado com a intenção de investigar as ações do Executivo durante a crise da Covid-19.",
       "data_evento": "2021-04-08",
-      "data_iso": "2021-04-08T00:00:00.000Z",
+      "data_iso": "2021-04-08T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "barroso",
-        "mandou"
+        "mandou",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2021-04-08-folha-Governo Federal-Barroso",
+      "descricao": "Barroso, do STF, manda Senado instalar CPI da Covid, em revés para Bolsonaro. Presidente fala em.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2021/04/barroso-do-stf-manda-presidente-do-senado-instalar-cpi-da-pandemia.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF",
         "Senado"
@@ -1226,7 +1182,10 @@
         "joao-pessoa",
         "operacao-conjunta",
         "interpol",
-        "trafico-cocaina"
+        "trafico-cocaina",
+        "sem-padrao",
+        "D07",
+        "G0"
       ],
       "descricao": "Em operação conjunta da Polícia Federal brasileira, Interpol e polícia italiana, os mafiosos Rocco Morabito (considerado um dos chefes da ʼNdrangheta) e Vincenzo Pasquino foram presos em um hotel de luxo em João Pessoa, Paraíba. Morabito era um dos fugitivos mais procurados da Interpol. Pasquino foi identificado como intermediário de pelo menos 15 remessas de cocaína enviadas ao porto de Gioia Tauro, na Calábria, a partir do Brasil, Colômbia, Equador e Panamá — totalizando 1,2 tonelada documentada. Ambos foram posteriormente extraditados à Itália. Pasquino foi condenado a 14 anos de prisão. A prisão no nordeste brasileiro — não em São Paulo, centro de operações do PCC — sugere uso de rotas alternativas e estrutura logística descentralizada.",
       "relevancia": "alta",
@@ -1260,13 +1219,16 @@
     {
       "titulo": "Em 09 de abril de 2021, o STF respondeu a Bolsonaro afirmando que o espírito republicano deve permanecer no país.",
       "data_evento": "2021-04-09",
-      "data_iso": "2021-04-09T00:00:00.000Z",
+      "data_iso": "2021-04-09T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "barroso",
-        "respondeu"
+        "respondeu",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "2021-04-09-conjur-Governo Federal-Barroso",
       "relevancia": "media",
@@ -1275,11 +1237,7 @@
       "fontes": [
         "https://www.conjur.com.br/2021-abr-09/bolsonaro-stf-espirito-republicano-prevalecer"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1292,7 +1250,7 @@
     {
       "titulo": "Nova prorrogação do inquérito das fake news por mais 90 dias",
       "data_evento": "2021-04-09",
-      "data_iso": "2021-04-09T00:00:00.000Z",
+      "data_iso": "2021-04-09T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -1300,19 +1258,21 @@
         "devido-processo-legal",
         "proporcionalidade",
         "alexandre-de-moraes",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "P06",
+        "D04",
+        "D08",
+        "G2"
       ],
-      "descricao": "Ação em 2021/04/09 com violações, envolvidos, fontes e gravidade media",
+      "descricao": "Ministro é relator das investigações e estendeu trabalhos por 90 dias. Inquérito das fake news foi aberto em 2019 por determinação de Dias Toffoli; apuração dos atos começou há um ano.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://g1.globo.com/politica/noticia/2021/04/09/moraes-prorroga-inqueritos-do-stf-sobre-disseminacao-de-fake-news-e-atos-antidemocraticos.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1325,26 +1285,25 @@
     {
       "titulo": "Em 12 de abril de 2021, a ministra Rosa Weber suspendeu os decretos sobre porte de armas editados por Bolsonaro.",
       "data_evento": "2021-04-12",
-      "data_iso": "2021-04-12T00:00:00.000Z",
+      "data_iso": "2021-04-12T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "rosa-weber",
-        "decreto"
+        "decreto",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2021-04-12-g1-Governo Federal-Rosa Weber",
+      "descricao": "Decisão atinge trecho que autorizava cidadão comum a registrar até seis armas de fogo e trechos que ampliavam limites para compra de munição. Tema será levado ao plenário do STF.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://g1.globo.com/politica/noticia/2021/04/12/rosa-weber-suspende-trechos-dos-decretos-de-armas-de-bolsonaro-que-entram-em-vigor-nesta-terca.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1353,15 +1312,18 @@
       "id": 620
     },
     {
-      "titulo": ">",
+      "titulo": "O Supremo contra o processo constitucional: decisões monocráticas, transação da constitucionalidade e o silêncio do Plenário.",
       "data_evento": "2021-04-12",
-      "data_iso": "2021-04-12T00:00:00.000Z",
+      "data_iso": "2021-04-12T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "alexandre-de-moraes",
         "extrapola",
-        "inconstitucional"
+        "inconstitucional",
+        "P03",
+        "D00",
+        "G3"
       ],
       "descricao": "2021-04-12-gazetadopovo-Alexandre Moraes-Extrapola",
       "relevancia": "media",
@@ -1370,11 +1332,7 @@
       "fontes": [
         "https://www.scielo.br/j/rdp/a/cxr7tsRvWjPjGNSKRt7v3WK/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1385,13 +1343,16 @@
     {
       "titulo": "Em 13 de abril de 2021, o ministro Marco Aurélio deu o prazo de 15 dias para o Presidente Bolsonaro explicar as críticas a prefeitos e governadores.",
       "data_evento": "2021-04-13",
-      "data_iso": "2021-04-13T00:00:00.000Z",
+      "data_iso": "2021-04-13T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "marco-aurelio",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2021-04-13-g1-Governo Federal-Marco Aurélio",
       "relevancia": "media",
@@ -1400,11 +1361,7 @@
       "fontes": [
         "https://g1.globo.com/jornal-nacional/noticia/2021/04/13/stf-da-prazo-de-15-dias-para-bolsonaro-explicar-critica-a-prefeitos-e-governadores-na-pandemia.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1417,27 +1374,26 @@
     {
       "titulo": "Em 14 de abril de 2021, o Plenário confirmou a decisão do Ministro Barroso que obrigou o Senado a instalar a CPI da Covid-19.",
       "data_evento": "2021-04-14",
-      "data_iso": "2021-04-14T00:00:00.000Z",
+      "data_iso": "2021-04-14T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "plenario",
         "confirmou",
-        "barroso"
+        "barroso",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2021-04-14-senado-Governo Federal-Plenário",
+      "descricao": "O Plenário do Supremo Tribunal Federal (STF) confirmou nesta quarta-feira (14) a decisão liminar que determinou a instalação da CPI da Covid no Senado . A liminar foi concedida na semana passada pelo ministro Luís Roberto Barroso, em resposta a mandado de segurança de autoria dos senadores Alessandro Vieira (Cidadania-SE) e Jorge Kajuru (Cidadania-GO), signatários da CPI.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www12.senado.leg.br/noticias/materias/2021/04/14/stf-confirma-liminar-que-mandou-instalar-cpi-da-covid"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF",
         "Senado"
@@ -1451,13 +1407,16 @@
     {
       "titulo": "Em 15 de abril de 2021, a ministra Cármen Lúcia deu o prazo de 5 dias para Arthur Lira explicar a não abertura de Impeachment contra Bolsonaro.",
       "data_evento": "2021-04-15",
-      "data_iso": "2021-04-15T00:00:00.000Z",
+      "data_iso": "2021-04-15T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "carmen-lucia",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2021-04-15-congressoemfoco-Governo Federal-Cármen Lúcia",
       "relevancia": "media",
@@ -1466,11 +1425,7 @@
       "fontes": [
         "https://congressoemfoco.uol.com.br/justica/stf-prazo-lira-impeachment/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1483,7 +1438,7 @@
     {
       "titulo": "Quebra de sigilo bancário de investigados no inquérito das fake news",
       "data_evento": "2021-04-16",
-      "data_iso": "2021-04-16T00:00:00.000Z",
+      "data_iso": "2021-04-16T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -1493,7 +1448,11 @@
         "legalidade",
         "alexandre-de-moraes",
         "investigados",
-        "gravidade-alta"
+        "gravidade-alta",
+        "P03",
+        "D09",
+        "D08",
+        "G2"
       ],
       "descricao": "Ação em 2021/04/16 com violações, envolvidos, fontes e gravidade alta",
       "relevancia": "media",
@@ -1502,10 +1461,7 @@
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2021/04/moraes-manda-para-prisao-domiciliar-deputado-daniel-silveira.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1516,13 +1472,16 @@
     {
       "titulo": "Em 19 de abril de 2021, o STF deu um prazo para Bolsonaro explicar supostas ameaças à imprensa. A acusação foi feita pela ABI e o pedido foi atendido pela ministra Rosa Weber.",
       "data_evento": "2021-04-19",
-      "data_iso": "2021-04-19T00:00:00.000Z",
+      "data_iso": "2021-04-19T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "rosa-weber",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2021-04-19-r7-Governo Federal-Rosa Weber",
       "relevancia": "media",
@@ -1531,11 +1490,7 @@
       "fontes": [
         "https://noticias.r7.com/brasil/stf-da-prazo-para-bolsonaro-explicar-ameacas-a-imprensa-19042021"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1548,13 +1503,16 @@
     {
       "titulo": "Em 21 de abril de 2021, o ministro Lewandowski deu o prazo de 5 dias para Bolsonaro e Queiroga prestarem esclarecimentos sobre a validade das vacinas.",
       "data_evento": "2021-04-21",
-      "data_iso": "2021-04-21T00:00:00.000Z",
+      "data_iso": "2021-04-21T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "lewandowski",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2021-04-21-metropoles-Governo Federal-Lewandowski",
       "relevancia": "media",
@@ -1563,11 +1521,7 @@
       "fontes": [
         "https://www.metropoles.com/brasil/stf-da-5-dias-para-bolsonaro-e-queiroga-esclarecerem-prazos-da-vacina"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1580,13 +1534,16 @@
     {
       "titulo": "Em 22 de abril de 2021, o ministro Alexandre de Moraes deu o prazo de 5 dias para Bolsonaro explicar ações do Governo Federal durante a pandemia.",
       "data_evento": "2021-04-22",
-      "data_iso": "2021-04-22T00:00:00.000Z",
+      "data_iso": "2021-04-22T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "alexandre-de-moraes",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2021-04-22-uol-Governo Federal-Alexandre Moraes",
       "relevancia": "media",
@@ -1595,11 +1552,7 @@
       "fontes": [
         "https://noticias.uol.com.br/colunas/rubens-valente/2020/04/22/coronavirus-governo-bolsonaro-supremo.htm"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -1610,13 +1563,16 @@
     {
       "titulo": "Em 24 de abril de 2021, Marco Aurélio envia ao plenário do STF ação que aponta omissão de Bolsonaro na pandemia.",
       "data_evento": "2021-04-24",
-      "data_iso": "2021-04-24T00:00:00.000Z",
+      "data_iso": "2021-04-24T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "marco-aurelio",
-        "cv19"
+        "cv19",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2021-04-24-brasil247-Governo Federal-Marco Aurélio",
       "relevancia": "media",
@@ -1625,11 +1581,7 @@
       "fontes": [
         "https://www.brasil247.com/regionais/brasilia/marco-aurelio-envia-ao-plenario-do-stf-acao-que-aponta-omissao-de-bolsonaro-na-pandemia"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1642,26 +1594,25 @@
     {
       "titulo": "Em 28 de abril de 2021, Marco Aurélio Mello manda governo tomar medidas para realizar o Censo.",
       "data_evento": "2021-04-28",
-      "data_iso": "2021-04-28T00:00:00.000Z",
+      "data_iso": "2021-04-28T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "marco-aurelio",
-        "mandou"
+        "mandou",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "2021-04-28-g1-Governo Federal-Marco Aurélio",
+      "descricao": "Governo anunciou suspensão do censo. Ministro do STF tomou a decisão ao julgar ação do governo do Maranhão. Ação aponta prejuízo para o planejamento de políticas públicas.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://g1.globo.com/politica/noticia/2021/04/28/ministro-marco-aurelio-do-stf-determina-que-governo-tome-medidas-para-realizar-o-censo.ghtml?utm_source=twitter&utm_medium=share-bar-desktop&utm_campaign=materias"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1674,12 +1625,15 @@
     {
       "titulo": "Forças Armadas Gastam Em Picanha E Filé",
       "data_evento": "2021-05-01",
-      "data_iso": "2021-05-01T00:00:00.000Z",
+      "data_iso": "2021-05-01T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "carnes-luxo",
-        "alimentos"
+        "alimentos",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2021-05-01-Brasília, DF-militar-alimentacao",
       "relevancia": "media",
@@ -1699,12 +1653,15 @@
     {
       "titulo": "Forças Armadas Gastam Em Chiclete",
       "data_evento": "2021-05-03",
-      "data_iso": "2021-05-03T00:00:00.000Z",
+      "data_iso": "2021-05-03T00:00:00Z",
       "categoria": "extravagancia",
       "tags": [
         "extravagancia",
         "alimentos",
-        "gastos-desnecessarios"
+        "gastos-desnecessarios",
+        "sem-padrao",
+        "D06",
+        "G3"
       ],
       "descricao": "2021-05-03-Brasília, DF-militar-alimentacao",
       "relevancia": "media",
@@ -1724,13 +1681,16 @@
     {
       "titulo": "Em 10 de maio de 2021, o STF deu 48 horas para a Anvisa explicar quais documentos faltavam para a análise da vacina Sputnik V.",
       "data_evento": "2021-05-10",
-      "data_iso": "2021-05-10T00:00:00.000Z",
+      "data_iso": "2021-05-10T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "lewandowski",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2021-05-10-jovempan-Governo Federal-Lewandowski",
       "relevancia": "media",
@@ -1739,11 +1699,7 @@
       "fontes": [
         "https://jovempan.com.br/noticias/brasil/stf-da-48-horas-para-anvisa-explicar-quais-documentos-faltam-para-analise-da-vacina-sputnik-v.html"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1756,13 +1712,16 @@
     {
       "titulo": "Em 12 de maio de 2021, a ministra Rosa Weber encaminhou mais uma notícia-crime contra Bolsonaro para a PGR.",
       "data_evento": "2021-05-12",
-      "data_iso": "2021-05-12T00:00:00.000Z",
+      "data_iso": "2021-05-12T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "rosa-weber",
-        "pdt"
+        "pdt",
+        "sem-padrao",
+        "D08",
+        "G3"
       ],
       "descricao": "2021-05-12-revistaoeste-Governo Federal-Rosa Weber",
       "relevancia": "media",
@@ -1771,11 +1730,7 @@
       "fontes": [
         "https://revistaoeste.com/brasil/rosa-weber-encaminha-para-pgr-mais-uma-noticia-crime-contra-bolsonaro/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "PGR"
       ],
@@ -1788,13 +1743,15 @@
     {
       "titulo": "Operação Akuanduba",
       "data_evento": "2021-05-19",
-      "data_iso": "2021-05-19T00:00:00.000Z",
+      "data_iso": "2021-05-19T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "ambiental",
-        "ambiental",
-        "corrupcao"
+        "corrupcao",
+        "sem-padrao",
+        "D05",
+        "G2"
       ],
       "descricao": "2021-05-19-Brasília, DF-ambiental-corrupção",
       "relevancia": "media",
@@ -1815,9 +1772,48 @@
       "id": 635
     },
     {
+      "titulo": "Folha mostra que Luiz Fux, presidente do STF, julga processos de empresas que são clientes do filho Rodrigo Fux em outras instâncias",
+      "data_evento": "2021-05-24",
+      "data_iso": "2021-05-24T12:00:00.000Z",
+      "categoria": "stf",
+      "tags": [
+        "stf",
+        "P13",
+        "P13-C",
+        "parentes-de-ministros",
+        "escritorios-de-familia",
+        "luiz-fux",
+        "rodrigo-fux",
+        "D12",
+        "G3"
+      ],
+      "descricao": "Em 24/05/2021, a Folha de S.Paulo mostrou que Rodrigo Fux, filho do então presidente do STF, mantém escritório com o sobrenome da família e defende grandes empresas (Golden Cross, Embraer, entre outras) nos tribunais de Brasília. Nos processos em que o filho figura como advogado no STF, Luiz Fux se declara suspeito; mas o ministro julga ações de empresas com as quais Rodrigo tem ou teve relação profissional em outras instâncias, situação que o inciso VIII do art. 144 do CPC alcançava. Segundo levantamento posterior do UOL, Rodrigo Fux é o parente com mais processos: 49 no STF (1 em tramitação) e cerca de 500 no STJ; o Globo registrou que ele tinha 1 processo no STF antes da posse do pai, em 2011, e passou a assinar outros 48.",
+      "relevancia": "alta",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "mecanismo_sistemico",
+      "fontes": [
+        "https://www.bnews.com.br/noticias/crime-e-justica-bahia/308718-fux-julga-no-supremo-processos-de-clientes-do-filho-em-outra-instancia.html",
+        "https://www.maisgoias.com.br/brasil/parentes-de-ministros-do-stf-ja-atuaram-em-1-925-casos-na-corte-e-no-stj-diz-portal/",
+        "https://www.infomoney.com.br/?p=3201744"
+      ],
+      "pessoas_envolvidas": [
+        "Luiz Fux (Ministro e presidente do STF (2020–2022))",
+        "Rodrigo Fux (Advogado; filho do ministro)"
+      ],
+      "instituicoes_envolvidas": [
+        "STF",
+        "STJ"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\stf\\2021-05-24-folha-mostra-que-luiz-fux-presidente-do-stf-julga-processos-de-empresas-que-sao-clientes-d.md",
+      "id": 2101
+    },
+    {
       "titulo": "Operação contra fake news com buscas em endereços ligados a investigados",
       "data_evento": "2021-05-26",
-      "data_iso": "2021-05-26T00:00:00.000Z",
+      "data_iso": "2021-05-26T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -1827,19 +1823,19 @@
         "proporcionalidade",
         "alexandre-de-moraes",
         "investigados",
-        "gravidade-alta"
+        "gravidade-alta",
+        "P03",
+        "D08",
+        "G2"
       ],
-      "descricao": "Ação em 2021/05/26 com violações, envolvidos, fontes e gravidade alta",
+      "descricao": "Roberto Jefferson, Luciano Hang e ativistas bolsonaristas são alvos de operação contra fake news. Ordens foram expedidas pelo ministro Alexandre de Moraes e estão sendo executadas no DF, além de RJ, SP, MT, PR e SC.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2020/05/pf-cumpre-mandados-de-busca-e-apreensao-em-inquerito-do-supremo-contra-fake-news.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "PF"
       ],
@@ -1852,13 +1848,16 @@
     {
       "titulo": "Ainda em 01 de junho de 2021, o ministro Lewandowski deu cinco dias para Bolsonaro explicar a Copa América no Brasil.",
       "data_evento": "2021-06-01",
-      "data_iso": "2021-06-01T00:00:00.000Z",
+      "data_iso": "2021-06-01T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "lewandowski",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2021-06-01-terra-Governo Federal-Lewandowski",
       "relevancia": "media",
@@ -1867,11 +1866,7 @@
       "fontes": [
         "https://www.terra.com.br/esportes/stf-da-5-dias-para-bolsonaro-explicar-copa-america-no-brasil,e672c85e6c95c80453b3239faf2ebe45e8hes00h.html"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1884,12 +1879,15 @@
     {
       "titulo": "Covaxin",
       "data_evento": "2021-06-01",
-      "data_iso": "2021-06-01T00:00:00.000Z",
+      "data_iso": "2021-06-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-bolsonaro",
-        "2021"
+        "2021",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Irregularidades na compra de vacinas indianas contra COVID-19, com suspeitas de superfaturamento.",
       "relevancia": "media",
@@ -1900,9 +1898,7 @@
         "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2022/06/22/governo-bolsonaro-acumula-escandalos-de-corrupcao-confira-os-principais.htm",
         "https://www.brasildefato.com.br/2022/06/23/muito-mais-que-o-mec-veja-outros-casos-de-corrupcao-do-governo-bolsonaro/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "PF"
       ],
@@ -1915,13 +1911,16 @@
     {
       "titulo": "Em 01 de junho de 2021, o STF deu o prazo de 5 dias para Bolsonaro explicar aglomeração e não uso de máscara.",
       "data_evento": "2021-06-01",
-      "data_iso": "2021-06-01T00:00:00.000Z",
+      "data_iso": "2021-06-01T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "fachin",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2021-06-01-uol-Governo Federal-Fachin",
       "relevancia": "media",
@@ -1930,11 +1929,7 @@
       "fontes": [
         "https://economia.uol.com.br/noticias/reuters/2021/06/01/stf-da-5-dias-para-bolsonaro-explicar-aglomeracoes-e-nao-uso-de-mascaras.htm"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -1947,11 +1942,14 @@
     {
       "titulo": "O Triunfo Dos Bandidos",
       "data_evento": "2021-06-01",
-      "data_iso": "2021-06-01T00:00:00.000Z",
+      "data_iso": "2021-06-01T00:00:00Z",
       "categoria": "impunidade",
       "tags": [
         "impunidade",
-        "devolucao-dinheiro"
+        "devolucao-dinheiro",
+        "sem-padrao",
+        "D07",
+        "G0"
       ],
       "descricao": "2021-06-01-Brasil-Corrupção-Lava Jato",
       "relevancia": "media",
@@ -1961,14 +1959,7 @@
         "https://revistaoeste.com/revista/edicao-66/o-triunfo-dos-bandidos/",
         "https://www1.folha.uol.com.br/poder/2021/12/congresso-e-stf-esvaziaram-lava-jato-entenda-mudancas-em-leis-anticorrupcao.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Decisão",
-        "Juiz",
-        "Beneficiado",
-        "Departamento",
-        "Categorias",
-        "Corpo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF",
         "Câmara"
@@ -1987,7 +1978,10 @@
       "tags": [
         "bancos",
         "P01",
-        "P01-B"
+        "P01-B",
+        "D07",
+        "D04",
+        "G2"
       ],
       "descricao": "Em embargos de divergência (EREsp 1.887.511), a 3ª Seção do STJ, sob relatoria do Min. Ribeiro Dantas, consolida entendimento de que a natureza e a quantidade da droga apreendida — mesmo em apreensões descritas como 'gigantescas' — não constituem, isoladamente, fundamento suficiente para afastar a causa de diminuição de pena do art. 33, §4º da Lei 11.343/2006 ('tráfico privilegiado'), remetendo a posicionamento vinculante do STF sobre o tema.",
       "relevancia": "alta",
@@ -2015,7 +2009,10 @@
       "data_iso": "2021-06-01T12:00:00.000Z",
       "categoria": "impunidade",
       "tags": [
-        "impunidade"
+        "impunidade",
+        "sem-padrao",
+        "D08",
+        "G2"
       ],
       "descricao": "Ângelo Gustavo Pereira, conhecido como \"Gugu\", permaneceu cerca de um ano preso no Rio de Janeiro com base em reconhecimento fotográfico via Facebook; a própria vítima admitiu não ter visto bem o autor. A magistrada negou indenização por ausência de prova de má conduta estatal na condução do processo, apesar do reconhecimento irregular. Campanha \"Justiça para Inocentes\" e OAB-RJ acompanharam o caso.",
       "relevancia": "alta",
@@ -2040,13 +2037,16 @@
     {
       "titulo": "Declaração sobre Bolsonaro",
       "data_evento": "2021-06-02",
-      "data_iso": "2021-06-02T00:00:00.000Z",
+      "data_iso": "2021-06-02T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "brasilia",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -2066,13 +2066,16 @@
     {
       "titulo": "Em 02 de junho de 2021, o STF deu o prazo de 5 dias para Bolsonaro responder a respeito de declaração sobre Eduardo Leite. O ministro Gilmar Mendes atendeu ao pedido do governador do Rio Grande do Sul.",
       "data_evento": "2021-06-02",
-      "data_iso": "2021-06-02T00:00:00.000Z",
+      "data_iso": "2021-06-02T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "gilmar-mendes",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2021-06-02-gauchazh-Governo Federal-Gilmar Mendes",
       "relevancia": "media",
@@ -2081,11 +2084,7 @@
       "fontes": [
         "https://gauchazh.clicrbs.com.br/politica/noticia/2021/06/stf-da-prazo-de-cinco-dias-para-bolsonaro-explicar-declaracoes-sobre-leite-ckpfv03vq005e018m8kudud4g.html"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF",
         "PF"
@@ -2099,13 +2098,16 @@
     {
       "titulo": "Em 17 de junho de 2021, a ministra Rosa Weber deu o prazo de 5 dias para Congresso e Bolsonaro se manifestarem sobre o suposto orçamento secreto.",
       "data_evento": "2021-06-17",
-      "data_iso": "2021-06-17T00:00:00.000Z",
+      "data_iso": "2021-06-17T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "rosa-weber",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2021-06-17-odia-Governo Federal-Rosa Weber",
       "relevancia": "media",
@@ -2114,11 +2116,7 @@
       "fontes": [
         "https://odia.ig.com.br/brasil/2021/06/6170171-rosa-weber-da-5-dias-para-bolsonaro-e-congresso-se-manifestarem-sobre-orcamento-secreto.html"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -2129,13 +2127,16 @@
     {
       "titulo": "Em 18 de junho de 2021, o ministro Luís Roberto Barroso mandou a Polícia Federal rastrear as denúncias apresentadas por Bolsonaro de fraudes nas urnas.",
       "data_evento": "2021-06-18",
-      "data_iso": "2021-06-18T00:00:00.000Z",
+      "data_iso": "2021-06-18T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "barroso",
-        "mandou"
+        "mandou",
+        "sem-padrao",
+        "D08",
+        "G3"
       ],
       "descricao": "2021-06-18-r7-Governo Federal-Barroso",
       "relevancia": "media",
@@ -2144,11 +2145,7 @@
       "fontes": [
         "https://noticias.r7.com/brasil/barroso-determina-que-pf-rastreie-denuncias-em-urnas-eletronicas-18062021"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "PF"
       ],
@@ -2161,13 +2158,16 @@
     {
       "titulo": "Em 20 de junho de 2021, a ministra Cármen Lúcia deu 5 dias para o Ministério da Defesa explicar sigilo sobre Eduardo Pazuello.",
       "data_evento": "2021-06-20",
-      "data_iso": "2021-06-20T00:00:00.000Z",
+      "data_iso": "2021-06-20T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "carmen-lucia",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2021-06-20-correiobraziliense-Governo Federal-Cármen Lúcia",
       "relevancia": "media",
@@ -2176,11 +2176,7 @@
       "fontes": [
         "https://www.correiobraziliense.com.br/politica/2021/06/4932529-stf-da-5-dias-para-braga-netto-prestar-informacoes-de-sigilo-sobre-pazuello.html"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -2193,13 +2189,16 @@
     {
       "titulo": "Em 24 de junho de 2021, o ministro Gilmar Mendes deu 10 dias para Bolsonaro explicar as declarações sobre fraudes nas eleições.",
       "data_evento": "2021-06-24",
-      "data_iso": "2021-06-24T00:00:00.000Z",
+      "data_iso": "2021-06-24T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "gilmar-mendes",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2021-06-24-cnn-Governo Federal-Gilmar Mendes",
       "relevancia": "media",
@@ -2208,11 +2207,7 @@
       "fontes": [
         "https://www.cnnbrasil.com.br/politica/2021/06/25/gilmar-da-10-dias-para-bolsonaro-explicar-declaracoes-sobre-fraudes-nas-eleicoes"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -2223,13 +2218,16 @@
     {
       "titulo": "Ordem judicial",
       "data_evento": "2021-06-24",
-      "data_iso": "2021-06-24T00:00:00.000Z",
+      "data_iso": "2021-06-24T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "brasilia",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -2247,50 +2245,17 @@
       "id": 647
     },
     {
-      "titulo": "Prisão de Roberto Jefferson por críticas ao STF",
-      "data_evento": "2021-06-24",
-      "data_iso": "2021-06-24T00:00:00.000Z",
-      "categoria": "dossie",
-      "tags": [
-        "dossie",
-        "liberdade-de-expressao",
-        "devido-processo-legal",
-        "proporcionalidade",
-        "presuncao-de-inocencia",
-        "alexandre-de-moraes",
-        "roberto-jefferson",
-        "gravidade-alta"
-      ],
-      "descricao": "Ação em 2021/06/24 com violações, envolvidos, fontes e gravidade alta",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=470957&ori=1"
-      ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\dossie\\2021-06-24-prisao-de-roberto-jefferson-por-criticas-ao-stf.md",
-      "id": 648
-    },
-    {
       "titulo": "Operação Munduruku",
       "data_evento": "2021-06-28",
-      "data_iso": "2021-06-28T00:00:00.000Z",
+      "data_iso": "2021-06-28T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "ambiental",
         "garimpo-ilegal",
-        "ambiental"
+        "sem-padrao",
+        "D00",
+        "G3"
       ],
       "descricao": "2021-06-28-Jacareacanga, PA-garimpo ilegal-ambiental",
       "relevancia": "media",
@@ -2313,13 +2278,16 @@
     {
       "titulo": "Em 30 de junho de 2021, o ministro Fachin deu 15 dias para o Governo Bolsonaro expandir a vacinação em quilombolas.",
       "data_evento": "2021-06-30",
-      "data_iso": "2021-06-30T00:00:00.000Z",
+      "data_iso": "2021-06-30T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "fachin",
-        "determinou"
+        "determinou",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2021-06-30-uol-Governo Federal-Fachin",
       "relevancia": "media",
@@ -2328,11 +2296,7 @@
       "fontes": [
         "https://www.uol.com.br/vivabem/noticias/agencia-estado/2021/06/30/fachin-da-15-dias-para-governo-bolsonaro-ampliar-vacinacao-em-quilombolas.htm"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -2343,26 +2307,27 @@
     {
       "titulo": "Em 1º de julho de 2021, o ministro Alexandre de Moraes deu continuidade ao inquérito das fake news ao abrir o inquérito dos atos antidemocráticos, mantendo nele as mesmas pessoas que haviam sido presas ou investigadas e adicionando outras à lista, todas apoiadoras do Governo Federal.",
       "data_evento": "2021-07-01",
-      "data_iso": "2021-07-01T00:00:00.000Z",
+      "data_iso": "2021-07-01T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "alexandre-de-moraes",
-        "inquerito"
+        "inquerito",
+        "P03",
+        "P06",
+        "D04",
+        "D08",
+        "G2"
       ],
-      "descricao": "2021-07-01-folha-Governo Federal-Alexandre Moraes",
+      "descricao": "Moraes dribla PGR, arquiva inquérito dos atos antidemocráticos e abre nova investigação no STF sobre ataques à democracia. Ministro mantém apuração contra bolsonaristas, apesar de pedido de encerramento da Procuradoria.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2021/07/moraes-arquiva-inquerito-dos-atos-antidemocraticos-no-stf-e-abre-outra-investigacao-sobre-ataques-a-democracia-na-internet.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -2375,7 +2340,7 @@
     {
       "titulo": "Nova prorrogação do inquérito das fake news por mais 90 dias",
       "data_evento": "2021-07-02",
-      "data_iso": "2021-07-02T00:00:00.000Z",
+      "data_iso": "2021-07-02T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -2383,19 +2348,21 @@
         "devido-processo-legal",
         "proporcionalidade",
         "alexandre-de-moraes",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "P06",
+        "D04",
+        "D08",
+        "G2"
       ],
-      "descricao": "Ação em 2021/07/02 com violações, envolvidos, fontes e gravidade media",
+      "descricao": "O ministro Alexandre de Moraes, do STF, decidiu prorrogar por mais 90 dias os três inquéritos que apuram ações envolvendo o Palácio do Planalto.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.gazetadopovo.com.br/republica/breves/alexandre-moraes-stf-inqueritos-bolsonaro/"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -2408,13 +2375,16 @@
     {
       "titulo": "Em 12 de julho de 2021, o STF autorizou a Polícia Federal a investigar se Bolsonaro prevaricou no caso da Covaxin.",
       "data_evento": "2021-07-12",
-      "data_iso": "2021-07-12T00:00:00.000Z",
+      "data_iso": "2021-07-12T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "autorizou",
-        "pf"
+        "pf",
+        "sem-padrao",
+        "D08",
+        "G3"
       ],
       "descricao": "2021-07-12-jb-Governo Federal-Autorizou",
       "relevancia": "media",
@@ -2423,11 +2393,7 @@
       "fontes": [
         "https://www.jb.com.br/pais/politica/2021/07/1031454-apos-autorizacao-do-stf-pf-abre-inquerito-para-apurar-se-bolsonaro-prevaricou-no-caso-da-covaxin.html"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF",
         "PF"
@@ -2441,12 +2407,15 @@
     {
       "titulo": "Em 13 de agosto de 2021, a ministra Cármen Lúcia pressionou o novo AGU, Bruno Bianco, a não defender interesses privados, fazendo menção às acusações de que André Mendonça teria defendido os interesses privados do presidente.",
       "data_evento": "2021-07-13",
-      "data_iso": "2021-07-13T00:00:00.000Z",
+      "data_iso": "2021-07-13T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
-        "carmen-lucia"
+        "carmen-lucia",
+        "sem-padrao",
+        "D04",
+        "G3"
       ],
       "descricao": "2021-07-13-valor-Governo Federal-Cármen Lúcia",
       "relevancia": "media",
@@ -2455,11 +2424,7 @@
       "fontes": [
         "https://valor.globo.com/politica/noticia/2021/08/13/carmen-lucia-alerta-bianco-contra-uso-da-agu-para-defender-interesses-privados.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -2470,7 +2435,7 @@
     {
       "titulo": "Participação em debate da Open Society Foundations",
       "data_evento": "2021-07-13",
-      "data_iso": "2021-07-13T00:00:00.000Z",
+      "data_iso": "2021-07-13T00:00:00Z",
       "categoria": "tse",
       "tags": [
         "tse",
@@ -2484,7 +2449,10 @@
         "debate",
         "liberdade-expressao",
         "soros",
-        "censura"
+        "censura",
+        "sem-padrao",
+        "D10",
+        "G4"
       ],
       "descricao": "\"Felipe Neto debateu em evento da Open Society sobre liberdade de expressão, marcando conexão com entidade que financia Instituto Vero.\"",
       "relevancia": "media",
@@ -2494,9 +2462,7 @@
         "https://www.opensocietyfoundations.org/",
         "https://www.gazetadopovo.com.br/ideias/soros-e-governo-biden-estao-por-tras-de-teorias-da-conspiracao-sobre-twitter-files-brasil/"
       ],
-      "pessoas_envolvidas": [
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -2507,13 +2473,16 @@
     {
       "titulo": "Em 16 de agosto de 2021, a ministra Cármen Lúcia deu 24 horas para a PGR se manifestar sobre a notícia-crime contra Bolsonaro.",
       "data_evento": "2021-07-16",
-      "data_iso": "2021-07-16T00:00:00.000Z",
+      "data_iso": "2021-07-16T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "carmen-lucia",
-        "urnas"
+        "urnas",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2021-07-16-cnn-Governo Federal-Cármen Lúcia",
       "relevancia": "media",
@@ -2522,11 +2491,7 @@
       "fontes": [
         "https://www.cnnbrasil.com.br/politica/2021/08/16/carmen-lucia-da-24-h-para-pgr-se-manifestar-sobre-noticia-crime-contra-bolsonaro"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "PGR"
       ],
@@ -2546,9 +2511,10 @@
         "china",
         "rio-grande-do-sul",
         "state-grid",
-        "p05",
-        "p10",
-        "privatizacao"
+        "P10",
+        "privatizacao",
+        "D02",
+        "G3"
       ],
       "descricao": "Em leilão na B3 (16/jul/2021), a CPFL Energia — controlada pelo grupo estatal chinês State Grid — arremata o controle da Companhia Estadual de Transmissão de Energia Elétrica (CEEE-T/RS) por R$ 2,67 bilhões, ágio de 57,13% sobre o mínimo de R$ 1,699 bilhão. A CPFL adquire 66,08% do capital social. A CEEE-T opera mais de 6 mil km de linhas de transmissão, 56 subestações e 10,5 mil MVA de potência instalada — infraestrutura crítica cobrindo todo o território gaúcho. É a segunda privatização do grupo CEEE sob a gestão Eduardo Leite (PSDB), após a CEEE-D (Equatorial, mar/2021). Conclusão da transferência de controle sujeita à aprovação de ANEEL e CADE, prevista para out/2021.",
       "relevancia": "alta",
@@ -2590,13 +2556,16 @@
     {
       "titulo": "Em 20 de julho de 2021, o ministro Alexandre de Moraes prorrogou o prazo do inquérito que investiga a suposta intervenção de Bolsonaro na PF.",
       "data_evento": "2021-07-20",
-      "data_iso": "2021-07-20T00:00:00.000Z",
+      "data_iso": "2021-07-20T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "alexandre-de-moraes",
-        "prorrogou"
+        "prorrogou",
+        "sem-padrao",
+        "D08",
+        "G3"
       ],
       "descricao": "2021-07-20-otempo-Governo Federal-Alexandre Moraes",
       "relevancia": "media",
@@ -2605,11 +2574,7 @@
       "fontes": [
         "https://www.otempo.com.br/politica/stf-prorroga-prazo-para-inquerito-que-investiga-interferencia-de-bolsonaro-na-pf-1.2515459"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF",
         "PF"
@@ -2623,13 +2588,16 @@
     {
       "titulo": "Envio à PGR",
       "data_evento": "2021-07-27",
-      "data_iso": "2021-07-27T00:00:00.000Z",
+      "data_iso": "2021-07-27T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "brasilia",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -2651,13 +2619,16 @@
     {
       "titulo": "Em 02 de agosto de 2021, o STF deu 10 dias para Bolsonaro explicar bloqueio a jornalistas no Twitter. A ação é movida pela Abraji e a relatora da ação é a ministra Cármen Lúcia, mas o prazo foi dado pela ministra Rosa Weber, que assumiu o plantão durante o recesso judiciário.",
       "data_evento": "2021-08-02",
-      "data_iso": "2021-08-02T00:00:00.000Z",
+      "data_iso": "2021-08-02T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "rosa-weber",
-        "prazo"
+        "prazo",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2021-08-02-poder360-Governo Federal-Rosa Weber",
       "relevancia": "media",
@@ -2666,11 +2637,7 @@
       "fontes": [
         "https://www.poder360.com.br/midia/stf-da-10-dias-para-bolsonaro-explicar-bloqueio-a-jornalistas-no-twitter/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -2683,26 +2650,26 @@
     {
       "titulo": "Em 04 de agosto de 2021, Bolsonaro foi incluído no Inquérito das Fake News. Alexandre de Moraes atendeu pedido de ministros do TSE.",
       "data_evento": "2021-08-04",
-      "data_iso": "2021-08-04T00:00:00.000Z",
+      "data_iso": "2021-08-04T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "alexandre-de-moraes",
-        "inquerito"
+        "inquerito",
+        "P03",
+        "D08",
+        "D04",
+        "G2"
       ],
-      "descricao": "2021-08-04-g1-Governo Federal-Alexandre Moraes",
+      "descricao": "A decisão de Moraes atende ao pedido aprovado por unanimidade pelos ministros do TSE na sessão desta segunda (2).",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://g1.globo.com/politica/noticia/2021/08/04/bolsonaro-e-incluido-no-inquerito-das-fake-news-os-principais-pontos-da-decisao-de-moraes.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "TSE"
       ],
@@ -2715,7 +2682,7 @@
     {
       "titulo": "Inclusão de Bolsonaro no inquérito das fake news por lives sobre urnas",
       "data_evento": "2021-08-04",
-      "data_iso": "2021-08-04T00:00:00.000Z",
+      "data_iso": "2021-08-04T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -2725,19 +2692,20 @@
         "imunidade-de-opiniao",
         "alexandre-de-moraes",
         "jair-bolsonaro",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "D08",
+        "D04",
+        "G2"
       ],
-      "descricao": "Ação em 2021/08/04 com violações, envolvidos, fontes e gravidade media",
+      "descricao": "Decisão acontece após pedido unânime dos ministros do STF e leva em conta acusações sem provas do presidente às urnas eletrônicas e ao sistema eleitoral brasileiro.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://g1.globo.com/politica/noticia/2021/08/04/leia-a-integra-da-decisao-de-alexandre-de-moraes-que-incluiu-bolsonaro-em-inquerito-das-fake-news-por-ataques-as-urnas-eletronicas.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -2746,9 +2714,56 @@
       "id": 661
     },
     {
+      "titulo": "2ª Turma do STF anula a Operação E$quema S por 3 a 1, invalida as provas e libera R$ 784,1 milhões em bens bloqueados",
+      "data_evento": "2021-08-10",
+      "data_iso": "2021-08-10T12:00:00.000Z",
+      "categoria": "stf",
+      "tags": [
+        "stf",
+        "P01",
+        "parentes-de-ministros",
+        "escritorios-de-familia",
+        "esquema-s",
+        "anulacao",
+        "gilmar-mendes",
+        "D03",
+        "D12",
+        "G1"
+      ],
+      "descricao": "Em 10/08/2021, a 2ª Turma do STF, em reclamação de seccionais da OAB (DF, SP, RJ e AL), declarou a incompetência absoluta da Justiça Federal para o caso, por entender que as entidades do Sistema S são pessoas jurídicas de direito privado com recursos próprios, anulou os atos de Marcelo Bretas e remeteu os autos à Justiça estadual do Rio. Votaram nesse sentido Gilmar Mendes (relator, que em abril já apontara fishing expedition e falta de elementos na delação), Nunes Marques e Ricardo Lewandowski; Edson Fachin ficou vencido. A decisão anulou o recebimento das denúncias, invalidou as provas da operação e liberou R$ 784,1 milhões em bens bloqueados. O ministro do STJ Napoleão Nunes Maia Filho também havia acionado o STF alegando investigação indireta e ilegal de ministros do STJ por meio de seus filhos. Na Justiça estadual, em 04/04/2022, o juiz Marcello Rubioli (1ª Vara Criminal Especializada do RJ) extinguiu a ação penal contra os advogados por falta de prova e anulou a colaboração premiada de Orlando Diniz com o MPF, escrevendo que a investigação tinha 'o nítido intuito de criminalizar o exercício da advocacia'.",
+      "relevancia": "alta",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "chokepoint_judicial",
+      "fontes": [
+        "https://www.agazeta.com.br/brasil/stf-anula-operacao-contra-advogados-de-lula-e-de-bolsonaro-e-filhos-de-ministros-0821",
+        "https://revistaoeste.com/politica/stf-invalida-operacao-contra-advogados-de-lula-e-bolsonaro/",
+        "https://www.migalhas.com.br/quentes/349878/2-turma-do-stf-nao-cabe-a-bretas-julgar-acoes-sobre-sistema-s",
+        "https://www.cartacapital.com.br/?p=223671",
+        "https://www.migalhas.com.br/quentes/363267/justica-tranca-acao-penal-contra-advogados-da-operacao-e-quema-s"
+      ],
+      "pessoas_envolvidas": [
+        "Gilmar Mendes (Relator)",
+        "Nunes Marques (Voto-vista com o relator)",
+        "Ricardo Lewandowski (Com o relator)",
+        "Edson Fachin (Vencido)",
+        "OAB (DF, SP, RJ, AL) (Reclamantes)"
+      ],
+      "instituicoes_envolvidas": [
+        "STF (2ª Turma)",
+        "OAB",
+        "Justiça Federal do RJ",
+        "Justiça Estadual do RJ"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\stf\\2021-08-10-2-turma-do-stf-anula-a-operacao-equema-s-por-3-a-1-invalida-as-provas-e-libera-r-7841-milh.md",
+      "id": 2100
+    },
+    {
       "titulo": "Prisão de Roberto Jefferson por críticas ao STF",
       "data_evento": "2021-08-13",
-      "data_iso": "2021-08-13T00:00:00.000Z",
+      "data_iso": "2021-08-13T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -2757,7 +2772,10 @@
         "proporcionalidade",
         "alexandre-de-moraes",
         "roberto-jefferson",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "D08",
+        "G2"
       ],
       "descricao": "Ação em 2021/08/13 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -2766,10 +2784,7 @@
       "fontes": [
         "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=470957&ori=1"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -2782,26 +2797,25 @@
     {
       "titulo": "Corregedor do TSE determina que plataformas digitais suspendam repasses financeiros a páginas que propagam desinformação.",
       "data_evento": "2021-08-16",
-      "data_iso": "2021-08-16T00:00:00.000Z",
+      "data_iso": "2021-08-16T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "censura",
         "eleicoes",
-        "tse"
+        "tse",
+        "P03",
+        "D01",
+        "G2"
       ],
       "descricao": "2021-08-16-tse-Censura-Eleições",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://www.tse.jus.br/comunicacao/noticias/2021/Agosto/corregedor-do-tse-determina-que-plataformas-digitais-suspendam-repasses-financeiros-a-paginas-que-propagam-desinformacao"
+        "http://web.archive.org/web/20261005150525/https://www.tse.jus.br/comunicacao/noticias/2021/Agosto/corregedor-do-tse-determina-que-plataformas-digitais-suspendam-repasses-financeiros-a-paginas-que-propagam-desinformacao"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "TSE"
       ],
@@ -2814,13 +2828,16 @@
     {
       "titulo": "Declaração de Barroso de que ‘eleição não se vence, se toma’ acirra guerra com Bolsonaro.",
       "data_evento": "2021-08-16",
-      "data_iso": "2021-08-16T00:00:00.000Z",
+      "data_iso": "2021-08-16T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "barroso",
         "eleicoes",
-        "tse"
+        "tse",
+        "sem-padrao",
+        "D12",
+        "G3"
       ],
       "descricao": "2021-08-16-jovempan-Barroso-Eleições",
       "relevancia": "media",
@@ -2829,11 +2846,7 @@
       "fontes": [
         "https://jovempan.com.br/jorge-serrao/declaracao-de-barroso-de-que-eleicao-nao-se-vence-se-toma-acirra-guerra-com-bolsonaro.html"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "TSE"
       ],
@@ -2846,13 +2859,16 @@
     {
       "titulo": "Também em 16 de agosto de 2021, a ministra Cármen Lúcia cobrou uma manifestação da PGR sobre críticas de Bolsonaro às urnas eletrônicas.",
       "data_evento": "2021-08-16",
-      "data_iso": "2021-08-16T00:00:00.000Z",
+      "data_iso": "2021-08-16T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "governo-federal",
         "carmen-lucia",
-        "urnas"
+        "urnas",
+        "sem-padrao",
+        "D04",
+        "G4"
       ],
       "descricao": "2021-08-16-g1-Governo Federal-Cármen Lúcia",
       "relevancia": "media",
@@ -2861,11 +2877,7 @@
       "fontes": [
         "https://g1.globo.com/politica/noticia/2021/08/16/carmen-lucia-considera-graves-ataques-de-bolsonaro-as-urnas-e-ordena-manifestacao-da-pgr-em-24h.ghtml"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "PGR"
       ],
@@ -2878,13 +2890,16 @@
     {
       "titulo": "‘Vivemos em uma espécie de Estado de exceção’, critica Van Hattem sobre STF e TSE.",
       "data_evento": "2021-08-16",
-      "data_iso": "2021-08-16T00:00:00.000Z",
+      "data_iso": "2021-08-16T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "censura",
         "tse",
-        "eleicoes"
+        "eleicoes",
+        "sem-padrao",
+        "D00",
+        "G0"
       ],
       "descricao": "2021-08-16-jovempan-Censura-TSE",
       "relevancia": "media",
@@ -2893,11 +2908,7 @@
       "fontes": [
         "https://jovempan.com.br/programas/jornal-da-manha/vivemos-em-uma-especie-de-estado-de-excecao-critica-van-hattem-sobre-stf-e-tse.html"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF",
         "TSE"
@@ -2917,7 +2928,9 @@
         "bancos",
         "P04",
         "P05",
-        "P10"
+        "P10",
+        "D01",
+        "G2"
       ],
       "descricao": "Em 16/08/2021, o corregedor-geral da Justiça Eleitoral, ministro Luís Felipe Salomão, determinou a suspensão de repasses financeiros (desmonetização) a 14 canais do YouTube de apoiadores de Bolsonaro, sob investigação por suposta propagação de desinformação. Valores represados estimados em até R$ 15 milhões/ano. A ação antecede o ciclo eleitoral de 2022 em mais de um ano.",
       "relevancia": "alta",
@@ -2942,26 +2955,25 @@
     {
       "titulo": "Como 14 canais punidos pelo TSE amplificaram narrativas pró-voto impresso no YouTube.",
       "data_evento": "2021-08-18",
-      "data_iso": "2021-08-18T00:00:00.000Z",
+      "data_iso": "2021-08-18T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "censura",
         "eleicoes",
-        "tse"
+        "tse",
+        "P03",
+        "D01",
+        "G2"
       ],
-      "descricao": "2021-08-18-aosfatos-Censura-Eleições",
+      "descricao": "Como 14 canais punidos pelo TSE amplificaram narrativas pró-voto impresso no YouTube. Tribunal bloqueia monetização de youtubers que somam 1,4 bilhão de visualizações.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.aosfatos.org/noticias/como-14-canais-punidos-pelo-tse-amplificaram-narrativas-pro-voto-impresso-no-youtube/"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "TSE"
       ],
@@ -2974,13 +2986,16 @@
     {
       "titulo": "Entrevista no Jornal Gente",
       "data_evento": "2021-08-30",
-      "data_iso": "2021-08-30T00:00:00.000Z",
+      "data_iso": "2021-08-30T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "sao-paulo",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -3002,7 +3017,7 @@
     {
       "titulo": "Bloqueio de pagamentos a canais conservadores no YouTube",
       "data_evento": "2021-09-04",
-      "data_iso": "2021-09-04T00:00:00.000Z",
+      "data_iso": "2021-09-04T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -3013,7 +3028,10 @@
         "censura",
         "alexandre-de-moraes",
         "canais-conservadores",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "D01",
+        "G2"
       ],
       "descricao": "Ação em 2021/09/04 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -3022,10 +3040,7 @@
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2021/08/tse-suspende-repasses-do-youtube-a-canais-bolsonaristas-alvos-de-inquerito.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "TSE"
       ],
@@ -3038,7 +3053,7 @@
     {
       "titulo": "Prisão de blogueiro bolsonarista Oswaldo Eustáquio",
       "data_evento": "2021-09-14",
-      "data_iso": "2021-09-14T00:00:00.000Z",
+      "data_iso": "2021-09-14T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -3047,7 +3062,11 @@
         "proporcionalidade",
         "alexandre-de-moraes",
         "oswaldo-eustaquio",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "P02",
+        "D08",
+        "G2"
       ],
       "descricao": "Ação em 2021/09/14 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -3056,10 +3075,7 @@
       "fontes": [
         "https://www1.folha.uol.com.br/poder/2021/09/moraes-revoga-prisao-de-bolsonarista-oswaldo-eustaquio-e-mantem-ordem-contra-ze-trovao.shtml"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -3070,7 +3086,7 @@
     {
       "titulo": "Busca contra cantor Sérgio Reis",
       "data_evento": "2021-09-20",
-      "data_iso": "2021-09-20T00:00:00.000Z",
+      "data_iso": "2021-09-20T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -3080,7 +3096,10 @@
         "proporcionalidade",
         "alexandre-de-moraes",
         "sergio-reis",
-        "gravidade-alta"
+        "gravidade-alta",
+        "P03",
+        "D08",
+        "G3"
       ],
       "descricao": "Ação em 2021/09/20 com violações, envolvidos, fontes e gravidade alta",
       "relevancia": "media",
@@ -3089,10 +3108,7 @@
       "fontes": [
         "https://noticias.stf.jus.br/postsnoticias/ministro-alexandre-de-moraes-determina-busca-e-apreensao-em-enderecos-de-deputado-federal-e-do-cantor-sergio-reis/"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -3105,15 +3121,19 @@
     {
       "titulo": "Eventos colaborativos TSE-USAID sobre desinformação eleitoral",
       "data_evento": "2021-09-20",
-      "data_iso": "2021-09-20T00:00:00.000Z",
+      "data_iso": "2021-09-20T00:00:00Z",
       "categoria": "tse",
       "tags": [
-        "tse",
         "tse",
         "brasilia",
         "virtual",
         "usaid",
-        "cepps"
+        "cepps",
+        "P04",
+        "P09",
+        "D02",
+        "D10",
+        "G3"
       ],
       "descricao": "TSE e USAID, através do consórcio CEPPS, realizam eventos (presenciais e virtuais) envolvendo servidores eleitorais, representantes internacionais e ONGs para debater o combate à desinformação e estruturar programas institucionais de cooperação técnica visando as eleições de 2022.",
       "relevancia": "media",
@@ -3136,7 +3156,7 @@
     {
       "titulo": "Nova prorrogação do inquérito das fake news por mais 90 dias",
       "data_evento": "2021-10-05",
-      "data_iso": "2021-10-05T00:00:00.000Z",
+      "data_iso": "2021-10-05T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -3144,7 +3164,12 @@
         "devido-processo-legal",
         "proporcionalidade",
         "alexandre-de-moraes",
-        "gravidade-media"
+        "gravidade-media",
+        "P03",
+        "P06",
+        "D04",
+        "D08",
+        "G2"
       ],
       "descricao": "Ação em 2021/10/05 com violações, envolvidos, fontes e gravidade media",
       "relevancia": "media",
@@ -3153,10 +3178,7 @@
       "fontes": [
         "https://www.stf.jus.br/arquivo/cms/noticiaNoticiaStf/anexo/PET9935DECISaO.pdf"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -3169,13 +3191,16 @@
     {
       "titulo": "Entrevista ao Conjur",
       "data_evento": "2021-10-13",
-      "data_iso": "2021-10-13T00:00:00.000Z",
+      "data_iso": "2021-10-13T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "brasilia",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -3199,7 +3224,9 @@
       "categoria": "stf",
       "tags": [
         "stf",
-        "p05"
+        "P05",
+        "D08",
+        "G2"
       ],
       "descricao": "O ministro Alexandre de Moraes decretou em outubro de 2021 a prisão preventiva do blogueiro Allan dos Santos (Terça Livre), determinando extradição, inclusão na lista da Interpol, bloqueio de todas as contas bancárias, perfis de redes sociais, desmonetização de canais e proibição de remessas ao exterior — com base em investigação da PF sobre uso de empresa no Canadá para receber monetização. Santos, nos EUA desde julho/2020, segue foragido; bloqueios permanecem vigentes, com multas subsequentes (incluindo R$ 8 milhões aplicados ao X em fev/2025 por não fornecer dados dele). Defesa relata dificuldades financeiras da família (esposa e três filhos) e impacto em tratamento de saúde de uma das filhas.",
       "relevancia": "alta",
@@ -3227,12 +3254,15 @@
     {
       "titulo": "Palestra SAE Talks",
       "data_evento": "2021-11-03",
-      "data_iso": "2021-11-03T00:00:00.000Z",
+      "data_iso": "2021-11-03T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
-        "Local não especificado"
+        "Local não especificado",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",
@@ -3250,50 +3280,61 @@
       "id": 675
     },
     {
-      "titulo": "Condenação de Daniel Silveira a 8 anos e 9 meses de prisão",
-      "data_evento": "2021-11-24",
-      "data_iso": "2021-11-24T00:00:00.000Z",
-      "categoria": "dossie",
+      "titulo": "Senado aprova por 47 a 32 André Mendonça, ex-AGU e ex-ministro da Justiça, como o 'terrivelmente evangélico' prometido por Bolsonaro, após quatro meses de sabatina retida por Alcolumbre",
+      "data_evento": "2021-12-01",
+      "data_iso": "2021-12-01T12:00:00.000Z",
+      "categoria": "stf",
       "tags": [
-        "dossie",
-        "prerrogativas-parlamentares",
-        "liberdade-de-expressao",
-        "devido-processo-legal",
-        "proporcionalidade",
-        "alexandre-de-moraes",
-        "daniel-silveira",
-        "gravidade-media"
+        "stf",
+        "P13",
+        "P13-B",
+        "indicacao-judicial",
+        "nomeacao-de-confianca",
+        "andre-mendonca",
+        "alcolumbre",
+        "terrivelmente-evangelico",
+        "D12",
+        "G2"
       ],
-      "descricao": "Ação em 2021/11/24 com violações, envolvidos, fontes e gravidade media",
-      "relevancia": "media",
+      "descricao": "Jair Bolsonaro enviou em 13/07/2021 a indicação de André Mendonça, servidor de carreira da AGU, ex-advogado-geral da União e ex-ministro da Justiça, para a vaga de Marco Aurélio Mello. Mendonça era o nome 'terrivelmente evangélico' que Bolsonaro prometera à sua base; é pastor presbiteriano. O presidente da CCJ, Davi Alcolumbre, levou mais de quatro meses para marcar a sabatina, o maior intervalo registrado até então, e só o fez após pressão de evangélicos e parlamentares. Em 01/12/2021, a CCJ aprovou o nome por 18 a 9 após cerca de oito horas e o plenário, por 47 a 32, seis votos acima do mínimo e o maior número de votos contrários entre os ministros então em exercício. Como ministro da Justiça, Mendonça requisitou inquéritos pela Lei de Segurança Nacional contra críticos do presidente (id_2076). Bolsonaro declarou: 'O meu compromisso de levar ao Supremo um terrivelmente evangélico foi concretizado'.",
+      "relevancia": "alta",
       "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
+      "tipo_escandalo": "mecanismo_sistemico",
       "fontes": [
-        "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=485660&ori=1"
+        "https://www12.senado.leg.br/noticias/materias/2021/12/02/01/senado-aprova-andre-mendonca-para-o-stf",
+        "https://www.cnnbrasil.com.br/politica/senado-aprova-andre-mendonca-para-ocupar-vaga-no-stf/",
+        "https://opopular.com.br/politica/senado-aprova-mendonca-no-stf-e-confirma-2-indicac-o-de-bolsonaro-1.2364444",
+        "https://sbtnews.sbt.com.br/noticia/governo/189213-bolsonaro-diz-que-cumpriu-missao-de-levar-terrivelmente-evangelico-ao-stf"
       ],
       "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
+        "Jair Bolsonaro (Presidente; indicou)",
+        "André Mendonça (Indicado; ex-AGU e ex-ministro da Justiça)",
+        "Davi Alcolumbre (Presidente da CCJ; reteve a sabatina por mais de quatro meses)"
       ],
       "instituicoes_envolvidas": [
+        "Presidência da República",
+        "Senado Federal",
         "STF"
       ],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\dossie\\2021-11-24-condenacao-de-daniel-silveira-a-8-anos-e-9-meses-de-prisao.md",
-      "id": 676
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\stf\\2021-12-01-senado-aprova-por-47-a-32-andre-mendonca-ex-agu-e-ex-ministro-da-justica-como-o-terrivelme.md",
+      "id": 2089
     },
     {
       "titulo": "Em 11 de dezembro de 2021, Barroso, do STF, ordena obrigatoriedade do passaporte da vacina contra covid-19 para quem vem do exterior.",
       "data_evento": "2021-12-11",
-      "data_iso": "2021-12-11T00:00:00.000Z",
+      "data_iso": "2021-12-11T00:00:00Z",
       "categoria": "lawfare",
       "tags": [
         "lawfare",
         "barroso",
         "ordenou",
-        "bloqueio"
+        "bloqueio",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
       "descricao": "2021-12-11-elpais-Barroso-Ordenou",
       "relevancia": "media",
@@ -3302,11 +3343,7 @@
       "fontes": [
         "https://brasil.elpais.com/brasil/2020-08-01/pressionado-por-stf-facebook-bloqueia-globalmente-contas-de-apoiadores-de-bolsonaro.html?ssm=TW_CC"
       ],
-      "pessoas_envolvidas": [
-        "Data de Publicação",
-        "Fonte",
-        "URL"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF"
       ],
@@ -3319,7 +3356,7 @@
     {
       "titulo": "Busca contra Zé Trovão",
       "data_evento": "2021-12-14",
-      "data_iso": "2021-12-14T00:00:00.000Z",
+      "data_iso": "2021-12-14T00:00:00Z",
       "categoria": "dossie",
       "tags": [
         "dossie",
@@ -3329,7 +3366,10 @@
         "proporcionalidade",
         "alexandre-de-moraes",
         "ze-trovao",
-        "gravidade-alta"
+        "gravidade-alta",
+        "P03",
+        "D08",
+        "G3"
       ],
       "descricao": "Ação em 2021/12/14 com violações, envolvidos, fontes e gravidade alta",
       "relevancia": "media",
@@ -3338,10 +3378,7 @@
       "fontes": [
         "https://www.conjur.com.br/2021-dez-14/alexandre-ordena-prisao-indigena-participou-atos-golpistas/"
       ],
-      "pessoas_envolvidas": [
-        "Descrição Completa",
-        "Violações"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -3352,13 +3389,16 @@
     {
       "titulo": "Entrevista sobre presidencialismo",
       "data_evento": "2021-12-27",
-      "data_iso": "2021-12-27T00:00:00.000Z",
+      "data_iso": "2021-12-27T00:00:00Z",
       "categoria": "decano",
       "tags": [
         "decano",
         "gilmar-mendes",
         "brasilia",
-        "brasil"
+        "brasil",
+        "sem-padrao",
+        "D12",
+        "G4"
       ],
       "descricao": "Ator Político ou Ministro da Suprema Corte?",
       "relevancia": "media",

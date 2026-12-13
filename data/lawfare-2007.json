@@ -1,20 +1,25 @@
 {
-  "total": 27,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "total": 26,
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 2007,
   "assuntos": [
     {
       "titulo": "Caso Agnelo Queiroz",
       "data_evento": "2007-01-01",
-      "data_iso": "2007-01-01T00:00:00.000Z",
+      "data_iso": "2007-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2007"
+        "2007",
+        "P05",
+        "P11",
+        "D05",
+        "D06",
+        "G2"
       ],
       "descricao": "Diárias indevidas do COB.",
       "relevancia": "media",
@@ -23,9 +28,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -36,12 +39,15 @@
     {
       "titulo": "Caso Joaquim Roriz",
       "data_evento": "2007-01-01",
-      "data_iso": "2007-01-01T00:00:00.000Z",
+      "data_iso": "2007-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2007"
+        "2007",
+        "P05",
+        "D05",
+        "G3"
       ],
       "descricao": "Corrupção no DF.",
       "relevancia": "media",
@@ -50,9 +56,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -63,12 +67,15 @@
     {
       "titulo": "Caso José Dantas de Lira",
       "data_evento": "2007-01-01",
-      "data_iso": "2007-01-01T00:00:00.000Z",
+      "data_iso": "2007-01-01T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
         "judiciario",
-        "rio-grande-do-norte"
+        "rio-grande-do-norte",
+        "sem-padrao",
+        "D03",
+        "G2"
       ],
       "descricao": "Juiz cobrava R$ 750 por liminar em esquema com filho✧  advogado✧  funcionário do tribunal e corretores✧  movimentando mais de R$ 3 milhões entre 2007 e 2009.José Dantas de LiraFilho de José Dantas de LiraIvan Holanda PereiraFuncionário do tribunalDois corretores",
       "relevancia": "media",
@@ -77,9 +84,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$ 750 ",
@@ -90,12 +95,15 @@
     {
       "titulo": "Caso Renan Calheiros",
       "data_evento": "2007-01-01",
-      "data_iso": "2007-01-01T00:00:00.000Z",
+      "data_iso": "2007-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2007"
+        "2007",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Acusações éticas.",
       "relevancia": "media",
@@ -104,9 +112,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -117,12 +123,15 @@
     {
       "titulo": "Caso Rubem Dário Peregrino Cunha",
       "data_evento": "2007-01-01",
-      "data_iso": "2007-01-01T00:00:00.000Z",
+      "data_iso": "2007-01-01T00:00:00Z",
       "categoria": "justica",
       "tags": [
         "justica",
         "judiciario",
-        "bahia"
+        "bahia",
+        "sem-padrao",
+        "D03",
+        "G2"
       ],
       "descricao": "Desembargador cobrou R$ 400 mil para livrar prefeito de acusação de corrupção✧  além de pedir cargo para a namorada do filho.Rubem Dário Peregrino CunhaAntônio Pascoal BatistaNizan Gomes Cunha Neto",
       "relevancia": "media",
@@ -131,9 +140,7 @@
       "fontes": [
         "N/A"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$ 400 mi",
@@ -144,12 +151,15 @@
     {
       "titulo": "CPI da Crise Aérea",
       "data_evento": "2007-01-01",
-      "data_iso": "2007-01-01T00:00:00.000Z",
+      "data_iso": "2007-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2007"
+        "2007",
+        "sem-padrao",
+        "D00",
+        "G0"
       ],
       "descricao": "Investigação da crise aéreo.",
       "relevancia": "media",
@@ -158,9 +168,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -171,12 +179,15 @@
     {
       "titulo": "CPI das ONGs",
       "data_evento": "2007-01-01",
-      "data_iso": "2007-01-01T00:00:00.000Z",
+      "data_iso": "2007-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2007"
+        "2007",
+        "sem-padrao",
+        "D05",
+        "G0"
       ],
       "descricao": "Investigação de ONGs.",
       "relevancia": "media",
@@ -185,9 +196,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -198,12 +207,15 @@
     {
       "titulo": "CPI do Apagão Aéreo",
       "data_evento": "2007-01-01",
-      "data_iso": "2007-01-01T00:00:00.000Z",
+      "data_iso": "2007-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2007"
+        "2007",
+        "sem-padrao",
+        "D00",
+        "G0"
       ],
       "descricao": "Crise aéreo.",
       "relevancia": "media",
@@ -212,9 +224,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -223,41 +233,18 @@
       "id": 261
     },
     {
-      "titulo": "Crise no Setor Aéreo Brasileiro",
-      "data_evento": "2007-01-01",
-      "data_iso": "2007-01-01T00:00:00.000Z",
-      "categoria": "escandalos",
-      "tags": [
-        "escandalos",
-        "governo-lula",
-        "2007"
-      ],
-      "descricao": "Caos em aeroportos.",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
-      ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\escandalos\\2007-01-01-crise-no-setor-aereo-brasileiro.md",
-      "id": 262
-    },
-    {
       "titulo": "Escândalo do Corinthians",
       "data_evento": "2007-01-01",
-      "data_iso": "2007-01-01T00:00:00.000Z",
+      "data_iso": "2007-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2007"
+        "2007",
+        "P10",
+        "D07",
+        "D05",
+        "G3"
       ],
       "descricao": "Lavagem em futebol.",
       "relevancia": "media",
@@ -266,9 +253,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -279,12 +264,16 @@
     {
       "titulo": "Escândalo do Ministério dos Esportes",
       "data_evento": "2007-01-01",
-      "data_iso": "2007-01-01T00:00:00.000Z",
+      "data_iso": "2007-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2007"
+        "2007",
+        "P05",
+        "P11",
+        "D05",
+        "G2"
       ],
       "descricao": "Uso de estrutura para festa pessoal.",
       "relevancia": "media",
@@ -293,9 +282,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -306,12 +293,15 @@
     {
       "titulo": "governo Jaques Wagner (PT)",
       "data_evento": "2007-01-01",
-      "data_iso": "2007-01-01T00:00:00.000Z",
+      "data_iso": "2007-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2007"
+        "2007",
+        "P05",
+        "D05",
+        "G3"
       ],
       "descricao": "O então governador da Bahia, Jaques Wagner, foi mencionado em denúncias relacionadas ao DERBA (Departamento de Infraestrutura de Transportes da Bahia), com supostos esquemas de superfaturamento e favorecimento político em obras rodoviárias.",
       "relevancia": "media",
@@ -320,9 +310,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -333,12 +321,15 @@
     {
       "titulo": "Ministro da Integração Nacional (2007–2010)",
       "data_evento": "2007-01-01",
-      "data_iso": "2007-01-01T00:00:00.000Z",
+      "data_iso": "2007-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2007"
+        "2007",
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "Já durante o governo Lula, havia acusações de uso político da Codevasf e liberação de verbas com fins eleitorais.",
       "relevancia": "media",
@@ -347,9 +338,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "R$ 51 milhões",
@@ -360,12 +349,15 @@
     {
       "titulo": "Operação Confraria",
       "data_evento": "2007-01-01",
-      "data_iso": "2007-01-01T00:00:00.000Z",
+      "data_iso": "2007-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2007"
+        "2007",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Corrupção no PI.",
       "relevancia": "media",
@@ -374,9 +366,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -387,12 +377,16 @@
     {
       "titulo": "Operação Hurricane II",
       "data_evento": "2007-01-01",
-      "data_iso": "2007-01-01T00:00:00.000Z",
+      "data_iso": "2007-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2007"
+        "2007",
+        "sem-padrao",
+        "D03",
+        "D07",
+        "G2"
       ],
       "descricao": "Continuação de jogos ilegais.",
       "relevancia": "media",
@@ -401,9 +395,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -414,12 +406,16 @@
     {
       "titulo": "Operação Hurricane III",
       "data_evento": "2007-01-01",
-      "data_iso": "2007-01-01T00:00:00.000Z",
+      "data_iso": "2007-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2007"
+        "2007",
+        "sem-padrao",
+        "D03",
+        "D07",
+        "G2"
       ],
       "descricao": "Mesma série.",
       "relevancia": "media",
@@ -428,9 +424,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -441,12 +435,16 @@
     {
       "titulo": "Operação Hurricane",
       "data_evento": "2007-01-01",
-      "data_iso": "2007-01-01T00:00:00.000Z",
+      "data_iso": "2007-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2007"
+        "2007",
+        "sem-padrao",
+        "D03",
+        "D07",
+        "G2"
       ],
       "descricao": "Jogos ilegais.",
       "relevancia": "media",
@@ -455,9 +453,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -468,12 +464,15 @@
     {
       "titulo": "Operação Moeda Verde",
       "data_evento": "2007-01-01",
-      "data_iso": "2007-01-01T00:00:00.000Z",
+      "data_iso": "2007-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2007"
+        "2007",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Corrupção ambiental em SC.",
       "relevancia": "media",
@@ -482,9 +481,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -495,23 +492,25 @@
     {
       "titulo": "Operação Navalha",
       "data_evento": "2007-01-01",
-      "data_iso": "2007-01-01T00:00:00.000Z",
+      "data_iso": "2007-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2007"
+        "2007",
+        "P05",
+        "D05",
+        "G2"
       ],
-      "descricao": "Desvios em obras.",
+      "descricao": "A Operação Navalha deflagrada pela Polícia Federal do Brasil no dia 17 de maio de 2007 visou desbaratar esquemas de corrupção relacionados à contratação de obras públicas feitas pelo governo federal. As supostas acusações levaram à queda do ministro de minas e energia Silas Rondeau na semana seguinte.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
+        "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710",
+        "https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Navalha"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -522,12 +521,15 @@
     {
       "titulo": "Operação Saúva",
       "data_evento": "2007-01-01",
-      "data_iso": "2007-01-01T00:00:00.000Z",
+      "data_iso": "2007-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2007"
+        "2007",
+        "P05",
+        "D05",
+        "G3"
       ],
       "descricao": "Desvios em MS.",
       "relevancia": "media",
@@ -536,9 +538,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -549,12 +549,15 @@
     {
       "titulo": "Operação Sétimo Céu",
       "data_evento": "2007-01-01",
-      "data_iso": "2007-01-01T00:00:00.000Z",
+      "data_iso": "2007-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2007"
+        "2007",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Fraudes em aviação.",
       "relevancia": "media",
@@ -563,9 +566,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -576,12 +577,15 @@
     {
       "titulo": "Operação Testamento",
       "data_evento": "2007-01-01",
-      "data_iso": "2007-01-01T00:00:00.000Z",
+      "data_iso": "2007-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2007"
+        "2007",
+        "sem-padrao",
+        "D05",
+        "G3"
       ],
       "descricao": "Fraudes em testamentos.",
       "relevancia": "media",
@@ -590,9 +594,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -603,12 +605,15 @@
     {
       "titulo": "Operação Xeque-Mate",
       "data_evento": "2007-01-01",
-      "data_iso": "2007-01-01T00:00:00.000Z",
+      "data_iso": "2007-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "2007"
+        "2007",
+        "sem-padrao",
+        "D07",
+        "G3"
       ],
       "descricao": "Fraudes em loterias.",
       "relevancia": "media",
@@ -617,9 +622,7 @@
       "fontes": [
         "https://oglobo.globo.com/politica/13-escandalos-do-pt-no-poder-18803710"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -635,7 +638,10 @@
       "tags": [
         "bancos",
         "P06",
-        "P09"
+        "P09",
+        "D10",
+        "D11",
+        "G2"
       ],
       "descricao": "Estudo do Fórum Nacional pela Democratização da Comunicação (FNDC), com dados da Anatel e do então Ministério das Comunicações, identificou em 2007 pelo menos 173 emissoras de TV com outorgas de funcionamento vencidas ou a vencer naquele ano em todo o Brasil — entre elas, emissoras vinculadas às grandes redes nacionais (Globo, Band, Record, Cultura, entre outras). O dado resolve parcialmente a lacuna sobre concentração: a situação de outorga vencida não se restringe a emissoras locais ou comunitárias marginais, atingindo também afiliadas de redes dominantes no mercado de comunicação.",
       "relevancia": "alta",
@@ -659,20 +665,24 @@
     {
       "titulo": "Operação Hurricane",
       "data_evento": "2007-04-13",
-      "data_iso": "2007-04-13T00:00:00.000Z",
+      "data_iso": "2007-04-13T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
         "jogo-ilegal",
-        "corrupcao-judicial"
+        "corrupcao-judicial",
+        "sem-padrao",
+        "D03",
+        "D07",
+        "G2"
       ],
       "descricao": "2007-04-13-Rio de Janeiro, RJ-jogo ilegal-corrupção judicial",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Hurricane",
+        "http://web.archive.org/web/20140921154626/http://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Hurricane",
         "https://www.bbc.com/portuguese/brasil-63338642"
       ],
       "pessoas_envolvidas": [],
@@ -686,15 +696,17 @@
     {
       "titulo": "Operação Navalha",
       "data_evento": "2007-05-17",
-      "data_iso": "2007-05-17T00:00:00.000Z",
+      "data_iso": "2007-05-17T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
         "fraude-em-obras",
-        "corrupcao"
+        "P05",
+        "D05",
+        "G2"
       ],
-      "descricao": "2007-05-17-Brasília, DF-fraude em obras-corrupção",
+      "descricao": "A Operação Navalha deflagrada pela Polícia Federal do Brasil no dia 17 de maio de 2007 visou desbaratar esquemas de corrupção relacionados à contratação de obras públicas feitas pelo governo federal. As supostas acusações levaram à queda do ministro de minas e energia Silas Rondeau na semana seguinte.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
@@ -715,13 +727,15 @@
     {
       "titulo": "Operação Rodin",
       "data_evento": "2007-11-22",
-      "data_iso": "2007-11-22T00:00:00.000Z",
+      "data_iso": "2007-11-22T00:00:00Z",
       "categoria": "operacoes",
       "tags": [
         "operacoes",
         "corrupcao",
         "fraude-detran",
-        "corrupcao"
+        "P05",
+        "D05",
+        "G2"
       ],
       "descricao": "2007-11-22-Porto Alegre, RS-fraude DETRAN-corrupção",
       "relevancia": "media",
@@ -738,7 +752,7 @@
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
-      "fonte_arquivo": "_posts\\operacoes\\2007-11-22-operacao-rodin.md",
+      "fonte_arquivo": "_posts\\operacoes\\2007-11-06-operacao-rodin.md",
       "id": 279
     }
   ]

@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1490" viewBox="0 0 1200 1490" role="img" aria-labelledby="t d">
+<title id="t">Lula Court Map — appointments to Brazil's superior courts, October 2026</title>
+<desc id="d">Seat-by-seat chart of STF, STJ, STM, TSE, TST and TCU showing judges appointed by Lula, by Dilma Rousseff and by other presidents, with documented ties to Lula and sources.</desc>
+<rect width="1200" height="1490" fill="#f4f6f8"/>
+<text x="60" y="64" font-family="'IBM Plex Mono',Menlo,Consolas,monospace" font-size="15" letter-spacing="1.5" fill="#56616e">BRAZIL · SUPERIOR COURTS · STATUS AS OF 29 OCT 2026</text>
+<text x="60" y="118" font-family="Georgia,'Times New Roman',serif" font-size="44" font-weight="700" fill="#141a22">Who put each judge on the bench,</text>
+<text x="60" y="168" font-family="Georgia,'Times New Roman',serif" font-size="44" font-weight="700" fill="#141a22">and who is tied to Lula</text>
+<rect x="60.0" y="200" width="348.0" height="90" fill="#ffffff" stroke="#d3d9e0"/>
+<text x="80.0" y="256" font-family="Georgia,'Times New Roman',serif" font-size="42" font-weight="700" fill="#1f4fa8">42%</text>
+<text x="190.0" y="242" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#141a22">of seated judges on STF, STJ, STM</text>
+<text x="190.0" y="264" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#56616e">appointed by Lula (24 of 57)</text>
+<rect x="420.0" y="200" width="348.0" height="90" fill="#ffffff" stroke="#d3d9e0"/>
+<text x="440.0" y="256" font-family="Georgia,'Times New Roman',serif" font-size="42" font-weight="700" fill="#1f4fa8">74%</text>
+<text x="550.0" y="242" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#141a22">appointed by a PT president</text>
+<text x="550.0" y="264" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#56616e">Lula or Dilma (42 of 57)</text>
+<rect x="780.0" y="200" width="348.0" height="90" fill="#ffffff" stroke="#d3d9e0"/>
+<text x="800.0" y="256" font-family="Georgia,'Times New Roman',serif" font-size="42" font-weight="700" fill="#141a22">2</text>
+<text x="910.0" y="242" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#141a22">vacant seats</text>
+<text x="910.0" y="264" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#56616e">STF (Messias rejected) and STJ</text>
+<circle cx="68" cy="313" r="8" fill="#1f4fa8"/>
+<text x="84" y="318" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#56616e">Lula appointee</text>
+<circle cx="234" cy="313" r="8" fill="#8fb0e6"/>
+<text x="250" y="318" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#56616e">Dilma appointee</text>
+<circle cx="408" cy="313" r="8" fill="#b9c1ca"/>
+<text x="424" y="318" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#56616e">FHC / Temer / Bolsonaro / Congress</text>
+<circle cx="734" cy="313" r="7" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="750" y="318" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#56616e">Vacant</text>
+<circle cx="836" cy="313" r="7" fill="none" stroke="#c0621a" stroke-width="3.5"/>
+<text x="852" y="318" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#56616e">Documented tie to Lula</text>
+<circle cx="1066" cy="313" r="7" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<text x="1082" y="318" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#56616e">Not verified</text>
+<rect x="60" y="350" width="1080" height="118" fill="#ffffff" stroke="#d3d9e0"/>
+<text x="84" y="388" font-family="Georgia,'Times New Roman',serif" font-size="28" font-weight="700" fill="#141a22">STF</text>
+<text x="155" y="387" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#56616e">Supreme Federal Court · 11 seats · 10 seated</text>
+<text x="1116" y="394" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-size="40" font-weight="700" fill="#1f4fa8">40%</text>
+<text x="1116" y="418" text-anchor="end" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#56616e">Lula: 4 of 10 · PT total 60%</text>
+<circle cx="96" cy="416" r="9" fill="#1f4fa8"/><circle cx="96" cy="416" r="13" fill="none" stroke="#c0621a" stroke-width="3.5"/>
+<circle cx="120" cy="416" r="9" fill="#1f4fa8"/><circle cx="120" cy="416" r="13" fill="none" stroke="#c0621a" stroke-width="3.5"/>
+<circle cx="144" cy="416" r="9" fill="#1f4fa8"/><circle cx="144" cy="416" r="13" fill="none" stroke="#c0621a" stroke-width="3.5"/>
+<circle cx="168" cy="416" r="9" fill="#1f4fa8"/>
+<circle cx="192" cy="416" r="9" fill="#8fb0e6"/>
+<circle cx="216" cy="416" r="9" fill="#8fb0e6"/>
+<circle cx="240" cy="416" r="9" fill="#b9c1ca"/>
+<circle cx="264" cy="416" r="9" fill="#b9c1ca"/>
+<circle cx="288" cy="416" r="9" fill="#b9c1ca"/>
+<circle cx="312" cy="416" r="9" fill="#b9c1ca"/>
+<circle cx="336" cy="416" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="84" y="447" font-family="'IBM Plex Mono',Menlo,Consolas,monospace" font-size="13.5" fill="#141a22">Lula 4 · Dilma 2 · Bolsonaro 2 · Temer 1 · FHC 1 · Vacant 1</text>
+<text x="84" y="462" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#56616e">Ties: Zanin (Lula's personal lawyer), Dino (his Justice Minister), Toffoli (his AGU)</text>
+<rect x="60" y="482" width="1080" height="118" fill="#ffffff" stroke="#d3d9e0"/>
+<text x="84" y="520" font-family="Georgia,'Times New Roman',serif" font-size="28" font-weight="700" fill="#141a22">STJ</text>
+<text x="155" y="519" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#56616e">Superior Court of Justice · 33 seats · 32 seated</text>
+<text x="1116" y="526" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-size="40" font-weight="700" fill="#1f4fa8">44%</text>
+<text x="1116" y="550" text-anchor="end" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#56616e">Lula: 14 of 32 · PT total 84%</text>
+<circle cx="96" cy="548" r="9" fill="#1f4fa8"/>
+<circle cx="120" cy="548" r="9" fill="#1f4fa8"/>
+<circle cx="144" cy="548" r="9" fill="#1f4fa8"/>
+<circle cx="168" cy="548" r="9" fill="#1f4fa8"/>
+<circle cx="192" cy="548" r="9" fill="#1f4fa8"/>
+<circle cx="216" cy="548" r="9" fill="#1f4fa8"/>
+<circle cx="240" cy="548" r="9" fill="#1f4fa8"/>
+<circle cx="264" cy="548" r="9" fill="#1f4fa8"/>
+<circle cx="288" cy="548" r="9" fill="#1f4fa8"/>
+<circle cx="312" cy="548" r="9" fill="#1f4fa8"/>
+<circle cx="336" cy="548" r="9" fill="#1f4fa8"/>
+<circle cx="360" cy="548" r="9" fill="#1f4fa8"/>
+<circle cx="384" cy="548" r="9" fill="#1f4fa8"/>
+<circle cx="408" cy="548" r="9" fill="#1f4fa8"/>
+<circle cx="432" cy="548" r="9" fill="#8fb0e6"/>
+<circle cx="456" cy="548" r="9" fill="#8fb0e6"/>
+<circle cx="480" cy="548" r="9" fill="#8fb0e6"/>
+<circle cx="504" cy="548" r="9" fill="#8fb0e6"/>
+<circle cx="528" cy="548" r="9" fill="#8fb0e6"/>
+<circle cx="552" cy="548" r="9" fill="#8fb0e6"/>
+<circle cx="576" cy="548" r="9" fill="#8fb0e6"/>
+<circle cx="600" cy="548" r="9" fill="#8fb0e6"/>
+<circle cx="624" cy="548" r="9" fill="#8fb0e6"/>
+<circle cx="648" cy="548" r="9" fill="#8fb0e6"/>
+<circle cx="672" cy="548" r="9" fill="#8fb0e6"/>
+<circle cx="696" cy="548" r="9" fill="#8fb0e6"/>
+<circle cx="720" cy="548" r="9" fill="#8fb0e6"/>
+<circle cx="744" cy="548" r="9" fill="#b9c1ca"/>
+<circle cx="768" cy="548" r="9" fill="#b9c1ca"/>
+<circle cx="792" cy="548" r="9" fill="#b9c1ca"/>
+<circle cx="816" cy="548" r="9" fill="#b9c1ca"/>
+<circle cx="840" cy="548" r="9" fill="#b9c1ca"/>
+<circle cx="864" cy="548" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="84" y="579" font-family="'IBM Plex Mono',Menlo,Consolas,monospace" font-size="13.5" fill="#141a22">Lula 14 · Dilma 13 · FHC 3 · Bolsonaro 2 · Vacant 1</text>
+<text x="84" y="594" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#56616e">Derived: Aug 2025 count minus Saldanha Palheiro (Dilma, retired Apr 2026)</text>
+<rect x="60" y="614" width="1080" height="118" fill="#ffffff" stroke="#d3d9e0"/>
+<text x="84" y="652" font-family="Georgia,'Times New Roman',serif" font-size="28" font-weight="700" fill="#141a22">STM</text>
+<text x="155" y="651" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#56616e">Superior Military Court · 15 seats</text>
+<text x="1116" y="658" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-size="40" font-weight="700" fill="#1f4fa8">40%</text>
+<text x="1116" y="682" text-anchor="end" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#56616e">Lula: 6 of 15 · PT total 60%</text>
+<circle cx="96" cy="680" r="9" fill="#1f4fa8"/>
+<circle cx="120" cy="680" r="9" fill="#1f4fa8"/>
+<circle cx="144" cy="680" r="9" fill="#1f4fa8"/>
+<circle cx="168" cy="680" r="9" fill="#1f4fa8"/>
+<circle cx="192" cy="680" r="9" fill="#1f4fa8"/>
+<circle cx="216" cy="680" r="9" fill="#1f4fa8"/>
+<circle cx="240" cy="680" r="9" fill="#8fb0e6"/><circle cx="240" cy="680" r="13" fill="none" stroke="#c0621a" stroke-width="3.5"/>
+<circle cx="264" cy="680" r="9" fill="#8fb0e6"/>
+<circle cx="288" cy="680" r="9" fill="#8fb0e6"/>
+<circle cx="312" cy="680" r="9" fill="#b9c1ca"/>
+<circle cx="336" cy="680" r="9" fill="#b9c1ca"/>
+<circle cx="360" cy="680" r="9" fill="#b9c1ca"/>
+<circle cx="384" cy="680" r="9" fill="#b9c1ca"/>
+<circle cx="408" cy="680" r="9" fill="#b9c1ca"/>
+<circle cx="432" cy="680" r="9" fill="#b9c1ca"/>
+<text x="84" y="711" font-family="'IBM Plex Mono',Menlo,Consolas,monospace" font-size="13.5" fill="#141a22">Lula 6 · Dilma 3 · Bolsonaro 5 · Temer 1</text>
+<text x="84" y="726" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#56616e">Tie: Joseli Camelo (Dilma pick), former official pilot for Dilma and Lula · count as of Feb 2026</text>
+<rect x="60" y="746" width="1080" height="118" fill="#ffffff" stroke="#d3d9e0"/>
+<text x="84" y="784" font-family="Georgia,'Times New Roman',serif" font-size="28" font-weight="700" fill="#141a22">TSE</text>
+<text x="155" y="783" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#56616e">Superior Electoral Court · 7 seats · rotating</text>
+<text x="1116" y="790" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-size="40" font-weight="700" fill="#1f4fa8">43%</text>
+<text x="1116" y="814" text-anchor="end" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#56616e">Lula: 3 of 7 · PT total 71%</text>
+<circle cx="96" cy="812" r="9" fill="#1f4fa8"/>
+<circle cx="120" cy="812" r="9" fill="#1f4fa8"/><circle cx="120" cy="812" r="13" fill="none" stroke="#c0621a" stroke-width="3.5"/>
+<circle cx="144" cy="812" r="9" fill="#1f4fa8"/>
+<circle cx="168" cy="812" r="9" fill="#8fb0e6"/>
+<circle cx="192" cy="812" r="9" fill="#8fb0e6"/>
+<circle cx="216" cy="812" r="9" fill="#b9c1ca"/>
+<circle cx="240" cy="812" r="9" fill="#b9c1ca"/>
+<text x="84" y="843" font-family="'IBM Plex Mono',Menlo,Consolas,monospace" font-size="13.5" fill="#141a22">Lula 3 · Dilma 2 · Bolsonaro 2 (president and vice-president)</text>
+<text x="84" y="858" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#56616e">Tie: Estela Aranha, ex-Ministry of Justice official under Lula · STF/STJ members by original appointer</text>
+<rect x="60" y="878" width="1080" height="118" fill="#ffffff" stroke="#d3d9e0"/>
+<text x="84" y="916" font-family="Georgia,'Times New Roman',serif" font-size="28" font-weight="700" fill="#141a22">TST</text>
+<text x="155" y="915" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#56616e">Superior Labour Court · 27 seats</text>
+<text x="1116" y="922" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-size="40" font-weight="700" fill="#56616e">n/a</text>
+<text x="1116" y="946" text-anchor="end" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#56616e">Current split not verified</text>
+<circle cx="96" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="120" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="144" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="168" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="192" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="216" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="240" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="264" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="288" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="312" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="336" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="360" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="384" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="408" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="432" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="456" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="480" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="504" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="528" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="552" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="576" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="600" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="624" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="648" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="672" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="696" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<circle cx="720" cy="944" r="8" fill="none" stroke="#56616e" stroke-width="2" stroke-dasharray="1.5 3"/>
+<text x="84" y="975" font-family="'IBM Plex Mono',Menlo,Consolas,monospace" font-size="13.5" fill="#141a22">Lula appointed up to 18 of 27 by 2010; 3rd-term picks incl. Antônio Fabrício (2024)</text>
+<text x="84" y="990" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#56616e">No reliable current per-president breakdown found</text>
+<rect x="60" y="1010" width="1080" height="118" fill="#ffffff" stroke="#d3d9e0"/>
+<text x="84" y="1048" font-family="Georgia,'Times New Roman',serif" font-size="28" font-weight="700" fill="#141a22">TCU</text>
+<text x="155" y="1047" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#56616e">Federal Court of Accounts (audit body, not Judiciary) · 9 seats</text>
+<text x="1116" y="1054" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-size="40" font-weight="700" fill="#1f4fa8">1/9</text>
+<text x="1116" y="1078" text-anchor="end" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#56616e">PT politician on the bench</text>
+<circle cx="96" cy="1076" r="9" fill="#b9c1ca"/><circle cx="96" cy="1076" r="13" fill="none" stroke="#c0621a" stroke-width="3.5"/>
+<circle cx="120" cy="1076" r="9" fill="#b9c1ca"/>
+<circle cx="144" cy="1076" r="9" fill="#b9c1ca"/>
+<circle cx="168" cy="1076" r="9" fill="#b9c1ca"/>
+<circle cx="192" cy="1076" r="9" fill="#b9c1ca"/>
+<circle cx="216" cy="1076" r="9" fill="#b9c1ca"/>
+<circle cx="240" cy="1076" r="9" fill="#b9c1ca"/>
+<circle cx="264" cy="1076" r="9" fill="#b9c1ca"/>
+<circle cx="288" cy="1076" r="9" fill="#b9c1ca"/>
+<text x="84" y="1107" font-family="'IBM Plex Mono',Menlo,Consolas,monospace" font-size="13.5" fill="#141a22">6 chosen by Congress · 3 by the president (Lula's free pick seat held by a Bolsonaro appointee)</text>
+<text x="84" y="1122" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#56616e">Tie: Odair Cunha, six-term PT deputy, chosen by the Chamber in 2026</text>
+<text x="60" y="1156" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#141a22"><tspan font-weight="700">Method.</tspan> Direct = Lula signed the appointment. Tie = public, sourced link (ex-lawyer, ex-minister/official, PT office). Ideology not counted.</text>
+<text x="60" y="1178" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#141a22">Appointment does not predict votes: Toffoli (Lula pick) blocked Lula from his brother's funeral in 2019. The 2026 election was run by a TSE led by Bolsonaro appointees.</text>
+<text x="60" y="1218" font-family="'IBM Plex Mono',Menlo,Consolas,monospace" font-size="14" letter-spacing="1.5" fill="#56616e">SOURCES</text>
+<line x1="60" y1="1226" x2="1140" y2="1226" stroke="#d3d9e0"/>
+<text x="60" y="1250" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#56616e">Poder360 — “80% dos ministros do STJ foram indicados em governos do PT” · poder360.com.br</text>
+<text x="60" y="1274" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#56616e">Migalhas — “Com 33 ministros, STJ preenche todas as cadeiras da Corte” (Aug 2025) · migalhas.com.br</text>
+<text x="60" y="1298" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#56616e">DGABC — “Lula poderá indicar até quatro ministros ao STF até 2030” (26 Oct 2026) · dgabc.com.br</text>
+<text x="60" y="1322" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#56616e">CNN Brasil — “Quarto mandato pode fazer STF ter 7 dos 11 ministros escolhidos por Lula” (Oct 2026)</text>
+<text x="60" y="1346" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#56616e">Folhapress / Jornal de Brasília — STM composition, 4 Feb 2026 · jornaldebrasilia.com.br</text>
+<text x="60" y="1370" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#56616e">Movimento Econômico / Agência Brasil — TSE composition after 12 May 2026</text>
+<text x="60" y="1394" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#56616e">Agência Senado — Odair Cunha sworn in at TCU, 20 May 2026 · senado.leg.br</text>
+<text x="60" y="1418" font-family="'IBM Plex Sans','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#56616e">InfoMoney; Rede Onda Digital / CNN (TST, Antônio Fabrício); Wikipedia — Jorge Messias (rejected 34–42, 29 Apr 2026)</text>
+<text x="60" y="1458" font-family="'IBM Plex Mono',Menlo,Consolas,monospace" font-size="13" fill="#56616e">Compiled 29 Oct 2026 · figures may change as seats are filled</text>
+</svg>

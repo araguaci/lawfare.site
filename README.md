@@ -11,7 +11,7 @@
 
 ## 🎯 Visão Geral
 
-Cronologia documental e auditada de eventos públicos ligados a abusos de poder, instrumentalização do judiciário, operações, escândalos e decisões institucionais controversas no Brasil desde 1979. O projeto compila **1.905 fichas datadas** distribuídas em **18 categorias temáticas** e centenas de tags, permitindo estudo comparativo, jornalismo de dados e pesquisa histórica independente com links diretos para fontes primárias, autos processuais e matérias de imprensa.
+Cronologia documental e auditada de eventos públicos ligados a abusos de poder, instrumentalização do judiciário, operações, escândalos e decisões institucionais controversas no Brasil desde 1979. O projeto compila **2.004 fichas datadas** distribuídas em **19 categorias temáticas** e centenas de tags, permitindo estudo comparativo, jornalismo de dados e pesquisa histórica independente com links diretos para fontes primárias, autos processuais e matérias de imprensa.
 
 ---
 
@@ -68,7 +68,7 @@ python scripts/sync-from-timeline.py --dry-run   # relatório, nada gravado
 python scripts/sync-from-timeline.py             # grava
 ```
 
-* Fichas que mudaram de id ficam em `src/data/id-changes.json`; a página do id antigo avisa e aponta para o novo.
+* O timeline prevalece em todos os campos, então as correções das auditorias chegam ao site. Ids que saíram por duplicata, fusão ou troca redirecionam para a ficha que ficou (`src/data/redirects.json`); fichas removidas no timeline saem do site (`src/data/removidas.json`).
 * Não edite ids à mão em `src/data/assuntos.json`: corrija no timeline e rode o sync.
 
 ---
@@ -99,8 +99,11 @@ lawfare.site/
 ├── src/
 │   ├── components/              # EventoCard, FilterBar, Paginacao, ThemeSwitcher, Timeline…
 │   ├── data/
-│   │   ├── assuntos.json        # Base lida pelas páginas (1.905 eventos)
-│   │   └── id-changes.json      # Ids que mudaram no sync → novo id
+│   │   ├── assuntos.json        # Base lida pelas páginas (2.004 eventos)
+│   │   ├── id-changes.json      # Ids que mudaram no sync de out/2026 → novo id
+│   │   ├── redirects.json       # Ids que saíram (duplicata, fusão, troca) → ficha que ficou
+│   │   ├── removidas.json       # Fichas retiradas do timeline e do site
+│   │   └── tags-locais.json     # Tags só do site, somadas no sync
 │   ├── layouts/Base.astro       # Shell HTML5, SEO, anti-FOUC, header e footer
 │   ├── lib/
 │   │   └── grafo.ts             # Construção do grafo de coocorrência

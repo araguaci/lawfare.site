@@ -1,22 +1,25 @@
 {
-  "total": 7,
-  "data_extração": "2026-10-29",
-  "periodo": "1979-07-01 a 2026-10-07",
-  "fonte_original": "D:\\ai-projects\\lawfare-timeline\\_data\\lawfare.json",
-  "nota": "Sync do lawfare-timeline (ids do timeline): +0 fichas, 0 ids reatribuídos, 0 fichas movidas (max_id anterior 2020).",
+  "total": 6,
+  "data_extração": "2026-12-13",
+  "periodo": "1979-07-01 a 2026-12-12",
+  "fonte_original": "lawfare-timeline/_data/lawfare.json",
+  "nota": "Sync do lawfare-timeline em 2026-12-13: +157 fichas, 1847 atualizadas, 39 redirecionadas, 19 removidas.",
   "ano": 1995,
   "assuntos": [
     {
       "titulo": "Abuso de Medidas Provisórias",
       "data_evento": "1995-01-01",
-      "data_iso": "1995-01-01T00:00:00.000Z",
+      "data_iso": "1995-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "1995-2002"
+        "1995-2002",
+        "sem-padrao",
+        "D04",
+        "G2"
       ],
-      "descricao": "Excesso de MPs (5.491).",
+      "descricao": "Segundo documento da liderança do PT na Câmara publicado pela Fundação Perseu Abramo em 2006 (\"45 escândalos que marcaram o governo FHC\"), Fernando Henrique Cardoso editou e reeditou 5.491 medidas provisórias em seus dois mandatos. O mesmo texto compara esse número com as 298 medidas provisórias editadas e reeditadas por José Sarney e Fernando Collor.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
@@ -24,9 +27,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -37,12 +38,15 @@
     {
       "titulo": "Escândalo de Corrupção dos Ministros no Governo FHC",
       "data_evento": "1995-01-01",
-      "data_iso": "1995-01-01T00:00:00.000Z",
+      "data_iso": "1995-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "1995-2002"
+        "1995-2002",
+        "sem-padrao",
+        "D05",
+        "G2"
       ],
       "descricao": "Múltiplos casos de ministros.",
       "relevancia": "media",
@@ -52,9 +56,7 @@
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -63,44 +65,20 @@
       "id": 83
     },
     {
-      "titulo": "Escândalo do Proer",
-      "data_evento": "1995-01-01",
-      "data_iso": "1995-01-01T00:00:00.000Z",
-      "categoria": "escandalos",
-      "tags": [
-        "escandalos",
-        "governo-lula",
-        "1990s"
-      ],
-      "descricao": "Programa bancário.",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
-        "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/"
-      ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\escandalos\\1995-01-01-escandalo-do-proer.md",
-      "id": 84
-    },
-    {
       "titulo": "Escândalo do Sivam",
       "data_evento": "1995-01-01",
-      "data_iso": "1995-01-01T00:00:00.000Z",
+      "data_iso": "1995-01-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-fhc",
-        "1995"
+        "1995",
+        "P05",
+        "D05",
+        "D02",
+        "G2"
       ],
-      "descricao": "Fraudes em sistema de vigilância da Amazônia.",
+      "descricao": "O Sistema de Vigilância da Amazônia ou SIVAM, é um projeto elaborado pelos órgãos de defesa do Brasil, com a finalidade de assegurar o espaço aéreo da Amazônia. Conta com uma parte aérea, o Sistema de Proteção da Amazônia, ou SIPAM.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
@@ -108,11 +86,10 @@
         "https://en.wikipedia.org/wiki/List_of_scandals_in_Brazil",
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/",
-        "https://memorialdademocracia.com.br/card/caso-sivam-derruba-ministro-de-fhc"
+        "https://memorialdademocracia.com.br/card/caso-sivam-derruba-ministro-de-fhc",
+        "https://pt.wikipedia.org/wiki/Sistema_de_Vigil%C3%A2ncia_da_Amaz%C3%B4nia"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -123,24 +100,26 @@
     {
       "titulo": "Liquidação do Banco Econômico",
       "data_evento": "1995-08-11",
-      "data_iso": "1995-08-11T00:00:00.000Z",
+      "data_iso": "1995-08-11T00:00:00Z",
       "categoria": "bancos",
       "tags": [
         "bancos",
         "corrupcao-financeira",
         "financeiro",
-        "bahia"
+        "bahia",
+        "sem-padrao",
+        "D05",
+        "G2"
       ],
       "descricao": "Falência fraudulenta do Banco Econômico, com desvios e fraudes contábeis que levaram à intervenção do Banco Central, causando prejuízo de bilhões aos cofres públicos.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "N/A"
+        "N/A",
+        "https://pt.wikipedia.org/wiki/Banco_Econ%C3%B4mico"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -151,53 +130,57 @@
     {
       "titulo": "Escândalo do Proer",
       "data_evento": "1995-11-01",
-      "data_iso": "1995-11-01T00:00:00.000Z",
+      "data_iso": "1995-11-01T00:00:00Z",
       "categoria": "escandalos",
       "tags": [
         "escandalos",
         "governo-lula",
-        "1995"
+        "1990s",
+        "P05",
+        "D05",
+        "G2"
       ],
-      "descricao": "Programa bancário.",
+      "descricao": "O Proer, ou Programa de Estímulo à Reestruturação e ao Fortalecimento do Sistema Financeiro Nacional, foi um programa econômico brasileiro elaborado pelo governo Fernando Henrique Cardoso e implementado em novembro de 1995.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://fpabramo.org.br/2006/05/10/o-brasil-nao-esquecera-45-escandalos-que-marcaram-o-governo-fhc/",
         "https://deputadalucianarafagnin.com.br/memoria-os-principais-escandalos-de-fhc/",
+        "https://pt.wikipedia.org/wiki/Programa_de_Est%C3%ADmulo_%C3%A0_Reestrutura%C3%A7%C3%A3o_e_ao_Fortalecimento_do_Sistema_Financeiro_Nacional",
         "https://www.conversaafiada.com.br/brasil/2015/05/19/nunca-se-roubou-tanto-quanto-com-fhc"
       ],
-      "pessoas_envolvidas": [
-        "Governo"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
-      "valor_envolvido": "R$ 111\n",
+      "valor_envolvido": "N/A",
       "prioridade": 2,
-      "fonte_arquivo": "_posts\\escandalos\\1995-11-01-escandalo-do-proer.md",
-      "id": 87
+      "fonte_arquivo": "_posts\\escandalos\\1995-01-01-escandalo-do-proer.md",
+      "id": 84
     },
     {
       "titulo": "Falência do Banco Nacional",
       "data_evento": "1995-11-18",
-      "data_iso": "1995-11-18T00:00:00.000Z",
+      "data_iso": "1995-11-18T00:00:00Z",
       "categoria": "bancos",
       "tags": [
         "bancos",
         "corrupcao-financeira",
         "financeiro",
-        "minas-gerais"
+        "minas-gerais",
+        "sem-padrao",
+        "D05",
+        "G2"
       ],
       "descricao": "Fraudes e desvios no Banco Nacional, levando à falência e intervenção, com rombo estimado em R$ 2 bilhões.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "N/A"
+        "N/A",
+        "https://pt.wikipedia.org/wiki/Banco_Nacional"
       ],
-      "pessoas_envolvidas": [
-        "Estado"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",

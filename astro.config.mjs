@@ -1,6 +1,16 @@
 import { spawn } from 'node:child_process';
 import { defineConfig } from 'astro/config';
 import { fileURLToPath } from 'node:url';
+import { readFileSync } from 'node:fs';
+
+// Ids que saíram do acervo por duplicata, fusão ou troca de id no timeline
+// apontam para a ficha que ficou (gerado por scripts/sync-from-timeline.py).
+const idRedirects = JSON.parse(
+  readFileSync(new URL('./src/data/redirects.json', import.meta.url), 'utf8'),
+);
+const redirects = Object.fromEntries(
+  Object.entries(idRedirects).map(([oldId, info]) => [`/evento/${oldId}`, `/evento/${info.novo_id}`]),
+);
 
 function lawfareOg() {
   return {
@@ -32,6 +42,7 @@ function lawfareOg() {
 export default defineConfig({
   site: 'https://www.lawfare.site',
   output: 'static',
+  redirects,
   integrations: [lawfareOg()],
   build: {
     assets: '_assets',
