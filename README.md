@@ -103,6 +103,7 @@ lawfare.site/
 │   │   ├── id-changes.json      # Ids que mudaram no sync de out/2026 → novo id
 │   │   ├── redirects.json       # Ids que saíram (duplicata, fusão, troca) → ficha que ficou
 │   │   ├── removidas.json       # Fichas retiradas do timeline e do site
+│   │   ├── METHODOLOGY.md       # Cópia da metodologia do timeline (sync); gera /qualificadores
 │   │   └── tags-locais.json     # Tags só do site, somadas no sync
 │   ├── layouts/Base.astro       # Shell HTML5, SEO, anti-FOUC, header e footer
 │   ├── lib/

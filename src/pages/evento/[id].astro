@@ -7,6 +7,7 @@ import { loadFonteMarkdown } from '../../lib/loadFonteMarkdown';
 import { SITE_URL } from '../../lib/site';
 import data from '../../data/assuntos.json';
 import idChanges from '../../data/id-changes.json';
+import { pareceQualificador, rotulo, ancora } from '../../lib/qualificadores';
 
 export const getStaticPaths = (() => {
   return data.assuntos.map(evento => ({
@@ -25,6 +26,11 @@ const catColor = categoriaColor(evento.categoria);
 const relColor = relevanciaColor(evento.relevancia);
 const catLabel = categoriaLabel(evento.categoria);
 // Set when this URL showed another event before the ids were aligned with the timeline
+const tagsValidas = (evento.tags as string[]).filter(t => t && t !== 'N/A');
+// Classification codes (G, D, P, ev-*) get their meaning; the rest stay as plain tags
+const ordemQual = (t: string) => ['G', 'D', 'P', 'e', 's'].indexOf(t[0]);
+const tagsQual = tagsValidas.filter(pareceQualificador).sort((a, b) => ordemQual(a) - ordemQual(b));
+const tagsComuns = tagsValidas.filter(t => !pareceQualificador(t));
 const idChange = (idChanges as Record<string, { titulo_anterior: string; novo_id: number }>)[String(evento.id)];
 
 // JSON-LD para SEO
@@ -151,13 +157,26 @@ const jsonLd = JSON.stringify({
         </section>
       )}
 
-      {(evento.tags as string[]).filter(t => t && t !== 'N/A').length > 0 && (
+      {tagsQual.length > 0 && (
+        <section class="detail-section">
+          <h2 class="detail-title">
+            Classificação <a href="/qualificadores" class="detail-help" title="Como ler G, D e P">o que é isto?</a>
+          </h2>
+          <div class="tag-list">
+            {tagsQual.map(tag => (
+              <a href={`/qualificadores#${ancora(tag)}`} class="tag-item tag-item--qual" title={rotulo(tag)}>
+                {rotulo(tag)?.replace(' · código em revisão na metodologia', '') ?? tag}
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {tagsComuns.length > 0 && (
         <section class="detail-section">
           <h2 class="detail-title">Tags</h2>
           <div class="tag-list">
-            {(evento.tags as string[])
-              .filter(t => t && t !== 'N/A')
-              .map(tag => <span class="tag-item tag-item--tag">{tag}</span>)}
+            {tagsComuns.map(tag => <span class="tag-item tag-item--tag">{tag}</span>)}
           </div>
         </section>
       )}

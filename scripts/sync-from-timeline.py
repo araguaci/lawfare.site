@@ -42,6 +42,8 @@ ID_CHANGES = ASTRO / "src" / "data" / "id-changes.json"
 REDIRECTS = ASTRO / "src" / "data" / "redirects.json"
 REMOVIDAS = ASTRO / "src" / "data" / "removidas.json"
 TAGS_LOCAIS = ASTRO / "src" / "data" / "tags-locais.json"
+# Definição dos qualificadores (P, D, G, ev-*): lida pela página /qualificadores
+METHODOLOGY = ASTRO / "src" / "data" / "METHODOLOGY.md"
 # Registros do timeline sobre fichas retiradas do corpus
 REGISTROS_TIMELINE = [
     "_data/classificacao-padroes/indecoro-fusao-2026-11-30.json",
@@ -199,6 +201,18 @@ def sync_post(fonte: str) -> str | None:
     status = "atualizado" if dst.is_file() else "novo"
     dst.parent.mkdir(parents=True, exist_ok=True)
     shutil.copy2(src, dst)
+    return status
+
+
+def sync_methodology() -> str | None:
+    """Copia o METHODOLOGY.md do timeline quando falta ou mudou."""
+    src = TIMELINE / "METHODOLOGY.md"
+    if not src.is_file():
+        return None
+    if METHODOLOGY.is_file() and METHODOLOGY.read_bytes() == src.read_bytes():
+        return None
+    status = "atualizado" if METHODOLOGY.is_file() else "novo"
+    shutil.copy2(src, METHODOLOGY)
     return status
 
 
@@ -459,6 +473,7 @@ def main() -> None:
     dump(REDIRECTS, {str(k): v for k, v in sorted(redirects.items())})
     dump(REMOVIDAS, {str(k): v for k, v in sorted(removidas.items())})
     print(f"posts_md {dict(posts)}")
+    print(f"methodology {sync_methodology() or 'sem mudança'}")
     print("categorias", dict(cats))
 
 

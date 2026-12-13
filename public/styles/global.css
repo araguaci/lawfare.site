@@ -2139,3 +2139,33 @@ kbd {
   }
 }
 
+/* ─── Qualificadores (G, D, P) ───────────────────────────────────────────── */
+.tag-item--qual {
+  background: rgba(245, 158, 11, 0.08);
+  border-color: rgba(245, 158, 11, 0.3);
+  color: var(--gold);
+  text-decoration: none;
+}
+.tag-item--qual:hover { border-color: var(--gold); }
+.detail-help {
+  margin-left: 8px;
+  font-size: 11px;
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 500;
+  color: var(--muted);
+  text-decoration: underline;
+}
+.qual-box {
+  margin: 0 0 20px;
+  padding: 14px 18px;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--gold);
+  border-radius: var(--radius);
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-sec);
+}
+.qual-box p + p { margin-top: 6px; }
+.qual-box strong { color: var(--text); }
