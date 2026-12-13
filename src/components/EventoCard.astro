@@ -1,5 +1,6 @@
 ---
 import type { Evento } from '../types/evento';
+import { rotulo } from '../lib/qualificadores';
 import { formatDateShort, categoriaColor, categoriaLabel, relevanciaColor, getExcerpt } from '../types/evento';
 
 interface Props {
@@ -35,7 +36,7 @@ const isAlta = evento.relevancia === 'alta';
         {catLabel}
       </a>
       {(evento.tags as string[]).slice(0, 3).filter(t => t && t !== 'N/A').map(tag => (
-        <span class="card-tag">{tag}</span>
+        <span class="card-tag" title={rotulo(tag)}>{tag}</span>
       ))}
     </div>
 

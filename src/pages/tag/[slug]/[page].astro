@@ -7,6 +7,7 @@ import FilterBar from '../../../components/FilterBar.astro';
 import TagFilterBar from '../../../components/TagFilterBar.astro';
 import data from '../../../data/assuntos.json';
 import { tagRegistry } from '../../../data/tagRegistry';
+import { pareceQualificador, qualificador, ancora } from '../../../lib/qualificadores';
 
 export const getStaticPaths = (({ paginate }) => {
   const { slugToTag } = tagRegistry;
@@ -24,6 +25,11 @@ export const getStaticPaths = (({ paginate }) => {
 const { page } = Astro.props;
 const { slug } = Astro.params;
 const tag = tagRegistry.slugToTag.get(slug!) ?? '';
+const qual = pareceQualificador(tag) ? qualificador(tag) : undefined;
+const GRUPO: Record<string, string> = {
+  padrao: 'Padrão sistêmico', candidato: 'Candidato a subpadrão', dimensao: 'Dimensão',
+  gravidade: 'Gravidade', evidencia: 'Nível de evidência', classificacao: 'Classificação',
+};
 const title = `Tag: ${tag} — Lawfare Timeline${page.currentPage > 1 ? ` (pág. ${page.currentPage})` : ''}`;
 const description = `${page.total} eventos com a tag «${tag}» — Lawfare Timeline Brasil`;
 ---
@@ -39,6 +45,20 @@ const description = `${page.total} eventos com a tag «${tag}» — Lawfare Time
       {page.total} eventos · {page.lastPage} {page.lastPage === 1 ? 'página' : 'páginas'}
     </p>
   </div>
+
+  {pareceQualificador(tag) && (
+    <aside class="qual-box" data-pagefind-ignore>
+      {qual ? (
+        <p>
+          <strong>{GRUPO[qual.grupo]} · {qual.grupo === 'candidato' ? qual.codigo : qual.nome}</strong>
+          {qual.descricao && `: ${qual.descricao.replace(/[`*]/g, '')}`}
+        </p>
+      ) : (
+        <p><strong>{tag}</strong>: código de classificação ainda sem definição fixada na metodologia.</p>
+      )}
+      <p><a href={`/qualificadores#${ancora(tag)}`}>Como ler as classificações G, D e P →</a></p>
+    </aside>
+  )}
 
   <FilterBar categoriaAtiva={null} />
 

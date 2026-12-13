@@ -1,0 +1,340 @@
+---
+import { marked } from 'marked';
+import Base from '../layouts/Base.astro';
+import data from '../data/assuntos.json';
+import redirects from '../data/redirects.json';
+import { tagRegistry } from '../data/tagRegistry';
+import {
+  grupos, criteriosGravidade, paragrafo, ancora, pareceQualificador, qualificador,
+  metodologiaVersao, metodologiaData, evidenciaPendente, type Qualificador,
+} from '../lib/qualificadores';
+
+const { padroes, candidatos, dimensoes, gravidades, evidencias, semPadrao } = grupos;
+const { tagCounts, tagToSlug } = tagRegistry;
+
+// Ids that resolve on the site (live or redirected), so "ID 1620" can become a link
+const idsValidos = new Set<string>([
+  ...data.assuntos.map(e => String(e.id)),
+  ...Object.keys(redirects),
+]);
+
+function linkarIds(md: string): string {
+  return md.replace(
+    /\b(IDs?|ids?|id)\s+((?:\d{2,4}(?:[–-]\d{2,4})?(?:,\s*|\s+e\s+)?)+)/g,
+    (_m, palavra: string, nums: string) =>
+      `${palavra} ` + nums.replace(/\d{2,4}/g, n => (idsValidos.has(n) ? `[${n}](/evento/${n})` : n)),
+  );
+}
+
+const html = (md: string) => marked.parseInline(linkarIds(md)) as string;
+
+/** Count and tag URL for a code; tags may be stored with another case (p04b vs P04b). */
+function uso(codigo: string) {
+  let n = 0;
+  let slug: string | undefined;
+  for (const [tag, c] of tagCounts) {
+    if (tag.toLowerCase() !== codigo.toLowerCase()) continue;
+    n += c;
+    slug ??= tagToSlug.get(tag);
+  }
+  return { n, href: slug ? `/tag/${slug}/1` : undefined };
+}
+
+// Codes used in the data that the methodology does not define (yet)
+const emRevisao = [...tagCounts.entries()]
+  .filter(([tag]) => pareceQualificador(tag) && !qualificador(tag))
+  .sort(([a], [b]) => a.localeCompare(b));
+
+// A real example: a record carrying one grade, one dimension and one pattern
+const exemplo = data.assuntos.findLast(e => {
+  const t = e.tags as string[];
+  return t.includes('G1') && t.some(x => /^D(0[1-9]|1[0-2])$/.test(x)) && t.some(x => /^P\d{2}$/.test(x));
+});
+const exTags = exemplo
+  ? [/^G1$/, /^D(0[1-9]|1[0-2])$/, /^P\d{2}$/].map(re => (exemplo.tags as string[]).find(x => re.test(x))!)
+  : [];
+
+const total = data.assuntos.length;
+const regraDimensao = paragrafo('Uma entrada recebe uma ou duas dimensões');
+const regraSimbolico = paragrafo('Regra do ato simbólico');
+const regraMerito = paragrafo('A gravidade mede magnitude', true);
+const regraCorrecao = paragrafo('Correção baixa a nota', true);
+const metodologiaUrl = 'https://github.com/araguaci/lawfare-timeline/blob/main/METHODOLOGY.md';
+
+type Linha = Qualificador & { n: number; href?: string };
+const comUso = (qs: Qualificador[]): Linha[] => qs.map(q => ({ ...q, ...uso(q.codigo) }));
+---
+
+<Base
+  title="Como ler as classificações (G, D, P) — Lawfare Timeline"
+  description="O que significam os códigos G0–G4 (gravidade), D00–D12 (dimensão) e P01–P14 (padrões sistêmicos) que aparecem nas fichas do Lawfare Timeline."
+  canonical={Astro.url.href}
+>
+  <article class="sobre-page qual-page">
+    <h1 class="page-title">Como ler as classificações</h1>
+
+    <section class="sobre-section">
+      <p>
+        Além das tags de nomes, instituições e casos, cada ficha recebe códigos curtos que a
+        classificam em três eixos independentes:
+      </p>
+      <ul class="qual-eixos">
+        <li><a href="#gravidade"><strong>G0–G4 · Gravidade</strong></a>: o tamanho do efeito institucional do fato.</li>
+        <li><a href="#dimensoes"><strong>D00–D12 · Dimensão</strong></a>: o bem institucional ou democrático atingido.</li>
+        <li><a href="#padroes"><strong>P01–P14 · Padrão sistêmico</strong></a>: o mecanismo que se repete em vários casos, quando há.</li>
+      </ul>
+      <p>
+        Algumas fichas também trazem um <a href="#evidencia">nível de evidência</a> (ev-confirmed, ev-alleged…).
+        Os códigos seguem a metodologia do projeto; clique em qualquer um para ver todas as fichas que o recebem.
+      </p>
+      {exemplo && (
+        <p class="qual-exemplo">
+          Exemplo: a ficha <a href={`/evento/${exemplo.id}`}>#{exemplo.id}</a>, «{exemplo.titulo}», tem
+          {exTags.map((t, i) => (
+            <>
+              {i > 0 && (i === exTags.length - 1 ? ' e ' : ', ')}
+              <a href={`#${ancora(t)}`} class="qual-code">{t}</a>
+            </>
+          ))}: {qualificador(exTags[0])?.nome.toLowerCase()}, na dimensão «{qualificador(exTags[1])?.nome}»,
+          com o padrão «{qualificador(exTags[2])?.nome}».
+        </p>
+      )}
+    </section>
+
+    <!-- Gravidade -->
+    <section class="sobre-section" id="gravidade">
+      <h2>Gravidade · G0 a G4</h2>
+      <p>
+        Mede a <strong>magnitude</strong> do efeito institucional, não o mérito. G1 é o mais grave;
+        o número cresce conforme o efeito diminui. G0 indica que não há dano a graduar.
+      </p>
+      <table class="qual-table">
+        <thead><tr><th>Código</th><th>Leitura</th><th>Pontos</th><th>Fichas</th></tr></thead>
+        <tbody>
+          {comUso(gravidades).map(q => (
+            <tr id={ancora(q.codigo)}>
+              <td><span class="qual-code">{q.codigo}</span></td>
+              <td><strong>{q.nome}</strong>{q.descricao && <>: <span set:html={html(q.descricao)} /></>}</td>
+              <td class="qual-num">{q.extra || '—'}</td>
+              <td class="qual-num">{q.href ? <a href={q.href}>{q.n}</a> : q.n}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+
+      <h3>Como a nota é calculada</h3>
+      <p>Quatro critérios recebem de 0 a 2 pontos; a soma define o grau.</p>
+      <div class="qual-scroll">
+        <table class="qual-table qual-table--rubrica">
+          <thead><tr><th>Critério</th><th>0</th><th>1</th><th>2</th></tr></thead>
+          <tbody>
+            {criteriosGravidade.map(c => (
+              <tr>
+                <td><strong>{c.criterio}</strong></td>
+                {c.notas.map(n => <td set:html={html(n)} />)}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      {regraSimbolico && <p><strong>Ato simbólico:</strong> <span set:html={html(regraSimbolico)} /></p>}
+      {regraMerito && <p set:html={html(regraMerito)} />}
+      {regraCorrecao && <p set:html={html(regraCorrecao)} />}
+    </section>
+
+    <!-- Dimensões -->
+    <section class="sobre-section" id="dimensoes">
+      <h2>Dimensão · D00 a D12</h2>
+      <p>Indica <strong>o que o fato atinge</strong>. {regraDimensao && <span set:html={html(regraDimensao)} />}</p>
+      <table class="qual-table">
+        <thead><tr><th>Código</th><th>Dimensão</th><th>Fichas</th></tr></thead>
+        <tbody>
+          {comUso(dimensoes).map(q => (
+            <tr id={ancora(q.codigo)}>
+              <td><span class="qual-code">{q.codigo}</span></td>
+              <td><strong>{q.nome}</strong><br /><span class="qual-desc" set:html={html(q.descricao)} /></td>
+              <td class="qual-num">{q.href ? <a href={q.href}>{q.n}</a> : q.n}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Padrões -->
+    <section class="sobre-section" id="padroes">
+      <h2>Padrão sistêmico · P01 a P14</h2>
+      <p>
+        Um padrão é um <strong>mecanismo que se repete</strong>: só é criado quando três ou mais casos
+        independentes mostram o mesmo ator, o mesmo instrumento e a mesma direção de resultado.
+        Subpadrões têm uma letra (P06-B, P13-C) e a ficha recebe também o código do padrão-mãe.
+        Uma ficha pode acionar mais de um padrão.
+      </p>
+      <table class="qual-table">
+        <thead><tr><th>Código</th><th>Padrão</th><th>Fichas</th></tr></thead>
+        <tbody>
+          {comUso(padroes).map(q => (
+            <tr id={ancora(q.codigo)}>
+              <td><span class="qual-code">{q.codigo}</span></td>
+              <td><strong>{q.nome}</strong><br /><span class="qual-desc" set:html={html(q.descricao)} /></td>
+              <td class="qual-num">{q.href ? <a href={q.href}>{q.n}</a> : q.n}</td>
+            </tr>
+          ))}
+          {[semPadrao].map(q => {
+            const u = uso(q.codigo);
+            return (
+              <tr id={ancora(q.codigo)}>
+                <td><span class="qual-code">{q.codigo}</span></td>
+                <td><strong>{q.nome}</strong><br /><span class="qual-desc">{q.descricao}</span></td>
+                <td class="qual-num">{u.href ? <a href={u.href}>{u.n}</a> : u.n}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+
+      {candidatos.length > 0 && (
+        <>
+          <h3 id="candidatos">Candidatos a subpadrão</h3>
+          <p>
+            Mecanismos observados que ainda não têm as três instâncias independentes exigidas.
+            Quando aparecem numa ficha, valem como hipótese em estudo, não como padrão formalizado.
+          </p>
+          <table class="qual-table">
+            <thead><tr><th>Código</th><th>Mecanismo</th><th>Fichas</th></tr></thead>
+            <tbody>
+              {comUso(candidatos).map(q => (
+                <tr id={ancora(q.codigo)}>
+                  <td><span class="qual-code qual-code--cand">{q.codigo}</span></td>
+                  <td>
+                    <span set:html={html(q.descricao)} />
+                    {q.extra && <><br /><span class="qual-desc">Instâncias: <span set:html={html(q.extra)} /></span></>}
+                  </td>
+                  <td class="qual-num">{q.href ? <a href={q.href}>{q.n}</a> : q.n}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </>
+      )}
+    </section>
+
+    <!-- Evidência -->
+    {evidencias.length > 0 && (
+      <section class="sobre-section" id="evidencia">
+        <h2>Nível de evidência · ev-*</h2>
+        <p>Algumas fichas indicam o grau de confirmação do fato central.</p>
+        <table class="qual-table">
+          <thead><tr><th>Código</th><th>Significado</th><th>Fichas</th></tr></thead>
+          <tbody>
+            {comUso(evidencias).map(q => (
+              <tr id={ancora(q.codigo)}>
+                <td><span class="qual-code">{q.codigo}</span></td>
+                <td><strong>{q.nome}</strong>: <span set:html={html(q.descricao)} /></td>
+                <td class="qual-num">{q.href ? <a href={q.href}>{q.n}</a> : q.n}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        {evidenciaPendente && (
+          <p class="qual-nota">
+            A definição canônica destes níveis ainda está em revisão na metodologia; a tabela
+            reproduz a versão de quatro níveis usada no projeto.
+          </p>
+        )}
+      </section>
+    )}
+
+    {emRevisao.length > 0 && (
+      <section class="sobre-section" id="em-revisao">
+        <h2>Códigos em revisão</h2>
+        <p>
+          Estes códigos aparecem em algumas fichas mas ainda não têm definição fixada na metodologia.
+        </p>
+        <p>
+          {emRevisao.map(([tag, n], i) => (
+            <>
+              {i > 0 && ' · '}
+              <a id={ancora(tag)} href={`/tag/${tagToSlug.get(tag)}/1`} class="qual-code">{tag}</a> ({n})
+            </>
+          ))}
+        </p>
+      </section>
+    )}
+
+    <section class="sobre-section">
+      <h2>Fonte</h2>
+      <p>
+        Definições extraídas da metodologia do projeto
+        (<a href={metodologiaUrl} rel="noopener">METHODOLOGY.md</a>{metodologiaVersao && `, versão ${metodologiaVersao}`}{metodologiaData && `, de ${metodologiaData.split('-').reverse().join('/')}`}),
+        aplicadas às {total.toLocaleString('pt-BR')} fichas do acervo.
+      </p>
+    </section>
+
+    <nav class="sobre-nav">
+      <a href="/">← Início</a>
+      <span> · </span>
+      <a href="/tags">Tags</a>
+      <span> · </span>
+      <a href="/sobre">Sobre</a>
+    </nav>
+  </article>
+</Base>
+
+<style is:global>
+  .qual-page { max-width: 860px; }
+  .qual-page h3 {
+    font-family: var(--sans);
+    font-size: 15px;
+    color: var(--text);
+    margin: 24px 0 8px;
+  }
+  .qual-page .sobre-section { scroll-margin-top: 80px; }
+  .qual-eixos { margin: 0 0 12px 1.2em; color: var(--text-sec); line-height: 1.8; font-size: 15px; }
+  .qual-exemplo { font-size: 14px !important; border-left: 3px solid var(--accent); padding-left: 12px; }
+  .qual-nota { font-size: 13px !important; color: var(--muted) !important; }
+  .qual-scroll { overflow-x: auto; }
+  .qual-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    color: var(--text-sec);
+    margin: 4px 0 16px;
+  }
+  .qual-table th {
+    text-align: left;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    border-bottom: 1px solid var(--border);
+    padding: 6px 8px;
+  }
+  .qual-table td {
+    border-bottom: 1px solid var(--border);
+    padding: 10px 8px;
+    vertical-align: top;
+    line-height: 1.55;
+  }
+  .qual-table tr { scroll-margin-top: 80px; }
+  .qual-table tr:target { background: rgba(129, 140, 248, 0.12); }
+  .qual-table td strong { color: var(--text); }
+  .qual-table--rubrica td { font-size: 13px; min-width: 120px; }
+  .qual-desc { font-size: 13px; color: var(--muted); }
+  .qual-num { text-align: right; white-space: nowrap; font-family: var(--mono, monospace); }
+  .qual-code {
+    display: inline-block;
+    font-family: var(--mono, monospace);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: var(--radius-sm);
+    background: rgba(129, 140, 248, 0.1);
+    border: 1px solid rgba(129, 140, 248, 0.3);
+    color: var(--purple);
+    white-space: nowrap;
+  }
+  .qual-code--cand { border-style: dashed; }
+  @media (max-width: 600px) {
+    .qual-table td, .qual-table th { padding: 8px 4px; }
+  }
+</style>

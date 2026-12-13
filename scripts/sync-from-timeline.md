@@ -15,6 +15,7 @@ lawfare-timeline/_data/lawfare.json      ← dono dos ids
 lawfare.site/scripts/sync-from-timeline.py
         ▼
 src/data/assuntos.json + data/*.json + lawfare-full.json + src/data/id-changes.json
++ src/data/METHODOLOGY.md  (definições de G, D, P e ev-* para /qualificadores)
         │  pnpm run build  (audit-json.mjs antes do astro build)
         ▼
 dist/
