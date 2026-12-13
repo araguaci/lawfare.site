@@ -1,4 +1,5 @@
-const CACHE = 'lawfare-pwa-1';
+// Bump to purge old caches on activate (the old SW kept a stale global.css).
+const CACHE = 'lawfare-pwa-2';
 const PRECACHE = [
   '/',
   '/offline',
@@ -66,9 +67,14 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  const asset = /\.(css|js|png|svg|webp|woff2?|webmanifest)$/.test(url.pathname);
+  // CSS and JS outside /_astro/ have unversioned URLs (/styles/global.css), so they go
+  // network-first like pages and data: a deploy shows up on the next visit, the cache
+  // covers offline. /_astro/ files carry a content hash and stay cache-first.
+  const hashed = url.pathname.startsWith('/_astro/');
+  const code = !hashed && /\.(css|js)$/.test(url.pathname);
+  const asset = /\.(png|svg|webp|woff2?|webmanifest)$/.test(url.pathname) || (hashed && /\.(css|js)$/.test(url.pathname));
   const dataFile = url.pathname.startsWith('/dados/');
-  if (!asset && !dataFile) return;
+  if (!code && !asset && !dataFile) return;
 
   if (asset) {
     event.respondWith(
