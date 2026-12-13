@@ -1925,6 +1925,12 @@ button, input, select, textarea { font-family: inherit; }
   background: #080c14;
 }
 
+/* display: block above beats the [hidden] attribute; keep only the active one */
+.share-canvas[hidden],
+.share-card-img[hidden] {
+  display: none;
+}
+
 .share-actions {
   display: flex;
   flex-wrap: wrap;
