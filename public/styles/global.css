@@ -71,7 +71,7 @@
   /* Borders */
   --border:      #e2e8f0;
   --border2:     #cbd5e1;
-  --border-hover:rgba(15, 118, 110, 0.45);
+  --border-hover:rgba(14, 111, 103, 0.45);
 
   /* Text */
   --text:        #0f172a;
@@ -80,14 +80,14 @@
   --text-inverse:#ffffff;
 
   /* Accents */
-  /* All >= 4.5:1 on --bg2 and --bg3; white on --accent3 is 5.5:1 */
+  /* All >= 4.5:1 on --bg2, --bg3 and on a 12% tint of themselves; white on --accent3 is 6:1 */
   --accent:      #be123c; /* Rose (was #e11d48) */
-  --accent2:     #b45309; /* Amber (was #d97706, 3.0:1) */
-  --accent3:     #0f766e; /* Deep Teal (was #0d9488, 3.7:1) */
+  --accent2:     #a04a08; /* Amber (was #d97706, 3.0:1) */
+  --accent3:     #0e6f67; /* Deep Teal (was #0d9488, 3.7:1) */
   --accent-cyan: #0369a1; /* Deep Sky (was #0284c7) */
   --accent-blue: #2563eb; /* Cobalt */
   --purple:      #4f46e5; /* Indigo (was #6366f1) */
-  --gold:        #b45309; /* Gold (was #d97706, 3.0:1) */
+  --gold:        #a04a08; /* Gold (was #d97706, 3.0:1) */
 
   /* Glow & Shadows */
   --hero-glow:   radial-gradient(circle at 50% -20%, rgba(13, 148, 136, 0.1), transparent 70%),
@@ -97,7 +97,7 @@
   --card-shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.04);
 
   /* Pagefind UI Overrides */
-  --pf-primary:    #0f766e;
+  --pf-primary:    #0e6f67;
   --pf-text:       #0f172a;
   --pf-bg:         #ffffff;
   --pf-border:     #cbd5e1;
