@@ -2,7 +2,7 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import matter from 'gray-matter';
 import { marked } from 'marked';
-import { reescreverLinksPosts } from './linksPosts';
+import { reescreverLinksPaginas, reescreverLinksPosts } from './linksPosts';
 
 marked.use({ gfm: true, breaks: true });
 
@@ -42,7 +42,7 @@ export async function loadFonteMarkdown(
     const raw = await readFile(filePath, 'utf-8');
     const { content } = matter(raw);
     const cleaned = stripKramdownIAL(content);
-    const html = reescreverLinksPosts(await marked.parse(cleaned));
+    const html = reescreverLinksPaginas(reescreverLinksPosts(await marked.parse(cleaned)));
     return { html, publicUrl };
   } catch {
     return null;
