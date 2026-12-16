@@ -1,9 +1,9 @@
 {
   "total": 115,
-  "data_extração": "2026-12-15",
+  "data_extração": "2026-12-16",
   "periodo": "1979-07-01 a 2026-12-12",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-15: +1 fichas, 0 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-16: +0 fichas, 1 atualizadas, 0 redirecionadas, 0 removidas.",
   "ano": 2022,
   "assuntos": [
     {
@@ -3491,8 +3491,7 @@
         "Núcleo de Inteligência em Propriedade Industrial (NIPI)",
         "Ministério da Economia",
         "Agência Brasileira de Desenvolvimento Industrial (ABDI)",
-        "Universidade de Guangxi",
-        "Instituto Nacional da Mata Atlântica (INMA)"
+        "Universidade de Guangxi"
       ],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
