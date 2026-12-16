@@ -8,6 +8,29 @@ function slugs(fonte: string): string[] {
   return [...new Set([nome, nome.replace(/^\d{4}-\d{2}-\d{2}-/, '')])].filter(Boolean);
 }
 
+/** Páginas do timeline citadas nas fichas e que não existem neste site. */
+const PAGINAS_TIMELINE = [
+  'padroes-sistemicos.html',
+  'mare-liberum.html',
+  'bancos/',
+  'categories/vazatoga/',
+  'crise-diplomatica/',
+  'decano/',
+  'dossie/',
+  'escandalos/',
+  'extravagancia/',
+  'impunidade/',
+  'indecoro/',
+  'justica/',
+  'lawfare/',
+  'operacoes/',
+  'penduricalhos/',
+  'stf/',
+  'tse/',
+];
+
+const ids = new Set(data.assuntos.map(({ id }) => Number(id)));
+
 /** slug → id da ficha; null quando duas fichas têm o mesmo slug. */
 const idPorSlug = new Map<string, number | null>();
 for (const { id, fonte_arquivo } of data.assuntos as { id: number; fonte_arquivo?: string }[]) {
@@ -37,4 +60,18 @@ export function reescreverLinksPosts(html: string): string {
       return id ? `href="/evento/${id}"` : `href="${TIMELINE_URL}/posts/${slug}${resto}"`;
     }
   );
+}
+
+/**
+ * Demais links internos do timeline: `/timeline/<id>/` é a ficha de mesmo id, e as
+ * páginas de PAGINAS_TIMELINE só existem lá.
+ */
+export function reescreverLinksPaginas(html: string): string {
+  return html
+    .replace(/href="\/timeline\/(\d+)\/?"/g, (link, id: string) =>
+      ids.has(Number(id)) ? `href="/evento/${id}"` : link
+    )
+    .replace(/href="\/([^"#?]+)([?#][^"]*)?"/g, (link, pagina: string, resto = '') =>
+      PAGINAS_TIMELINE.includes(pagina) ? `href="${TIMELINE_URL}/${pagina}${resto}"` : link
+    );
 }
