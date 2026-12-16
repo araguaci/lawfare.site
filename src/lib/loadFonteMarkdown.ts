@@ -2,13 +2,18 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import matter from 'gray-matter';
 import { marked } from 'marked';
-import { reescreverLinksPaginas, reescreverLinksPosts } from './linksPosts';
+import { reescreverEnderecos } from './linksPosts';
 
 marked.use({ gfm: true, breaks: true });
 
 /** Remove linhas de atributos estilo Kramdown, ex.: `{: .prompt-danger }` */
 function stripKramdownIAL(body: string): string {
   return body.replace(/^\{:[^\n]*\}\s*$/gm, '');
+}
+
+/** Separa notas coladas (`[^8][^11]`), que o marked leria como um só link: texto ^8, destino ^11. */
+function separarNotas(body: string): string {
+  return body.replace(/(\[\^[^\]\s]+\])(?=\[\^)/g, '$1 ');
 }
 
 /** Caminho público para o arquivo em `public/` (ex.: `/_posts/indecoro/foo.md`). */
@@ -41,8 +46,8 @@ export async function loadFonteMarkdown(
   try {
     const raw = await readFile(filePath, 'utf-8');
     const { content } = matter(raw);
-    const cleaned = stripKramdownIAL(content);
-    const html = reescreverLinksPaginas(reescreverLinksPosts(await marked.parse(cleaned)));
+    const cleaned = separarNotas(stripKramdownIAL(content));
+    const html = reescreverEnderecos(await marked.parse(cleaned));
     return { html, publicUrl };
   } catch {
     return null;

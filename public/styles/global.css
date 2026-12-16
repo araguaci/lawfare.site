@@ -1361,6 +1361,13 @@ button, input, select, textarea { font-family: inherit; }
   margin: 0.8em 0;
 }
 
+.fonte-markdown img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1rem 0;
+}
+
 .fonte-markdown blockquote {
   margin: 1em 0;
   padding: 12px 18px;
