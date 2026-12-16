@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-13",
+  "gerado_em": "2026-12-15",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "total_eventos": 2004,
-  "total_verificado": 2004,
+  "total_eventos": 2005,
+  "total_verificado": 2005,
   "anos": [
     {
       "ano": 1979,
@@ -221,7 +221,7 @@
     },
     {
       "ano": 2022,
-      "total": 114,
+      "total": 115,
       "arquivo": "lawfare-2022.json"
     },
     {
