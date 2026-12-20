@@ -2,6 +2,7 @@ import { spawn } from 'node:child_process';
 import { defineConfig } from 'astro/config';
 import { fileURLToPath } from 'node:url';
 import { readFileSync } from 'node:fs';
+import sitemap from '@astrojs/sitemap';
 
 // Ids que saíram do acervo por duplicata, fusão ou troca de id no timeline
 // apontam para a ficha que ficou (gerado por scripts/sync-from-timeline.py).
@@ -43,7 +44,14 @@ export default defineConfig({
   site: 'https://www.lawfare.site',
   output: 'static',
   redirects,
-  integrations: [lawfareOg()],
+  integrations: [
+    // Gera /sitemap-index.xml, já anunciado no robots.txt. Fora: dados
+    // brutos, RSS e a página offline do service worker.
+    sitemap({
+      filter: (page) => !/\/(dados|offline)(\/|$)|\.(json|xml)$/.test(new URL(page).pathname),
+    }),
+    lawfareOg(),
+  ],
   build: {
     assets: '_assets',
   },
