@@ -48,7 +48,9 @@ export default defineConfig({
     // Gera /sitemap-index.xml, já anunciado no robots.txt. Fora: dados
     // brutos, RSS e a página offline do service worker.
     sitemap({
-      filter: (page) => !/\/(dados|offline)(\/|$)|\.(json|xml)$/.test(new URL(page).pathname),
+      filter: (page) => !/^\/(dados|offline)(\/|$)|\.(json|xml)$/.test(new URL(page).pathname),
+      // Fichas são linkadas e declaram canonical sem barra final.
+      serialize: (item) => ({ ...item, url: item.url.replace(/(\/evento\/[^/]+)\/$/, '$1') }),
     }),
     lawfareOg(),
   ],
