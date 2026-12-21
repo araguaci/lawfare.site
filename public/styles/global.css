@@ -1664,7 +1664,7 @@ button, input, select, textarea { font-family: inherit; }
   border-bottom: 1px solid var(--border);
 }
 
-.tags-catalog-link {
+.tags-catalog a {
   font-family: var(--body);
   font-size: 13px;
   font-weight: 500;
@@ -1673,12 +1673,108 @@ button, input, select, textarea { font-family: inherit; }
   transition: color var(--transition-fast);
 }
 
-.tags-catalog-link:hover {
+.tags-catalog a:hover,
+.tags-codigos a:hover {
   color: var(--accent3);
   text-decoration: none;
 }
 
-.tags-catalog-n {
+.tags-h2 {
+  font-size: 18px;
+  margin: 32px 0 8px;
+}
+
+.tags-codigos-grupo h3 {
+  font-size: 12px;
+  font-family: var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin: 16px 0 8px;
+}
+
+.tags-codigos-grupo ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tags-codigos-grupo li {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 4px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  background: var(--bg2);
+}
+
+.tags-codigos-grupo a {
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.tags-codigos-grupo span {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.tags-filtro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-bottom: 20px;
+}
+
+.tags-filtro[hidden] {
+  display: none;
+}
+
+.tags-filtro label {
+  flex-basis: 100%;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.tags-filtro input {
+  flex: 1 1 260px;
+  padding: 8px 12px;
+  font: inherit;
+  font-size: 14px;
+  color: var(--text);
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.tags-filtro button {
+  padding: 8px 12px;
+  font: inherit;
+  font-size: 13px;
+  color: var(--text);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.tags-filtro button:hover {
+  border-color: var(--accent3);
+}
+
+.tags-filtro-status {
+  flex-basis: 100%;
+  font-size: 12px;
+  color: var(--muted);
+  min-height: 1em;
+}
+
+.tags-catalog li > span {
   flex-shrink: 0;
   font-family: var(--mono);
   font-size: 11px;
