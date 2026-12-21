@@ -3,7 +3,7 @@
   "data_extração": "2026-12-21",
   "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-21: +24 fichas, 0 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 16 atualizadas, 0 redirecionadas, 0 removidas.",
   "ano": 2023,
   "assuntos": [
     {
@@ -1191,7 +1191,7 @@
       "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
-      "valor_envolvido": "R$ 216 mi",
+      "valor_envolvido": "R$ 216.824",
       "prioridade": 2,
       "fonte_arquivo": "_posts/governo/2023-01-10-timeline-168-hotel-de-luxo-em-brasilia-r-216-mil-para-lula-e-ja.md",
       "id": 2235

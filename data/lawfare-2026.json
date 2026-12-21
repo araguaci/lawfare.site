@@ -3,7 +3,7 @@
   "data_extração": "2026-12-21",
   "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-21: +24 fichas, 0 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 16 atualizadas, 0 redirecionadas, 0 removidas.",
   "ano": 2026,
   "assuntos": [
     {
@@ -1846,7 +1846,7 @@
         "gravidade-alta",
         "sigilo"
       ],
-      "descricao": "O ministro Gilmar Mendes concede habeas corpus de ofício para anular a quebra de sigilos bancário, fiscal, telefônico e telemático da Marite Participações S.A., empresa da qual o ministro Dias Tofoli ...",
+      "descricao": "Em 27/02/2026, o ministro Gilmar Mendes anulou a quebra dos sigilos bancário, fiscal e telemático da Maridt Participações, empresa ligada a Dias Toffoli e seus irmãos, aprovada dois dias antes pela CPI do Crime Organizado, por entender que a comissão não demonstrou ligação com o objeto da investigação.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
@@ -3076,7 +3076,7 @@
         "gravidade-alta",
         "sigilo"
       ],
-      "descricao": "Utilizando a mesma lógica da decisão de 27 de fevereiro, o ministro Gilmar Mendes estende o habeas corpus para anular também a quebra de sigilo do fundo Arlim, de titularidade de Fabiano Zetel — o mes...",
+      "descricao": "Em 19/03/2026, Gilmar Mendes anulou também a quebra de sigilo do fundo Arleen, usado por Fabiano Zettel, cunhado de Daniel Vorcaro, para comprar a participação da família Toffoli no resort Tayayá (PR), por entender que a CPI tentava contornar a decisão sobre a Maridt.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
@@ -4002,7 +4002,7 @@
         "banco-master",
         "gravidade-alta"
       ],
-      "descricao": "O presidente do Senado, Davi Alcolumbre, recusa-se a prorrogar o prazo de funcionamento da CPI do Crime Organizado, encerrando a comissão em momento em que as investigações alcançavam ministros do STF...",
+      "descricao": "Em 07/04/2026, o presidente do Senado, Davi Alcolumbre, comunicou ao relator Alessandro Vieira que não prorrogaria a CPI do Crime Organizado, alegando o ano eleitoral; a comissão terminou em 14/04 sem examinar a fundo os dados das quebras de sigilo, inclusive do caso Master.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
@@ -4413,7 +4413,7 @@
         "banco-master",
         "gravidade-alta"
       ],
-      "descricao": "Na data da votação do relatório da CPI do Crime Organizado, o governo Lula articula a troca de membros da comissão para substituir senadores favoráveis ao relatório por aliados que votariam contra. É ...",
+      "descricao": "No dia da votação do relatório final da CPI do Crime Organizado (14/04/2026), a base do governo trocou membros da comissão, tirando dois oposicionistas, e o relatório de Alessandro Vieira foi rejeitado por 6 a 4; senadores da oposição recorreram para anular a votação.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
@@ -4452,7 +4452,7 @@
         "indiciamento",
         "gravidade-alta"
       ],
-      "descricao": "A CPI do Crime Organizado aprova relatório do senador Alessandro Vieira pedindo indiciamento por crimes de responsabilidade (Lei 1.079/1950) de quatro autoridades: (1) Dias Tofoli — por ter vendido pa...",
+      "descricao": "Em 14/04/2026, o relator Alessandro Vieira apresentou à CPI do Crime Organizado relatório de 220 páginas pedindo o indiciamento por crimes de responsabilidade dos ministros Dias Toffoli, Alexandre de Moraes e Gilmar Mendes e do procurador-geral Paulo Gonet; a CPI rejeitou o relatório por 6 a 4 no mesmo dia.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
@@ -4470,7 +4470,7 @@
         "BRB"
       ],
       "pais": "Brasil",
-      "valor_envolvido": "R$ 129 milhões",
+      "valor_envolvido": "N/A",
       "prioridade": 2,
       "fonte_arquivo": "_posts/stf/2026-03-24-cpi-do-crime-organizado-pede-indiciamento-de-tofoli-alexandre-de-moraes-gilmar-mendes-e-paulo-gonet-por-crimes-de-responsabilidade.md",
       "id": 2250
@@ -4490,7 +4490,7 @@
         "abuso-de-poder",
         "gravidade-alta"
       ],
-      "descricao": "Na mesma sessão da 2ª Turma, o ministro Dias Tofoli — que se declarou suspeito de julgar a prisão de Daniel Vorcaro — usa a tribuna do STF para ameaçar os parlamentares que pediram seu indiciamento: d...",
+      "descricao": "Na abertura da sessão da 2ª Turma do STF de 14/04/2026, Dias Toffoli chamou de infundado o relatório da CPI do Crime Organizado que pedia seu indiciamento e disse que a iniciativa pode configurar abuso de poder e levar, inclusive, à inelegibilidade.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
@@ -4524,7 +4524,7 @@
         "gravidade-alta",
         "crime-hermeneutica"
       ],
-      "descricao": "Em sessão oficial da 2ª Turma do STF realizada no mesmo dia da aprovação do relatório da CPI, o ministro Gilmar Mendes profere discurso em que: (1) compara as investigações da CPI ao 'lavajatismo' e à...",
+      "descricao": "Na sessão da 2ª Turma do STF de 14/04/2026, dia da apresentação do relatório da CPI do Crime Organizado, Gilmar Mendes disse que o pedido de indiciamento não tem base legal e que o relator Alessandro Vieira 'se esqueceu de seus colegas milicianos'; depois representou à PGR contra o senador por abuso de autoridade.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
@@ -6817,7 +6817,7 @@
         "captura-regulatoria",
         "FGC"
       ],
-      "descricao": "Documentos apreendidos pela PF indicam que a Proposta de Emenda à Constituição apresentada por Ciro Nogueira para elevar o limite do FGC de R$250 mil para R$1 milhão foi redigida diretamente pela assessoria do Banco Master.",
+      "descricao": "Segundo a PF, a emenda apresentada por Ciro Nogueira em agosto de 2024 à PEC 65/2023 para elevar a cobertura do FGC de R$ 250 mil para R$ 1 milhão foi redigida pela assessoria jurídica do Banco Master e entregue ao senador; Ciro nega e a emenda não foi aprovada.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
@@ -6831,7 +6831,7 @@
         "Senado"
       ],
       "pais": "Brasil",
-      "valor_envolvido": "R$250 mi",
+      "valor_envolvido": "N/A",
       "prioridade": 2,
       "fonte_arquivo": "_posts/operacoes/2026-05-07-timeline-167-pec-do-fgc-redigida-pela-assessoria-do-banco-master.md",
       "id": 2254
@@ -6868,7 +6868,7 @@
         "BRB"
       ],
       "pais": "Brasil",
-      "valor_envolvido": "R$ 300 mi",
+      "valor_envolvido": "R$ 300 mil a R$ 500 mil por mês",
       "prioridade": 2,
       "fonte_arquivo": "_posts/operacoes/2026-05-07-timeline-168-vantagens-mensais-r-300-500-mil-e-beneficios.md",
       "id": 2255
