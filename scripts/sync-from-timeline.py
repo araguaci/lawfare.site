@@ -303,10 +303,10 @@ def build_lookup(entries: list[dict]):
     return find
 
 
-def load_registros() -> tuple[dict[int, int], dict[int, str]]:
+def load_registros() -> tuple[dict[int, int], dict[int, dict]]:
     """Fusões (id removido -> id que ficou) e remoções registradas no timeline."""
     fusoes: dict[int, int] = {}
-    removidas: dict[int, str] = {}
+    removidas: dict[int, dict] = {}
     for rel in REGISTROS_TIMELINE:
         path = TIMELINE / rel
         if not path.is_file():
@@ -317,7 +317,7 @@ def load_registros() -> tuple[dict[int, int], dict[int, str]]:
         if isinstance(data, list):  # lista simples de fichas removidas (stubs)
             for item in data:
                 if isinstance(item, dict) and isinstance(item.get("id"), int):
-                    removidas[item["id"]] = nome
+                    removidas[item["id"]] = {"registro_timeline": nome, "motivo": item.get("motivo")}
             continue
         stack = [data]
         while stack:
@@ -327,7 +327,7 @@ def load_registros() -> tuple[dict[int, int], dict[int, str]]:
                     fusoes[int(f["removida"])] = int(f["fundida_em"])
                 for r in node.get("removidas") or []:
                     if isinstance(r, dict) and isinstance(r.get("id"), int):
-                        removidas[r["id"]] = nome
+                        removidas[r["id"]] = {"registro_timeline": nome, "motivo": r.get("motivo")}
                 stack.extend(v for v in node.values() if isinstance(v, (dict, list)))
             elif isinstance(node, list):
                 stack.extend(v for v in node if isinstance(v, (dict, list)))
@@ -412,7 +412,10 @@ def main() -> None:
             redirects[eid] = {"novo_id": fusoes[eid], "motivo": "fusao", **resumo}
             gone_fusao.append(eid)
         elif eid in removidas_reg:
-            removidas[eid] = {"registro_timeline": removidas_reg[eid], **resumo}
+            reg = removidas_reg[eid]
+            removidas[eid] = {"registro_timeline": reg["registro_timeline"], **resumo}
+            if reg.get("motivo"):
+                removidas[eid]["motivo"] = reg["motivo"]
             gone_removida.append(eid)
         else:
             novo_id = find_in_timeline(local)
@@ -426,6 +429,11 @@ def main() -> None:
     for eid in final:
         redirects.pop(eid, None)
         removidas.pop(eid, None)
+    # Reason shown on the 410 page of fichas removed in earlier syncs
+    for eid, r in removidas.items():
+        motivo = (removidas_reg.get(eid) or {}).get("motivo")
+        if motivo and not r.get("motivo"):
+            r["motivo"] = motivo
 
     for eid, antes, depois in title_changed:
         print(f"  título mudou #{eid}: '{antes[:50]}' -> '{depois[:50]}'")

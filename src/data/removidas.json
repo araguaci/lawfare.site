@@ -3,132 +3,154 @@
     "registro_timeline": "dossie-pendentes-2026-11-30",
     "titulo": "Prisão de Roberto Jefferson por ataque a Moraes",
     "data_evento": "2020-08-18",
-    "retirada_em": "2026-12-13"
+    "retirada_em": "2026-12-13",
+    "motivo": "Duplicata com data errada da id 662."
   },
   "570": {
     "registro_timeline": "dossie-pendentes-2026-11-30",
     "titulo": "Prisão de Eduardo Bolsonaro no inquérito dos atos antidemocráticos",
     "data_evento": "2020-11-27",
-    "retirada_em": "2026-12-13"
+    "retirada_em": "2026-12-13",
+    "motivo": "Eduardo Bolsonaro não foi preso no inquérito dos atos antidemocráticos; a fonte trata do levantamento de sigilo do inquérito."
   },
   "648": {
     "registro_timeline": "dossie-pendentes-2026-11-30",
     "titulo": "Prisão de Roberto Jefferson por críticas ao STF",
     "data_evento": "2021-06-24",
-    "retirada_em": "2026-12-13"
+    "retirada_em": "2026-12-13",
+    "motivo": "Duplicata com data errada da id 662."
   },
   "676": {
     "registro_timeline": "dossie-pendentes-2026-11-30",
     "titulo": "Condenação de Daniel Silveira a 8 anos e 9 meses de prisão",
     "data_evento": "2021-11-24",
-    "retirada_em": "2026-12-13"
+    "retirada_em": "2026-12-13",
+    "motivo": "Duplicata com data errada da id 703."
   },
   "798": {
     "registro_timeline": "dossie-pendentes-2026-11-30",
     "titulo": "Busca contra Valdemar Costa Neto e Geraldo Alckmin por atos de 8/1",
     "data_evento": "2023-02-08",
-    "retirada_em": "2026-12-13"
+    "retirada_em": "2026-12-13",
+    "motivo": "Não houve busca contra Geraldo Alckmin por atos de 8/1; a fonte trata da denúncia contra o núcleo 1 da trama golpista."
   },
   "885": {
     "registro_timeline": "dossie-pendentes-2026-11-30",
     "titulo": "Busca contra Valdemar Costa Neto por atos de 8/1",
     "data_evento": "2023-11-27",
-    "retirada_em": "2026-12-13"
+    "retirada_em": "2026-12-13",
+    "motivo": "Não houve busca contra Valdemar Costa Neto em 27/11/2023; a fonte trata da denúncia contra o núcleo 1."
   },
   "928": {
     "registro_timeline": "indecoro-fontes-2026-12-16",
     "titulo": "Dias Toffoli - O maior erro da minha carreira foi ter homologado o acordo de leniência da Odebrecht....",
     "data_evento": "2024-04-01",
-    "retirada_em": "2026-12-21"
+    "retirada_em": "2026-12-21",
+    "motivo": "Frase não localizada em nenhuma fonte. A ficha citava um artigo da Folha de fevereiro de 2025 sobre o perfil do STF e \"Folha\", sem endereço."
   },
   "965": {
     "registro_timeline": "dossie-pendentes-2026-11-30",
     "titulo": "Bloqueio de Starlink no Brasil por desobediência a ordens de censura",
     "data_evento": "2024-07-25",
-    "retirada_em": "2026-12-13"
+    "retirada_em": "2026-12-13",
+    "motivo": "A Starlink não foi bloqueada no Brasil; o fato real é o bloqueio das contas da empresa em 29/08/2024, já registrado na id 980."
   },
   "992": {
     "registro_timeline": "dossie-pendentes-2026-11-30",
     "titulo": "Prisão de pastor por pregação considerada hate speech",
     "data_evento": "2024-10-02",
-    "retirada_em": "2026-12-13"
+    "retirada_em": "2026-12-13",
+    "motivo": "Sem fonte; título genérico sem fato verificável."
   },
   "997": {
     "registro_timeline": "dossie-pendentes-2026-11-30",
     "titulo": "Censura a filme sobre 8/1",
     "data_evento": "2024-10-30",
-    "retirada_em": "2026-12-13"
+    "retirada_em": "2026-12-13",
+    "motivo": "Sem fonte; título genérico sem fato verificável."
   },
   "1000": {
     "registro_timeline": "dossie-pendentes-2026-11-30",
     "titulo": "Busca contra influenciadores por desinformação eleitoral",
     "data_evento": "2024-11-05",
-    "retirada_em": "2026-12-13"
+    "retirada_em": "2026-12-13",
+    "motivo": "Sem fonte; título genérico sem fato verificável."
   },
   "1001": {
     "registro_timeline": "dossie-pendentes-2026-11-30",
     "titulo": "Bloqueio de canal conservador no YouTube",
     "data_evento": "2024-11-14",
-    "retirada_em": "2026-12-13"
+    "retirada_em": "2026-12-13",
+    "motivo": "Sem fonte; título genérico sem fato verificável."
   },
   "1064": {
     "registro_timeline": "dossie-pendentes-2026-11-30",
     "titulo": "Prisão de jornalista por reportagem crítica ao STF",
     "data_evento": "2024-12-19",
-    "retirada_em": "2026-12-13"
+    "retirada_em": "2026-12-13",
+    "motivo": "Sem fonte; título genérico sem fato verificável."
   },
   "1090": {
     "registro_timeline": "indecoro-fontes-2026-12-16",
     "titulo": "Dias Toffoli - Houve vício ab initio nos acordos, com tortura psicológica....",
     "data_evento": "2025-02-01",
-    "retirada_em": "2026-12-21"
+    "retirada_em": "2026-12-21",
+    "motivo": "Frase não localizada em nenhuma fonte. A ficha citava uma notícia da Agência Brasil de setembro de 2020, anterior ao fato narrado, e \"Estadão\", sem endereço. A anulação dos atos contra Palocci em si não está em questão."
   },
   "1111": {
     "registro_timeline": "dossie-pendentes-2026-11-30",
     "titulo": "Censura a livro sobre Moraes",
     "data_evento": "2025-02-27",
-    "retirada_em": "2026-12-13"
+    "retirada_em": "2026-12-13",
+    "motivo": "Sem fonte; título genérico sem fato verificável."
   },
   "1115": {
     "registro_timeline": "dossie-pendentes-2026-11-30",
     "titulo": "Prisão de ativista por protesto online",
     "data_evento": "2025-03-12",
-    "retirada_em": "2026-12-13"
+    "retirada_em": "2026-12-13",
+    "motivo": "Sem fonte; título genérico sem fato verificável."
   },
   "1117": {
     "registro_timeline": "dossie-pendentes-2026-11-30",
     "titulo": "Bloqueio de site conservador",
     "data_evento": "2025-03-28",
-    "retirada_em": "2026-12-13"
+    "retirada_em": "2026-12-13",
+    "motivo": "Sem fonte; título genérico sem fato verificável."
   },
   "1124": {
     "registro_timeline": "dossie-pendentes-2026-11-30",
     "titulo": "Busca contra igreja por sermão crítico",
     "data_evento": "2025-04-08",
-    "retirada_em": "2026-12-13"
+    "retirada_em": "2026-12-13",
+    "motivo": "Sem fonte; título genérico sem fato verificável."
   },
   "1130": {
     "registro_timeline": "dossie-pendentes-2026-11-30",
     "titulo": "Multa a empresa por não censurar conteúdo",
     "data_evento": "2025-04-25",
-    "retirada_em": "2026-12-13"
+    "retirada_em": "2026-12-13",
+    "motivo": "Sem fonte; título genérico sem fato verificável."
   },
   "1160": {
     "registro_timeline": "indecoro-fontes-2026-12-16",
     "titulo": "André Mendonça - Reconheceu ser 'minoria num STF que insiste em legislar, como na destruição do Marco Civil da Internet.'...",
     "data_evento": "2025-07-01",
-    "retirada_em": "2026-12-21"
+    "retirada_em": "2026-12-21",
+    "motivo": "Não é frase do ministro, e sim comentário de terceiro em vídeo do Instagram; nenhuma fonte jornalística localizada."
   },
   "1166": {
     "registro_timeline": "dossie-pendentes-2026-11-30",
     "titulo": "Bloqueio de app de mensagens criptografadas",
     "data_evento": "2025-07-04",
-    "retirada_em": "2026-12-13"
+    "retirada_em": "2026-12-13",
+    "motivo": "Não há registro de bloqueio de app de mensagens criptografadas nessa data; a fonte trata da intimação de Moraes pelo Rumble."
   },
   "1196": {
     "registro_timeline": "dossie-pendentes-2026-11-30",
     "titulo": "Moraes proíbe uso de farda por réus militares",
     "data_evento": "2025-07-28",
-    "retirada_em": "2026-12-13"
+    "retirada_em": "2026-12-13",
+    "motivo": "A fonte (DW, sobre a concentração de decisões em Moraes) não sustenta a proibição de farda a réus militares."
   }
 }
