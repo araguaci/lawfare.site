@@ -111,6 +111,13 @@
     "data_evento": "2019-06-24",
     "retirada_em": "2026-12-13"
   },
+  "546": {
+    "novo_id": 662,
+    "motivo": "duplicata",
+    "titulo": "Prisão de Roberto Jefferson por ataque a Moraes",
+    "data_evento": "2020-08-18",
+    "retirada_em": "2026-12-13"
+  },
   "560": {
     "novo_id": 558,
     "motivo": "duplicata",
@@ -123,6 +130,20 @@
     "motivo": "duplicata",
     "titulo": "Recebimento de US$250 mil da Open Society para Instituto Vero",
     "data_evento": "2021-01-01",
+    "retirada_em": "2026-12-13"
+  },
+  "648": {
+    "novo_id": 662,
+    "motivo": "duplicata",
+    "titulo": "Prisão de Roberto Jefferson por críticas ao STF",
+    "data_evento": "2021-06-24",
+    "retirada_em": "2026-12-13"
+  },
+  "676": {
+    "novo_id": 703,
+    "motivo": "duplicata",
+    "titulo": "Condenação de Daniel Silveira a 8 anos e 9 meses de prisão",
+    "data_evento": "2021-11-24",
     "retirada_em": "2026-12-13"
   },
   "709": {

@@ -303,6 +303,13 @@ def build_lookup(entries: list[dict]):
     return find
 
 
+def duplicata_de(motivo) -> int | None:
+    """Ficha that stayed, when a removal registry says the entry was a duplicate:
+    "Duplicata com data errada da id 662." """
+    m = re.search(r"duplicata[^.]*\bid (\d+)", str(motivo or ""), re.I)
+    return int(m.group(1)) if m else None
+
+
 def load_registros() -> tuple[dict[int, int], dict[int, dict]]:
     """Fusões (id removido -> id que ficou) e remoções registradas no timeline."""
     fusoes: dict[int, int] = {}
@@ -411,6 +418,9 @@ def main() -> None:
         elif eid in fusoes and fusoes[eid] in final:
             redirects[eid] = {"novo_id": fusoes[eid], "motivo": "fusao", **resumo}
             gone_fusao.append(eid)
+        elif eid in removidas_reg and duplicata_de(removidas_reg[eid].get("motivo")) in final:
+            redirects[eid] = {"novo_id": duplicata_de(removidas_reg[eid]["motivo"]), "motivo": "duplicata", **resumo}
+            gone_dup.append(eid)
         elif eid in removidas_reg:
             reg = removidas_reg[eid]
             removidas[eid] = {"registro_timeline": reg["registro_timeline"], **resumo}
@@ -429,10 +439,16 @@ def main() -> None:
     for eid in final:
         redirects.pop(eid, None)
         removidas.pop(eid, None)
-    # Reason shown on the 410 page of fichas removed in earlier syncs
-    for eid, r in removidas.items():
-        motivo = (removidas_reg.get(eid) or {}).get("motivo")
-        if motivo and not r.get("motivo"):
+    # Fichas removed in earlier syncs: a duplicate becomes a redirect to the
+    # ficha that stayed; the others keep the reason shown on the 410 page.
+    for eid, r in list(removidas.items()):
+        motivo = r.get("motivo") or (removidas_reg.get(eid) or {}).get("motivo")
+        alvo = duplicata_de(motivo)
+        if alvo in final:
+            resumo = {k: r[k] for k in ("titulo", "data_evento", "retirada_em") if k in r}
+            redirects[eid] = {"novo_id": alvo, "motivo": "duplicata", **resumo}
+            del removidas[eid]
+        elif motivo and not r.get("motivo"):
             r["motivo"] = motivo
 
     for eid, antes, depois in title_changed:
