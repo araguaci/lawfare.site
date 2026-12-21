@@ -110,6 +110,10 @@
 [style*="--rel-escuro"] { --rel-color: var(--rel-escuro); }
 [data-theme="light"] [style*="--cat-escuro"] { --cat-color: var(--cat-claro); }
 [data-theme="light"] [style*="--rel-escuro"] { --rel-color: var(--rel-claro); }
+/* Listing cards and filters carry data-cat instead; the tones per category
+   come from /styles/categorias.css, generated from the same color map. */
+[data-cat] { --cat-color: var(--cat-escuro); }
+[data-theme="light"] [data-cat] { --cat-color: var(--cat-claro); }
 
 [data-theme="navy"] {
   --theme-id: 'navy';
@@ -1038,7 +1042,7 @@ button, input, select, textarea { font-family: inherit; }
   box-shadow: var(--card-shadow), -2px 0 10px rgba(244, 63, 94, 0.12);
 }
 
-.card-left {
+.evento-card > header {
   display: flex;
   flex-direction: column;
   align-items: flex-end;
@@ -1048,7 +1052,7 @@ button, input, select, textarea { font-family: inherit; }
   padding-top: 2px;
 }
 
-.card-date {
+.evento-card time {
   font-family: var(--mono);
   font-size: 11px;
   font-weight: 600;
@@ -1056,7 +1060,7 @@ button, input, select, textarea { font-family: inherit; }
   white-space: nowrap;
 }
 
-.card-badge-alta {
+.evento-card > header > b {
   font-family: var(--mono);
   font-size: 11px;
   font-weight: 700;
@@ -1069,12 +1073,12 @@ button, input, select, textarea { font-family: inherit; }
   text-transform: uppercase;
 }
 
-.card-body {
+.evento-card > div {
   flex: 1;
   min-width: 0;
 }
 
-.card-meta {
+.evento-card > div > p:first-child {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -1082,7 +1086,7 @@ button, input, select, textarea { font-family: inherit; }
   margin-bottom: 8px;
 }
 
-.card-cat {
+.evento-card > div > p:first-child > a {
   font-family: var(--sans);
   font-size: 11px;
   font-weight: 700;
@@ -1096,12 +1100,12 @@ button, input, select, textarea { font-family: inherit; }
   text-decoration: none;
 }
 
-.card-cat:hover {
+.evento-card > div > p:first-child > a:hover {
   filter: brightness(1.2);
   text-decoration: none;
 }
 
-.card-tag {
+.evento-card > div > p:first-child > span {
   font-size: 11px;
   padding: 2px 7px;
   background: var(--bg3);
@@ -1110,7 +1114,7 @@ button, input, select, textarea { font-family: inherit; }
   color: var(--muted);
 }
 
-.card-title {
+.evento-card h2 {
   font-family: var(--sans);
   font-size: 15px;
   font-weight: 700;
@@ -1119,18 +1123,18 @@ button, input, select, textarea { font-family: inherit; }
   letter-spacing: -0.01em;
 }
 
-.card-title a {
+.evento-card h2 a {
   color: var(--text);
   text-decoration: none;
   transition: color var(--transition-fast);
 }
 
-.card-title a:hover {
+.evento-card h2 a:hover {
   color: var(--accent3);
   text-decoration: none;
 }
 
-.card-excerpt {
+.evento-card h2 + p {
   font-size: 13px;
   color: var(--muted);
   line-height: 1.6;
@@ -1141,7 +1145,7 @@ button, input, select, textarea { font-family: inherit; }
   overflow: hidden;
 }
 
-.card-footer {
+.evento-card footer {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -1150,14 +1154,14 @@ button, input, select, textarea { font-family: inherit; }
   border-top: 1px solid var(--border);
 }
 
-.card-id {
+.evento-card footer > span:first-child {
   font-family: var(--mono);
   font-size: 11px;
   font-weight: 600;
   color: var(--muted);
 }
 
-.card-pessoa {
+.evento-card footer > span + span {
   font-size: 11px;
   font-weight: 500;
   padding: 2px 7px;
@@ -1521,7 +1525,7 @@ button, input, select, textarea { font-family: inherit; }
     padding: 14px;
   }
 
-  .card-left {
+  .evento-card > header {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;

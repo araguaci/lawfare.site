@@ -60,6 +60,9 @@ export default defineConfig({
   vite: {
     build: {
       chunkSizeWarningLimit: 1000,
+      // Scripts above 1 KB (theme switcher, /tags filter) go to a hashed file
+      // cached for a year instead of being repeated in every page's HTML.
+      assetsInlineLimit: 1024,
     },
   },
 });
