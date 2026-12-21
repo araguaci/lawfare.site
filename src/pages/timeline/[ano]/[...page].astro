@@ -1,0 +1,62 @@
+---
+import type { GetStaticPaths } from 'astro';
+import Base from '../../../layouts/Base.astro';
+import EventoCard from '../../../components/EventoCard.astro';
+import Paginacao from '../../../components/Paginacao.astro';
+import { arquivosPorAno } from '../../../lib/anos';
+
+export const getStaticPaths = (({ paginate }) => {
+  const arquivos = arquivosPorAno();
+  return arquivos.flatMap((arq, i) =>
+    paginate(arq.eventos, {
+      params: { ano: arq.slug },
+      props: {
+        rotulo: arq.rotulo,
+        anterior: arquivos[i - 1] ? { slug: arquivos[i - 1].slug, rotulo: arquivos[i - 1].rotulo } : null,
+        proximo: arquivos[i + 1] ? { slug: arquivos[i + 1].slug, rotulo: arquivos[i + 1].rotulo } : null,
+      },
+      pageSize: 50,
+    }),
+  );
+}) satisfies GetStaticPaths;
+
+const { page, rotulo, anterior, proximo } = Astro.props;
+const { ano } = Astro.params;
+const pag = page.currentPage > 1 ? ` (pág. ${page.currentPage})` : '';
+const title = `${rotulo} — Lawfare Timeline${pag}`;
+const description = `${page.total} eventos de ${rotulo === ano ? rotulo : rotulo.toLowerCase()} na Lawfare Timeline Brasil, em ordem cronológica.`;
+---
+
+<Base title={title} description={description} canonical={Astro.url.href}>
+  <div class="page-header">
+    <a href="/timeline/" class="back-link" data-pagefind-ignore>← Todos os anos</a>
+    <h1 class="page-title">
+      <span class="title-muted">Ano:</span>
+      <span class="title-accent">{rotulo}</span>
+    </h1>
+    <p class="page-sub">
+      {page.total} {page.total === 1 ? 'evento' : 'eventos'} em ordem cronológica
+      {page.lastPage > 1 && ` · ${page.lastPage} páginas`}
+    </p>
+  </div>
+
+  <nav class="ano-nav" aria-label="Anos vizinhos" data-pagefind-ignore>
+    {anterior ? <a href={`/timeline/${anterior.slug}/`} rel="prev">← {anterior.rotulo}</a> : <span></span>}
+    {proximo ? <a href={`/timeline/${proximo.slug}/`} rel="next">{proximo.rotulo} →</a> : <span></span>}
+  </nav>
+
+  <div class="feed" data-pagefind-ignore>
+    {page.data.map((evento) => (
+      <EventoCard evento={evento} />
+    ))}
+  </div>
+
+  <Paginacao
+    currentPage={page.currentPage}
+    lastPage={page.lastPage}
+    prevUrl={page.currentPage === 2 ? `/timeline/${ano}/` : page.url.prev}
+    nextUrl={page.url.next}
+    baseUrl={`/timeline/${ano}`}
+    primeiraSemNumero
+  />
+</Base>

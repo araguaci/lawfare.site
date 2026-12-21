@@ -2296,3 +2296,17 @@ kbd {
 }
 .qual-box p + p { margin-top: 6px; }
 .qual-box strong { color: var(--text); }
+
+/* ─── Arquivo por ano (/timeline/{ano}/) ─────────────────────────────────── */
+.ano-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 18px;
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
+.ano-grid {
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+}

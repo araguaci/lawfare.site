@@ -17,9 +17,10 @@
     "pagina-especial-dossie": 1
   },
   "por_acao": {
-    "redirect": 2355,
+    "redirect": 2329,
     "criar-pagina": 348,
     "aguardar-fonte": 30,
+    "mesma-url": 26,
     "descartar": 18,
     "copiar-arquivo": 14
   },
