@@ -1,0 +1,47 @@
+{
+  "urls_sitemap": 2754,
+  "posts_md": 2310,
+  "fichas_site": 2005,
+  "por_classe": {
+    "ficha": 1914,
+    "indice": 319,
+    "pagina-especial-estudo": 222,
+    "evento-sem-id": 107,
+    "pagina-especial-dragao-onca": 105,
+    "copia-de-ficha": 49,
+    "arquivo-estatico": 14,
+    "fora-do-recorte": 12,
+    "duplicata": 10,
+    "fora-do-escopo": 6,
+    "institucional": 4,
+    "evento-nao-migrado": 2,
+    "pagina-especial-dossie": 1
+  },
+  "por_acao": {
+    "redirect": 2296,
+    "criar-pagina": 328,
+    "importar": 109,
+    "descartar": 18,
+    "copiar-arquivo": 14
+  },
+  "por_secao": {
+    "post": 2235,
+    "paginacao": 227,
+    "dragao-onca": 95,
+    "categoria": 58,
+    "raiz": 48,
+    "artigos": 30,
+    "timeline": 26,
+    "vazatoga": 14,
+    "post-fora-do-sitemap": 11,
+    "tag": 7,
+    "assets": 6,
+    "pagina": 4,
+    "suntzu": 2,
+    "home": 1,
+    "vazatoga2": 1
+  },
+  "destino_inexistente": 451,
+  "sem_destino_provisorio": 0,
+  "colisoes": 52
+}
