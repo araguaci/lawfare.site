@@ -126,12 +126,16 @@ isso no repositório da série O Dragão e a Onça, que não está nesta máquin
 aposentam os dois sites antigos. Cada URL vai para o `destino` quando ele
 existe e, se não existe, para o `destino_provisorio`.
 
-- **lawfare-timeline.vercel.app:** bulk redirects da Vercel em
-  `lawfare-timeline/redirects-lawfare-site.json`, ligados pelo
-  `bulkRedirectsPath` do `vercel.json`. São regras exatas, com as variantes de
-  barra final e de `.html`, e mais uma regra curinga para `/tags/*`. Arquivos
-  (imagens, PDFs) não entram: as fichas daqui ainda usam `/assets/img` de lá.
-- **odragaoeaonca.vercel.app:** `redirects` no `vercel.json` da série.
+- **lawfare-timeline.vercel.app:** Routing Middleware em
+  `lawfare-timeline/docs/middleware.js` (o projeto na Vercel publica `docs/`).
+  São 2.995 endereços: é demais para o `vercel.json`, e a conta só permite
+  1.000 bulk redirects. O middleware ignora maiúsculas, barra final e
+  `index.html`, e não toca em arquivos (imagens, PDFs), porque as fichas daqui
+  ainda usam `/assets/img` de lá. Os 102 renomes de slug do legado ficam em
+  `renomes-legado.json` e vão direto ao destino final. As listagens de tag
+  têm uma regra curinga em `docs/vercel.json`.
+- **odragaoeaonca.vercel.app:** `redirects` no `vercel.json` da série e um
+  `service-worker.js` que apaga o cache antigo e se desregistra.
 
 Depois de mudar a tabela, rode o gerador e publique os dois repositórios.
 
