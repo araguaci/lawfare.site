@@ -1,9 +1,9 @@
 {
-  "total": 11,
+  "total": 12,
   "data_extração": "2026-12-21",
   "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 17 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 3 atualizadas, 0 redirecionadas, 0 removidas.",
   "ano": 2009,
   "assuntos": [
     {
@@ -349,6 +349,36 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\impunidade\\2009-12-21-delacao-no-brasil-e-impunidade.md",
       "id": 299
+    },
+    {
+      "titulo": "Habeas Corpus para Roger Abdelmassih",
+      "data_evento": "2009-12-23",
+      "data_iso": "2009-12-23T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus revogando prisão preventiva de Roger Abdelmassih.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.instagram.com/p/C8UyoNFRUKl/",
+        "https://noticias.stf.jus.br/?p=23369",
+        "https://www.congressoemfoco.com.br/noticias/supremo-manda-soltar-roger-abdelmassih/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2023-01-01-habeas-corpus-para-roger-abdelmassih.md",
+      "id": 2232
     }
   ]
 }

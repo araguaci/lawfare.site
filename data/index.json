@@ -1,8 +1,8 @@
 {
   "gerado_em": "2026-12-21",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "total_eventos": 2056,
-  "total_verificado": 2056,
+  "total_eventos": 2080,
+  "total_verificado": 2080,
   "anos": [
     {
       "ano": 1979,
@@ -156,7 +156,7 @@
     },
     {
       "ano": 2009,
-      "total": 11,
+      "total": 12,
       "arquivo": "lawfare-2009.json"
     },
     {
@@ -206,7 +206,7 @@
     },
     {
       "ano": 2019,
-      "total": 58,
+      "total": 60,
       "arquivo": "lawfare-2019.json"
     },
     {
@@ -226,22 +226,22 @@
     },
     {
       "ano": 2023,
-      "total": 161,
+      "total": 163,
       "arquivo": "lawfare-2023.json"
     },
     {
       "ano": 2024,
-      "total": 226,
+      "total": 231,
       "arquivo": "lawfare-2024.json"
     },
     {
       "ano": 2025,
-      "total": 422,
+      "total": 426,
       "arquivo": "lawfare-2025.json"
     },
     {
       "ano": 2026,
-      "total": 381,
+      "total": 391,
       "arquivo": "lawfare-2026.json"
     }
   ]
