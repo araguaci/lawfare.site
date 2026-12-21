@@ -6,6 +6,16 @@
       "has": [{ "type": "host", "value": "lawfare.site" }],
       "destination": "https://www.lawfare.site/:path*",
       "permanent": true
+    },
+    {
+      "source": "/categoria/:slug",
+      "destination": "/categoria/:slug/1/",
+      "permanent": true
+    },
+    {
+      "source": "/categoria/:slug/",
+      "destination": "/categoria/:slug/1/",
+      "permanent": true
     }
   ],
   "headers": [
