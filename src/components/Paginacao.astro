@@ -5,9 +5,12 @@ interface Props {
   prevUrl?: string;
   nextUrl?: string;
   baseUrl: string;
+  /** Page 1 lives at `${baseUrl}/` instead of `${baseUrl}/1` (rest-param routes). */
+  primeiraSemNumero?: boolean;
 }
 
-const { currentPage, lastPage, prevUrl, nextUrl, baseUrl } = Astro.props;
+const { currentPage, lastPage, prevUrl, nextUrl, baseUrl, primeiraSemNumero = false } = Astro.props;
+const urlDe = (n: number) => (n === 1 && primeiraSemNumero ? `${baseUrl}/` : `${baseUrl}/${n}`);
 
 if (lastPage <= 1) return;
 
@@ -34,13 +37,13 @@ const showEndEllipsis = range[range.length - 1] < lastPage - 1;
 
   <div class="page-numbers">
     {!range.includes(1) && (
-      <a href={`${baseUrl}/1`} class:list={['page-btn', { 'page-btn--active': currentPage === 1 }]}>1</a>
+      <a href={urlDe(1)} class:list={['page-btn', { 'page-btn--active': currentPage === 1 }]}>1</a>
     )}
     {showStartEllipsis && <span class="page-ellipsis">…</span>}
 
     {range.map(n => (
       <a
-        href={`${baseUrl}/${n}`}
+        href={urlDe(n)}
         class:list={['page-btn', { 'page-btn--active': n === currentPage }]}
         aria-current={n === currentPage ? 'page' : undefined}
       >
@@ -50,7 +53,7 @@ const showEndEllipsis = range[range.length - 1] < lastPage - 1;
 
     {showEndEllipsis && <span class="page-ellipsis">…</span>}
     {!range.includes(lastPage) && (
-      <a href={`${baseUrl}/${lastPage}`} class:list={['page-btn', { 'page-btn--active': currentPage === lastPage }]}>
+      <a href={urlDe(lastPage)} class:list={['page-btn', { 'page-btn--active': currentPage === lastPage }]}>
         {lastPage}
       </a>
     )}

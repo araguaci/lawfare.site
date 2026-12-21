@@ -71,7 +71,7 @@ Os 2 eventos que já tinham id no timeline (15 e 17/12) entraram no mesmo sync.
 | Páginas HTML soltas na raiz | 48 | Criar páginas em `/estudos/` |
 | `/artigos/`, `/vazatoga/`, `/suntzu/` | 47 | Criar páginas em `/estudos/` |
 | Categorias e `featured_categories` | 58 | `/categoria/{slug}/1/` (o site não serve `/categoria/{slug}/` sem a página) |
-| `/timeline/` e arquivos anuais (`/timeline/2003/` a `/timeline/2026/`, `ate-2002`) | 26 | Home |
+| `/timeline/` e arquivos anuais (`/timeline/2003/` a `/timeline/2026/`, `ate-2002`) | 26 | Mesma URL: o site tem o índice e uma página por ano desde 2026-12-21 |
 | Tags | 7 | `/tags/` |
 | `/about`, `/contact`, `/methodology` | 4 | `/sobre/` e `/qualificadores/` |
 | `/assets/python/*` | 6 | Descartar: material de curso sem relação com o acervo |
@@ -103,7 +103,6 @@ isso no repositório da série O Dragão e a Onça, que não está nesta máquin
 - **Os 30 pendentes de fonte:** achar reportagem, ato oficial ou autos para cada um e importar, ou registrar o descarte.
 - **Seções novas:** `/estudos/` e `/dragao-onca/` ainda não existem. Até existirem, o redirect usa `destino_provisorio` (a categoria correspondente).
 - **Os 12 textos fora do recorte:** ficam só no repositório congelado. O redirect provisório vai para a home.
-- **`/timeline/{ano}/`:** criar uma página por ano no site ou manter o redirect para a home.
 
 ## Para refazer
 

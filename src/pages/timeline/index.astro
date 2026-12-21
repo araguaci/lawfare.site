@@ -1,0 +1,34 @@
+---
+import Base from '../../layouts/Base.astro';
+import { arquivosPorAno } from '../../lib/anos';
+import data from '../../data/assuntos.json';
+
+const arquivos = arquivosPorAno();
+const fmt = new Intl.NumberFormat('pt-BR');
+---
+
+<Base
+  title="Por ano — Lawfare Timeline"
+  description={`Os ${data.total} eventos da Lawfare Timeline Brasil agrupados por ano, de ${data.periodo}.`}
+  canonical={Astro.url.href}
+>
+  <div class="page-header">
+    <a href="/" class="back-link" data-pagefind-ignore>← Início</a>
+    <h1 class="page-title">
+      <span class="title-accent">Timeline</span> por ano
+    </h1>
+    <p class="page-sub">
+      {fmt.format(data.total)} eventos · {arquivos.length} arquivos anuais ·
+      <a href="/pagina/1">ver tudo do mais recente ao mais antigo</a>
+    </p>
+  </div>
+
+  <div class="home-cat-grid ano-grid">
+    {[...arquivos].reverse().map((arq) => (
+      <a href={`/timeline/${arq.slug}/`} class="home-cat-card">
+        <span class="home-cat-name">{arq.rotulo}</span>
+        <span class="home-cat-count">{fmt.format(arq.eventos.length)}</span>
+      </a>
+    ))}
+  </div>
+</Base>

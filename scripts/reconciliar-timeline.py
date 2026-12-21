@@ -151,6 +151,12 @@ def main() -> int:
     categorias_site = {p.name for p in (SITE / "src" / "pages" / "categoria").glob("*")}
     categorias_site |= {x["categoria"] for x in fichas}
     total_paginas_site = -(-len(fichas) // SITE_PER_PAGE)
+    # Year archives as src/lib/anos.ts builds them: one per year from 2003,
+    # one for everything before.
+    anos_site = {
+        "ate-2002" if int(x["data_evento"][:4]) < 2003 else x["data_evento"][:4]
+        for x in fichas if re.match(r"\d{4}", x.get("data_evento") or "")
+    }
 
     arquivos_por_url: dict[str, list[str]] = defaultdict(list)
     for rel, p in posts.items():
@@ -184,10 +190,13 @@ def main() -> int:
         m = re.fullmatch(r"/categoria/([^/]+)/1/", destino)
         if m:
             return m.group(1) in categorias_site
+        m = re.fullmatch(r"/timeline/([^/]+)/", destino)
+        if m:
+            return m.group(1) in anos_site
         m = re.fullmatch(r"/pagina/(\d+)/", destino)
         if m:
             return 1 <= int(m.group(1)) <= total_paginas_site
-        return destino in {"/", "/tags/", "/sobre/", "/roteiro/", "/qualificadores/", "/teia/"}
+        return destino in {"/", "/timeline/", "/tags/", "/sobre/", "/roteiro/", "/qualificadores/", "/teia/"}
 
     def escolher_arquivo(url: str, arquivos: list[str]) -> tuple[str, str]:
         """Pick the file a URL serves. Returns (file, note)."""
@@ -300,10 +309,10 @@ def main() -> int:
                          nota="mapear para /tag/{slug}/1/ quando a tag existir")
         if primeiro == "timeline":
             if len(partes) == 2 and (re.fullmatch(r"(19|20)\d\d", partes[1]) or partes[1] == "ate-2002"):
-                return linha(url, "timeline", "indice", "redirect", "/",
-                             nota=f"arquivo anual {partes[1]}: sem página por ano no site; criar ou manter a home")
+                return linha(url, "timeline", "indice", "mesma-url", f"/timeline/{partes[1]}/",
+                             nota=f"arquivo anual {partes[1]}: mesma URL no site")
             if len(partes) == 1:
-                return linha(url, "timeline", "indice", "redirect", "/")
+                return linha(url, "timeline", "indice", "mesma-url", "/timeline/")
             return linha(url, "timeline", "revisar", "revisar", "/")
         if primeiro in ("about", "about.html", "contact.html", "methodology.html"):
             return linha(url, "pagina", "institucional", "redirect",

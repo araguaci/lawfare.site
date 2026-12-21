@@ -2,6 +2,7 @@
 import type { GetStaticPaths } from 'astro';
 import Base from '../../layouts/Base.astro';
 import SharePanel from '../../components/SharePanel.astro';
+import { slugDoAno, rotuloDoSlug } from '../../lib/anos';
 import { formatDate, formatKicker, categoriaLabel, categoriaColor, categoriaVars, relevanciaVars, getExcerpt } from '../../types/evento';
 import { loadFonteMarkdown } from '../../lib/loadFonteMarkdown';
 import { SITE_URL } from '../../lib/site';
@@ -19,6 +20,7 @@ export const getStaticPaths = (() => {
 const { evento } = Astro.props;
 const fonteMd = await loadFonteMarkdown(evento.fonte_arquivo);
 const dateFormatted = formatDate(evento.data_iso || evento.data_evento);
+const anoSlug = slugDoAno(evento.data_evento);
 const excerpt = getExcerpt(evento.descricao, 200);
 const shareExcerpt = getExcerpt(evento.descricao, 160);
 const publicUrl = `${SITE_URL}/evento/${evento.id}`;
@@ -224,6 +226,11 @@ const jsonLd = JSON.stringify({
       <a href={`/categoria/${evento.categoria}/1`} class="nav-cat">
         Ver todos: {catLabel}
       </a>
+      {anoSlug && (
+        <a href={`/timeline/${anoSlug}/`} class="nav-cat">
+          Ver o ano: {rotuloDoSlug(anoSlug)}
+        </a>
+      )}
     </nav>
 
   </article>

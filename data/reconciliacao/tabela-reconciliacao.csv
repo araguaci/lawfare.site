@@ -2277,7 +2277,7 @@
 /operacoes/,categoria,indice,redirect,/categoria/operacoes/1/,sim,/categoria/operacoes/1/,,,,,
 /penduricalhos/,categoria,indice,redirect,/categoria/penduricalhos/1/,sim,/categoria/penduricalhos/1/,,,,,
 /felipe-neto/,tag,indice,redirect,/tags/,sim,/tags/,,,,,mapear para /tag/{slug}/1/ quando a tag existir
-/timeline/,timeline,indice,redirect,/,sim,/,,,,,
+/timeline/,timeline,indice,mesma-url,/timeline/,sim,/timeline/,,,,,
 /book/,raiz,pagina-especial-estudo,criar-pagina,/estudos/book/,nao,/categoria/estudos/1/,,,,,seção /estudos/ ainda não existe; ver Fase 3
 /tags/,tag,indice,redirect,/tags/,sim,/tags/,,,,,mapear para /tag/{slug}/1/ quando a tag existir
 /categories/,categoria,indice,redirect,/,sim,/,,,,,categoria '/categories/' não existe no site
@@ -2307,31 +2307,31 @@
 /categories/vazatoga/,categoria,indice,redirect,/categoria/vazatoga/1/,sim,/categoria/vazatoga/1/,,,,,
 /categories/penduricalhos/,categoria,indice,redirect,/categoria/penduricalhos/1/,sim,/categoria/penduricalhos/1/,,,,,
 /categories/corrupcao/,categoria,indice,redirect,/,sim,/,,,,,categoria 'corrupcao' não existe no site
-/timeline/2026/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual 2026: sem página por ano no site; criar ou manter a home
-/timeline/2025/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual 2025: sem página por ano no site; criar ou manter a home
-/timeline/2024/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual 2024: sem página por ano no site; criar ou manter a home
-/timeline/2023/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual 2023: sem página por ano no site; criar ou manter a home
-/timeline/2022/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual 2022: sem página por ano no site; criar ou manter a home
-/timeline/2021/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual 2021: sem página por ano no site; criar ou manter a home
-/timeline/2020/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual 2020: sem página por ano no site; criar ou manter a home
-/timeline/2019/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual 2019: sem página por ano no site; criar ou manter a home
-/timeline/2018/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual 2018: sem página por ano no site; criar ou manter a home
-/timeline/2017/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual 2017: sem página por ano no site; criar ou manter a home
-/timeline/2016/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual 2016: sem página por ano no site; criar ou manter a home
-/timeline/2015/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual 2015: sem página por ano no site; criar ou manter a home
-/timeline/2014/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual 2014: sem página por ano no site; criar ou manter a home
-/timeline/2013/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual 2013: sem página por ano no site; criar ou manter a home
-/timeline/2012/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual 2012: sem página por ano no site; criar ou manter a home
-/timeline/2011/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual 2011: sem página por ano no site; criar ou manter a home
-/timeline/2010/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual 2010: sem página por ano no site; criar ou manter a home
-/timeline/2009/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual 2009: sem página por ano no site; criar ou manter a home
-/timeline/2008/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual 2008: sem página por ano no site; criar ou manter a home
-/timeline/2007/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual 2007: sem página por ano no site; criar ou manter a home
-/timeline/2006/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual 2006: sem página por ano no site; criar ou manter a home
-/timeline/2005/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual 2005: sem página por ano no site; criar ou manter a home
-/timeline/2004/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual 2004: sem página por ano no site; criar ou manter a home
-/timeline/2003/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual 2003: sem página por ano no site; criar ou manter a home
-/timeline/ate-2002/,timeline,indice,redirect,/,sim,/,,,,,arquivo anual ate-2002: sem página por ano no site; criar ou manter a home
+/timeline/2026/,timeline,indice,mesma-url,/timeline/2026/,sim,/timeline/2026/,,,,,arquivo anual 2026: mesma URL no site
+/timeline/2025/,timeline,indice,mesma-url,/timeline/2025/,sim,/timeline/2025/,,,,,arquivo anual 2025: mesma URL no site
+/timeline/2024/,timeline,indice,mesma-url,/timeline/2024/,sim,/timeline/2024/,,,,,arquivo anual 2024: mesma URL no site
+/timeline/2023/,timeline,indice,mesma-url,/timeline/2023/,sim,/timeline/2023/,,,,,arquivo anual 2023: mesma URL no site
+/timeline/2022/,timeline,indice,mesma-url,/timeline/2022/,sim,/timeline/2022/,,,,,arquivo anual 2022: mesma URL no site
+/timeline/2021/,timeline,indice,mesma-url,/timeline/2021/,sim,/timeline/2021/,,,,,arquivo anual 2021: mesma URL no site
+/timeline/2020/,timeline,indice,mesma-url,/timeline/2020/,sim,/timeline/2020/,,,,,arquivo anual 2020: mesma URL no site
+/timeline/2019/,timeline,indice,mesma-url,/timeline/2019/,sim,/timeline/2019/,,,,,arquivo anual 2019: mesma URL no site
+/timeline/2018/,timeline,indice,mesma-url,/timeline/2018/,sim,/timeline/2018/,,,,,arquivo anual 2018: mesma URL no site
+/timeline/2017/,timeline,indice,mesma-url,/timeline/2017/,sim,/timeline/2017/,,,,,arquivo anual 2017: mesma URL no site
+/timeline/2016/,timeline,indice,mesma-url,/timeline/2016/,sim,/timeline/2016/,,,,,arquivo anual 2016: mesma URL no site
+/timeline/2015/,timeline,indice,mesma-url,/timeline/2015/,sim,/timeline/2015/,,,,,arquivo anual 2015: mesma URL no site
+/timeline/2014/,timeline,indice,mesma-url,/timeline/2014/,sim,/timeline/2014/,,,,,arquivo anual 2014: mesma URL no site
+/timeline/2013/,timeline,indice,mesma-url,/timeline/2013/,sim,/timeline/2013/,,,,,arquivo anual 2013: mesma URL no site
+/timeline/2012/,timeline,indice,mesma-url,/timeline/2012/,sim,/timeline/2012/,,,,,arquivo anual 2012: mesma URL no site
+/timeline/2011/,timeline,indice,mesma-url,/timeline/2011/,sim,/timeline/2011/,,,,,arquivo anual 2011: mesma URL no site
+/timeline/2010/,timeline,indice,mesma-url,/timeline/2010/,sim,/timeline/2010/,,,,,arquivo anual 2010: mesma URL no site
+/timeline/2009/,timeline,indice,mesma-url,/timeline/2009/,sim,/timeline/2009/,,,,,arquivo anual 2009: mesma URL no site
+/timeline/2008/,timeline,indice,mesma-url,/timeline/2008/,sim,/timeline/2008/,,,,,arquivo anual 2008: mesma URL no site
+/timeline/2007/,timeline,indice,mesma-url,/timeline/2007/,sim,/timeline/2007/,,,,,arquivo anual 2007: mesma URL no site
+/timeline/2006/,timeline,indice,mesma-url,/timeline/2006/,sim,/timeline/2006/,,,,,arquivo anual 2006: mesma URL no site
+/timeline/2005/,timeline,indice,mesma-url,/timeline/2005/,sim,/timeline/2005/,,,,,arquivo anual 2005: mesma URL no site
+/timeline/2004/,timeline,indice,mesma-url,/timeline/2004/,sim,/timeline/2004/,,,,,arquivo anual 2004: mesma URL no site
+/timeline/2003/,timeline,indice,mesma-url,/timeline/2003/,sim,/timeline/2003/,,,,,arquivo anual 2003: mesma URL no site
+/timeline/ate-2002/,timeline,indice,mesma-url,/timeline/ate-2002/,sim,/timeline/ate-2002/,,,,,arquivo anual ate-2002: mesma URL no site
 /page2/,paginacao,indice,redirect,/,sim,/,,,,,página aproximada pela ordem cronológica
 /page3/,paginacao,indice,redirect,/,sim,/,,,,,página aproximada pela ordem cronológica
 /page4/,paginacao,indice,redirect,/pagina/2/,sim,/pagina/2/,,,,,página aproximada pela ordem cronológica
