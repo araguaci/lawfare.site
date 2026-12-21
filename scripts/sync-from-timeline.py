@@ -205,6 +205,25 @@ def sync_post(fonte: str) -> str | None:
     return status
 
 
+def prune_posts(fichas: list[dict]) -> int:
+    """Remove from public/_posts every file no ficha cites as fonte_arquivo:
+    copies left behind when the timeline renames a post, posts that never
+    became fichas and stray scripts. Only fonte_arquivo files are served."""
+    citados = {
+        str(e.get("fonte_arquivo") or "").replace("\\", "/").lstrip("/").lower() for e in fichas
+    }
+    raiz = ASTRO / "public" / "_posts"
+    removidos = 0
+    for f in sorted(raiz.rglob("*")):
+        if f.is_file() and f.relative_to(ASTRO / "public").as_posix().lower() not in citados:
+            f.unlink()
+            removidos += 1
+    for d in sorted((d for d in raiz.rglob("*") if d.is_dir()), key=lambda d: len(d.parts), reverse=True):
+        if not any(d.iterdir()):
+            d.rmdir()
+    return removidos
+
+
 def sync_methodology() -> str | None:
     """Copia o METHODOLOGY.md do timeline quando falta ou mudou."""
     src = TIMELINE / "METHODOLOGY.md"
@@ -482,6 +501,7 @@ def main() -> None:
         status = sync_post(item.get("fonte_arquivo", ""))
         if status:
             posts[status] += 1
+    posts["removido"] = prune_posts(merged)
 
     datas = [e.get("data_evento") for e in merged if e.get("data_evento")]
     meta = {

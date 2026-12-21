@@ -72,7 +72,7 @@ Os redirecionamentos ficam em `src/data/redirects.json` e são lidos pelo `astro
 
 - **Recorte do acervo:** eventos com data anterior a `1979-01-01` ficam de fora. Entradas com data `0001` também, porque são páginas de tag.
 - **Proteção contra colisão de ids:** se o mesmo id tem títulos diferentes nos dois lados, a ficha do site não aparece em outro id do timeline e não há registro de fusão para esse id, o sync para com erro e não grava nada. Foi uma colisão assim que apagou Alckmin e Bornhausen (hoje #2166 e #2167) no timeline em jul/2026.
-- **Posts:** o `.md` de cada ficha é copiado do timeline para `public/_posts` quando falta ou mudou.
+- **Posts:** o `.md` de cada ficha é copiado do timeline para `public/_posts` quando falta ou mudou. Todo arquivo de `public/_posts` que nenhuma ficha cita em `fonte_arquivo` é apagado: cópias que ficaram para trás quando o timeline renomeia um post, posts que não viraram ficha e arquivos soltos.
 
 ### Arquivos gravados
 
