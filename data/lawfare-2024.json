@@ -3,7 +3,7 @@
   "data_extração": "2026-12-21",
   "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 3 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 14 atualizadas, 0 redirecionadas, 0 removidas.",
   "ano": 2024,
   "assuntos": [
     {
@@ -1613,7 +1613,7 @@
       "id": 922
     },
     {
-      "titulo": "Janja na ONU (Nova York): R$ 43,4 mil em passagens aéreas, e governo se recusa a detalhar os gastos",
+      "titulo": "Janja na ONU (Nova York): R$ 43,4 mil em passagens aéreas; equipe informal de 12 pessoas custa R$ 160 mil/mês",
       "data_evento": "2024-03-09",
       "data_iso": "2024-03-09T00:00:00.000Z",
       "categoria": "governo",
@@ -1627,12 +1627,13 @@
         "2024",
         "extravagância"
       ],
-      "descricao": "Rosângela da Silva participou da 68ª Sessão da Comissão sobre a Situação da Mulher (CSW) na ONU, Nova York, a convite do Ministério das Mulheres. Passagens aéreas oficialmente registradas: R$ 43.449,53.",
+      "descricao": "Janja participou da CSW da ONU em Nova York (março de 2024) com R$ 43,4 mil em passagens, e o governo se recusou a detalhar os demais gastos; sem cargo, a primeira-dama tem equipe informal de cerca de 12 pessoas que custa R$ 160 mil por mês em salários (Estadão, dez/2024).",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://diariodonordeste.verdesmares.com.br/pontopoder/governo-lula-se-recusa-a-informar-sobre-gastos-de-janja-em-nova-york-1.3561069"
+        "https://diariodonordeste.verdesmares.com.br/pontopoder/governo-lula-se-recusa-a-informar-sobre-gastos-de-janja-em-nova-york-1.3561069",
+        "https://www.correiobraziliense.com.br/politica/2024/12/7022284-criticas-a-gastos-de-equipe-de-janja-sao-machismo-diz-bancada-do-pt.html"
       ],
       "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
@@ -2056,7 +2057,8 @@
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.gazetadopovo.com.br/republica/gastos-da-camara-com-viagens-disparam-78-liderados-por-motta/",
-        "https://diariodocomercio.com.br/politica/gasto-camara-com-viagens-aumenta-primeiro-ano-motta/"
+        "https://diariodocomercio.com.br/politica/gasto-camara-com-viagens-aumenta-primeiro-ano-motta/",
+        "https://www.infomoney.com.br/politica/lira-aumenta-em-60-valores-das-diarias-de-deputados-em-viagens-pelo-brasil/"
       ],
       "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
@@ -3836,7 +3838,9 @@
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://www.jornalopcao.com.br/ultimas-noticias/gilmarpalooza-em-lisboa-ja-custou-r-134-milhao-aos-cofres-publicos-616776/"
+        "https://www.jornalopcao.com.br/ultimas-noticias/gilmarpalooza-em-lisboa-ja-custou-r-134-milhao-aos-cofres-publicos-616776/",
+        "https://iclnoticias.com.br/?p=81039",
+        "https://www.gazetadopovo.com.br/vozes/lucio-vaz/viagens-de-deputados-ao-gilmarpalooza-custaram-r-330-mil-veja-quem-gastou-mais/"
       ],
       "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
@@ -5782,7 +5786,8 @@
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.brasilagro.com.br/conteudo/itaipu-e-petrobras-deram-r-335-milhoes-para-janjapalooza-e-g-20.html",
-        "https://gazetadopovo.com.br/republica/tcu-investigara-uso-de-recursos-publicos-no-janjapalooza/"
+        "https://gazetadopovo.com.br/republica/tcu-investigara-uso-de-recursos-publicos-no-janjapalooza/",
+        "https://acionista.com.br/festival-no-g20-organizado-por-janja-tera-apoio-de-estatais-e-cache-de-r-30-mil/"
       ],
       "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [

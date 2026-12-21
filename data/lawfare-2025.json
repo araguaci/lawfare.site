@@ -3,7 +3,7 @@
   "data_extração": "2026-12-21",
   "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 3 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 14 atualizadas, 0 redirecionadas, 0 removidas.",
   "ano": 2025,
   "assuntos": [
     {
@@ -9005,7 +9005,7 @@
       "id": 1231
     },
     {
-      "titulo": "TST compra 30 Lexus ES 300h a R$ 346,5 mil cada (R$ 10,39 mi) e contrata sala VIP no aeroporto por R$ 1,5 mi",
+      "titulo": "TST compra 30 Lexus a R$ 346,5 mil cada (R$ 10,39 mi) e sala VIP no aeroporto por R$ 1,5 mi; escritório ligado a Barroso defende fornecedora no TCU",
       "data_evento": "2025-08-08",
       "data_iso": "2025-08-08T00:00:00.000Z",
       "categoria": "governo",
@@ -9015,20 +9015,25 @@
         "Lexus",
         "veículos",
         "sala VIP",
-        "aeroporto"
+        "aeroporto",
+        "Barroso",
+        "escritório advocacia"
       ],
-      "descricao": "O Tribunal Superior do Trabalho adquiriu 30 veículos Lexus ES 300H (sedã executivo de luxo, 211 cv, híbrido) para transporte dos 27 ministros em Brasília, a R$ 346,5 mil/unidade, totalizando R$ 10,39 milhões. O estudo técnico do próprio TST havia listado alternativas mais baratas: Honda Accord (R$ 332,4 mil), Toyota Camry (R$ 344,1 mil) e BYD Seal elétrico (R$ 310,7 mil) — o tribunal optou pelo mais caro.",
+      "descricao": "O TST comprou 30 Lexus ES 300h a R$ 346,5 mil cada (R$ 10,39 milhões) e contratou sala VIP no Aeroporto de Brasília por R$ 1,5 milhão; no TCU, a fornecedora Kurumá foi defendida pelo escritório BFBM, sucessor do de Luís Roberto Barroso e cofundado por seu sobrinho.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.metropoles.com/colunas/andreza-matais/tst-compra-carro-de-r-3465-mil-para-cada-um-dos-39-ministros",
         "https://www.infomoney.com.br/politica/tst-compra-27-sedas-de-luxo-lexus-para-ministros-cada-um-a-r-3465-mil/",
-        "https://www.gazetadopovo.com.br/republica/tst-compra-carros-hibridos-de-luxo-ministros/"
+        "https://www.gazetadopovo.com.br/republica/tst-compra-carros-hibridos-de-luxo-ministros/",
+        "https://www.gazetadopovo.com.br/republica/loja-carros-luxo-tst-barroso/",
+        "https://diariodopoder.com.br/brasil-e-regioes/compra-de-carros-de-luxo-no-tst-envolve-escritorio-ligado-a-sobrinho-de-barroso"
       ],
       "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
-        "TCU"
+        "TCU",
+        "STF"
       ],
       "pais": "Brasil",
       "valor_envolvido": "R$ 10,39 milhões",
@@ -15394,7 +15399,6 @@
       "impacto_diplomatico": "alto",
       "tipo_escandalo": "diplomatico",
       "fontes": [
-        "https://pt.wikipedia.org/wiki/Crise_diplom%C3%A1tica_entre_Brasil_e_Estados_Unidos_em_2025",
         "https://www.conjur.com.br/2025-nov-24/o-brasil-desafiou-trump-e-venceu/"
       ],
       "pessoas_envolvidas": [],
