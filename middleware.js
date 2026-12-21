@@ -1,22 +1,85 @@
 // Gerado por scripts/gerar-middleware-removidas.mjs a partir de
 // src/data/removidas.json. Não edite à mão: rode `pnpm build`.
 //
-// Fichas retiradas do acervo respondem 410 Gone em /evento/{id}.
+// Ids que saíram do acervo: 301 para a ficha que ficou (redirects.json)
+// ou 410 Gone para a ficha retirada (removidas.json).
 
 export const config = {
   matcher: [
+    "/evento/87",
+    "/evento/87/",
+    "/evento/150",
+    "/evento/150/",
+    "/evento/158",
+    "/evento/158/",
+    "/evento/262",
+    "/evento/262/",
+    "/evento/284",
+    "/evento/284/",
+    "/evento/370",
+    "/evento/370/",
+    "/evento/413",
+    "/evento/413/",
+    "/evento/416",
+    "/evento/416/",
+    "/evento/419",
+    "/evento/419/",
+    "/evento/427",
+    "/evento/427/",
+    "/evento/437",
+    "/evento/437/",
+    "/evento/444",
+    "/evento/444/",
+    "/evento/446",
+    "/evento/446/",
+    "/evento/454",
+    "/evento/454/",
+    "/evento/457",
+    "/evento/457/",
+    "/evento/459",
+    "/evento/459/",
     "/evento/546",
     "/evento/546/",
+    "/evento/560",
+    "/evento/560/",
     "/evento/570",
     "/evento/570/",
+    "/evento/587",
+    "/evento/587/",
     "/evento/648",
     "/evento/648/",
     "/evento/676",
     "/evento/676/",
+    "/evento/709",
+    "/evento/709/",
     "/evento/798",
     "/evento/798/",
+    "/evento/825",
+    "/evento/825/",
+    "/evento/827",
+    "/evento/827/",
+    "/evento/830",
+    "/evento/830/",
+    "/evento/837",
+    "/evento/837/",
+    "/evento/840",
+    "/evento/840/",
+    "/evento/847",
+    "/evento/847/",
+    "/evento/850",
+    "/evento/850/",
+    "/evento/862",
+    "/evento/862/",
+    "/evento/864",
+    "/evento/864/",
+    "/evento/878",
+    "/evento/878/",
     "/evento/885",
     "/evento/885/",
+    "/evento/904",
+    "/evento/904/",
+    "/evento/906",
+    "/evento/906/",
     "/evento/928",
     "/evento/928/",
     "/evento/965",
@@ -48,37 +111,34 @@ export const config = {
     "/evento/1166",
     "/evento/1166/",
     "/evento/1196",
-    "/evento/1196/"
+    "/evento/1196/",
+    "/evento/1207",
+    "/evento/1207/",
+    "/evento/1225",
+    "/evento/1225/",
+    "/evento/1293",
+    "/evento/1293/",
+    "/evento/1822",
+    "/evento/1822/",
+    "/evento/1823",
+    "/evento/1823/",
+    "/evento/1856",
+    "/evento/1856/",
+    "/evento/1970",
+    "/evento/1970/",
+    "/evento/1971",
+    "/evento/1971/"
   ],
 };
 
+const DESTINOS = {"87":84,"150":149,"158":146,"262":230,"284":283,"370":357,"413":412,"416":415,"419":418,"427":426,"437":436,"444":443,"446":445,"454":453,"457":456,"459":458,"546":662,"560":558,"587":586,"648":662,"676":703,"709":708,"825":824,"827":826,"830":829,"837":836,"840":839,"847":846,"850":849,"862":861,"864":863,"878":765,"904":765,"906":815,"1207":1206,"1225":1067,"1293":1068,"1822":1637,"1823":1638,"1856":1849,"1970":1827,"1971":1828};
+
 const FICHAS = {
-  "546": {
-    "titulo": "Prisão de Roberto Jefferson por ataque a Moraes",
-    "data": "2020-08-18",
-    "retirada": "2026-12-13",
-    "motivo": "Duplicata com data errada da id 662.",
-    "canonica": "662"
-  },
   "570": {
     "titulo": "Prisão de Eduardo Bolsonaro no inquérito dos atos antidemocráticos",
     "data": "2020-11-27",
     "retirada": "2026-12-13",
     "motivo": "Eduardo Bolsonaro não foi preso no inquérito dos atos antidemocráticos; a fonte trata do levantamento de sigilo do inquérito."
-  },
-  "648": {
-    "titulo": "Prisão de Roberto Jefferson por críticas ao STF",
-    "data": "2021-06-24",
-    "retirada": "2026-12-13",
-    "motivo": "Duplicata com data errada da id 662.",
-    "canonica": "662"
-  },
-  "676": {
-    "titulo": "Condenação de Daniel Silveira a 8 anos e 9 meses de prisão",
-    "data": "2021-11-24",
-    "retirada": "2026-12-13",
-    "motivo": "Duplicata com data errada da id 703.",
-    "canonica": "703"
   },
   "798": {
     "titulo": "Busca contra Valdemar Costa Neto e Geraldo Alckmin por atos de 8/1",
@@ -196,7 +256,14 @@ const escapar = (texto) =>
 const dataBr = (iso) => (iso ? String(iso).slice(0, 10).split('-').reverse().join('/') : '');
 
 export default function middleware(request) {
-  const id = new URL(request.url).pathname.split('/')[2];
+  const url = new URL(request.url);
+  const id = url.pathname.split('/')[2];
+  if (DESTINOS[id] !== undefined) {
+    return new Response(null, {
+      status: 301,
+      headers: { Location: `/evento/${DESTINOS[id]}`, 'Cache-Control': 'public, max-age=86400' },
+    });
+  }
   const ficha = FICHAS[id];
   if (!ficha) return;
 
@@ -215,7 +282,6 @@ export default function middleware(request) {
 <h1>Ficha #${id} retirada do acervo</h1>
 <p><strong>${escapar(ficha.titulo)}</strong>${ficha.data ? ` (${dataBr(ficha.data)})` : ''}</p>
 <p>Retirada em ${dataBr(ficha.retirada)}.${ficha.motivo ? ` Motivo: ${escapar(ficha.motivo)}` : ''}</p>
-${ficha.canonica ? `<p>O fato está na <a href="/evento/${ficha.canonica}">ficha #${ficha.canonica}</a>.</p>` : ''}
 <p>O número não volta a ser usado.</p>
 <p><a href="/">Voltar à linha do tempo</a> · <a href="/qualificadores">Metodologia</a></p>
 </main>

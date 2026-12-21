@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "node scripts/audit-json.mjs && node scripts/gerar-middleware-removidas.mjs && astro build && pagefind --site dist",
-    "build:fast": "node scripts/gerar-middleware-removidas.mjs && astro build && pagefind --site dist",
+    "build": "node scripts/audit-json.mjs && node scripts/gerar-middleware.mjs && astro build && pagefind --site dist",
+    "build:fast": "node scripts/gerar-middleware.mjs && astro build && pagefind --site dist",
     "build:only": "astro build",
     "preview": "astro preview",
     "audit": "node scripts/audit-json.mjs",
