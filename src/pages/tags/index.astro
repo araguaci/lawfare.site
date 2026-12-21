@@ -125,7 +125,7 @@ const fmt = (n: number) => n.toLocaleString('pt-BR');
       lista!.replaceChildren(frag);
     }
 
-    async function atualizar() {
+    async function atualizar(): Promise<boolean> {
       try {
         const base = await carregar();
         const q = normalizar(campo!.value.trim());
@@ -136,8 +136,10 @@ const fmt = (n: number) => n.toLocaleString('pt-BR');
         status!.textContent = q
           ? `${linhas.length.toLocaleString('pt-BR')} tags com “${campo!.value.trim()}”`
           : '';
+        return true;
       } catch {
-        status!.textContent = 'Não foi possível carregar a lista completa.';
+        status!.textContent = 'Não foi possível carregar a lista completa. Tente de novo.';
+        return false;
       }
     }
 
@@ -146,10 +148,13 @@ const fmt = (n: number) => n.toLocaleString('pt-BR');
       clearTimeout(espera);
       espera = window.setTimeout(atualizar, 150);
     });
-    botao.addEventListener('click', () => {
+    botao.addEventListener('click', async () => {
       mostrarAvulsas = true;
-      botao.hidden = true;
-      atualizar();
+      botao.disabled = true;
+      // Hide the button only once the list is in; on failure it stays to retry.
+      if (await atualizar()) botao.hidden = true;
+      else mostrarAvulsas = false;
+      botao.disabled = false;
     });
   }
 </script>
