@@ -10,7 +10,7 @@ interface Props {
 }
 
 const { evento, mostrarCategoria = true } = Astro.props;
-const excerpt = getExcerpt(evento.descricao, 190);
+const excerpt = getExcerpt(evento.descricao, 150);
 const isAlta = evento.relevancia === 'alta';
 const ROTULOS_DE_TEMPLATE = ['Data', 'Autoridade', 'Frase', 'Local', 'Gravidade', 'Marcadores', 'Fontes'];
 const pessoas = (evento.pessoas_envolvidas as string[])
