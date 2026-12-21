@@ -2310,3 +2310,18 @@ kbd {
 .ano-grid {
   grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
 }
+
+/* ─── Seções /estudos/ e /dragao-onca/ ───────────────────────────────────── */
+.secao-bloco { margin: 28px 0; }
+.secao-nota { font-size: 13px; color: var(--muted); margin: 4px 0 12px; }
+.secao-lista { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 14px; }
+.secao-lista li { border-left: 3px solid var(--border2); padding: 2px 0 2px 12px; }
+.secao-lista a { font-weight: 600; color: var(--text); }
+.secao-lista p { margin: 4px 0 0; font-size: 13px; line-height: 1.55; color: var(--text-sec); }
+.secao-lista--grade { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.secao-meta { display: block; font-family: var(--mono); font-size: 11px; color: var(--muted); }
+.secao-chips { list-style: none; padding: 0; margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.secao-chips li { font-size: 13px; padding: 6px 10px; background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius-sm); }
+.secao-chips small { font-family: var(--mono); color: var(--muted); }
+.citado-em ul { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 6px; }
+.citado-em small { font-family: var(--mono); color: var(--muted); margin-left: 6px; }

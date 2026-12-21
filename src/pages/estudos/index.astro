@@ -1,0 +1,51 @@
+---
+import Base from '../../layouts/Base.astro';
+import { paginasDa, tituloLimpo, formatarData, type PaginaSecao } from '../../lib/secoes';
+
+const todas = paginasDa('estudos');
+const recentes = (a: PaginaSecao, b: PaginaSecao) => b.data.localeCompare(a.data) || a.titulo.localeCompare(b.titulo);
+const dossies = todas.filter((p) => p.tipo === 'pagina').sort(recentes);
+const estudos = todas.filter((p) => p.tipo === 'post').sort(recentes);
+const resumo = (t: string) => (t.length > 180 ? `${t.slice(0, 177).trimEnd()}…` : t);
+---
+
+<Base
+  title="Estudos — Lawfare Timeline"
+  description={`${todas.length} estudos, dossiês e painéis que interpretam as fichas da Lawfare Timeline.`}
+  canonical={Astro.url.href}
+>
+  <div class="page-header">
+    <a href="/" class="back-link" data-pagefind-ignore>← Início</a>
+    <h1 class="page-title"><span class="title-accent">Estudos</span></h1>
+    <p class="page-sub">
+      As fichas registram fatos. Aqui ficam os textos que os interpretam: {dossies.length} dossiês e painéis{' '}
+      e {estudos.length} estudos temáticos. Cada um leva às fichas que cita.
+    </p>
+  </div>
+
+  <section class="secao-bloco" aria-labelledby="dossies">
+    <h2 id="dossies" class="home-section-title">Dossiês e painéis</h2>
+    <p class="secao-nota">Páginas com visual próprio, publicadas como foram feitas.</p>
+    <ul class="secao-lista">
+      {dossies.map((p) => (
+        <li>
+          <a href={p.url}>{p.titulo}</a>
+          {p.descricao && <p>{resumo(p.descricao)}</p>}
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="secao-bloco" aria-labelledby="tematicos">
+    <h2 id="tematicos" class="home-section-title">Estudos temáticos</h2>
+    <ul class="secao-lista">
+      {estudos.map((p) => (
+        <li>
+          <span class="secao-meta">{[p.id_corpus, formatarData(p.data)].filter(Boolean).join(' · ')}</span>
+          <a href={p.url}>{tituloLimpo(p)}</a>
+          {p.descricao && <p>{resumo(p.descricao)}</p>}
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>

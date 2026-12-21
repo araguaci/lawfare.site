@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+import { SECAO_ROTULO, formatarData, renderPost, tituloLimpo, type PaginaSecao } from '../lib/secoes';
+import { SITE_URL } from '../lib/site';
+
+interface Props {
+  pagina: PaginaSecao;
+}
+
+const { pagina } = Astro.props;
+const html = await renderPost(pagina);
+const rotulo = SECAO_ROTULO[pagina.secao];
+const titulo = tituloLimpo(pagina);
+const data = formatarData(pagina.data);
+---
+
+<Base title={`${titulo} — ${rotulo}`} description={pagina.descricao || titulo} canonical={`${SITE_URL}${pagina.url}`}>
+  <article data-pagefind-body class="evento-page">
+    <span data-pagefind-filter="tipo" style="display:none">{pagina.secao === 'estudos' ? 'Estudo' : rotulo}</span>
+
+    <nav class="breadcrumb" data-pagefind-ignore>
+      <a href="/">Início</a>
+      <span>›</span>
+      <a href={`/${pagina.secao}/`}>{rotulo}</a>
+      {pagina.id_corpus && (<><span>›</span><span>{pagina.id_corpus}</span></>)}
+    </nav>
+
+    <header class="evento-header">
+      <div class="evento-meta-row">
+        {data && <time datetime={pagina.data} class="evento-date">{data}</time>}
+        <span class="evento-cat">{rotulo}</span>
+      </div>
+      <h1 data-pagefind-meta="title" class="evento-titulo">{titulo}</h1>
+      {pagina.descricao && <p class="evento-descricao">{pagina.descricao}</p>}
+    </header>
+
+    <section class="fonte-markdown-wrap">
+      <div class="fonte-markdown" set:html={html} />
+    </section>
+
+    <nav class="evento-nav" data-pagefind-ignore>
+      <a href="/" class="nav-back">← Início</a>
+      <a href={`/${pagina.secao}/`} class="nav-cat">Ver todos: {rotulo}</a>
+    </nav>
+  </article>
+</Base>

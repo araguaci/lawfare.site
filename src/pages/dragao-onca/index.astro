@@ -1,0 +1,99 @@
+---
+import { readdirSync, existsSync } from 'node:fs';
+import path from 'node:path';
+import Base from '../../layouts/Base.astro';
+import { paginasDa, tituloLimpo, formatarData } from '../../lib/secoes';
+
+const todas = paginasDa('dragao-onca');
+const semSerie = (t: string) => t.replace(/^O Drag[aã]o e a On[cç]a\s*[—–-]\s*/, '');
+const paginas = todas.filter((p) => p.tipo === 'pagina');
+const capitulos = paginas
+  .filter((p) => !p.slug.startsWith('timeline') && !['viewer', 'design-system', '27-ufs'].includes(p.slug))
+  .sort((a, b) => semSerie(a.titulo).localeCompare(semSerie(b.titulo), 'pt-BR'));
+const linhas = paginas
+  .filter((p) => p.slug.startsWith('timeline-'))
+  .sort((a, b) => semSerie(a.titulo).localeCompare(semSerie(b.titulo), 'pt-BR'));
+const temIndiceLinhas = paginas.some((p) => p.slug === 'timeline');
+const tem27 = paginas.some((p) => p.slug === '27-ufs');
+const posts = todas
+  .filter((p) => p.tipo === 'post')
+  .sort((a, b) => a.slug.localeCompare(b.slug, 'pt-BR', { numeric: true }));
+
+function listar(pasta: string, ext: string): string[] {
+  const dir = path.join(process.cwd(), 'public', 'dragao-onca', pasta);
+  return existsSync(dir) ? readdirSync(dir).filter((f) => f.toLowerCase().endsWith(ext)).sort() : [];
+}
+const artigos = listar('viewer', '-xarticle.md');
+const pdfs = listar('arquivos', '.pdf');
+const nomeArtigo = (f: string) =>
+  f.replace(/-xarticle\.md$/, '').replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase());
+---
+
+<Base
+  title="O Dragão e a Onça — Lawfare Timeline"
+  description="Série documental sobre como governadores negociam ativos estratégicos com capital estrangeiro nas 27 UFs: capítulos, linhas do tempo, artigos e documentos."
+  canonical={Astro.url.href}
+>
+  <div class="page-header">
+    <a href="/" class="back-link" data-pagefind-ignore>← Início</a>
+    <h1 class="page-title"><span class="title-accent">O Dragão</span> e a Onça</h1>
+    <p class="page-sub">
+      Investigação documental sobre captura econômico-eleitoral no federalismo brasileiro: como governadores
+      negociam ativos estratégicos com capital estrangeiro e convertem esses ativos em capital político pessoal.{' '}
+      {capitulos.length} capítulos, {linhas.length} linhas do tempo, {artigos.length} artigos.
+    </p>
+    <p class="page-sub">
+      {tem27 && <a href="/dragao-onca/27-ufs/">As 27 UFs</a>}
+      {temIndiceLinhas && <> · <a href="/dragao-onca/timeline/">Índice por importância</a></>}
+    </p>
+  </div>
+
+  <section class="secao-bloco" aria-labelledby="capitulos">
+    <h2 id="capitulos" class="home-section-title">Capítulos</h2>
+    <ul class="secao-lista secao-lista--grade">
+      {capitulos.map((p) => (
+        <li>
+          <a href={p.url}>{semSerie(p.titulo)}</a>
+          {p.descricao && <p>{p.descricao}</p>}
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="secao-bloco" aria-labelledby="linhas">
+    <h2 id="linhas" class="home-section-title">Linhas do tempo</h2>
+    <ul class="secao-chips">
+      {linhas.map((p) => <li><a href={p.url}>{semSerie(p.titulo)}</a></li>)}
+    </ul>
+  </section>
+
+  {artigos.length > 0 && (
+    <section class="secao-bloco" aria-labelledby="artigos">
+      <h2 id="artigos" class="home-section-title">Artigos (X Articles)</h2>
+      <ul class="secao-chips">
+        {artigos.map((f) => <li><a href={`/dragao-onca/viewer/?file=${f}`}>{nomeArtigo(f)}</a></li>)}
+      </ul>
+    </section>
+  )}
+
+  <section class="secao-bloco" aria-labelledby="corpus">
+    <h2 id="corpus" class="home-section-title">Entradas do corpus</h2>
+    <ul class="secao-lista">
+      {posts.map((p) => (
+        <li>
+          <span class="secao-meta">{formatarData(p.data)}</span>
+          <a href={p.url}>{semSerie(tituloLimpo(p))}</a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  {pdfs.length > 0 && (
+    <section class="secao-bloco" aria-labelledby="documentos">
+      <h2 id="documentos" class="home-section-title">Documentos</h2>
+      <ul class="secao-chips">
+        {pdfs.map((f) => <li><a href={`/dragao-onca/arquivos/${f}`}>{f.replace(/\.pdf$/i, '')}</a> <small>PDF</small></li>)}
+      </ul>
+    </section>
+  )}
+</Base>

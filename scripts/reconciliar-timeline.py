@@ -151,6 +151,12 @@ def main() -> int:
     categorias_site = {p.name for p in (SITE / "src" / "pages" / "categoria").glob("*")}
     categorias_site |= {x["categoria"] for x in fichas}
     total_paginas_site = -(-len(fichas) // SITE_PER_PAGE)
+    # Pages of /estudos/ and /dragao-onca/ (scripts/importar-secoes.py) and
+    # the documents it copied.
+    secoes_json = SITE / "src" / "data" / "secoes.json"
+    urls_secoes = {p["url"] for p in load_json(secoes_json)} if secoes_json.exists() else set()
+    urls_secoes |= {"/estudos/", "/dragao-onca/"}
+
     # Year archives as src/lib/anos.ts builds them: one per year from 2003,
     # one for everything before.
     anos_site = {
@@ -190,6 +196,10 @@ def main() -> int:
         m = re.fullmatch(r"/categoria/([^/]+)/1/", destino)
         if m:
             return m.group(1) in categorias_site
+        if destino in urls_secoes:
+            return True
+        if re.fullmatch(r"/(estudos|dragao-onca)/arquivos/.+", destino):
+            return (SITE / "public" / destino.lstrip("/")).is_file()
         m = re.fullmatch(r"/timeline/([^/]+)/", destino)
         if m:
             return m.group(1) in anos_site
@@ -329,7 +339,7 @@ def main() -> int:
         if primeiro in ("odragaoeaonca", "dragao-onca") or primeiro.startswith("dragao-onca-"):
             slug = re.sub(r"\.html$", "", partes[-1]) if partes else ""
             slug = re.sub(r"^dragao-onca-", "", slug)
-            destino = "/dragao-onca/" if slug in ("", "dragao-onca", "odragaoeaonca", "index") else f"/dragao-onca/{slug}/"
+            destino = "/dragao-onca/" if slug in ("", "dragao-onca", "odragaoeaonca", "index", "index.legacy", "index.prev") else f"/dragao-onca/{slug}/"
             return linha(url, "dragao-onca", "pagina-especial-dragao-onca", "criar-pagina", destino,
                          nota="seção /dragao-onca/ ainda não existe; ver Fase 3")
         if primeiro in ("artigos", "vazatoga", "vazatoga2", "suntzu", "book") or url.endswith(".html"):
@@ -364,6 +374,10 @@ def main() -> int:
     for l in linhas:
         if l["destino_existe"] == "sim":
             l["destino_provisorio"] = l["destino"]
+            continue
+        secao = l["destino"].split("/")[1] if l["destino"].startswith(("/estudos/", "/dragao-onca/")) else ""
+        if secao and f"/{secao}/" in urls_secoes:
+            l["destino_provisorio"] = f"/{secao}/"
             continue
         cat = ""
         if l["arquivo"]:
