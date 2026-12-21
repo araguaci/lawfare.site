@@ -1,0 +1,97 @@
+# Reconciliação lawfare-timeline → lawfare.site
+
+Fase 2 do plano único de consolidação. Cada URL pública do lawfare-timeline
+recebe um destino no lawfare.site. A tabela é a fonte única dos redirects da
+Fase 3. Nenhum dos dois sites foi alterado.
+
+Gerado em 2026-12-20 por [`scripts/reconciliar-timeline.py`](../../scripts/reconciliar-timeline.py).
+
+## Arquivos
+
+| Arquivo | Conteúdo |
+|---|---|
+| `tabela-reconciliacao.csv` | Uma linha por URL antiga (2.765) |
+| `resumo.json` | Contagens por classe, ação e seção |
+| `colisoes.json` | URLs geradas por mais de um arquivo `.md` (52) |
+| `titulos-colisao.json` | Título que cada URL em colisão serve hoje, para saber qual arquivo vence |
+
+Colunas da tabela: `url_antiga`, `secao`, `classe`, `acao`, `destino`
+(endereço final), `destino_existe` (se o destino já existe no site),
+`destino_provisorio` (endereço que existe hoje, usado até a página final ser
+criada), `id`, `arquivo`, `titulo`, `data` e `nota`.
+
+## De onde vem a diferença entre 2.273 posts e 2.005 fichas
+
+O sitemap publicado do legado tem 2.232 URLs de post. Há ainda 11 posts no
+repositório que entraram depois do último deploy. São 2.243 ao todo:
+
+| Classe | Posts | Destino |
+|---|---:|---|
+| `ficha` | 1.911 | `/evento/{id}`, casado pelo arquivo de origem da ficha |
+| `copia-de-ficha` | 49 | Ficha com o mesmo título e data, que veio de outro arquivo |
+| `duplicata` | 10 | Ficha canônica, conforme `src/data/redirects.json` |
+| `pagina-especial-estudo` | 127 | Estudos e painéis (códigos T), viram `/estudos/{slug}/` |
+| `pagina-especial-dragao-onca` | 24 | Capítulos da série, viram `/dragao-onca/{slug}/` |
+| `pagina-especial-dossie` | 1 | Página própria |
+| `evento-sem-id` | 107 | Posts que nunca entraram em `_data/lawfare.json`; precisam de id no timeline |
+| `evento-nao-migrado` | 2 | Já têm id no timeline (15 e 17/12); entram no próximo sync |
+| `fora-do-recorte` | 12 | Textos de 1855/1900 (Chefe Seattle, Marco Aurélio etc.), não são eventos |
+
+Portanto, 1.970 URLs de post já têm ficha de destino, 152 viram páginas
+próprias, 109 precisam ser importadas e 12 ficam só no arquivo legado.
+
+Os 107 eventos sem id estão em: decano 26, stf 14, governo 13, vazatoga 12,
+crise-diplomatica 11, lawfare 9, operacoes 8, indecoro 4, extravagancia 4,
+escandalos 3, bancos 1, e dois textos na raiz de `_posts`.
+
+## Outras 522 URLs do legado
+
+| Seção | URLs | Ação |
+|---|---:|---|
+| `/pageN/` | 227 | Redirect para `/pagina/N/` aproximada (22 → 50 por página) |
+| Série (`/odragaoeaonca/`, `/dragao-onca/`, `/dragao-onca-*.html`) | 95 | Criar páginas em `/dragao-onca/` |
+| Páginas HTML soltas na raiz | 48 | Criar páginas em `/estudos/` |
+| `/artigos/`, `/vazatoga/`, `/suntzu/` | 47 | Criar páginas em `/estudos/` |
+| Categorias e `featured_categories` | 58 | `/categoria/{slug}/` |
+| `/timeline/` (anos e ids) | 29 | Ficha pelo id; anos para a home |
+| Tags | 7 | `/tags/` |
+| `/about`, `/contact`, `/methodology` | 4 | `/sobre/` e `/qualificadores/` |
+| `/assets/python/*` | 6 | Descartar: material de curso sem relação com o acervo |
+
+## Como o cruzamento foi feito
+
+1. A URL de cada post é calculada como o Jekyll a calcula: usa o `permalink` do front matter quando ele existe; quando não existe, usa o nome do arquivo sem a data, normalizado como o `slugify` do Jekyll (junta hífens repetidos e corta os das pontas).
+2. O post é ligado à ficha pelo campo `fonte_arquivo`, que o sync grava em cada ficha. Se não houver ficha com esse arquivo, procura-se o id em `_data/lawfare.json` do timeline e, em seguida, nos registros de duplicata e de remoção.
+3. Quando várias fichas usam o mesmo arquivo de origem, a escolhida é a que tem o mesmo título e a mesma data.
+4. Quando mais de um arquivo gera a mesma URL (colisão), vence o arquivo cujo título é o servido hoje pelo legado.
+
+Conferência: em 1.948 dos 1.970 pares post → ficha, os títulos são
+praticamente iguais. Os 8 pares com título muito diferente são frases de
+ministros cujo título foi reescrito nas auditorias; o arquivo de origem é o
+mesmo, então o par está certo.
+
+## Taxonomia
+
+Os padrões P01–P12 da série e as tags P das fichas usam a mesma referência
+canônica: a seção 7b de `src/data/METHODOLOGY.md`, publicada em
+`/qualificadores`. Ela foi ampliada para P01–P14, com subpadrões. Não há
+correspondência a traduzir, só a versão: a série cita a metodologia v2.2
+(P01–P12), e P13, P14, P04b, P06-B/C e P13-B/C vieram depois. Falta conferir
+isso no repositório da série O Dragão e a Onça, que não está nesta máquina.
+
+## Decisões pendentes
+
+- **Os 107 eventos sem id:** importar no timeline (o timeline distribui os ids) e rodar o sync, ou registrar o descarte de cada um.
+- **Seções novas:** `/estudos/` e `/dragao-onca/` ainda não existem. Até existirem, o redirect usa `destino_provisorio` (a categoria correspondente).
+- **Os 12 textos fora do recorte:** ficam só no repositório congelado. O redirect provisório vai para a home.
+- **`/timeline/{ano}/`:** criar uma página por ano no site ou manter o redirect para a home.
+
+## Para refazer
+
+```bash
+python scripts/reconciliar-timeline.py --titulos-colisao data/reconciliacao/titulos-colisao.json
+```
+
+Sem `--sitemap`, o sitemap é baixado do legado. O caminho do timeline segue
+`LAWFARE_TIMELINE`, como no sync. Se surgirem colisões novas, atualize
+`titulos-colisao.json` com o `og:title` servido em cada URL.
