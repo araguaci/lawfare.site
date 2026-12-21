@@ -3,7 +3,7 @@
   "data_extração": "2026-12-21",
   "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-21: +54 fichas, 35 atualizadas, 0 redirecionadas, 3 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 17 atualizadas, 0 redirecionadas, 0 removidas.",
   "ano": 2008,
   "assuntos": [
     {
@@ -282,7 +282,9 @@
         "https://noticias.stf.jus.br/postsnoticias/integra-das-decisoes-do-ministro-gilmar-mendes-em-mais-4-habeas-corpus-de-acusados-na-operacao-navalha/"
       ],
       "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
@@ -340,7 +342,9 @@
         "https://www.gazetadopovo.com.br/republica/quem-sao-os-ministros-do-stf-que-mais-concedem-habeas-corpus/"
       ],
       "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
@@ -425,7 +429,9 @@
         "https://noticias.stf.jus.br/postsnoticias/concedido-habeas-corpus-a-acusados-de-fraudar-previdencia/"
       ],
       "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
