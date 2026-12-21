@@ -1,62 +1,43 @@
 ---
 import type { Evento } from '../types/evento';
 import { rotulo } from '../lib/qualificadores';
-import { formatDateShort, categoriaVars, categoriaLabel, relevanciaVars, getExcerpt } from '../types/evento';
+import { formatDateShort, categoriaLabel, getExcerpt } from '../types/evento';
 
 interface Props {
   evento: Evento;
+  /** Off on category pages, where every card has the same category. */
+  mostrarCategoria?: boolean;
 }
 
-const { evento } = Astro.props;
-const catLabel = categoriaLabel(evento.categoria);
+const { evento, mostrarCategoria = true } = Astro.props;
 const excerpt = getExcerpt(evento.descricao, 190);
 const isAlta = evento.relevancia === 'alta';
+const ROTULOS_DE_TEMPLATE = ['Data', 'Autoridade', 'Frase', 'Local', 'Gravidade', 'Marcadores', 'Fontes'];
+const pessoas = (evento.pessoas_envolvidas as string[])
+  .filter((p) => p && p !== 'N/A' && !ROTULOS_DE_TEMPLATE.includes(p))
+  .slice(0, 2);
+const tags = (evento.tags as string[]).slice(0, 3).filter((t) => t && t !== 'N/A');
+
+// Markup is kept lean on purpose: listings render 50 cards per page, so the
+// styles in global.css target elements under .evento-card instead of a class
+// on each one, and the category tone comes from data-cat (/styles/categorias.css).
 ---
 
-<article
-  class:list={['evento-card', { 'evento-card--alta': isAlta }]}
-  style={`${categoriaVars(evento.categoria)}; ${relevanciaVars(evento.relevancia)}`}
->
-  <div class="card-left">
-    <time datetime={evento.data_iso || evento.data_evento} class="card-date">
-      {formatDateShort(evento.data_iso || evento.data_evento)}
-    </time>
-    {isAlta && (
-      <span class="card-badge-alta" title="Evento de Alta Relevância">
-        ● ALTA
-      </span>
-    )}
-  </div>
-
-  <div class="card-body">
-    <div class="card-meta">
-      <a href={`/categoria/${evento.categoria}/1`} class="card-cat">
-        {catLabel}
-      </a>
-      {(evento.tags as string[]).slice(0, 3).filter(t => t && t !== 'N/A').map(tag => (
-        <span class="card-tag" title={rotulo(tag)}>{tag}</span>
-      ))}
-    </div>
-
-    <h2 class="card-title">
-      <a href={`/evento/${evento.id}`}>{evento.titulo}</a>
-    </h2>
-
-    {excerpt && (
-      <p class="card-excerpt">{excerpt}</p>
-    )}
-
-    <div class="card-footer">
-      <span class="card-id">#{evento.id}</span>
-      {(evento.pessoas_envolvidas as string[])
-        .filter(p => p && p !== 'N/A' && !['Data','Autoridade','Frase','Local','Gravidade','Marcadores','Fontes'].includes(p))
-        .slice(0, 2)
-        .map(p => (
-          <span class="card-pessoa">
-            👤 {p}
-          </span>
-        ))
-      }
-    </div>
+<article class:list={['evento-card', { 'evento-card--alta': isAlta }]} data-cat={evento.categoria}>
+  <header>
+    <time datetime={evento.data_evento.slice(0, 10)}>{formatDateShort(evento.data_iso || evento.data_evento)}</time>
+    {isAlta && <b>● Alta</b>}
+  </header>
+  <div>
+    <p>
+      {mostrarCategoria && <a href={`/categoria/${evento.categoria}/1`}>{categoriaLabel(evento.categoria)}</a>}
+      {tags.map((tag) => <span title={rotulo(tag)}>{tag}</span>)}
+    </p>
+    <h2><a href={`/evento/${evento.id}`}>{evento.titulo}</a></h2>
+    {excerpt && <p>{excerpt}</p>}
+    <footer>
+      <span>#{evento.id}</span>
+      {pessoas.map((p) => <span>👤 {p}</span>)}
+    </footer>
   </div>
 </article>

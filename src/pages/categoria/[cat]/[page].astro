@@ -48,7 +48,7 @@ const description = `${page.total} eventos na categoria ${catLabel} — Lawfare 
 
   <div class="feed" data-pagefind-ignore>
     {page.data.map((evento) => (
-      <EventoCard evento={evento} />
+      <EventoCard evento={evento} mostrarCategoria={false} />
     ))}
   </div>
 

@@ -99,8 +99,7 @@ export function relevanciaVars(r: string): string {
   return `--rel-escuro: ${escuro}; --rel-claro: ${TOM_CLARO[escuro] ?? escuro}`;
 }
 
-export function categoriaColor(cat: string): string {
-  const map: Record<string, string> = {
+const CATEGORIA_COR: Record<string, string> = {
     lawfare: '#ff4444',
     stf: '#818cf8',
     tse: '#818cf8',
@@ -120,8 +119,25 @@ export function categoriaColor(cat: string): string {
     decano: '#f472b6',
     vazatoga: '#ef4444',
     geral: '#8a8880',
-  };
-  return map[cat] ?? '#8a8880';
+};
+const COR_PADRAO = '#8a8880';
+
+export function categoriaColor(cat: string): string {
+  return CATEGORIA_COR[cat] ?? COR_PADRAO;
+}
+
+/**
+ * Stylesheet with both tones per category, for elements marked
+ * data-cat="<categoria>" (served as /styles/categorias.css). Listing cards use
+ * it instead of repeating categoriaVars() inline on every card.
+ */
+export function categoriaCss(): string {
+  const regra = (seletor: string, escuro: string) =>
+    `${seletor}{--cat-escuro:${escuro};--cat-claro:${TOM_CLARO[escuro] ?? escuro}}`;
+  return [
+    regra('[data-cat]', COR_PADRAO),
+    ...Object.entries(CATEGORIA_COR).map(([cat, cor]) => regra(`[data-cat="${cat}"]`, cor)),
+  ].join('\n') + '\n';
 }
 
 export function categoriaLabel(cat: string): string {
