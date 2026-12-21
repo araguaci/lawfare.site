@@ -1,9 +1,9 @@
 {
-  "total": 161,
+  "total": 163,
   "data_extração": "2026-12-21",
   "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 17 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +24 fichas, 0 atualizadas, 0 redirecionadas, 0 removidas.",
   "ano": 2023,
   "assuntos": [
     {
@@ -1166,6 +1166,35 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\vazatoga\\2023-01-13-caso-vildete-da-silva-guardia-erro-de-identidade-em-certidao-corrigido-em-3-minutos-mas-pr.md",
       "id": 1879
+    },
+    {
+      "titulo": "Hotel de luxo em Brasília: R$ 216 mil para Lula e Janja enquanto Alvorada 'estava em reforma'",
+      "data_evento": "2023-01-18",
+      "data_iso": "2023-01-18T00:00:00.000Z",
+      "categoria": "governo",
+      "tags": [
+        "governo",
+        "hotel",
+        "hospedagem",
+        "Janja",
+        "Alvorada",
+        "2023",
+        "extravagância"
+      ],
+      "descricao": "Em janeiro de 2023, o casal presidencial hospedou-se em hotel de luxo em Brasília por mais de um mês, gerando despesa de R$ 216 mil aos cofres públicos, enquanto o Palácio da Alvorada passava por obras.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.tnh1.com.br/noticia/nid/planalto-paga-mais-de-r-216-mil-para-hotel-em-que-lula-esta-hospedado/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 216 mi",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/governo/2023-01-10-timeline-168-hotel-de-luxo-em-brasilia-r-216-mil-para-lula-e-ja.md",
+      "id": 2235
     },
     {
       "titulo": "Mantém prisões de investigados por atos de 8/1",
@@ -5482,6 +5511,39 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\extravagancia\\2023-12-25-governo-compra-tapete-de-luxo-para-alvorada.md",
       "id": 892
+    },
+    {
+      "titulo": "Palácios presidenciais: R$ 26,8 milhões em reformas e mobília — maior gasto histórico",
+      "data_evento": "2023-12-25",
+      "data_iso": "2023-12-25T00:00:00.000Z",
+      "categoria": "governo",
+      "tags": [
+        "governo",
+        "palácios",
+        "mobília",
+        "reforma",
+        "Alvorada",
+        "Planalto",
+        "Janja",
+        "extravagância",
+        "2023"
+      ],
+      "descricao": "Governo federal gasta R$ 26,8 milhões com reformas e compra de móveis para o Palácio do Planalto, Palácio da Alvorada, Granja do Torto e Palácio do Jaburu em 2023 — o maior valor registrado para esse tipo de despesa.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.seudinheiro.com/2023/politica/governo-gasta-r-268-milhoes-em-reformas-incluindo-tapete-de-r-114-mil-e-sofa-de-r-65-mil-para-lula-e-janja-lvit"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "Câmara"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 26,8 milhões",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/governo/2023-01-01-timeline-166-palacios-presidenciais-r-268-milhoes-em-reformas-e.md",
+      "id": 2236
     }
   ]
 }

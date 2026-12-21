@@ -1,9 +1,9 @@
 {
-  "total": 58,
+  "total": 60,
   "data_extração": "2026-12-21",
   "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 17 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +24 fichas, 0 atualizadas, 0 redirecionadas, 0 removidas.",
   "ano": 2019,
   "assuntos": [
     {
@@ -1333,6 +1333,38 @@
       "id": 465
     },
     {
+      "titulo": "Habeas Corpus para Miguel Iskin e Gustavo Estellita",
+      "data_evento": "2019-09-12",
+      "data_iso": "2019-09-12T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus para empresários Miguel Iskin e Gustavo Estellita.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://pt.wikipedia.org/wiki/Gilmar_Mendes",
+        "https://oimparcial.com.br/politica/2019/09/gilmar-mendes-manda-soltar-empresarios-envolvidos-na-lava-jato/",
+        "https://noticias.stf.jus.br/?p=45491",
+        "https://www.migalhas.com.br/quentes/320267/stf-mantem-decisao-que-libertou-empresario-acusado-de-fraudes-na-area-de-saude-do-rj",
+        "https://exame.com/brasil/mendes-suspende-prisao-preventiva-de-investigados-no-rio"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2019-01-01-habeas-corpus-para-miguel-iskin-e-gustavo-estellita.md",
+      "id": 2233
+    },
+    {
       "titulo": "Programa de entrevistas UOL e Folha",
       "data_evento": "2019-09-14",
       "data_iso": "2019-09-14T00:00:00Z",
@@ -1561,6 +1593,33 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\lawfare\\2019-10-21-em-21-de-outubro-de-2019.md",
       "id": 471
+    },
+    {
+      "titulo": "Habeas Corpus para Garotinho e Rosinha",
+      "data_evento": "2019-10-31",
+      "data_iso": "2019-10-31T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus levando à soltura de Garotinho e Rosinha.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://pt.wikipedia.org/wiki/Gilmar_Mendes",
+        "https://www.conjur.com.br/2019-out-31/gilmar-manda-soltar-ex-governadores-anthony-rosinha-garotinho/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2019-01-01-habeas-corpus-para-garotinho-e-rosinha.md",
+      "id": 2234
     },
     {
       "titulo": "Habeas Corpus para Mulher com 1g de Maconha",

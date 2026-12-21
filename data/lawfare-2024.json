@@ -1,9 +1,9 @@
 {
-  "total": 226,
+  "total": 231,
   "data_extração": "2026-12-21",
   "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 17 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +24 fichas, 0 atualizadas, 0 redirecionadas, 0 removidas.",
   "ano": 2024,
   "assuntos": [
     {
@@ -1613,6 +1613,36 @@
       "id": 922
     },
     {
+      "titulo": "Janja na ONU (Nova York): R$ 43,4 mil em passagens aéreas, e governo se recusa a detalhar os gastos",
+      "data_evento": "2024-03-09",
+      "data_iso": "2024-03-09T00:00:00.000Z",
+      "categoria": "governo",
+      "tags": [
+        "governo",
+        "Janja",
+        "ONU",
+        "Nova York",
+        "viagem",
+        "equipe informal",
+        "2024",
+        "extravagância"
+      ],
+      "descricao": "Rosângela da Silva participou da 68ª Sessão da Comissão sobre a Situação da Mulher (CSW) na ONU, Nova York, a convite do Ministério das Mulheres. Passagens aéreas oficialmente registradas: R$ 43.449,53.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://diariodonordeste.verdesmares.com.br/pontopoder/governo-lula-se-recusa-a-informar-sobre-gastos-de-janja-em-nova-york-1.3561069"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 43,4 mi",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/governo/2024-03-09-timeline-169-janja-na-onu-nova-york-r-43449-em-passagens-aereas.md",
+      "id": 2237
+    },
+    {
       "titulo": "Lula - Quando uma mulher tem uma profissão… não vai ficar 'preciso de R$ 5 para comprar um batom, R$ 10 para comprar uma calcinha'....",
       "data_evento": "2024-03-12",
       "data_iso": "2024-03-12T00:00:00Z",
@@ -2002,6 +2032,41 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\bancos\\2024-04-01-vorcaro-patrocinou-foruns-internacionais-nova-york-2022-paris-2023-londres-2024-frequentad.md",
       "id": 1958
+    },
+    {
+      "titulo": "Câmara dos Deputados: diárias disparam 78% em 2025 — reajuste de 60% aprovado por Lira em 2024",
+      "data_evento": "2024-04-01",
+      "data_iso": "2024-04-01T00:00:00.000Z",
+      "categoria": "governo",
+      "tags": [
+        "governo",
+        "Câmara",
+        "diárias",
+        "viagens",
+        "reajuste",
+        "Lira",
+        "Motta",
+        "2024",
+        "2025",
+        "extravagância"
+      ],
+      "descricao": "Os gastos da Câmara com diárias em viagens oficiais saltaram de R$ 2,1 milhões em 2024 para R$ 3,8 milhões em 2025 — alta de 78% sem justificativa inflacionária (IPCA do período: ~5%). O número de deputados que recorreram ao benefício passou de 153 para 202.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.gazetadopovo.com.br/republica/gastos-da-camara-com-viagens-disparam-78-liderados-por-motta/",
+        "https://diariodocomercio.com.br/politica/gasto-camara-com-viagens-aumenta-primeiro-ano-motta/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "Câmara"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 2,1 milhões",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/governo/2024-04-01-timeline-176-camara-dos-deputados-diarias-disparam-78-em-2025-r.md",
+      "id": 2238
     },
     {
       "titulo": "STF decide por 11 a 0 na ADI 6457 que o art. 142 não confere às Forças Armadas papel de poder moderador",
@@ -3752,6 +3817,40 @@
       "id": 2018
     },
     {
+      "titulo": "'Gilmarpalooza' 2024: viagens de autoridades ao Fórum de Lisboa custaram R$ 1,34 milhão aos cofres públicos",
+      "data_evento": "2024-07-01",
+      "data_iso": "2024-07-01T00:00:00.000Z",
+      "categoria": "governo",
+      "tags": [
+        "governo",
+        "Gilmarpalooza",
+        "Lisboa",
+        "IDP",
+        "gilmar-mendes",
+        "Barroso",
+        "Moraes",
+        "Centrão"
+      ],
+      "descricao": "O Fórum Jurídico de Lisboa, organizado pelo IDP (instituto fundado pelo ministro do STF Gilmar Mendes), realizado em Lisboa em julho de 2024 e julho de 2025 e em Buenos Aires em 2025, mobilizou recursos públicos do Legislativo superior a R$ 1 milhão.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.jornalopcao.com.br/ultimas-noticias/gilmarpalooza-em-lisboa-ja-custou-r-134-milhao-aos-cofres-publicos-616776/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF",
+        "Câmara",
+        "Senado"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 1,34 mi",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/governo/2024-07-01-timeline-175-gilmarpalooza-lisboa-buenos-aires-r-1-mi-em-recurs.md",
+      "id": 2239
+    },
+    {
       "titulo": "Dep. Zé Silva (Solidariedade-MG) apresenta o PL 2.780/2024, instituindo a Política Nacional de Minerais Críticos e Estratégicos",
       "data_evento": "2024-07-08",
       "data_iso": "2024-07-08T12:00:00.000Z",
@@ -3964,6 +4063,41 @@
         "id_1753",
         "id_1755"
       ]
+    },
+    {
+      "titulo": "Olimpíadas de Paris: governo gastou ao menos R$ 235 mil com a viagem de Janja e comitiva",
+      "data_evento": "2024-07-26",
+      "data_iso": "2024-07-26T00:00:00.000Z",
+      "categoria": "governo",
+      "tags": [
+        "governo",
+        "Janja",
+        "Paris",
+        "Olimpíadas",
+        "comitiva",
+        "FAB",
+        "2024",
+        "extravagância",
+        "viagem internacional"
+      ],
+      "descricao": "Viagem da comitiva presidencial às Olimpíadas de Paris (julho 2024) gerou despesa superior a R$ 4,5 milhões para comitiva de 220 pessoas, com uso de aeronave da FAB.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.gazetadopovo.com.br/republica/janja-em-paris-governo-gastou-ao-menos-r-235-mil-com-viagem/",
+        "https://www.band.com.br/bandnews-fm/noticias/bergamo-janja-olimpiadas-r-236-mil-governo-federal-202409230958"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "TCU",
+        "FAB"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 235 mi",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/governo/2024-07-26-timeline-170-olimpiadas-de-paris-r-235-mil-em-viagem-de-4-dias.md",
+      "id": 2240
     },
     {
       "titulo": "Operação Faroeste - Ramificações no Maranhão",
@@ -5628,6 +5762,39 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\governo\\2024-11-12-timeline-144-lei-150422024-brasil-sanciona-sistema-brasileiro-de-comercio-de-emissoes.md",
       "id": 2006
+    },
+    {
+      "titulo": "'Janjapalooza' — Festival Aliança Global: R$ 33,5 milhões de estatais (Petrobras + Itaipu) — TCU abre investigação",
+      "data_evento": "2024-11-14",
+      "data_iso": "2024-11-14T00:00:00.000Z",
+      "categoria": "governo",
+      "tags": [
+        "governo",
+        "Janjapalooza",
+        "Petrobras",
+        "Itaipu",
+        "estatais",
+        "festival",
+        "TCU",
+        "2024"
+      ],
+      "descricao": "O Festival Aliança Global Contra a Fome e a Pobreza, organizado pelo Ministério da Cultura com envolvimento central da primeira-dama Janja da Silva e realizado no Pier Mauá (RJ) como evento paralelo à Cúpula do G20 (14-16/nov/2024), recebeu R$ 33,5 milhões de patrocínio de estatais — principalmente Petrobras e Itaipu Binacional, com participação adicional de Banco do Brasil, BNDES, Caixa Econômica Federal e BID.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.brasilagro.com.br/conteudo/itaipu-e-petrobras-deram-r-335-milhoes-para-janjapalooza-e-g-20.html",
+        "https://gazetadopovo.com.br/republica/tcu-investigara-uso-de-recursos-publicos-no-janjapalooza/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "TCU"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 33,5 milhões",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/governo/2024-11-14-timeline-171-janjapalooza-festival-alianca-global-r-335-milhoes.md",
+      "id": 2241
     },
     {
       "titulo": "Governo gasta R$ 300 milhões para realização da Cúpula do G20 no Rio",

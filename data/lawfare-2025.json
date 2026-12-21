@@ -1,9 +1,9 @@
 {
-  "total": 422,
+  "total": 426,
   "data_extração": "2026-12-21",
   "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 17 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +24 fichas, 0 atualizadas, 0 redirecionadas, 0 removidas.",
   "ano": 2025,
   "assuntos": [
     {
@@ -4476,6 +4476,38 @@
       "id": 1980
     },
     {
+      "titulo": "Desfile Janja em Paris: R$ 344 mil pela Apex para evento com Brigitte Macron — Café de l'Homme, Torre Eiffel",
+      "data_evento": "2025-06-04",
+      "data_iso": "2025-06-04T00:00:00.000Z",
+      "categoria": "governo",
+      "tags": [
+        "governo",
+        "Janja",
+        "Paris",
+        "Apex",
+        "desfile",
+        "Brigitte Macron",
+        "2025",
+        "extravagância",
+        "viagem internacional"
+      ],
+      "descricao": "A Agência Brasileira de Promoção de Exportações e Investimentos (Apex-Brasil), vinculada ao Ministério de Desenvolvimento chefiado por Geraldo Alckmin, gastou R$ 344.462,40 no evento 'Brasil, Criativo por Natureza', organizado pela primeira-dama Janja da Silva em junho de 2025, em Paris.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.gazetadopovo.com.br/republica/desfile-de-janja-em-paris-344-mil-ao-governo-gastou/",
+        "https://www.revistaoeste.com/politica/evento-de-moda-com-janja-em-paris-custou-r-344-mil-aos-cofres-publicos/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 344 mi",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/governo/2025-06-01-timeline-172-desfile-janja-em-paris-r-344-mil-pela-apex-para-ev.md",
+      "id": 2242
+    },
+    {
       "titulo": "Liberação de Caminhão com 10 Toneladas de Maconha Mediante Pagamento de Propina",
       "data_evento": "2025-06-08",
       "data_iso": "2025-06-08T00:00:00Z",
@@ -6398,6 +6430,39 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\lawfare\\2025-07-16-censura-judicial-inicial-ao-documentario.md",
       "id": 1181
+    },
+    {
+      "titulo": "Cartão corporativo da Presidência: 99,55% dos R$ 55,5 milhões gastos de 2023 a abril de 2025 estão sob sigilo, aponta TCU",
+      "data_evento": "2025-07-16",
+      "data_iso": "2025-07-16T00:00:00.000Z",
+      "categoria": "governo",
+      "tags": [
+        "governo",
+        "cartão corporativo",
+        "CPGF",
+        "sigilo",
+        "TCU",
+        "transparencia",
+        "Presidência",
+        "2023",
+        "2024"
+      ],
+      "descricao": "Auditoria do TCU aprovada em 16/07/2025 revela que de R$ 55,5 milhões gastos pela Presidência da República com o Cartão de Pagamento do Governo Federal (CPGF) entre janeiro de 2023 e abril de 2025, R$ 55,2 milhões foram classificados como sigilosos — 99,55% do total, o maior percentual já registrado.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.gazetadopovo.com.br/republica/tcu-gastos-sigilosos-55-milhoes-cartao-corporativo-lula/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "TCU"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 55,5 milhões",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/governo/2023-01-01-timeline-167-cartao-corporativo-da-presidencia-99-dos-r-555-mil.md",
+      "id": 2243
     },
     {
       "titulo": "Brasil Paralelo pronuncia-se sobre censura",
@@ -8938,6 +9003,41 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\2025-08-03-ministro-ou-ator-politico.md",
       "id": 1231
+    },
+    {
+      "titulo": "TST compra 30 Lexus ES 300h a R$ 346,5 mil cada (R$ 10,39 mi) e contrata sala VIP no aeroporto por R$ 1,5 mi",
+      "data_evento": "2025-08-08",
+      "data_iso": "2025-08-08T00:00:00.000Z",
+      "categoria": "governo",
+      "tags": [
+        "governo",
+        "TST",
+        "Lexus",
+        "veículos",
+        "sala VIP",
+        "aeroporto",
+        "Barroso",
+        "escritório advocacia"
+      ],
+      "descricao": "O Tribunal Superior do Trabalho adquiriu 30 veículos Lexus ES 300H (sedã executivo de luxo, 211 cv, híbrido) para transporte dos 27 ministros em Brasília, a R$ 346,5 mil/unidade, totalizando R$ 10,39 milhões. O estudo técnico do próprio TST havia listado alternativas mais baratas: Honda Accord (R$ 332,4 mil), Toyota Camry (R$ 344,1 mil) e BYD Seal elétrico (R$ 310,7 mil) — o tribunal optou pelo mais caro.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.metropoles.com/colunas/andreza-matais/tst-compra-carro-de-r-3465-mil-para-cada-um-dos-39-ministros",
+        "https://www.infomoney.com.br/politica/tst-compra-27-sedas-de-luxo-lexus-para-ministros-cada-um-a-r-3465-mil/",
+        "https://www.gazetadopovo.com.br/republica/tst-compra-carros-hibridos-de-luxo-ministros/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF",
+        "TCU"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 346,5 mi",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/governo/2025-08-08-timeline-174-tst-30-lexus-es-300h-a-r-3465-mil-cada-r-1039-mi-s.md",
+      "id": 2244
     },
     {
       "titulo": "Escândalos Políticos",
@@ -15276,6 +15376,37 @@
       ],
       "lacuna_investigativa": "A CETC é conglomerado estatal de eletrônica de defesa da China. Termos de transferência de tecnologia, propriedade intelectual e controle de acesso ao centro não divulgados. Item 'fábrica de drones' do mapa de investimentos chineses na Paraíba NÃO foi confirmado por nenhuma fonte — tratar como não verificado.",
       "analise": "ev-inference: projeto de fronteira tecnológica com estatal ligada ao complexo de defesa chinês, conduzido diretamente por governador — repete o padrão 'soberania na conta do governador' em domínio sensível (computação quântica), paralelo à adesão federal à WAICO (id_1718)."
+    },
+    {
+      "titulo": "NYT publica que Brasil 'desafiou Trump e venceu' após sequência de concessões americanas",
+      "data_evento": "2025-11-24",
+      "data_iso": "2025-11-24T00:00:00.000Z",
+      "categoria": "crise-diplomatica",
+      "tags": [
+        "crise-diplomatica",
+        "relacoes-internacionais",
+        "diplomacia",
+        "trump",
+        "lula",
+        "soberania",
+        "donald-trump",
+        "relevancia-alta"
+      ],
+      "descricao": "\"The New York Times publica análise afirmando que o Brasil resistiu à pressão de Trump e saiu fortalecido da crise diplomática, com Lula mais forte do que entrou no conflito.\"",
+      "relevancia": "alta",
+      "impacto_diplomatico": "alto",
+      "tipo_escandalo": "diplomatico",
+      "fontes": [
+        "https://pt.wikipedia.org/wiki/Crise_diplom%C3%A1tica_entre_Brasil_e_Estados_Unidos_em_2025",
+        "https://www.conjur.com.br/2025-nov-24/o-brasil-desafiou-trump-e-venceu/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Global",
+      "valor_envolvido": "N/A",
+      "prioridade": 4,
+      "fonte_arquivo": "_posts/crise-diplomatica/2025-11-24-nyt-publica-que-brasil-desafiou-trump-e-venceu-apos-sequencia-de-con.md",
+      "id": 2245
     },
     {
       "titulo": "STF determina execução das penas do núcleo 1; generais Heleno e Paulo Sérgio são presos no Comando Militar do Planalto",

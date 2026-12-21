@@ -291,6 +291,11 @@ def main() -> int:
         if decisao and decisao["decisao"] == "pendente-fonte":
             return linha(url, "post", "evento-pendente-fonte", "aguardar-fonte", "",
                          **{**base, "nota": f"{decisao['motivo']} ({decisao['registro']})"})
+        if decisao and decisao["decisao"] == "descartada":
+            # No verifiable source was found: the legacy URL lands on its year.
+            ano = str(base.get("data") or "")[:4]
+            return linha(url, "post", "evento-descartado", "descartar", f"/timeline/{ano}/" if ano else "/",
+                         **{**base, "nota": f"sem fonte verificável: {decisao['motivo']} ({decisao['registro']})"})
         return linha(url, "post", "evento-sem-id", "importar", "",
                      **{**base, "nota": "post fora de _data/lawfare.json: precisa de id no timeline"})
 
