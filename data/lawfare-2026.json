@@ -3,7 +3,7 @@
   "data_extração": "2026-12-21",
   "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 3 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 14 atualizadas, 0 redirecionadas, 0 removidas.",
   "ano": 2026,
   "assuntos": [
     {
@@ -1831,7 +1831,7 @@
       "id": 1336
     },
     {
-      "titulo": "Gilmar Mendes anula quebra de sigilo da Maridt, empresa da família de Toffoli, aprovada pela CPI do Crime Organizado",
+      "titulo": "Gilmar Mendes usa mandado de segurança arquivado da CPI da Covid para anular quebra de sigilo da Maridt, empresa da família de Toffoli",
       "data_evento": "2026-02-27",
       "data_iso": "2026-02-27T00:00:00.000Z",
       "categoria": "stf",
@@ -1846,14 +1846,16 @@
         "gravidade-alta",
         "sigilo"
       ],
-      "descricao": "Em 27/02/2026, o ministro Gilmar Mendes anulou a quebra dos sigilos bancário, fiscal e telemático da Maridt Participações, empresa ligada a Dias Toffoli e seus irmãos, aprovada dois dias antes pela CPI do Crime Organizado, por entender que a comissão não demonstrou ligação com o objeto da investigação.",
+      "descricao": "Em 27/02/2026, Gilmar Mendes anulou a quebra de sigilo da Maridt, empresa ligada a Toffoli, aprovada pela CPI do Crime Organizado, a partir de petição num mandado de segurança arquivado da Brasil Paralelo contra a CPI da Pandemia, de que fora relator; críticos apontam contorno do juiz natural.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.youtube.com/watch?v=FVecYNRXAmM",
         "https://agenciabrasil.ebc.com.br/justica/noticia/2026-02/gilmar-anula-decisao-que-quebrou-sigilo-de-empresa-ligada-toffoli",
-        "https://www.infomoney.com.br/politica/gilmar-mendes-anula-quebra-de-sigilo-de-empresa-de-toffoli/"
+        "https://www.infomoney.com.br/politica/gilmar-mendes-anula-quebra-de-sigilo-de-empresa-de-toffoli/",
+        "https://oantagonista.com.br/brasil/por-que-relator-de-cpi-pediu-o-indiciamento-de-gilmar/",
+        "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=472360&ori=1"
       ],
       "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
@@ -4459,7 +4461,8 @@
       "fontes": [
         "https://www.youtube.com/watch?v=FVecYNRXAmM",
         "https://www12.senado.leg.br/noticias/materias/2026/04/14/cpi-alessandro-vieira-pede-indiciamento-de-ministros-do-stf-e-do-pgr",
-        "https://www.congressoemfoco.com.br/noticia/118073/cpi-do-crime-organizado-relator-pede-indiciamento-de-ministros-do-stf"
+        "https://www.congressoemfoco.com.br/noticia/118073/cpi-do-crime-organizado-relator-pede-indiciamento-de-ministros-do-stf",
+        "https://oantagonista.com.br/brasil/por-que-relator-de-cpi-pediu-o-indiciamento-de-gilmar/"
       ],
       "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
@@ -4497,7 +4500,9 @@
       "fontes": [
         "https://www.youtube.com/watch?v=FVecYNRXAmM",
         "https://jornaldebrasilia.com.br/noticias/politica-e-poder/toffoli-diz-que-relatorio-de-cpi-contra-ministros-do-stf-e-abuso-de-poder-e-pode-levar-a-inelegibilidade/",
-        "https://www.cnnbrasil.com.br/politica/toffoli-critica-relatorio-de-cpi-e-fala-em-cassar-quem-ataca-instituicoes/"
+        "https://www.cnnbrasil.com.br/politica/toffoli-critica-relatorio-de-cpi-e-fala-em-cassar-quem-ataca-instituicoes/",
+        "https://agenciabrasil.ebc.com.br/justica/noticia/2026-04/toffoli-diz-que-relatorio-da-cpi-e-aventureiro-e-para-obter-votos",
+        "https://noticias.stf.jus.br/?p=161933"
       ],
       "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
@@ -4531,7 +4536,10 @@
       "fontes": [
         "https://www.youtube.com/watch?v=FVecYNRXAmM",
         "https://www.cartacapital.com.br/cartaexpressa/gilmar-diz-que-alessandro-vieira-se-esqueceu-de-seus-colegas-milicianos-em-relatorio-da-cpi/",
-        "https://www.metropoles.com/colunas/manoela-alcantara/gilmar-relatorio-cpi"
+        "https://www.metropoles.com/colunas/manoela-alcantara/gilmar-relatorio-cpi",
+        "https://www.congressoemfoco.com.br/noticia/118106/gilmar-diz-ver-que-de-lavajatismo-em-cpi-e-chama-janot-de-alcoolatra",
+        "https://sbtnews.sbt.com.br/noticia/justica/gilmar-quer-limite-as-cp-is-e-toffoli-fala-em-inelegibilidade-de-congressistas-por-abuso-de-poder",
+        "https://noticias.stf.jus.br/?p=161933"
       ],
       "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
@@ -6823,7 +6831,8 @@
       "tipo_escandalo": "N/A",
       "fontes": [
         "https://www.correiobraziliense.com.br/economia/2026/05/7414532-master-escreveu-emenda-de-ciro-para-ampliar-cobertura-do-fgc-aponta-pf.html",
-        "https://www.gazetadopovo.com.br/republica/proposta-de-ciro-que-multiplicaria-lucros-do-master-foi-redigida-pela-assessoria-do-banco/"
+        "https://www.gazetadopovo.com.br/republica/proposta-de-ciro-que-multiplicaria-lucros-do-master-foi-redigida-pela-assessoria-do-banco/",
+        "https://www.metropoles.com/brasil/vorcaro-sobre-pec-relatada-por-ciro-saiu-exatamente-como-mandei"
       ],
       "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [

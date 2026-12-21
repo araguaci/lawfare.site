@@ -3,7 +3,7 @@
   "data_extração": "2026-12-21",
   "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 3 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 14 atualizadas, 0 redirecionadas, 0 removidas.",
   "ano": 2019,
   "assuntos": [
     {
@@ -1348,7 +1348,6 @@
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://pt.wikipedia.org/wiki/Gilmar_Mendes",
         "https://oimparcial.com.br/politica/2019/09/gilmar-mendes-manda-soltar-empresarios-envolvidos-na-lava-jato/",
         "https://noticias.stf.jus.br/?p=45491",
         "https://www.migalhas.com.br/quentes/320267/stf-mantem-decisao-que-libertou-empresario-acusado-de-fraudes-na-area-de-saude-do-rj",
@@ -1610,7 +1609,6 @@
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://pt.wikipedia.org/wiki/Gilmar_Mendes",
         "https://www.conjur.com.br/2019-out-31/gilmar-manda-soltar-ex-governadores-anthony-rosinha-garotinho/"
       ],
       "pessoas_envolvidas": [],
