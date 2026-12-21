@@ -3,7 +3,7 @@
   "data_extração": "2026-12-21",
   "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 16 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 3 atualizadas, 0 redirecionadas, 0 removidas.",
   "ano": 2025,
   "assuntos": [
     {
@@ -9015,9 +9015,7 @@
         "Lexus",
         "veículos",
         "sala VIP",
-        "aeroporto",
-        "Barroso",
-        "escritório advocacia"
+        "aeroporto"
       ],
       "descricao": "O Tribunal Superior do Trabalho adquiriu 30 veículos Lexus ES 300H (sedã executivo de luxo, 211 cv, híbrido) para transporte dos 27 ministros em Brasília, a R$ 346,5 mil/unidade, totalizando R$ 10,39 milhões. O estudo técnico do próprio TST havia listado alternativas mais baratas: Honda Accord (R$ 332,4 mil), Toyota Camry (R$ 344,1 mil) e BYD Seal elétrico (R$ 310,7 mil) — o tribunal optou pelo mais caro.",
       "relevancia": "media",
@@ -9030,7 +9028,6 @@
       ],
       "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
-        "STF",
         "TCU"
       ],
       "pais": "Brasil",
