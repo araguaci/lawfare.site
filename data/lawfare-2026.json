@@ -1,9 +1,9 @@
 {
-  "total": 361,
-  "data_extração": "2026-12-16",
-  "periodo": "1979-07-01 a 2026-12-12",
+  "total": 381,
+  "data_extração": "2026-12-21",
+  "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-16: +0 fichas, 0 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 17 atualizadas, 0 redirecionadas, 0 removidas.",
   "ano": 2026,
   "assuntos": [
     {
@@ -136,6 +136,35 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\dragao-onca\\2026-01-01-id1684-sigma-lithium-nomeia-katia-abreu-ex-senadora-ex-ministra-da-agricultura-para-con.md",
       "id": 1684
+    },
+    {
+      "titulo": "R$ 793 milhões em CDBs do Master sem titular identificado",
+      "data_evento": "2026-01-01",
+      "data_iso": "2026-01-01T00:00:00.000Z",
+      "categoria": "stf",
+      "tags": [
+        "stf",
+        "CDBs sem titular",
+        "remuneração disfarçada",
+        "captura judicial",
+        "captura legislativa"
+      ],
+      "descricao": "Investigadores do BC, Coaf, PF e MPF identificam quase R$ 800 milhões em CDBs do Banco Master liquidado cujos titulares não reclamaram os valores. A hipótese investigativa é que os CDBs funcionavam co...",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://revistaliberta.com.br/digital/cdbs-banco-master-793-milhoes-sem-dono/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "PF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 793 milhões",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/stf/2026-01-01-r-793-milhoes-em-cdbs-do-master-sem-titular-identificado.md",
+      "id": 2214
     },
     {
       "titulo": "Forças americanas capturam Nicolás Maduro em Caracas na Operação Absolute Resolve e o levam a Nova York",
@@ -542,6 +571,36 @@
       "id": 1994
     },
     {
+      "titulo": "Emendas Pix: Lula libera volume recorde de emendas parlamentares opacas consolidando 'máquina de reeleição'",
+      "data_evento": "2026-01-21",
+      "data_iso": "2026-01-21T00:00:00.000Z",
+      "categoria": "escandalos",
+      "tags": [
+        "escandalos",
+        "corrupcao",
+        "gastos-publicos",
+        "verba-publica",
+        "lula",
+        "relevancia-alta"
+      ],
+      "descricao": "\"Análise aponta que Lula tornou-se o presidente que mais liberou emendas parlamentares da história, com mecanismos opacos que impedem fiscalização, consolidando máquina eleitoral para 2026.\"",
+      "relevancia": "alta",
+      "impacto_diplomatico": "medio",
+      "tipo_escandalo": "corrupcao",
+      "fontes": [
+        "https://www.congressoemfoco.com.br/artigo/115703/emendas-pix-a-propina-de-2026-e-a-institucionalizacao-da-corrupcao"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "TCU"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "bilhões (não divulgado)",
+      "prioridade": 4,
+      "fonte_arquivo": "_posts/escandalos/2026-01-21-emendas-pix.md",
+      "id": 2215
+    },
+    {
       "titulo": "Operação Barco de Papel: PF cumpre mandados contra os três ex-dirigentes do Rioprevidência; dinheiro é jogado de janela em apartamento ligado a Antunes",
       "data_evento": "2026-01-23",
       "data_iso": "2026-01-23T12:00:00.000Z",
@@ -576,6 +635,35 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\operacoes\\2026-01-23-operacao-barco-de-papel-pf-cumpre-mandados-contra-os-tres-ex-dirigentes-do-rioprevidencia-.md",
       "id": 1967
+    },
+    {
+      "titulo": "Gastos do governo Lula com viagens batem recorde histórico pelo 3º ano consecutivo: R$ 2,44 bilhões em 2025",
+      "data_evento": "2026-01-24",
+      "data_iso": "2026-01-24T00:00:00.000Z",
+      "categoria": "extravagancia",
+      "tags": [
+        "extravagancia",
+        "gastos-publicos",
+        "verba-publica",
+        "escandalos",
+        "lula",
+        "relevancia-alta"
+      ],
+      "descricao": "\"Portal da Transparência revela que gastos com viagens do governo federal atingiram R$ 2,44 bilhões em 2025, 3º recorde consecutivo, superando os 6 anos anteriores somados (2017-2022).\"",
+      "relevancia": "alta",
+      "impacto_diplomatico": "baixo",
+      "tipo_escandalo": "gastos",
+      "fontes": [
+        "https://www.metropoles.com/brasil/gastos-com-viagens-a-servico-somam-r-7-bilhoes-no-governo-lula",
+        "https://www.blogdobgpb.com.br/2026/03/31/gastos-disparam-e-governo-lula-torra-r-107-milhoes-em-viagens-em-apenas-18-dias/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 2,44 bilhões (2025) / R$ 7 bilhões (total governo Lula 3)",
+      "prioridade": 4,
+      "fonte_arquivo": "_posts/extravagancia/2026-01-24-gastos-do-governo-lula-com-viagens-batem-recorde-historico-pelo-3o-ano-consecutivo.md",
+      "id": 2216
     },
     {
       "titulo": "Reportagem documenta pareceres sem ressalvas de quatro auditorias globais sobre balanços fraudulentos do ecossistema Master/Reag",
@@ -1424,6 +1512,37 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\escandalos\\2026-02-19-timeline-142-transparencia-internacional-57-das-empresas-brasileiras-sem-controles-es.md",
       "id": 2004
+    },
+    {
+      "titulo": "Governo Lula acumula R$ 1,437 bilhão em cartão corporativo com 99% das despesas em sigilo",
+      "data_evento": "2026-02-22",
+      "data_iso": "2026-02-22T00:00:00.000Z",
+      "categoria": "extravagancia",
+      "tags": [
+        "extravagancia",
+        "gastos-publicos",
+        "verba-publica",
+        "escandalos",
+        "lula",
+        "relevancia-alta",
+        "sigilo"
+      ],
+      "descricao": "\"TCU aponta que mais de 99% das despesas do cartão corporativo do governo Lula são sigilosas. Total acumulado: R$ 1,437 bilhão desde 2023, com pagamentos a iFood e materiais de construção.\"",
+      "relevancia": "alta",
+      "impacto_diplomatico": "baixo",
+      "tipo_escandalo": "gastos",
+      "fontes": [
+        "https://bpmoney.com.br/politica/governo-lula-gasta-r-423-bi-em-cartao-corporativo/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "TCU"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 1,437 bilhão",
+      "prioridade": 4,
+      "fonte_arquivo": "_posts/extravagancia/2026-02-22-governo-lula-acumula-r-1.md",
+      "id": 2217
     },
     {
       "titulo": "Renegociação da PPP Ponte Salvador-Itaparica: valor sobe para R$10,6 bi, TIR do consórcio chinês é reduzida, Jerônimo cita reuniões diretas com Xi Jinping",
@@ -2287,6 +2406,38 @@
       "id": 1915
     },
     {
+      "titulo": "Operação Compliance Zero — 3ª fase: servidores do BC presos por corrupção interna",
+      "data_evento": "2026-03-04",
+      "data_iso": "2026-03-04T00:00:00.000Z",
+      "categoria": "bancos",
+      "tags": [
+        "bancos",
+        "corrupção BC",
+        "regulador capturado",
+        "consultor informal",
+        "vazamento sigiloso",
+        "supervisão bancária"
+      ],
+      "descricao": "A PF cumpre 7 mandados de prisão e 25 de busca e apreensão. Paulo Sérgio Neves de Souza (ex-diretor de Fiscalização do BC, 2017–2023) e Belline Santana (ex-chefe do Departamento de Supervisão Bancária...",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.correiobraziliense.com.br/economia/2026/03/7369594-escandalo-do-banco-master-gera-tensao-entre-servidores-do-banco-central.html",
+        "https://www.brasil247.com/economia/banco-central-avalia-reforcar-supervisao-apos-escandalo-no-banco-master"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF",
+        "PF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/bancos/2026-03-04-operacao-compliance-zero-3-fase-servidores-do-bc-presos-por-corrupcao-interna.md",
+      "id": 2218
+    },
+    {
       "titulo": "Gilmar Mendes suspende quebra de sigilo de empresa da família Toffoli requisitada por CPI do Crime Organizado",
       "data_evento": "2026-03-05",
       "data_iso": "2026-03-05T12:00:00Z",
@@ -2567,6 +2718,36 @@
       "id": 1588
     },
     {
+      "titulo": "CGU instala inquérito preliminar contra servidores do BC após sindicância interna",
+      "data_evento": "2026-03-10",
+      "data_iso": "2026-03-10T00:00:00.000Z",
+      "categoria": "stf",
+      "tags": [
+        "stf",
+        "CGU",
+        "PAD",
+        "PAR",
+        "banco central",
+        "corrupção estrutural"
+      ],
+      "descricao": "O BC finaliza sindicância interna e envia material à CGU em 10/mar/2026. A CGU abre 'inquérito preliminar' para verificar admissibilidade. Prazo para conclusão: 180 dias. Se confirmados indícios, pode...",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.brasilemfolhas.com.br/2026/03/cgu-investiga-servidores-banco-central-caso-master/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "Banco Central"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/stf/2026-03-10-cgu-instala-inquerito-preliminar-contra-servidores-do-bc-apos-sindicancia-interna.md",
+      "id": 2219
+    },
+    {
       "titulo": "Governo da Bahia e Petrobras assinam contrato de uso do estaleiro de Maragogipe pelo consórcio chinês da Ponte Salvador-Itaparica",
       "data_evento": "2026-03-11",
       "data_iso": "2026-03-11T12:00:00.000Z",
@@ -2610,6 +2791,123 @@
       ]
     },
     {
+      "titulo": "Brasil rejeita pedido formal dos EUA para designar PCC e CV como terroristas — reunião em Brasília",
+      "data_evento": "2026-03-11",
+      "data_iso": "2026-03-11T00:00:00.000Z",
+      "categoria": "crise-diplomatica",
+      "tags": [
+        "crise-diplomatica",
+        "pcc",
+        "soberania",
+        "crime-organizado",
+        "faccoes-criminosas",
+        "lawfare"
+      ],
+      "descricao": "David Gamble (State Dept.) apresentou pedido formal de designação a 8 autoridades brasileiras em Brasília. Secretário Sarrubo rejeitou: 'não temos organizações terroristas aqui'. Ponto de inflexão: EUA passam a operar unilateralmente.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.yahoo.com/news/brazil-rejects-us-request-classify-212732152.html",
+        "https://www.riotimesonline.com/brazil-scrambles-to-block-u-s-terror-label-for-its-gangs/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/crise-diplomatica/2026-03-11-brasil-rejeita-pedido-formal-dos-eua-para-designar-pcc-e-cv-como-terroristas.md",
+      "id": 2220
+    },
+    {
+      "titulo": "Chanceler Mauro Vieira telefona a Rubio pedindo adiamento da designação terrorista até encontro Lula-Trump",
+      "data_evento": "2026-03-11",
+      "data_iso": "2026-03-11T00:00:00.000Z",
+      "categoria": "crise-diplomatica",
+      "tags": [
+        "crise-diplomatica",
+        "pcc",
+        "soberania",
+        "lawfare"
+      ],
+      "descricao": "MRE pediu que a designação de PCC e CV fosse adiada até encontro presidencial. Rubio não acatou. O pedido de adiamento documenta que o governo brasileiro reconhecia a inevitabilidade da decisão americana.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://en.sociedademilitar.com.br/2026/03/militares-temem-violacao-soberania-brasileira-eua-pcc-cv-terroristas-wvt.html"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/crise-diplomatica/2026-03-11-chanceler-mauro-vieira-telefona-a-rubio-pedindo-adiamento-da-designacao-terrorista.md",
+      "id": 2221
+    },
+    {
+      "titulo": "CPI do Banco Master: quebra de sigilos e investigação de aeronave Embraer Legacy 650",
+      "data_evento": "2026-03-11",
+      "data_iso": "2026-03-11T00:00:00.000Z",
+      "categoria": "lawfare",
+      "tags": [
+        "lawfare",
+        "CPI",
+        "aeronave",
+        "diário de bordo",
+        "PCC",
+        "conexões criminosas",
+        "sigilo"
+      ],
+      "descricao": "A CPI aprova requerimentos para obter lista de passageiros e registros de propriedade de aeronave Embraer Legacy 650, suspeita de uso por Vorcaro e sócios para deslocamentos estratégicos. Os diários d...",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.gazetadopovo.com.br/republica/quem-sao-os-novos-alvos-da-cpi-que-investiga-fraudes-no-banco-master/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/lawfare/2026-03-11-cpi-do-banco-master-quebra-de-sigilos-e-investigacao-de-aeronave-embraer-legacy-650.md",
+      "id": 2222
+    },
+    {
+      "titulo": "EUA abrem 2ª investigação Seção 301 contra Brasil por uso de trabalho forçado em exportações",
+      "data_evento": "2026-03-12",
+      "data_iso": "2026-03-12T00:00:00.000Z",
+      "categoria": "crise-diplomatica",
+      "tags": [
+        "crise-diplomatica",
+        "secao301",
+        "relacoes-internacionais",
+        "sancoes",
+        "diplomacia",
+        "trump",
+        "soberania",
+        "jamieson-greer",
+        "lula",
+        "relevancia-alta"
+      ],
+      "descricao": "\"USTR inclui Brasil em lista de 60 países investigados por trabalho forçado em exportações, segunda investigação da Seção 301 contra o Brasil em menos de um ano. Audiências marcadas para 28/04/2026.\"",
+      "relevancia": "alta",
+      "impacto_diplomatico": "alto",
+      "tipo_escandalo": "diplomatico",
+      "fontes": [
+        "https://francesnews.com.br/post/2026/03/26/17611-brasil-entra-na-mira-dos-eua-pais-e-investigado-por-suposta-pratica-de-trabalho-forcado-em-nova-rodada-da-secao-301",
+        "https://jornaldebrasilia.com.br/noticias/mundo/eua-incluem-brasil-em-lista-de-paises-investigados-por-uso-de-trabalho-forcado/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts/crise-diplomatica/2026-03-12-eua-abrem-2a-investigacao-secao-301-contra-brasil-por-uso-de-trabalho.md",
+      "id": 2223
+    },
+    {
       "titulo": "Brasil revoga visto de assessor de Trump Darren Beattie por falsidade de informações",
       "data_evento": "2026-03-13",
       "data_iso": "2026-03-13T12:00:00Z",
@@ -2650,6 +2948,37 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\crise-diplomatica\\2026-03-13-brasil-revoga-visto-de-assessor-de-trump-darren-beattie-por-falsidade-de-informacoes.md",
       "id": 1515
+    },
+    {
+      "titulo": "Audiência de instrução realizada sem intimação regular do réu — testemunhos colhidos sem contraditório",
+      "data_evento": "2026-03-17",
+      "data_iso": "2026-03-17T00:00:00.000Z",
+      "categoria": "vazatoga",
+      "tags": [
+        "vazatoga",
+        "stf",
+        "alexandre-de-moraes"
+      ],
+      "descricao": "Audiência de instrução na AP 2720/DF é realizada por videoconferência sem a presença de Tagliaferro ou de seus advogados. Apenas a Defensoria Pública da União comparece — convocada de última hora. Cin...",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.ainvestigacao.com/p/moraes-e-forcado-a-anular-audiencia",
+        "https://www.gazetadopovo.com.br/republica/moraes-destitui-advogados-de-tagliaferro-e-nomeia-defensor-publico/"
+      ],
+      "pessoas_envolvidas": [
+        "Alexandre de Moraes",
+        "Claudionor Barros Leitão (DPU)"
+      ],
+      "instituicoes_envolvidas": [
+        "PGR"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/vazatoga/2026-03-17-audiencia-de-instrucao-realizada-sem-intimacao-regular-do-reu-testemunhos-colhidos-sem-contraditorio.md",
+      "id": 2224
     },
     {
       "titulo": "CNJ abre Pedido de Providências sobre o desembargador Marco Antônio Cogan (TJSP), chamado pelo tenente-coronel Geraldo Neto ao apartamento onde a soldado Gisele Alves Santana morreu",
@@ -3056,6 +3385,64 @@
       "id": 1935
     },
     {
+      "titulo": "Governo dispara R$ 233 milhões em viagens em apenas 85 dias de 2026",
+      "data_evento": "2026-03-27",
+      "data_iso": "2026-03-27T00:00:00.000Z",
+      "categoria": "extravagancia",
+      "tags": [
+        "extravagancia",
+        "gastos-publicos",
+        "verba-publica",
+        "lula",
+        "relevancia-media"
+      ],
+      "descricao": "\"Em 85 dias de 2026, governo Lula já gasta R$ 233,1 mi em viagens — valor que dobrou entre 9 e 27 de março. Ministério da Justiça lidera com R$ 61,7 mi.\"",
+      "relevancia": "media",
+      "impacto_diplomatico": "baixo",
+      "tipo_escandalo": "gastos",
+      "fontes": [
+        "https://www.blogdobgpb.com.br/2026/03/31/gastos-disparam-e-governo-lula-torra-r-107-milhoes-em-viagens-em-apenas-18-dias/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 233,1 milhões",
+      "prioridade": 5,
+      "fonte_arquivo": "_posts/extravagancia/2026-03-27-governo-dispara-r-233-milhoes-em-viagens-em-apenas-85-dias-de-2026.md",
+      "id": 2225
+    },
+    {
+      "titulo": "Moraes reconhece nulidade absoluta da audiência — anula todos os depoimentos colhidos",
+      "data_evento": "2026-03-27",
+      "data_iso": "2026-03-27T00:00:00.000Z",
+      "categoria": "vazatoga",
+      "tags": [
+        "vazatoga",
+        "stf",
+        "alexandre-de-moraes"
+      ],
+      "descricao": "Alexandre de Moraes declara nulidade absoluta da audiência de instrução de 17 de março, reconhecendo cerceamento de defesa. Todos os depoimentos são invalidados. A decisão de anulação, porém, traz em ...",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.ainvestigacao.com/p/moraes-e-forcado-a-anular-audiencia",
+        "https://jornalbrasilonline.com.br/moraes-sofre-derrota-e-e-obrigado-a-anular-seu-proprio-ato-em-caso-envolvendo-um-de-seus-maiores-algozes/"
+      ],
+      "pessoas_envolvidas": [
+        "Alexandre de Moraes",
+        "Paulo Faria / Filipe de Oliveira"
+      ],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/vazatoga/2026-03-27-moraes-reconhece-nulidade-absoluta-da-audiencia-anula-todos-os-depoimentos-colhidos.md",
+      "id": 2226
+    },
+    {
       "titulo": "Circula anúncio de 'complexo sino-brasileiro' de R$ 8 bi em Suape para hidrogênio verde e e-metanol, sem empresa chinesa identificada",
       "data_evento": "2026-03-29",
       "data_iso": "2026-03-29T12:00:00.000Z",
@@ -3288,6 +3675,37 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\bancos\\2026-03-30-aena-controlada-pelo-estado-espanhol-51-via-enaire-vence-venda-assistida-de-100-da-concess.md",
       "id": 1981
+    },
+    {
+      "titulo": "Estatais federais registram rombo recorde de R$ 4,16 bilhões no pior 1º bimestre da história",
+      "data_evento": "2026-03-31",
+      "data_iso": "2026-03-31T00:00:00.000Z",
+      "categoria": "escandalos",
+      "tags": [
+        "escandalos",
+        "gastos-publicos",
+        "verba-publica",
+        "corrupcao",
+        "extravagancia",
+        "lula",
+        "relevancia-alta"
+      ],
+      "descricao": "\"Banco Central revela déficit recorde de R$ 4,16 bilhões nas estatais federais no 1º bimestre de 2026, pior resultado da série histórica iniciada em 2002.\"",
+      "relevancia": "alta",
+      "impacto_diplomatico": "medio",
+      "tipo_escandalo": "gastos",
+      "fontes": [
+        "https://www.blogdobgpb.com.br/2026/03/31/estatais-federais-tem-rombo-recorde-de-r-41-bilhoes-no-pior-1o-bimestre-da-historia/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "Banco Central"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 4,16 bilhões",
+      "prioridade": 3,
+      "fonte_arquivo": "_posts/escandalos/2026-03-31-estatais-federais-registram-rombo-recorde-de-r-4.md",
+      "id": 2227
     },
     {
       "titulo": "Investigação Seção 301 (original) avança para fase final: delegação brasileira convocada a Washington",
@@ -5898,6 +6316,84 @@
       "id": 1817
     },
     {
+      "titulo": "Conselho de Ética da Câmara vota pela suspensão de 60 dias dos mandatos de Van Hattem, Pollon e Zé Trovão",
+      "data_evento": "2026-05-05",
+      "data_iso": "2026-05-05T00:00:00.000Z",
+      "categoria": "lawfare",
+      "tags": [
+        "lawfare",
+        "van-hattem",
+        "pollon",
+        "ze-trovao",
+        "conselho-de-etica",
+        "suspensao-mandato",
+        "duplo-padrão",
+        "oposição",
+        "decoro-parlamentar",
+        "moses-rodrigues",
+        "repressão-seletiva"
+      ],
+      "descricao": "O Conselho de Ética e Decoro Parlamentar da Câmara dos Deputados aprovou a suspensão de 60 dias dos mandatos dos deputados Marcel Van Hattem, Marcos Pollon e Zé Trovão pela ocupação da Mesa Diretora em agosto de 2025.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.cnnbrasil.com.br/politica/conselho-de-etica-suspende-deputados/",
+        "https://istoe.com.br/conselho-de-etica-aprova-suspensao-de-tres-deputados-por-ocupacao-da-mesa",
+        "https://jornalrazao.com/politica/ze-trovao-chora-conselho-etica-mandato-suspenso-60-dias",
+        "https://ocp.news/politica/sessao-que-suspendeu-ze-trovao-van-hatten-e-pollon-teve-presidencia-de-schiochet",
+        "https://correiodoestado.com.br/politica/eduardo-bolsonaro-sai-em-defesa-de-pollon-e-diz-que-afastamento-e/466111/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "Câmara"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/lawfare/2026-05-05-timeline-1482-conselho-de-etica-da-camara-vota-pela-suspensao.md",
+      "id": 2228
+    },
+    {
+      "titulo": "Duplo padrão — ocupações do plenário da Câmara: oposição punida em 2026; esquerda impune em 2016",
+      "data_evento": "2026-05-05",
+      "data_iso": "2026-05-05T00:00:00.000Z",
+      "categoria": "lawfare",
+      "tags": [
+        "lawfare",
+        "duplo-padrao",
+        "van-hattem",
+        "pollon",
+        "ze-trovao",
+        "ocupacao-camara",
+        "2016",
+        "2025",
+        "impeachment-dilma",
+        "assimetria-institucional",
+        "seletividade-punitiva"
+      ],
+      "descricao": "Registro analítico de duplo padrão institucional na aplicação do decoro parlamentar por ocupação do plenário da Câmara dos Deputados em contextos históricos comparáveis.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.cnnbrasil.com.br/politica/conselho-de-etica-suspende-deputados/",
+        "https://istoe.com.br/conselho-de-etica-aprova-suspensao-de-tres-deputados-por-ocupacao-da-mesa",
+        "https://www.poder360.com.br/brasil/como-vota-deputado-relembre-sessao-de-abertura-do-impeachment-de-dilma/",
+        "https://agenciabrasil.ebc.com.br/politica/noticia/2016-04/psol-referindo-se-cunha-processo-de-impeachment-comandado-por-reu-e"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF",
+        "Câmara"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/lawfare/2026-05-05-timeline-1483-duplo-padrao-ocupacoes-do-plenario.md",
+      "id": 2229
+    },
+    {
       "titulo": "Congressistas dos EUA alertam Rubio sobre designação de FTOs como interferência eleitoral no Brasil",
       "data_evento": "2026-05-06",
       "data_iso": "2026-05-06T12:00:00Z",
@@ -7168,6 +7664,36 @@
       "analise": "ev-inference: simetria — no Piauí, o hidrogênio verde (a maior aposta do estado) é europeu e japonês; o capital chinês ocupa geração e armazenamento. O estado diversifica parceiros por setor, como Goiás em minério (id_1741–1745)."
     },
     {
+      "titulo": "Departamento de Estado designa PCC e CV como SDGT com efeito imediato e inicia FTO com vigência 05/06/2026",
+      "data_evento": "2026-05-28",
+      "data_iso": "2026-05-28T00:00:00.000Z",
+      "categoria": "crise-diplomatica",
+      "tags": [
+        "crise-diplomatica",
+        "pcc",
+        "soberania",
+        "crime-organizado",
+        "faccoes-criminosas",
+        "lawfare"
+      ],
+      "descricao": "Marco Rubio publicou designação formal de PCC e CV como SDGTs (Seção 219 INA + EO 13224). Efeitos imediatos: congelamento de ativos, criminalização de suporte material, inadmissibilidade de membros. Bloqueio brasileiro não funcionou.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.state.gov/releases/office-of-the-spokesperson/2026/05/terrorist-designation-of-comando-vermelho-and-primeiro-comando-da-capital/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/crise-diplomatica/2026-05-28-departamento-de-estado-designa-pcc-e-cv-como-sdgt-com-efeito-imediato.md",
+      "id": 2230
+    },
+    {
       "titulo": "Ministro Luiz Fux (STF) nega pedido da Mesa Diretora da Alerj para que Douglas Ruas assuma interinamente o governo do Rio de Janeiro",
       "data_evento": "2026-05-29",
       "data_iso": "2026-05-29T12:00:00.000Z",
@@ -7472,6 +7998,37 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\justica\\2026-06-03-corregedor-nacional-mauro-campbell-arquiva-sumariamente-a-apuracao-sobre-o-desembargador-f.md",
       "id": 2110
+    },
+    {
+      "titulo": "FTO entra em vigor — publicação no Federal Register criminaliza suporte material a PCC e CV",
+      "data_evento": "2026-06-05",
+      "data_iso": "2026-06-05T00:00:00.000Z",
+      "categoria": "crise-diplomatica",
+      "tags": [
+        "crise-diplomatica",
+        "pcc",
+        "crime-organizado",
+        "sancoes",
+        "faccoes-criminosas",
+        "bancos",
+        "lavagem-de-dinheiro"
+      ],
+      "descricao": "A partir de 05/06/2026, fornecer qualquer suporte material a PCC ou CV é crime federal nos EUA. Inclui serviços financeiros via bancos correspondentes, fintechs com exposição ao dólar e serviços jurídicos.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.state.gov/releases/office-of-the-spokesperson/2026/05/terrorist-designation-of-comando-vermelho-and-primeiro-comando-da-capital/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "Banco Central"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/crise-diplomatica/2026-06-05-fto-entra-em-vigor-publicacao-no-federal-register-criminaliza-suporte-material-a-pcc-e-cv.md",
+      "id": 2231
     },
     {
       "titulo": "Operação Infiltrados — MPSP/GAECO prende chefe da DISE Campinas e ex-estagiário do MP por suspeita de colaboração com o PCC",
@@ -14145,6 +14702,104 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\penduricalhos\\2026-12-12-depois-da-decisao-do-stf-gasto-com-a-gratificacao-de-juizes-por-varas-acumuladas-triplica-.md",
       "id": 2176
+    },
+    {
+      "titulo": "STF valida a Lei da Dosimetria e devolve a Moraes, caso a caso, o recálculo das penas do 8/1 e da trama golpista",
+      "data_evento": "2026-12-15",
+      "data_iso": "2026-12-15T12:00:00.000Z",
+      "categoria": "stf",
+      "tags": [
+        "stf",
+        "sem-padrao",
+        "D08",
+        "G0"
+      ],
+      "descricao": "O plenário virtual do STF encerrou em 15/12/2026 o julgamento das ADIs 7966, 7967, 7968 e 7969 e manteve válida a Lei 15.402/2026 (Lei da Dosimetria). As ações eram da ABI, da Federação PSOL-Rede, do PDT e da Federação Brasil da Esperança (PT, PCdoB e PV). A sessão começou em 04/12, e a maioria se formou no dia 06. Oito ministros ficaram com o relator, Alexandre de Moraes, contando o próprio relator; Flávio Dino votou com ressalvas. Edson Fachin votou por derrubar, por vício formal, o trecho sobre progressão de regime. Luiz Fux também consta como divergente, mas reconheceu a constitucionalidade de toda a lei e propôs interpretação mais favorável aos condenados. A decisão não reduz nenhuma pena de forma automática: cada defesa precisa pedir, e Moraes analisa caso a caso. O relator deixou registrado que as penas por golpe de Estado e por abolição violenta do Estado Democrático de Direito continuam sendo somadas quando houver mais de uma ação. As reportagens estimam em cerca de 455 os condenados que podem ser alcançados, incluindo Jair Bolsonaro (27 anos e 3 meses).",
+      "relevancia": "alta",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "chokepoint_judicial",
+      "fontes": [
+        "https://www.cnnbrasil.com.br/politica/stf-resultado-lei-da-dosimetria/",
+        "https://coad.com.br/home/noticias-detalhe/141157/stf-conclui-julgamento-sobre-validade-da-lei-da-dosimetria",
+        "https://sbtnews.sbt.com.br/noticia/politica/stf-deve-concluir-julgamento-da-lei-da-dosimetria-nesta-terca",
+        "https://www.brasil247.com/brasil/stf-valida-lei-da-dosimetria-por-9-a-1-e-abre-caminho-para-reducao-da-pena-de-bolsonaro/",
+        "https://www.esmaelmorais.com.br/stf-valida-lei-dosimetria-pena-bolsonaro-execucao/"
+      ],
+      "pessoas_envolvidas": [
+        "Alexandre de Moraes (Relator das ADIs e das ações penais; decidirá os pedidos de recálculo)",
+        "Edson Fachin (Presidente do STF; divergência parcial, por vício formal)",
+        "Luiz Fux (Divergiu na interpretação; reconheceu a lei como constitucional)",
+        "Flávio Dino (Acompanhou o relator com ressalvas; seu voto formou a maioria)",
+        "Jair Bolsonaro (Condenado na AP 2668; potencial beneficiário)"
+      ],
+      "instituicoes_envolvidas": [
+        "STF",
+        "Congresso Nacional",
+        "ABI",
+        "PSOL",
+        "PDT",
+        "PT"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\stf\\2026-12-15-stf-valida-a-lei-da-dosimetria-e-devolve-a-moraes-caso-a-caso-o-recalculo-das-penas-do-81-.md",
+      "id": 2178,
+      "connections": [
+        "id_2049"
+      ],
+      "lacuna_investigativa": "Faltam o acórdão e a lista oficial de votos. Também falta saber quantos pedidos de recálculo foram apresentados, em que prazo serão decididos e se a soma das penas será mantida no caso de Bolsonaro.",
+      "analise": "Decisão colegiada e fundamentada, por isso sem padrão; G0 porque não há dano a graduar. O ponto a acompanhar é o efeito prático: a mesma autoridade que relatou as condenações e suspendeu a lei em maio decidirá quem recebe a redução. A ressalva sobre a soma das penas em caso de mais de uma ação pode limitar o benefício justamente para os condenados da trama golpista. Isso é inferência: nenhuma fonte informa decisão sobre caso concreto."
+    },
+    {
+      "titulo": "PGR segue sem decidir se pede investigação de Moraes, Toffoli e Nunes Marques: PF aponta indícios e Fachin abre novo prazo de 15 dias",
+      "data_evento": "2026-12-17",
+      "data_iso": "2026-12-17T12:00:00.000Z",
+      "categoria": "stf",
+      "tags": [
+        "stf",
+        "P02",
+        "D12",
+        "D08",
+        "G2"
+      ],
+      "descricao": "O primeiro prazo de 15 dias da PGR, aberto em 24/11/2026, terminou sem pedido de investigação nem de arquivamento. Em 01/12, o procurador-geral Paulo Gonet pediu que a PF complementasse os quatro relatórios sobre ministros citados no celular de Daniel Vorcaro, por deixarem de fora áudios, imagens, documentos e dados de outros aparelhos. Em 03/12, Edson Fachin deu dez dias à PF e esclareceu que o envio cabe aos delegados dos inquéritos, não à direção-geral. Em 09/12, os delegados entregaram relatórios que apontam indícios de crime de Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques, sem dizer quais crimes; sobre André Mendonça, não viram fato com relevância penal. O material seguiu para a PGR em 10/12. Em 17/12, Fachin determinou que a PGR se manifeste em até 15 dias sobre a análise conjunta dos relatórios, o que, segundo a Folha PE, joga o exame pela Corte para 2027. Reportagens indicam que a PGR só deve concluir a análise depois de fevereiro de 2027. Os ministros citados negam irregularidades.",
+      "relevancia": "alta",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "chokepoint_judicial",
+      "fontes": [
+        "https://www.folhape.com.br/politica/caso-master-fachin-determina-manifestacao-da-pgr-sobre-analise/530312/",
+        "https://abcdoabc.com.br/pgr-analise-relatorios-ministros-stf-2027/",
+        "https://oantagonista.com.br/brasil/caso-master-pgr-deve-pedir-para-investigar-toffoli-moraes-e-nunes-marques/",
+        "https://acritica.net/justica/gonet-pede-ampliacao-de-relatorios-da-pf-sobre-quatro-ministros-do-stf-no-caso-master/"
+      ],
+      "pessoas_envolvidas": [
+        "Paulo Gonet (PGR; pediu complemento dos relatórios e ainda não se manifestou no mérito)",
+        "Edson Fachin (Presidente do STF; deu dez dias à PF e novo prazo de 15 dias à PGR)",
+        "Alexandre de Moraes (Citado; relatório aponta indícios; nega irregularidades)",
+        "Dias Toffoli (Citado; relatório aponta indícios; nega irregularidades)",
+        "Kassio Nunes Marques (Citado; relatório aponta indícios; nega irregularidades)",
+        "André Mendonça (Citado; a PF não viu fato com relevância penal)",
+        "Andrei Rodrigues (Diretor-geral da PF; responsável pela primeira versão dos relatórios)"
+      ],
+      "instituicoes_envolvidas": [
+        "PGR",
+        "STF",
+        "PF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\stf\\2026-12-17-pgr-segue-sem-decidir-se-pede-investigacao-de-moraes-toffoli-e-nunes-marques-pf-aponta-ind.md",
+      "id": 2179,
+      "connections": [
+        "id_2045",
+        "id_2046",
+        "id_2037",
+        "id_1905"
+      ],
+      "lacuna_investigativa": "Falta a manifestação da PGR e a forma de contagem do novo prazo durante o recesso. Faltam também o teor dos relatórios sob sigilo, o motivo de a primeira versão ter deixado elementos de fora e a data em que o plenário retomará a questão de ordem, devolvida por Flávio Dino em 16/12.",
+      "analise": "O prazo não foi ignorado: a PGR respondeu com pedido de diligência. O efeito, porém, é que, até 17/12, ninguém havia decidido se os ministros serão investigados. A decisão depende de um procurador-geral que também aparece no material de Vorcaro e de um plenário formado por colegas dos citados. A classificação repete a da ficha 2045, da qual esta é continuação."
     }
   ]
 }

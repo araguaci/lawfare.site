@@ -1,9 +1,9 @@
 {
-  "total": 10,
-  "data_extração": "2026-12-16",
-  "periodo": "1979-07-01 a 2026-12-12",
+  "total": 11,
+  "data_extração": "2026-12-21",
+  "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-16: +0 fichas, 0 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 17 atualizadas, 0 redirecionadas, 0 removidas.",
   "ano": 2009,
   "assuntos": [
     {
@@ -63,37 +63,6 @@
       "id": 294
     },
     {
-      "titulo": "Lula - …comportamentos irracionais de gente branca, de olhos azuis....",
-      "data_evento": "2009-01-01",
-      "data_iso": "2009-01-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "lula",
-        "racismo",
-        "estereótipo racial",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por lula em Coletiva com Gordon Brown (Londres)",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://oglobo.globo.com/politica/relembre-as-50-frases-mais-polemicas-de-lula-durante-os-oito-anos-de-mandato-2903171"
-      ],
-      "pessoas_envolvidas": [
-        "Lula"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2009-01-01-lula-comportamentos-irracionai.md",
-      "id": 295
-    },
-    {
       "titulo": "China ultrapassa os EUA e se torna o principal parceiro comercial do Brasil",
       "data_evento": "2009-01-01",
       "data_iso": "2009-01-01T12:00:00.000Z",
@@ -124,6 +93,34 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\dragao-onca\\2009-01-01-id1644-china-ultrapassa-os-eua-e-se-torna-o-principal-parceiro-comercial-do-brasil.md",
       "id": 1644
+    },
+    {
+      "titulo": "Habeas Corpus para Subprocurador na Operação Anaconda",
+      "data_evento": "2009-01-01",
+      "data_iso": "2009-01-01T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus para subprocurador da República envolvido na Operação Anaconda.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://noticias.stf.jus.br/postsnoticias/concedido-habeas-corpus-para-subprocurador-da-republica-envolvido-na-operacao-anaconda/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2009-01-01-habeas-corpus-para-subprocurador-na-operacao-anaconda.md",
+      "id": 2184
     },
     {
       "titulo": "Operação Castelo De Areia",
@@ -158,6 +155,38 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\operacoes\\2009-03-25-operacao-castelo-de-areia.md",
       "id": 296
+    },
+    {
+      "titulo": "Lula - …comportamentos irracionais de gente branca, de olhos azuis....",
+      "data_evento": "2009-03-26",
+      "data_iso": "2009-03-26T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "lula",
+        "racismo",
+        "estereótipo racial",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Lula em Coletiva com Gordon Brown (Brasília)",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.truthdig.com/articles/brazils-president-says-whites-caused-global-crisis/",
+        "https://oglobo.globo.com/politica/relembre-as-50-frases-mais-polemicas-de-lula-durante-os-oito-anos-de-mandato-2903171"
+      ],
+      "pessoas_envolvidas": [
+        "Lula"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2009-03-26-lula-comportamentos-irracionai.md",
+      "id": 295
     },
     {
       "titulo": "Fenômeno Da Chacina E Crime Organizado",

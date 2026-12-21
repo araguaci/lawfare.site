@@ -2,9 +2,10 @@
 
 Fase 2 do plano único de consolidação. Cada URL pública do lawfare-timeline
 recebe um destino no lawfare.site. A tabela é a fonte única dos redirects da
-Fase 3. Nenhum dos dois sites foi alterado.
+Fase 3.
 
-Gerado em 2026-12-20 por [`scripts/reconciliar-timeline.py`](../../scripts/reconciliar-timeline.py).
+Gerado em 2026-12-20 e refeito em 2026-12-21, depois da importação dos
+posts sem id no timeline, por [`scripts/reconciliar-timeline.py`](../../scripts/reconciliar-timeline.py).
 
 ## Arquivos
 
@@ -20,7 +21,7 @@ Colunas da tabela: `url_antiga`, `secao`, `classe`, `acao`, `destino`
 `destino_provisorio` (endereço que existe hoje, usado até a página final ser
 criada), `id`, `arquivo`, `titulo`, `data` e `nota`.
 
-## De onde vem a diferença entre 2.273 posts e 2.005 fichas
+## De onde vem a diferença entre 2.246 posts e 2.056 fichas
 
 O sitemap publicado do legado tem 2.232 URLs em `/posts/` e 3 posts com
 permalink em `/timeline/{id}/`. Há ainda 11 posts no repositório que entraram
@@ -28,22 +29,37 @@ depois do último deploy. São 2.246 ao todo:
 
 | Classe | Posts | Destino |
 |---|---:|---|
-| `ficha` | 1.914 | `/evento/{id}`, casado pelo arquivo de origem da ficha |
+| `ficha` | 1.968 | `/evento/{id}`, casado pelo arquivo de origem da ficha |
 | `copia-de-ficha` | 49 | Ficha com o mesmo título e data, que veio de outro arquivo |
-| `duplicata` | 10 | Ficha canônica, conforme `src/data/redirects.json` |
-| `pagina-especial-estudo` | 127 | Estudos e painéis (códigos T), viram `/estudos/{slug}/` |
+| `duplicata` | 15 | Ficha canônica, conforme `src/data/redirects.json` ou o registro de importação |
+| `pagina-especial-estudo` | 147 | Estudos e painéis (códigos T), viram `/estudos/{slug}/` |
 | `pagina-especial-dragao-onca` | 24 | Capítulos da série, viram `/dragao-onca/{slug}/` |
 | `pagina-especial-dossie` | 1 | Página própria |
-| `evento-sem-id` | 107 | Posts que nunca entraram em `_data/lawfare.json`; precisam de id no timeline |
-| `evento-nao-migrado` | 2 | Já têm id no timeline (15 e 17/12); entram no próximo sync |
+| `evento-pendente-fonte` | 30 | Eventos sem fonte com endereço; ficam fora do corpus até ter fonte |
 | `fora-do-recorte` | 12 | Textos de 1855/1900 (Chefe Seattle, Marco Aurélio etc.), não são eventos |
 
-Portanto, 1.973 URLs de post já têm ficha de destino, 152 viram páginas
-próprias, 109 precisam ser importadas e 12 ficam só no arquivo legado.
+Portanto, 2.032 URLs de post têm ficha de destino, 172 viram páginas
+próprias, 30 esperam fonte e 12 ficam só no arquivo legado.
 
-Os 107 eventos sem id estão em: decano 26, stf 14, governo 13, vazatoga 12,
-crise-diplomatica 11, lawfare 9, operacoes 8, indecoro 4, extravagancia 4,
-escandalos 3, bancos 1, e dois textos na raiz de `_posts`.
+### Os 107 posts sem id (resolvido em 2026-12-21)
+
+O timeline decidiu cada post com `scripts/importar_posts_sem_id.py`. O registro
+fica em `_data/classificacao-padroes/importacao-posts-sem-id-2026-12-21.json`,
+e a reconciliação o lê:
+
+- **52 importados** como #2180–#2231 e trazidos pelo sync. Entraram sem padrão,
+  dimensão e gravidade, porque os códigos dos posts vinham do glossário antigo.
+- **20 estudos** (códigos T, dossiês por ministro, análises na raiz de `_posts`)
+  vão para `/estudos/{slug}/`.
+- **5 duplicatas** de fichas que já existem: Escudo das Américas (#2063), IPC
+  (#1098), visita de Flávio Bolsonaro a Trump (#1573), e dois posts cujo id no corpus é uma duplicata já redirecionada
+  (rota de Corumbá → #1492, busca contra a fonte de jornalista → #1849).
+- **30 pendentes de fonte**: governo 13, stf 5, operacoes 5, decano 4, lawfare 2
+  e crise-diplomatica 1. Dezoito vêm de lotes com citação sem link e doze só
+  têm Wikipedia, vídeo ou rede social como fonte. Até ganharem fonte, o
+  redirect provisório vai para a categoria.
+
+Os 2 eventos que já tinham id no timeline (15 e 17/12) entraram no mesmo sync.
 
 ## Outras 519 URLs do legado
 
@@ -84,10 +100,9 @@ isso no repositório da série O Dragão e a Onça, que não está nesta máquin
 
 ## Decisões pendentes
 
-- **Os 107 eventos sem id:** importar no timeline (o timeline distribui os ids) e rodar o sync, ou registrar o descarte de cada um.
+- **Os 30 pendentes de fonte:** achar reportagem, ato oficial ou autos para cada um e importar, ou registrar o descarte.
 - **Seções novas:** `/estudos/` e `/dragao-onca/` ainda não existem. Até existirem, o redirect usa `destino_provisorio` (a categoria correspondente).
 - **Os 12 textos fora do recorte:** ficam só no repositório congelado. O redirect provisório vai para a home.
-- **`/categoria/{slug}/` sem página dá 404 no site hoje.** Vale um redirect para `/categoria/{slug}/1/`, independente da migração.
 - **`/timeline/{ano}/`:** criar uma página por ano no site ou manter o redirect para a home.
 
 ## Para refazer

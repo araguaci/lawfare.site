@@ -1,9 +1,9 @@
 {
-  "total": 227,
-  "data_extração": "2026-12-16",
-  "periodo": "1979-07-01 a 2026-12-12",
+  "total": 226,
+  "data_extração": "2026-12-21",
+  "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-16: +0 fichas, 0 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 17 atualizadas, 0 redirecionadas, 0 removidas.",
   "ano": 2024,
   "assuntos": [
     {
@@ -914,37 +914,6 @@
       "id": 908
     },
     {
-      "titulo": "Lula - Uma afrodescendente assim gosta de um batuque, de um tambor....",
-      "data_evento": "2024-02-01",
-      "data_iso": "2024-02-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "lula",
-        "racismo",
-        "estereótipo étnico",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por lula em Volkswagen, São Bernardo do Campo (SP)",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml"
-      ],
-      "pessoas_envolvidas": [
-        "Lula"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2024-02-01-lula-uma-afrodescendente-assim.md",
-      "id": 909
-    },
-    {
       "titulo": "Supersalário Acima R$1Mi Para Desembargador Tj-Ro (27 Casos)",
       "data_evento": "2024-02-01",
       "data_iso": "2024-02-01T00:00:00Z",
@@ -1053,6 +1022,38 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\stf\\2024-02-01-escritorios-ligados-as-familias-de-moraes-e-lewandowski-prestavam-servicos-juridicos-ao-ba.md",
       "id": 1793
+    },
+    {
+      "titulo": "Lula - Uma afrodescendente assim gosta de um batuque, de um tambor....",
+      "data_evento": "2024-02-02",
+      "data_iso": "2024-02-02T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "lula",
+        "racismo",
+        "estereótipo étnico",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por lula em Volkswagen, São Bernardo do Campo (SP)",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.metropoles.com/sao-paulo/lula-jovem-negra",
+        "https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml"
+      ],
+      "pessoas_envolvidas": [
+        "Lula"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2024-02-02-lula-uma-afrodescendente-assim.md",
+      "id": 909
     },
     {
       "titulo": "Busca contra o general Augusto Heleno na Operação Tempus Veritatis (trama golpista)",
@@ -1257,6 +1258,7 @@
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
+        "https://www.correiobraziliense.com.br/politica/2024/02/6804763-israel-reage-a-fala-de-lula-que-compara-mortes-em-gaza-ao-holocausto.html",
         "https://www.poder360.com.br/governo/lula-soma-96-frases-controversas-desde-que-assumiu-presidencia/",
         "https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml"
       ],
@@ -1467,37 +1469,6 @@
       "id": 919
     },
     {
-      "titulo": "Lula - Quando uma mulher tem uma profissão… não vai ficar 'preciso de R$ 5 para comprar um batom, R$ 10 para comprar uma calcinha'....",
-      "data_evento": "2024-03-01",
-      "data_iso": "2024-03-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "lula",
-        "sexismo",
-        "independência feminina",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por lula em Palácio do Planalto",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml"
-      ],
-      "pessoas_envolvidas": [
-        "Lula"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "R$ 5 ",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2024-03-01-lula-quando-uma-mulher-tem-uma.md",
-      "id": 920
-    },
-    {
       "titulo": "Ex-comandantes do Exército e da Aeronáutica relatam à PF ter rejeitado a minuta de decreto de exceção apresentada em 2022",
       "data_evento": "2024-03-01",
       "data_iso": "2024-03-01T12:00:00.000Z",
@@ -1640,6 +1611,38 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\lawfare\\2024-03-06-pgr-pede-soltura-por-mudanca-no-quadro-inicial.md",
       "id": 922
+    },
+    {
+      "titulo": "Lula - Quando uma mulher tem uma profissão… não vai ficar 'preciso de R$ 5 para comprar um batom, R$ 10 para comprar uma calcinha'....",
+      "data_evento": "2024-03-12",
+      "data_iso": "2024-03-12T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "lula",
+        "sexismo",
+        "independência feminina",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por lula em Palácio do Planalto",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.folhape.com.br/politica/mais-apaixonado-por-amante-parar-de-ter-filho-as-gafes-de-lula/383294/",
+        "https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml"
+      ],
+      "pessoas_envolvidas": [
+        "Lula"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 5 ",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2024-03-12-lula-quando-uma-mulher-tem-uma.md",
+      "id": 920
     },
     {
       "titulo": "OFAC/Tesouro EUA sanciona Diego Gonçalves do Carmo — lavagem de R$1,2bi para o PCC",
@@ -1848,36 +1851,6 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\lawfare\\2024-03-25-prisao-do-advogado-de-filipe-martins.md",
       "id": 927
-    },
-    {
-      "titulo": "Dias Toffoli - O maior erro da minha carreira foi ter homologado o acordo de leniência da Odebrecht....",
-      "data_evento": "2024-04-01",
-      "data_iso": "2024-04-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "autocrítica",
-        "P04",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Dias Toffoli em entrevista à Folha- Admitiu falha em caso de corrupção.",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www1.folha.uol.com.br/poder/2025/02/stf-adota-perfil-politico-e-de-unidade-em-contraposicao-a-rachas-do-passado.shtml"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2024-04-01-dias-toffoli-o-maior-erro-da-minha-car.md",
-      "id": 928
     },
     {
       "titulo": "Lula - 12,3 milhões de crianças morreram em Gaza....",
@@ -2453,129 +2426,6 @@
       "id": 1529
     },
     {
-      "titulo": "Alexandre de Moraes - Burrice mesmo, natural...",
-      "data_evento": "2024-05-01",
-      "data_iso": "2024-05-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "ironia",
-        "sem-padrao",
-        "D08",
-        "D12",
-        "G3"
-      ],
-      "descricao": "Frase dita por Alexandre de Moraes em Sobre suposta falsificação de mandado por Zambelli e hacker",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://oglobo.globo.com/politica/noticia/2024/05/23/burrice-verde-periquito-e-narnia-veja-as-frases-ironicas-de-alexandre-de-moraes.ghtml"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2024-05-01-alexandre-de-moraes-burrice-mesmo-natural.md",
-      "id": 937
-    },
-    {
-      "titulo": "Alexandre de Moraes - O cabo, o soldado, o coronel, estão todos presos...",
-      "data_evento": "2024-05-01",
-      "data_iso": "2024-05-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "ironia",
-        "sem-padrao",
-        "D08",
-        "D12",
-        "G3"
-      ],
-      "descricao": "Frase dita por Alexandre de Moraes em Ironizando declaração de Eduardo Bolsonaro sobre fechar o STF",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://oglobo.globo.com/politica/noticia/2024/05/23/burrice-verde-periquito-e-narnia-veja-as-frases-ironicas-de-alexandre-de-moraes.ghtml"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2024-05-01-alexandre-de-moraes-o-cabo-o-soldado-o-corone.md",
-      "id": 938
-    },
-    {
-      "titulo": "Lula - Companheira, quando é que vai fechar a porteira, companheira? Não pode mais ter filho....",
-      "data_evento": "2024-05-01",
-      "data_iso": "2024-05-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "lula",
-        "sexismo",
-        "direitos reprodutivos",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por lula em Minha Casa, Minha Vida (Maceió)",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml",
-        "https://www.gazetadopovo.com.br/republica/10-falas-questionaveis-de-lula-que-geraram-problemas-para-a-imagem-do-governo/"
-      ],
-      "pessoas_envolvidas": [
-        "Lula"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2024-05-01-lula-companheira-quando-e-que-.md",
-      "id": 939
-    },
-    {
-      "titulo": "Lula - Uma máquina de lavar roupa é uma coisa muito importante para as mulheres....",
-      "data_evento": "2024-05-01",
-      "data_iso": "2024-05-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "lula",
-        "sexismo",
-        "estereótipos de gênero",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por lula em Anúncio de medidas para o RS",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.gazetadopovo.com.br/republica/10-falas-questionaveis-de-lula-que-geraram-problemas-para-a-imagem-do-governo/"
-      ],
-      "pessoas_envolvidas": [
-        "Lula"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2024-05-01-lula-uma-maquina-de-lavar-roup.md",
-      "id": 940
-    },
-    {
       "titulo": "Gilmar anula monocraticamente quebra de sigilo da CPI do Banco Master por duas vezes",
       "data_evento": "2024-05-01",
       "data_iso": "2024-05-01T12:00:00.000Z",
@@ -2738,6 +2588,71 @@
       "id": 942
     },
     {
+      "titulo": "Lula - Uma máquina de lavar roupa é uma coisa muito importante para as mulheres....",
+      "data_evento": "2024-05-09",
+      "data_iso": "2024-05-09T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "lula",
+        "sexismo",
+        "estereótipos de gênero",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por lula em Anúncio de medidas para o RS",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://movimentoeconomico.com.br/geral/2024/05/09/governo-anuncia-r-509-bilhoes-para-o-rs-veja-para-onde-vai-o-dinheiro/",
+        "https://www.gazetadopovo.com.br/republica/10-falas-questionaveis-de-lula-que-geraram-problemas-para-a-imagem-do-governo/"
+      ],
+      "pessoas_envolvidas": [
+        "Lula"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2024-05-09-lula-uma-maquina-de-lavar-roup.md",
+      "id": 940
+    },
+    {
+      "titulo": "Lula - Companheira, quando é que vai fechar a porteira, companheira? Não pode mais ter filho....",
+      "data_evento": "2024-05-10",
+      "data_iso": "2024-05-10T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "lula",
+        "sexismo",
+        "direitos reprodutivos",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por lula em Minha Casa, Minha Vida (Maceió)",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://abcdoabc.com.br/quando-vai-fechar-a-porteira-diz-lula-a-mae-de-cinco-filhos-em-alagoas/",
+        "https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml",
+        "https://www.gazetadopovo.com.br/republica/10-falas-questionaveis-de-lula-que-geraram-problemas-para-a-imagem-do-governo/"
+      ],
+      "pessoas_envolvidas": [
+        "Lula"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2024-05-10-lula-companheira-quando-e-que-.md",
+      "id": 939
+    },
+    {
       "titulo": "Kleber Freitas encontrado morto em casa após pedido de flexibilização de cautelar não respondido pelo STF",
       "data_evento": "2024-05-10",
       "data_iso": "2024-05-10T12:00:00.000Z",
@@ -2840,6 +2755,36 @@
       "id": 1578
     },
     {
+      "titulo": "Alexandre de Moraes - Eu chamaria burrice natural, achando que isso não fosse ser descoberto...",
+      "data_evento": "2024-05-21",
+      "data_iso": "2024-05-21T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "ironia",
+        "sem-padrao",
+        "D08",
+        "D12",
+        "G3"
+      ],
+      "descricao": "Frase dita por Alexandre de Moraes em 1ª Turma do STF, sobre os mandados falsos atribuídos a Zambelli e ao hacker Delgatti. Moraes completava uma fala de Cármen Lúcia, que se dizia preocupada com a \"desinteligência natural\".",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.cnnbrasil.com.br/politica/stf-zambelli-delgatti-reus-cnj-site/",
+        "https://oglobo.globo.com/politica/noticia/2024/05/23/burrice-verde-periquito-e-narnia-veja-as-frases-ironicas-de-alexandre-de-moraes.ghtml"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2024-05-21-alexandre-de-moraes-burrice-mesmo-natural.md",
+      "id": 937
+    },
+    {
       "titulo": "Anulação De Atos Da Lava Jato Contra Marcelo Odebrecht",
       "data_evento": "2024-05-21",
       "data_iso": "2024-05-21T00:00:00Z",
@@ -2871,6 +2816,39 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\impunidade\\2024-05-21-anulacao-de-atos-da-lava-jato-contra-marcelo-odebrecht.md",
       "id": 944
+    },
+    {
+      "titulo": "Alexandre de Moraes - O cabo, o soldado, o coronel, estão todos presos...",
+      "data_evento": "2024-05-22",
+      "data_iso": "2024-05-22T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "ironia",
+        "sem-padrao",
+        "D08",
+        "D12",
+        "G3"
+      ],
+      "descricao": "Frase dita por Alexandre de Moraes em Seminário sobre inteligência artificial no TSE, ironizando fala de Eduardo Bolsonaro de 2018 sobre fechar o STF",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.diariodepernambuco.com.br/noticia/politica/2024/05/cabo-e-soldado-estao-presos-diz-moraes-ironizando-eduardo-bolsonar.html",
+        "https://www.congressoemfoco.com.br/noticia/18938/alexandre-de-moraes-manda-recado-para-eduardo-bolsonaro-o-cabo-e-o-soldado-estao-presos",
+        "https://oglobo.globo.com/politica/noticia/2024/05/23/burrice-verde-periquito-e-narnia-veja-as-frases-ironicas-de-alexandre-de-moraes.ghtml"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2024-05-22-alexandre-de-moraes-o-cabo-o-soldado-o-corone.md",
+      "id": 938
     },
     {
       "titulo": "Brasil retira embaixador de Israel",
@@ -6174,36 +6152,6 @@
       "id": 1013
     },
     {
-      "titulo": "Flávio Dino - A democracia do 'piti' eu nunca tinha visto....",
-      "data_evento": "2024-12-01",
-      "data_iso": "2024-12-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "crítica ao Congresso",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Flávio Dino em Criticando Congresso por reação a decisão no STF, em evento",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "N/A"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2024-12-01-flavio-dino-a-democracia-do-piti-eu-n.md",
-      "id": 1014
-    },
-    {
       "titulo": "Licença-Compensatória Cnmp E Cnj",
       "data_evento": "2024-12-01",
       "data_iso": "2024-12-01T00:00:00Z",
@@ -7770,6 +7718,36 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\stf\\2024-12-10-moraes-proibe-cremesp-de-requisitar-prontuarios-de-pacientes-de-aborto-legal-em-qualquer-h.md",
       "id": 1577
+    },
+    {
+      "titulo": "Flávio Dino - A democracia do 'piti' eu nunca tinha visto....",
+      "data_evento": "2024-12-12",
+      "data_iso": "2024-12-12T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "crítica ao Congresso",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Flávio Dino em Criticando Congresso por reação a decisão no STF, em evento",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.correiobraziliense.com.br/politica/2024/12/7010588-dino-fala-em-democracia-do-piti-em-meio-a-crise-das-emendas-parlamentares.html"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2024-12-12-flavio-dino-a-democracia-do-piti-eu-n.md",
+      "id": 1014
     },
     {
       "titulo": "Entrevista a CartaCapital",

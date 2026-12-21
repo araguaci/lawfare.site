@@ -1,9 +1,9 @@
 {
-  "total": 106,
-  "data_extração": "2026-12-16",
-  "periodo": "1979-07-01 a 2026-12-12",
+  "total": 110,
+  "data_extração": "2026-12-21",
+  "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-16: +0 fichas, 0 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 17 atualizadas, 0 redirecionadas, 0 removidas.",
   "ano": 2021,
   "assuntos": [
     {
@@ -2338,6 +2338,40 @@
       "id": 651
     },
     {
+      "titulo": "Mare Liberum — Início do período auditado: Porto do Rio e Alfândega do Galeão",
+      "data_evento": "2021-07-01",
+      "data_iso": "2021-07-01T00:00:00.000Z",
+      "categoria": "operacoes",
+      "tags": [
+        "operacoes",
+        "mare-liberum",
+        "porto-rio",
+        "galeão",
+        "alfândega",
+        "importação",
+        "receita-federal"
+      ],
+      "descricao": "Marco inicial do intervalo temporal coberto pelas 17.000 Declarações de Importação irregulares identificadas pela Corregedoria da Receita Federal. Porto do Rio e Aeroporto do Galeão como alfândegas-alvo.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/04/pf-deflagra-operacao-para-combater-corrupcao-na-alfandega-do-porto-do-rio"
+      ],
+      "pessoas_envolvidas": [
+        "Alfândega do Porto do Rio de Janeiro",
+        "Alfândega do Aeroporto Internacional do Galeão (GIG)"
+      ],
+      "instituicoes_envolvidas": [
+        "PF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 86,6 bilhões (acumulado Jul/2021–Mar/2026)",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/operacoes/2021-07-01-timeline-146-mare-liberum-inicio-periodo-auditado-porto-rio-galeao.md",
+      "id": 2198
+    },
+    {
       "titulo": "Nova prorrogação do inquérito das fake news por mais 90 dias",
       "data_evento": "2021-07-02",
       "data_iso": "2021-07-02T00:00:00Z",
@@ -2984,6 +3018,34 @@
       "id": 667
     },
     {
+      "titulo": "Gilmar Mendes - Quem posa usando armas, ameaçando as pessoas, não está usando a liberdade de expressão...",
+      "data_evento": "2021-08-27",
+      "data_iso": "2021-08-27T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "liberdade de expressão",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Gilmar Mendes em Entrevista à GloboNews, sobre limites à expressão e a prisão de Roberto Jefferson",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.metropoles.com/brasil/politica-brasil/gilmar-mendes-posar-com-armas-e-ameacar-nao-e-liberdade-de-expressao"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2021-08-27-gilmar-mendes-quem-posa-usando-armas-am.md",
+      "id": 722
+    },
+    {
       "titulo": "Entrevista no Jornal Gente",
       "data_evento": "2021-08-30",
       "data_iso": "2021-08-30T00:00:00Z",
@@ -3189,6 +3251,34 @@
       "id": 673
     },
     {
+      "titulo": "Habeas Corpus para Soltura de Condenado com Reconhecimento Fotográfico",
+      "data_evento": "2021-10-06",
+      "data_iso": "2021-10-06T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Determinado soltura de condenado baseado apenas em reconhecimento fotográfico.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=474352&ori=1"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2021-10-06-habeas-corpus-para-soltura-de-condenado-com-reconhecimento-fotografico.md",
+      "id": 2199
+    },
+    {
       "titulo": "Entrevista ao Conjur",
       "data_evento": "2021-10-13",
       "data_iso": "2021-10-13T00:00:00Z",
@@ -3278,6 +3368,34 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\decano\\2021-11-03-palestra-sae-talks.md",
       "id": 675
+    },
+    {
+      "titulo": "Habeas Corpus para Detentos do Presídio",
+      "data_evento": "2021-11-19",
+      "data_iso": "2021-11-19T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Determinado que detentos do Presídio recebam benefícios.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=476900&ori=1"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2021-11-19-habeas-corpus-para-detentos-do-presidio.md",
+      "id": 2200
     },
     {
       "titulo": "Senado aprova por 47 a 32 André Mendonça, ex-AGU e ex-ministro da Justiça, como o 'terrivelmente evangélico' prometido por Bolsonaro, após quatro meses de sabatina retida por Alcolumbre",

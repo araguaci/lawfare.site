@@ -51,6 +51,7 @@ REGISTROS_TIMELINE = [
     "_data/classificacao-padroes/stubs-removidos-2026-11-30.json",
     "_data/classificacao-padroes/geral-reflexao-removida-2026-11-30.json",
     "_data/classificacao-padroes/lawfare-pendentes-2026-11-30.json",
+    "_data/classificacao-padroes/indecoro-fontes-2026-12-16.json",
 ]
 # Recorte do acervo: textos de 1855/1900 não são eventos.
 DATA_MINIMA = "1979-01-01"
@@ -266,9 +267,14 @@ def titulo_key(entry: dict) -> tuple[str, str]:
     return (str(entry.get("data_evento") or "")[:10], plain_title(entry))
 
 
+def fonte_sem_data(entry: dict) -> str:
+    """Post path without the Jekyll date prefix: a date fix renames the file but keeps the post."""
+    return re.sub(r"(^|/)\d{4}-\d{2}-\d{2}-", r"\1", fonte_key(entry))
+
+
 def same_ficha(a: dict, b: dict) -> bool:
-    """Mesma ficha: mesmo arquivo, mesmo título e data, ou mesmo título (data corrigida)."""
-    if fonte_key(a) and fonte_key(a) == fonte_key(b):
+    """Mesma ficha: mesmo arquivo (mesmo com a data do nome corrigida) ou mesmo título."""
+    if fonte_key(a) and fonte_sem_data(a) == fonte_sem_data(b):
         return True
     return bool(plain_title(a)) and plain_title(a) == plain_title(b)
 

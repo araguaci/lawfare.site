@@ -1,9 +1,9 @@
 {
   "total": 161,
-  "data_extração": "2026-12-16",
-  "periodo": "1979-07-01 a 2026-12-12",
+  "data_extração": "2026-12-21",
+  "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-16: +0 fichas, 0 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 17 atualizadas, 0 redirecionadas, 0 removidas.",
   "ano": 2023,
   "assuntos": [
     {
@@ -1769,36 +1769,6 @@
       "id": 804
     },
     {
-      "titulo": "Flávio Dino - Satanás inventou o grupo de WhatsApp, a fake news, político que se elege com fake news....",
-      "data_evento": "2023-04-01",
-      "data_iso": "2023-04-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "fake news",
-        "sem-padrao",
-        "D01",
-        "G4"
-      ],
-      "descricao": "Frase dita por Flávio Dino em Sobre fake news, no Pronasci",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.gazetadopovo.com.br/ideias/derrotamos-bolsonarismo-outras-frases-colocam-duvida-isencao-ministros-stf/"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2023-04-01-flavio-dino-satanas-inventou-o-grupo-.md",
-      "id": 805
-    },
-    {
       "titulo": "Lula - Pessoas que sofrem de transtornos mentais têm 'problemas de desequilíbrio de parafuso' e, também, relacionou essas pessoas à promoção de violência nas escolas....",
       "data_evento": "2023-04-01",
       "data_iso": "2023-04-01T00:00:00Z",
@@ -2045,6 +2015,37 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\dossie\\2023-04-25-censura-a-telegram-por-campanha-contra-pl-das-fake-news.md",
       "id": 808
+    },
+    {
+      "titulo": "Flávio Dino - Satanás inventou o grupo de WhatsApp, a fake news, político que se elege com fake news....",
+      "data_evento": "2023-04-26",
+      "data_iso": "2023-04-26T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "fake news",
+        "sem-padrao",
+        "D01",
+        "G4"
+      ],
+      "descricao": "Frase dita por Flávio Dino em Sobre fake news, no Pronasci",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://mais.opovo.com.br/jornal/politica/2023/04/27/dino-defende-cpmi-para-a-vitoria-da-verdade-e-diz-que-satanas-criou-a-fake-news.html",
+        "https://www.gazetadopovo.com.br/ideias/derrotamos-bolsonarismo-outras-frases-colocam-duvida-isencao-ministros-stf/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2023-04-26-flavio-dino-satanas-inventou-o-grupo-.md",
+      "id": 805
     },
     {
       "titulo": "Busca contra Bolsonaro por fraude em cartão de vacinação",
@@ -3275,36 +3276,6 @@
       "id": 844
     },
     {
-      "titulo": "Luís Roberto Barroso - Nós derrotamos o bolsonarismo para permitir a democracia...",
-      "data_evento": "2023-07-01",
-      "data_iso": "2023-07-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "anti-bolsonarismo",
-        "sem-padrao",
-        "D12",
-        "G3"
-      ],
-      "descricao": "Frase dita por Luís Roberto Barroso em em congresso da UNE",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.cnnbrasil.com.br/politica/saiba-quem-e-luis-roberto-barroso-novo-presidente-do-stf/"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2023-07-01-luis-roberto-barroso-nos-derrotamos-o-bolsonar.md",
-      "id": 845
-    },
-    {
       "titulo": "Em 04 de julho de 2023, Lula indica Lewandowski, ex-ministro do STF, para cargo no Mercosul.",
       "data_evento": "2023-07-04",
       "data_iso": "2023-07-04T00:00:00Z",
@@ -3412,6 +3383,38 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\dossie\\2023-07-06-indiciamento-de-bolsonaro-por-incitacao-ao-81.md",
       "id": 848
+    },
+    {
+      "titulo": "Luís Roberto Barroso - Nós derrotamos o bolsonarismo para permitir a democracia...",
+      "data_evento": "2023-07-12",
+      "data_iso": "2023-07-12T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "anti-bolsonarismo",
+        "sem-padrao",
+        "D12",
+        "G3"
+      ],
+      "descricao": "Frase dita por Luís Roberto Barroso em em congresso da UNE",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.cnnbrasil.com.br/politica/nos-derrotamos-o-bolsonarismo-diz-barroso-em-evento-da-une/",
+        "https://www.gazetadopovo.com.br/vida-e-cidadania/derrotamos-bolsonarismo-historico-frases-politicas-barroso/",
+        "https://www.cnnbrasil.com.br/politica/saiba-quem-e-luis-roberto-barroso-novo-presidente-do-stf/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2023-07-12-luis-roberto-barroso-nos-derrotamos-o-bolsonar.md",
+      "id": 845
     },
     {
       "titulo": "Em 12 de julho de 2023, Nós derrotamos o bolsonarismo, diz Barroso em evento da UNE.",
@@ -3591,7 +3594,7 @@
       "id": 855
     },
     {
-      "titulo": "Lula - Lula agradece à África por tudo que foi produzido durante 350 anos de escravidão...",
+      "titulo": "Lula - Nós temos uma profunda gratidão ao continente africano por tudo o que foi produzido durante 350 anos de escravidão no nosso país...",
       "data_evento": "2023-07-19",
       "data_iso": "2023-07-19T00:00:00Z",
       "categoria": "indecoro",
@@ -3604,11 +3607,12 @@
         "D12",
         "G4"
       ],
-      "descricao": "Frase dita por lula em Celac",
+      "descricao": "Frase dita por Lula em Discurso em Cabo Verde, ao lado do presidente José Maria Neves. Lula completou que a forma de o Brasil pagar seria com tecnologia, formação de gente e ajuda ao continente africano.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
+        "https://www.metropoles.com/brasil/lula-agradece-pelo-que-foi-produzido-durante-350-anos-de-escravidao",
         "https://g1.globo.com/politica/noticia/2024/07/20/violencia-contra-a-mulher-escravidao-guerras-capacitismo-lula-coleciona-gafes-em-discursos-recentes.ghtml"
       ],
       "pessoas_envolvidas": [
@@ -3840,35 +3844,6 @@
       "id": 863
     },
     {
-      "titulo": "Alexandre de Moraes - Colocar em dúvida o funcionamento da urna eletrônica é colocar em dúvida a democracia brasileira...",
-      "data_evento": "2023-08-01",
-      "data_iso": "2023-08-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "defesa eleitoral",
-        "sem-padrao",
-        "D01",
-        "D12",
-        "G3"
-      ],
-      "descricao": "Frase dita por Alexandre de Moraes em Em palestra sobre eleições",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.gazetadopovo.com.br/mundo/acoes-de-moraes-ganham-proporcao-global-acompanhe-linha-do-tempo/"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2023-08-01-alexandre-de-moraes-colocar-em-duvida-o-funci.md",
-      "id": 865
-    },
-    {
       "titulo": "Busca contra hacker de invasão ao CNJ",
       "data_evento": "2023-08-04",
       "data_iso": "2023-08-04T00:00:00Z",
@@ -3900,6 +3875,36 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\dossie\\2023-08-04-busca-contra-hacker-de-invasao-ao-cnj.md",
       "id": 866
+    },
+    {
+      "titulo": "Alexandre de Moraes - Colocar em dúvida o funcionamento da urna eletrônica é colocar em dúvida a democracia brasileira...",
+      "data_evento": "2023-08-07",
+      "data_iso": "2023-08-07T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "defesa eleitoral",
+        "sem-padrao",
+        "D01",
+        "D12",
+        "G3"
+      ],
+      "descricao": "Frase dita por Alexandre de Moraes em Palestra na Escola Judiciária Eleitoral Paulista do TRE-SP (São Paulo)",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.ocafezinho.com/2023/08/08/duvidar-da-urna-e-colocar-em-duvida-a-democracia-diz-presidente-do-tse-em-sp/amp/",
+        "https://www.gazetadopovo.com.br/mundo/acoes-de-moraes-ganham-proporcao-global-acompanhe-linha-do-tempo/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2023-08-07-alexandre-de-moraes-colocar-em-duvida-o-funci.md",
+      "id": 865
     },
     {
       "titulo": "Prisão de 5 pessoas por trama de assassinato contra Moraes",
@@ -4040,6 +4045,37 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\stf\\2023-08-21-stf-declara-inconstitucional-por-7-a-4-o-inciso-do-cpc-que-impedia-juizes-de-julgar-client.md",
       "id": 2102
+    },
+    {
+      "titulo": "Flávio Dino - Talvez o comandante supremo da época, o ex-presidente da República, não tenha dado ordens corretas e isso pode ter gerado que alguns membros das Forças Armadas tenham cometido eventuais erros ou até crimes...",
+      "data_evento": "2023-08-23",
+      "data_iso": "2023-08-23T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "crítica a Bolsonaro",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Flávio Dino em Sobre Bolsonaro, após reunião com o ministro da Defesa, José Múcio",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.itatiaia.com.br/politica/bolsonaro-pode-ter-levado-militares-a-cometer-erros-ou-ate-crimes-diz-flavio-dino/",
+        "https://noticias.uol.com.br/politica/ultimas-noticias/2023/12/13/flavio-dino-sabatina-ccj-senado.htm"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "Senado"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2023-08-23-flavio-dino-o-ex-presidente-nao-deu-o.md",
+      "id": 880
     },
     {
       "titulo": "PF confirma à CPMI que imagens das câmeras do Palácio da Justiça de 8/1 foram apagadas; ministério entrega gravações de 4 de 185 câmeras",
@@ -4662,36 +4698,6 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\bancos\\2023-10-31-vorcaro-organiza-festa-privada-no-madame-sata-sp-com-120-mulheres-para-20-homens-mensagens.md",
       "id": 1941
-    },
-    {
-      "titulo": "Flávio Dino - O ex-presidente não deu ordens corretas, gerando erros ou crimes nas Forças Armadas....",
-      "data_evento": "2023-11-01",
-      "data_iso": "2023-11-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "crítica a Bolsonaro",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Flávio Dino em Sobre Bolsonaro, após reunião",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://noticias.uol.com.br/politica/ultimas-noticias/2023/12/13/flavio-dino-sabatina-ccj-senado.htm"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "Senado"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2023-11-01-flavio-dino-o-ex-presidente-nao-deu-o.md",
-      "id": 880
     },
     {
       "titulo": "Ex-comandante da Aeronáutica Baptista Júnior assume consultoria na Airbus meses após aprovar compra exclusiva de jatos A330 convertidos em KC-30",

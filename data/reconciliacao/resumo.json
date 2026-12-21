@@ -1,26 +1,25 @@
 {
   "urls_sitemap": 2754,
   "posts_md": 2310,
-  "fichas_site": 2005,
+  "fichas_site": 2056,
   "por_classe": {
-    "ficha": 1914,
+    "ficha": 1968,
     "indice": 319,
-    "pagina-especial-estudo": 222,
-    "evento-sem-id": 107,
+    "pagina-especial-estudo": 242,
     "pagina-especial-dragao-onca": 105,
     "copia-de-ficha": 49,
+    "evento-pendente-fonte": 30,
+    "duplicata": 15,
     "arquivo-estatico": 14,
     "fora-do-recorte": 12,
-    "duplicata": 10,
     "fora-do-escopo": 6,
     "institucional": 4,
-    "evento-nao-migrado": 2,
     "pagina-especial-dossie": 1
   },
   "por_acao": {
-    "redirect": 2296,
-    "criar-pagina": 328,
-    "importar": 109,
+    "redirect": 2355,
+    "criar-pagina": 348,
+    "aguardar-fonte": 30,
     "descartar": 18,
     "copiar-arquivo": 14
   },
@@ -41,7 +40,7 @@
     "home": 1,
     "vazatoga2": 1
   },
-  "destino_inexistente": 451,
+  "destino_inexistente": 392,
   "sem_destino_provisorio": 0,
   "colisoes": 52
 }

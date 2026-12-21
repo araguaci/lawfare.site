@@ -1,9 +1,9 @@
 {
-  "total": 17,
-  "data_extração": "2026-12-16",
-  "periodo": "1979-07-01 a 2026-12-12",
+  "total": 18,
+  "data_extração": "2026-12-21",
+  "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-16: +0 fichas, 0 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 17 atualizadas, 0 redirecionadas, 0 removidas.",
   "ano": 2011,
   "assuntos": [
     {
@@ -538,6 +538,34 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\bancos\\2011-04-01-bolha-do-alicate-empresa-mundial-s.md",
       "id": 325
+    },
+    {
+      "titulo": "Habeas Corpus para Condenado a 39 Anos Receber Visita de Filhos",
+      "data_evento": "2011-09-13",
+      "data_iso": "2011-09-13T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus para condenado a 39 anos receber visitas de filhos.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://noticias.stf.jus.br/postsnoticias/condenado-a-39-anos-de-reclusao-podera-receber-visita-de-filhos/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2011-09-13-habeas-corpus-para-condenado-a-39-anos-receber-visita-de-filhos.md",
+      "id": 2186
     }
   ]
 }

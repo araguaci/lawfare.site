@@ -1,9 +1,9 @@
 {
-  "total": 24,
-  "data_extração": "2026-12-16",
-  "periodo": "1979-07-01 a 2026-12-12",
+  "total": 29,
+  "data_extração": "2026-12-21",
+  "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-16: +0 fichas, 0 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +0 fichas, 17 atualizadas, 0 redirecionadas, 0 removidas.",
   "ano": 2018,
   "assuntos": [
     {
@@ -482,6 +482,84 @@
       "id": 421
     },
     {
+      "titulo": "Habeas Corpus para Celso Luiz",
+      "data_evento": "2018-06-01",
+      "data_iso": "2018-06-01T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus para Celso Luiz.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://gauchazh.clicrbs.com.br/politica/noticia/2018/06/os-principais-beneficiados-por-habeas-corpus-de-gilmar-mendes-neste-ano-cji2ayx8l0arx01paomj8a4lx.html"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2018-06-01-habeas-corpus-para-celso-luiz.md",
+      "id": 2189
+    },
+    {
+      "titulo": "Habeas Corpus para Condenados em 2ª Instância",
+      "data_evento": "2018-06-01",
+      "data_iso": "2018-06-01T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus para condenados em segunda instância.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://gauchazh.clicrbs.com.br/politica/noticia/2018/06/os-principais-beneficiados-por-habeas-corpus-de-gilmar-mendes-neste-ano-cji2ayx8l0arx01paomj8a4lx.html"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2018-06-01-habeas-corpus-para-condenados-em-2-instancia.md",
+      "id": 2190
+    },
+    {
+      "titulo": "Habeas Corpus para Sérgio Côrtes",
+      "data_evento": "2018-06-01",
+      "data_iso": "2018-06-01T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus para Sérgio Côrtes na Lava Jato.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://gauchazh.clicrbs.com.br/politica/noticia/2018/06/os-principais-beneficiados-por-habeas-corpus-de-gilmar-mendes-neste-ano-cji2ayx8l0arx01paomj8a4lx.html"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2018-06-01-habeas-corpus-para-sergio-cortes.md",
+      "id": 2191
+    },
+    {
       "titulo": "Declaração em sessão do STF",
       "data_evento": "2018-06-06",
       "data_iso": "2018-06-06T00:00:00Z",
@@ -586,6 +664,34 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\impunidade\\2018-09-01-tuv-sud-emite-laudos-de-estabilidade-fraudados-da-b1-jun-e-set-2018-mp-de-brumadinho-arqui.md",
       "id": 1920
+    },
+    {
+      "titulo": "Habeas Corpus para Ex-Secretário de Alckmin",
+      "data_evento": "2018-09-05",
+      "data_iso": "2018-09-05T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus para ex-secretário de Alckmin.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://oglobo.globo.com/brasil/maioria-dos-habeas-corpus-concedidos-pelo-stf-entre-2018-2019-foi-por-prisoes-mal-fundamentadas-diz-pesquisa-25197166"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2018-09-05-habeas-corpus-para-ex-secretario-de-alckmin.md",
+      "id": 2192
     },
     {
       "titulo": "Semanalmente, juízes do Supremo decidem sozinhos sobre aplicação da Constituição.",
@@ -780,6 +886,34 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\extravagancia\\2018-12-06-pmdf-licita-viaturas-dodge-journey.md",
       "id": 428
+    },
+    {
+      "titulo": "Habeas Corpus para Ex-Secretário de Gestão do RJ",
+      "data_evento": "2018-12-07",
+      "data_iso": "2018-12-07T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Aplicadas medidas cautelares a ex-secretário de Gestão do RJ.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=398028&ori=1"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2018-12-07-habeas-corpus-para-ex-secretario-de-gestao-do-rj.md",
+      "id": 2193
     },
     {
       "titulo": "Vale anuncia compra da New Steel Global N.V. por US$500 milhões no mesmo dia em que COPAM/MG concede licença para comercializar rejeitos das Barragens I e VI",
