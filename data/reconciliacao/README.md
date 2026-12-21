@@ -22,12 +22,13 @@ criada), `id`, `arquivo`, `titulo`, `data` e `nota`.
 
 ## De onde vem a diferença entre 2.273 posts e 2.005 fichas
 
-O sitemap publicado do legado tem 2.232 URLs de post. Há ainda 11 posts no
-repositório que entraram depois do último deploy. São 2.243 ao todo:
+O sitemap publicado do legado tem 2.232 URLs em `/posts/` e 3 posts com
+permalink em `/timeline/{id}/`. Há ainda 11 posts no repositório que entraram
+depois do último deploy. São 2.246 ao todo:
 
 | Classe | Posts | Destino |
 |---|---:|---|
-| `ficha` | 1.911 | `/evento/{id}`, casado pelo arquivo de origem da ficha |
+| `ficha` | 1.914 | `/evento/{id}`, casado pelo arquivo de origem da ficha |
 | `copia-de-ficha` | 49 | Ficha com o mesmo título e data, que veio de outro arquivo |
 | `duplicata` | 10 | Ficha canônica, conforme `src/data/redirects.json` |
 | `pagina-especial-estudo` | 127 | Estudos e painéis (códigos T), viram `/estudos/{slug}/` |
@@ -37,35 +38,37 @@ repositório que entraram depois do último deploy. São 2.243 ao todo:
 | `evento-nao-migrado` | 2 | Já têm id no timeline (15 e 17/12); entram no próximo sync |
 | `fora-do-recorte` | 12 | Textos de 1855/1900 (Chefe Seattle, Marco Aurélio etc.), não são eventos |
 
-Portanto, 1.970 URLs de post já têm ficha de destino, 152 viram páginas
+Portanto, 1.973 URLs de post já têm ficha de destino, 152 viram páginas
 próprias, 109 precisam ser importadas e 12 ficam só no arquivo legado.
 
 Os 107 eventos sem id estão em: decano 26, stf 14, governo 13, vazatoga 12,
 crise-diplomatica 11, lawfare 9, operacoes 8, indecoro 4, extravagancia 4,
 escandalos 3, bancos 1, e dois textos na raiz de `_posts`.
 
-## Outras 522 URLs do legado
+## Outras 519 URLs do legado
 
 | Seção | URLs | Ação |
 |---|---:|---|
 | `/pageN/` | 227 | Redirect para `/pagina/N/` aproximada (22 → 50 por página) |
-| Série (`/odragaoeaonca/`, `/dragao-onca/`, `/dragao-onca-*.html`) | 95 | Criar páginas em `/dragao-onca/` |
+| Série (`/odragaoeaonca/`, `/dragao-onca/`, `/dragao-onca-*.html`) | 81 | Criar páginas em `/dragao-onca/` |
+| PDFs da série | 14 | Copiar para `/dragao-onca/arquivos/`; são documentos, não páginas |
 | Páginas HTML soltas na raiz | 48 | Criar páginas em `/estudos/` |
 | `/artigos/`, `/vazatoga/`, `/suntzu/` | 47 | Criar páginas em `/estudos/` |
-| Categorias e `featured_categories` | 58 | `/categoria/{slug}/` |
-| `/timeline/` (anos e ids) | 29 | Ficha pelo id; anos para a home |
+| Categorias e `featured_categories` | 58 | `/categoria/{slug}/1/` (o site não serve `/categoria/{slug}/` sem a página) |
+| `/timeline/` e arquivos anuais (`/timeline/2003/` a `/timeline/2026/`, `ate-2002`) | 26 | Home |
 | Tags | 7 | `/tags/` |
 | `/about`, `/contact`, `/methodology` | 4 | `/sobre/` e `/qualificadores/` |
 | `/assets/python/*` | 6 | Descartar: material de curso sem relação com o acervo |
 
 ## Como o cruzamento foi feito
 
-1. A URL de cada post é calculada como o Jekyll a calcula: usa o `permalink` do front matter quando ele existe; quando não existe, usa o nome do arquivo sem a data, normalizado como o `slugify` do Jekyll (junta hífens repetidos e corta os das pontas).
-2. O post é ligado à ficha pelo campo `fonte_arquivo`, que o sync grava em cada ficha. Se não houver ficha com esse arquivo, procura-se o id em `_data/lawfare.json` do timeline e, em seguida, nos registros de duplicata e de remoção.
-3. Quando várias fichas usam o mesmo arquivo de origem, a escolhida é a que tem o mesmo título e a mesma data.
-4. Quando mais de um arquivo gera a mesma URL (colisão), vence o arquivo cujo título é o servido hoje pelo legado.
+1. Toda URL gerada por um arquivo de `_posts` é tratada como post, qualquer que seja o prefixo.
+2. A URL de cada post é calculada como o Jekyll a calcula: usa o `permalink` do front matter quando ele existe; quando não existe, usa o nome do arquivo sem a data, normalizado como o `slugify` do Jekyll (junta hífens repetidos e corta os das pontas).
+3. O post é ligado à ficha pelo campo `fonte_arquivo`, que o sync grava em cada ficha. Se não houver ficha com esse arquivo, procura-se o id em `_data/lawfare.json` do timeline e, em seguida, nos registros de duplicata e de remoção.
+4. Se o arquivo não está no índice do timeline, mas há uma ficha com o mesmo título (e a mesma data, quando o título se repete), o post é uma cópia e vai para essa ficha. Nenhum `.md` é origem de mais de uma ficha; as origens repetidas são lotes JSON e 23 fichas com `N/A`, que não têm post no legado.
+5. Quando mais de um arquivo gera a mesma URL (colisão), vence o arquivo cujo título é o servido hoje pelo legado.
 
-Conferência: em 1.948 dos 1.970 pares post → ficha, os títulos são
+Conferências: todo destino provisório e todo destino final marcado `sim` existe no build atual (`dist/`). Em 1.951 dos 1.973 pares post → ficha, os títulos são
 praticamente iguais. Os 8 pares com título muito diferente são frases de
 ministros cujo título foi reescrito nas auditorias; o arquivo de origem é o
 mesmo, então o par está certo.
@@ -84,6 +87,7 @@ isso no repositório da série O Dragão e a Onça, que não está nesta máquin
 - **Os 107 eventos sem id:** importar no timeline (o timeline distribui os ids) e rodar o sync, ou registrar o descarte de cada um.
 - **Seções novas:** `/estudos/` e `/dragao-onca/` ainda não existem. Até existirem, o redirect usa `destino_provisorio` (a categoria correspondente).
 - **Os 12 textos fora do recorte:** ficam só no repositório congelado. O redirect provisório vai para a home.
+- **`/categoria/{slug}/` sem página dá 404 no site hoje.** Vale um redirect para `/categoria/{slug}/1/`, independente da migração.
 - **`/timeline/{ano}/`:** criar uma página por ano no site ou manter o redirect para a home.
 
 ## Para refazer

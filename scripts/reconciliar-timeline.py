@@ -174,7 +174,7 @@ def main() -> int:
         m = re.fullmatch(r"/evento/(\d+)", destino)
         if m:
             return int(m.group(1)) in ids_site
-        m = re.fullmatch(r"/categoria/([^/]+)/", destino)
+        m = re.fullmatch(r"/categoria/([^/]+)/1/", destino)
         if m:
             return m.group(1) in categorias_site
         m = re.fullmatch(r"/pagina/(\d+)/", destino)
@@ -231,7 +231,7 @@ def main() -> int:
         if tid is not None and tid in removidas:
             r = removidas[tid]
             cat = entrada.get("categoria", "")
-            return linha(url, "post", "removida", "redirect-indice", f"/categoria/{cat}/", id=tid,
+            return linha(url, "post", "removida", "redirect-indice", f"/categoria/{cat}/1/", id=tid,
                          **{**base, "nota": f"removida no timeline ({r['registro_timeline']})"})
 
         if p["data"] and p["data"] < DATA_MINIMA:
@@ -271,28 +271,31 @@ def main() -> int:
             cat = partes[1] if primeiro in ("categories", "featured_categories") and len(partes) > 1 else (
                 primeiro if primeiro in categorias_site else "")
             if cat and cat in categorias_site:
-                return linha(url, "categoria", "indice", "redirect", f"/categoria/{cat}/")
+                return linha(url, "categoria", "indice", "redirect", f"/categoria/{cat}/1/")
             return linha(url, "categoria", "indice", "redirect", "/",
                          nota=f"categoria '{cat or url}' não existe no site")
         if primeiro in ("tags", "featured_tags") or (len(partes) == 1 and primeiro in ("felipe-neto", "censura", "destaques")):
             return linha(url, "tag", "indice", "redirect", "/tags/",
                          nota="mapear para /tag/{slug}/1/ quando a tag existir")
         if primeiro == "timeline":
-            if len(partes) == 2 and partes[1].isdigit():
-                tid = int(partes[1])
-                if tid in ids_site:
-                    return linha(url, "timeline", "ficha", "redirect", f"/evento/{tid}", id=tid)
-                if 1979 <= tid <= 2026:
-                    return linha(url, "timeline", "indice", "redirect", "/",
-                                 nota=f"ano {tid}: sem página por ano no site; criar ou mandar para a home")
-                return linha(url, "timeline", "revisar", "revisar", "/", id=tid)
-            return linha(url, "timeline", "indice", "redirect", "/")
+            if len(partes) == 2 and (re.fullmatch(r"(19|20)\d\d", partes[1]) or partes[1] == "ate-2002"):
+                return linha(url, "timeline", "indice", "redirect", "/",
+                             nota=f"arquivo anual {partes[1]}: sem página por ano no site; criar ou manter a home")
+            if len(partes) == 1:
+                return linha(url, "timeline", "indice", "redirect", "/")
+            return linha(url, "timeline", "revisar", "revisar", "/")
         if primeiro in ("about", "about.html", "contact.html", "methodology.html"):
             return linha(url, "pagina", "institucional", "redirect",
                          "/qualificadores/" if "methodology" in primeiro else "/sobre/")
         if primeiro == "assets":
             return linha(url, "assets", "fora-do-escopo", "descartar", "/",
                          nota="material de curso sem relação com o acervo")
+        ultimo = partes[-1] if partes else ""
+        if re.search(r"\.(pdf|epub|png|jpe?g|svg|zip|csv|json|md)$", ultimo, re.I):
+            secao = "dragao-onca" if primeiro in ("odragaoeaonca", "dragao-onca") else primeiro
+            pasta = "dragao-onca" if secao == "dragao-onca" else "estudos"
+            return linha(url, secao, "arquivo-estatico", "copiar-arquivo", f"/{pasta}/arquivos/{ultimo}",
+                         nota="documento publicado; copiar o arquivo, não criar página")
         if primeiro in ("odragaoeaonca", "dragao-onca") or primeiro.startswith("dragao-onca-"):
             slug = re.sub(r"\.html$", "", partes[-1]) if partes else ""
             slug = re.sub(r"^dragao-onca-", "", slug)
@@ -313,7 +316,8 @@ def main() -> int:
         if url in vistos:
             continue
         vistos.add(url)
-        linhas.append(classificar_post(url) if url.startswith("/posts/") else classificar_outra(url))
+        e_post = url.startswith("/posts/") or url in arquivos_por_url
+        linhas.append(classificar_post(url) if e_post else classificar_outra(url))
 
     # Post files that produce no sitemap URL: say so, so nothing disappears silently.
     urls_set = set(vistos)
@@ -335,11 +339,11 @@ def main() -> int:
         if l["arquivo"]:
             partes = l["arquivo"].split("/")
             cat = partes[1] if len(partes) > 2 else ""
-        elif l["classe"] == "pagina-especial-dragao-onca":
+        elif l["classe"] == "pagina-especial-dragao-onca" or l["destino"].startswith("/dragao-onca/"):
             cat = "dragao-onca"
         elif l["classe"] == "pagina-especial-estudo":
             cat = "estudos"
-        l["destino_provisorio"] = f"/categoria/{cat}/" if cat in categorias_site else "/"
+        l["destino_provisorio"] = f"/categoria/{cat}/1/" if cat in categorias_site else "/"
 
     OUT.mkdir(parents=True, exist_ok=True)
     with open(OUT / "tabela-reconciliacao.csv", "w", encoding="utf-8-sig", newline="") as fh:
