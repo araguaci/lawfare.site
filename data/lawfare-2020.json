@@ -1,9 +1,9 @@
 {
-  "total": 111,
-  "data_extração": "2026-12-16",
-  "periodo": "1979-07-01 a 2026-12-12",
+  "total": 113,
+  "data_extração": "2026-12-21",
+  "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-16: +0 fichas, 0 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +55 fichas, 35 atualizadas, 0 redirecionadas, 3 removidas.",
   "ano": 2020,
   "assuntos": [
     {
@@ -2163,6 +2163,34 @@
       "id": 539
     },
     {
+      "titulo": "Habeas Corpus para Fabrício Queiroz e Márcia Aguiar",
+      "data_evento": "2020-08-01",
+      "data_iso": "2020-08-01T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus garantindo prisão domiciliar para Fabrício Queiroz e Márcia Aguiar.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://g1.globo.com/politica/noticia/2020/11/25/gilmar-libera-para-julgamento-habeas-corpus-que-colocou-queiroz-em-prisao-domiciliar.ghtml"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "FAB"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2020-08-01-habeas-corpus-para-fabricio-queiroz-e-marcia-aguiar.md",
+      "id": 2196
+    },
+    {
       "titulo": "Em 03 de agosto de 2020, o ministro Fachin deu cinco dias para Câmara explicar o apoio de Bolsonaro a apoiadores bloqueados após a decisão do ministro Alexandre de Moraes.",
       "data_evento": "2020-08-03",
       "data_iso": "2020-08-03T00:00:00Z",
@@ -3525,6 +3553,34 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\lawfare\\2020-12-17-em-17-de-dezembro-de-2020.md",
       "id": 578
+    },
+    {
+      "titulo": "Habeas Corpus para Doleiro Chaaya Moghrabi",
+      "data_evento": "2020-12-20",
+      "data_iso": "2020-12-20T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus a doleiro horas após sua prisão.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://oglobo.globo.com/politica/noticia/2024/11/06/ministros-do-stf-aumentam-rigor-e-concedem-apenas-4-de-cada-100-habeas-corpus-julgados.ghtml"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2020-12-20-habeas-corpus-para-doleiro-chaaya-moghrabi.md",
+      "id": 2197
     },
     {
       "titulo": "Em 23 de dezembro de 2020, a ministra Cármen Lúcia determinou que Bolsonaro e Ricardo Salles prestassem depoimento em ação sobre o desmatamento.",

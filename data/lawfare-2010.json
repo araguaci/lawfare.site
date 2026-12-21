@@ -1,9 +1,9 @@
 {
-  "total": 13,
-  "data_extração": "2026-12-16",
-  "periodo": "1979-07-01 a 2026-12-12",
+  "total": 14,
+  "data_extração": "2026-12-21",
+  "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-16: +0 fichas, 0 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +55 fichas, 35 atualizadas, 0 redirecionadas, 3 removidas.",
   "ano": 2010,
   "assuntos": [
     {
@@ -260,6 +260,34 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\escandalos\\2010-01-01-pcc-vai-investir-em-terrorismo.md",
       "id": 308
+    },
+    {
+      "titulo": "Habeas Corpus para Empresário em Escândalo de Corrupção no DF",
+      "data_evento": "2010-01-25",
+      "data_iso": "2010-01-25T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Garantido direito ao silêncio para empresário citado em escândalo de corrupção no DF.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://noticias.stf.jus.br/postsnoticias/stf-garante-o-direito-ao-silencio-para-empresario-citado-em-escandalo-de-corrupcao-no-df/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2010-01-25-habeas-corpus-para-empresario-em-escandalo-de-corrupcao-no-df.md",
+      "id": 2185
     },
     {
       "titulo": "Lula e Hu Jintao assinam Plano de Ação Conjunta Brasil-China 2010-2014",

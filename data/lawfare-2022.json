@@ -1,9 +1,9 @@
 {
-  "total": 115,
-  "data_extração": "2026-12-16",
-  "periodo": "1979-07-01 a 2026-12-12",
+  "total": 114,
+  "data_extração": "2026-12-21",
+  "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-16: +0 fichas, 0 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +55 fichas, 35 atualizadas, 0 redirecionadas, 3 removidas.",
   "ano": 2022,
   "assuntos": [
     {
@@ -232,34 +232,6 @@
       "id": 686
     },
     {
-      "titulo": "Edson Fachin - A Justiça Eleitoral pode estar sob ataque de hackers, com origem principal na Rússia...",
-      "data_evento": "2022-02-01",
-      "data_iso": "2022-02-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "ameaça cibernética",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Edson Fachin em criticando interferências externas nas eleições",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "N/A"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2022-02-01-edson-fachin-a-justica-eleitoral-pode-.md",
-      "id": 687
-    },
-    {
       "titulo": "Luiz Fux - Em 2022 não há espaço para ações contra o regime democrático...",
       "data_evento": "2022-02-01",
       "data_iso": "2022-02-01T00:00:00Z",
@@ -277,6 +249,7 @@
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
+        "https://www.cnnbrasil.com.br/politica/fux-discursa-na-retomada-de-trabalhos-do-stf/",
         "https://agenciabrasil.ebc.com.br/justica/noticia/2022-08/noticias-falsas-causam-danos-irreparaveis-diz-presidente-do-stf"
       ],
       "pessoas_envolvidas": [],
@@ -288,6 +261,74 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\indecoro\\2022-02-01-luiz-fux-em-2022-nao-ha-espaco-par.md",
       "id": 688
+    },
+    {
+      "titulo": "Corregedoria da Receita Federal inicia investigação interna — Porto do Rio",
+      "data_evento": "2022-02-01",
+      "data_iso": "2022-02-01T00:00:00.000Z",
+      "categoria": "operacoes",
+      "tags": [
+        "operacoes",
+        "mare-liberum",
+        "corregedoria",
+        "investigação-interna",
+        "porto-rio",
+        "receita-federal"
+      ],
+      "descricao": "A Corregedoria da Receita Federal identifica indícios de irregularidades no despacho aduaneiro do Porto do Rio a partir de mecanismos internos de controle e denúncias. Início formal das investigações que culminarão na Mare Liberum 4 anos depois.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.brasil247.com/regionais/sudeste/pf-deflagra-operacao-contra-esquema-bilionario-na-alfandega-do-rio-de-janeiro"
+      ],
+      "pessoas_envolvidas": [
+        "ID timeline:",
+        "Tipo de registro:",
+        "Status:",
+        "Verificado:",
+        "Categoria:",
+        "Corregedoria da Receita Federal",
+        "Auditores-Fiscais investigados — Porto do Rio",
+        "P01",
+        "P04"
+      ],
+      "instituicoes_envolvidas": [
+        "PF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 86,6 bilhões",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/operacoes/2022-02-01-timeline-147-mare-liberum-corregedoria-rfb-investigacao-interna.md",
+      "id": 2201
+    },
+    {
+      "titulo": "Edson Fachin - A Justiça Eleitoral pode estar sob ataque de hackers, com origem principal na Rússia...",
+      "data_evento": "2022-02-16",
+      "data_iso": "2022-02-16T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "ameaça cibernética",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Edson Fachin em criticando interferências externas nas eleições",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.congressoemfoco.com.br/artigo/12534/fachin-alerta-justica-eleitoral-ja-pode-estar-sob-ataque-de-hackers"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2022-02-16-edson-fachin-a-justica-eleitoral-pode-.md",
+      "id": 687
     },
     {
       "titulo": "Procurador Lucas Furtado, do TCU, recebeu auxílio-moradia mesmo com mansão em Brasília.",
@@ -374,64 +415,6 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\lawfare\\2022-02-18-barroso-participa-de-evento-nos-eua-sobre-como-se-livrar-de-um-presidente-radar.md",
       "id": 691
-    },
-    {
-      "titulo": "Cármen Lúcia - O cupim do autoritarismo, o cupim do populismo......",
-      "data_evento": "2022-03-01",
-      "data_iso": "2022-03-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "crítica ao populismo",
-        "sem-padrao",
-        "D12",
-        "G3"
-      ],
-      "descricao": "Frase dita por Cármen Lúcia em criticando políticas ambientais de Bolsonaro, em julgamento no STF",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "N/A"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2022-03-01-carmen-lucia-o-cupim-do-autoritarismo-.md",
-      "id": 692
-    },
-    {
-      "titulo": "Cristiano Zanin - Moro deve desculpas...",
-      "data_evento": "2022-03-01",
-      "data_iso": "2022-03-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "crítica à Lava Jato",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Cristiano Zanin em entrevista à Veja, criticando Sergio Moro por supostos abusos na Lava Jato",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "N/A"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2022-03-01-cristiano-zanin-moro-deve-desculpas.md",
-      "id": 693
     },
     {
       "titulo": "IAT licencia resort da família Massa/Ratinho para construção em área de preservação permanente do Rio Paraná",
@@ -549,6 +532,34 @@
       "id": 694
     },
     {
+      "titulo": "Cristiano Zanin - Moro deve desculpas...",
+      "data_evento": "2022-03-18",
+      "data_iso": "2022-03-18T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "crítica à Lava Jato",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Cristiano Zanin em entrevista à Veja, criticando Sergio Moro por supostos abusos na Lava Jato",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.brasil247.com/brasil/lava-jato-emparedou-magistrados-e-tribunais-contra-lula-diz-zanin"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2022-03-18-cristiano-zanin-moro-deve-desculpas.md",
+      "id": 693
+    },
+    {
       "titulo": "Alexandre de Moraes, do Supremo Tribunal Federal (STF), determinou a suspensão do aplicativo de mensagens A ordem atende a um pedido da e foi encaminhada a plataformas digitais e provedores de internet, que devem adotar os mecanismos para inviabilizar a utilização do aplicativo Telegram no país.",
       "data_evento": "2022-03-18",
       "data_iso": "2022-03-18T00:00:00Z",
@@ -613,60 +624,34 @@
       "id": 696
     },
     {
-      "titulo": "Flávio Dino - Bolsonaro perderá, mas nós precisamos que o bolsonarismo volte para a sua casinha, que o demônio volte para o inferno....",
-      "data_evento": "2022-04-01",
-      "data_iso": "2022-04-01T00:00:00Z",
+      "titulo": "Cármen Lúcia - O cupim do autoritarismo, o cupim do populismo......",
+      "data_evento": "2022-03-31",
+      "data_iso": "2022-03-31T00:00:00Z",
       "categoria": "indecoro",
       "tags": [
         "indecoro",
         "polêmica",
-        "anti-bolsonarismo",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Flávio Dino em Criticando bolsonarismo, em entrevista ao Valor",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://g1.globo.com/politica/noticia/2023/11/27/relembre-frases-de-flavio-dino.ghtml"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2022-04-01-flavio-dino-bolsonaro-perdera-mas-nos.md",
-      "id": 697
-    },
-    {
-      "titulo": "Luís Roberto Barroso - As Forças Armadas estão sendo orientadas para atacar o processo eleitoral...",
-      "data_evento": "2022-04-01",
-      "data_iso": "2022-04-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "crítica militar",
+        "crítica ao populismo",
         "sem-padrao",
         "D12",
         "G3"
       ],
-      "descricao": "Frase dita por Luís Roberto Barroso em em seminário na Alemanha",
+      "descricao": "Frase dita por Cármen Lúcia em criticando políticas ambientais de Bolsonaro, em julgamento no STF",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://www.gazetadopovo.com.br/vida-e-cidadania/derrotamos-bolsonarismo-historico-frases-politicas-barroso/"
+        "https://www.brasildefato.com.br/2022/03/31/carmen-lucia-volta-a-comparar-gestao-bolsonaro-a-cupins-e-ve-omissao-inconstitucional/"
       ],
       "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2022-04-01-luis-roberto-barroso-as-forcas-armadas-estao-s.md",
-      "id": 698
+      "fonte_arquivo": "_posts\\indecoro\\2022-03-31-carmen-lucia-o-cupim-do-autoritarismo-.md",
+      "id": 692
     },
     {
       "titulo": "Próteses Penianas Para Forças Armadas",
@@ -823,6 +808,35 @@
       "id": 702
     },
     {
+      "titulo": "Flávio Dino - Bolsonaro perderá, mas nós precisamos que o bolsonarismo volte para a sua casinha, que o demônio volte para o inferno....",
+      "data_evento": "2022-04-18",
+      "data_iso": "2022-04-18T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "anti-bolsonarismo",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Flávio Dino em Criticando bolsonarismo, em entrevista ao Valor",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.brasil247.com/poder/precisamos-que-o-demonio-volte-para-o-inferno-diz-flavio-dino-sobre-bolsonaro/",
+        "https://g1.globo.com/politica/noticia/2023/11/27/relembre-frases-de-flavio-dino.ghtml"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2022-04-18-flavio-dino-bolsonaro-perdera-mas-nos.md",
+      "id": 697
+    },
+    {
       "titulo": "Condenação de Daniel Silveira a 8 anos e 9 meses de prisão",
       "data_evento": "2022-04-20",
       "data_iso": "2022-04-20T00:00:00Z",
@@ -858,6 +872,35 @@
       "id": 703
     },
     {
+      "titulo": "Luís Roberto Barroso - As Forças Armadas estão sendo orientadas para atacar o processo eleitoral...",
+      "data_evento": "2022-04-24",
+      "data_iso": "2022-04-24T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "crítica militar",
+        "sem-padrao",
+        "D12",
+        "G3"
+      ],
+      "descricao": "Frase dita por Luís Roberto Barroso em em seminário na Alemanha",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.cnnbrasil.com.br/politica/barroso-diz-que-forcas-armadas-sao-orientadas-a-atacar-processo-eleitoral/",
+        "https://www.gazetadopovo.com.br/vida-e-cidadania/derrotamos-bolsonarismo-historico-frases-politicas-barroso/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2022-04-24-luis-roberto-barroso-as-forcas-armadas-estao-s.md",
+      "id": 698
+    },
+    {
       "titulo": "Vale incorpora e extingue as três entidades da New Steel — patrimônio avaliado em R$78,5 milhões, 4% do valor pago em 2018",
       "data_evento": "2022-04-29",
       "data_iso": "2022-04-29T12:00:00.000Z",
@@ -886,64 +929,6 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\escandalos\\2022-04-29-vale-incorpora-e-extingue-as-tres-entidades-da-new-steel-patrimonio-avaliado-em-r785-milho.md",
       "id": 1923
-    },
-    {
-      "titulo": "Edson Fachin - A liberdade deve proteger a liberdade, a democracia deve proteger a democracia...",
-      "data_evento": "2022-05-01",
-      "data_iso": "2022-05-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "regulação redes",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Edson Fachin em defendendo regulação de redes sociais contra desinformação",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.gazetadopovo.com.br/republica/fachin-polemicas-declaracoes-publicas-lula-general-lula/"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2022-05-01-edson-fachin-a-liberdade-deve-proteger.md",
-      "id": 704
-    },
-    {
-      "titulo": "Luiz Fux - Vem ao lume notícias de atos preparatórios de terrorismos contra o STF...",
-      "data_evento": "2022-05-01",
-      "data_iso": "2022-05-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "ameaça terrorismo",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Luiz Fux em defendendo inquérito de fake news e Moraes, alegando sigilo necessário",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "N/A"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2022-05-01-luiz-fux-vem-ao-lume-noticias-de-a.md",
-      "id": 705
     },
     {
       "titulo": "Tratoraço",
@@ -1121,6 +1106,36 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\lawfare\\2022-05-14-preso-por-ordem-do-stf-em-2021.md",
       "id": 710
+    },
+    {
+      "titulo": "Luiz Fux - Veio a lume notícia de atos preparatórios de ataque terrorista contra o STF...",
+      "data_evento": "2022-05-18",
+      "data_iso": "2022-05-18T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "ameaça terrorismo",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Luiz Fux em defendendo inquérito de fake news e Moraes, alegando sigilo necessário",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.correiobraziliense.com.br/politica/2022/05/5008750-ministros-saem-em-defesa-de-moraes-apos-acusacao-de-bolsonaro.html"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2022-05-18-luiz-fux-vem-ao-lume-noticias-de-a.md",
+      "id": 705
     },
     {
       "titulo": "Em 18 de maio de 2022, Toffoli rejeita pedido de Bolsonaro ao STF para investigar Alexandre Moraes por abuso de autoridade.",
@@ -1517,34 +1532,6 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\lawfare\\2022-07-15-em-15-de-julho-de-2022.md",
       "id": 721
-    },
-    {
-      "titulo": "Gilmar Mendes - Quem posa usando armas, ameaçando as pessoas, não está usando a liberdade de expressão...",
-      "data_evento": "2022-08-01",
-      "data_iso": "2022-08-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "liberdade de expressão",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Gilmar Mendes em sobre limites à expressão e caso Roberto Jefferson",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "N/A"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2022-08-01-gilmar-mendes-quem-posa-usando-armas-am.md",
-      "id": 722
     },
     {
       "titulo": "Implementação de campanhas e treinamentos institucionais",
@@ -3056,6 +3043,36 @@
       "id": 752
     },
     {
+      "titulo": "Alexandre de Moraes - A democracia foi atacada, aviltada, mas sobreviveu...",
+      "data_evento": "2022-11-14",
+      "data_iso": "2022-11-14T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "defesa democracia",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Alexandre de Moraes em Lide Brazil Conference (Nova York)",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.diariodocentrodomundo.com.br/extremistas-antidemocraticos-merecem-e-terao-a-aplicacao-da-lei-penal-diz-moraes/",
+        "https://www.correiobraziliense.com.br/politica/2022/11/5051824-democracia-foi-atacada-no-brasil-mas-sobreviveu-diz-alexandre-de-moraes.html",
+        "https://www.bbc.com/portuguese/articles/c14zjp3l6d7o"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2022-11-14-alexandre-de-moraes-a-democracia-foi-atacada-.md",
+      "id": 755
+    },
+    {
       "titulo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), determinou o bloqueio de contas de 43 pessoas e empresas que podem ter relação com a organização de atos antidemocráticos que se espalharam pelo país após a derrota do presidente Jair Bolsonaro (PL) nas eleições.",
       "data_evento": "2022-11-17",
       "data_iso": "2022-11-17T00:00:00Z",
@@ -3273,34 +3290,6 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\dossie\\2022-11-24-desmonetizacao-de-canais-conservadores.md",
       "id": 754
-    },
-    {
-      "titulo": "Alexandre de Moraes - A democracia foi atacada, aviltada, mas sobreviveu...",
-      "data_evento": "2022-12-01",
-      "data_iso": "2022-12-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "defesa democracia",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Alexandre de Moraes em Após eleições, em conferência",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.bbc.com/portuguese/articles/c14zjp3l6d7o"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2022-12-01-alexandre-de-moraes-a-democracia-foi-atacada-.md",
-      "id": 755
     },
     {
       "titulo": "Gabinete paralelo avança contra o Gettr para calar Allan dos Santos; frase 'use sua criatividade' se torna símbolo da perseguição a veículos independentes",

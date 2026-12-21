@@ -141,6 +141,13 @@ def main() -> int:
     tl = load_json(TIMELINE / "_data" / "lawfare.json")["assuntos"]
     tl_por_arquivo = {norm_path(x["fonte_arquivo"]): x for x in tl if x.get("fonte_arquivo")}
 
+    # Decisions taken in the timeline for posts that had no corpus entry
+    # (scripts/importar_posts_sem_id.py): study, duplicate or waiting for a source.
+    decisao_por_arquivo: dict[str, dict] = {}
+    for reg in sorted((TIMELINE / "_data" / "classificacao-padroes").glob("importacao-posts-sem-id-*.json")):
+        for d in load_json(reg).get("decisoes", []):
+            decisao_por_arquivo[norm_path(d["post"])] = {**d, "registro": reg.stem}
+
     categorias_site = {p.name for p in (SITE / "src" / "pages" / "categoria").glob("*")}
     categorias_site |= {x["categoria"] for x in fichas}
     total_paginas_site = -(-len(fichas) // SITE_PER_PAGE)
@@ -251,6 +258,20 @@ def main() -> int:
                 motivo = f"duplicata de #{entrada['meta']['duplicata_de']} sem redirect no site"
             return linha(url, "post", "evento-nao-migrado", "importar", f"/evento/{tid}", id=tid,
                          **{**base, "nota": motivo})
+        decisao = decisao_por_arquivo.get(arq)
+        if decisao and decisao["decisao"] == "estudo":
+            slug = url.rstrip("/").rsplit("/", 1)[-1]
+            return linha(url, "post", "pagina-especial-estudo", "criar-pagina", f"/estudos/{slug}/",
+                         **{**base, "nota": f"{decisao['motivo']} ({decisao['registro']})"})
+        alvo = decisao.get("id") if decisao else None
+        if alvo is not None and alvo not in ids_site and alvo in redirects:
+            alvo = redirects[alvo]["novo_id"]
+        if decisao and decisao["decisao"] in ("duplicata", "ja-no-corpus") and alvo in ids_site:
+            return linha(url, "post", "duplicata", "redirect", f"/evento/{alvo}", id=alvo,
+                         **{**base, "nota": f"{decisao['motivo']} ({decisao['registro']})"})
+        if decisao and decisao["decisao"] == "pendente-fonte":
+            return linha(url, "post", "evento-pendente-fonte", "aguardar-fonte", "",
+                         **{**base, "nota": f"{decisao['motivo']} ({decisao['registro']})"})
         return linha(url, "post", "evento-sem-id", "importar", "",
                      **{**base, "nota": "post fora de _data/lawfare.json: precisa de id no timeline"})
 

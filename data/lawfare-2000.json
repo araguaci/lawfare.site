@@ -1,9 +1,9 @@
 {
   "total": 13,
-  "data_extração": "2026-12-16",
-  "periodo": "1979-07-01 a 2026-12-12",
+  "data_extração": "2026-12-21",
+  "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-16: +0 fichas, 0 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +55 fichas, 35 atualizadas, 0 redirecionadas, 3 removidas.",
   "ano": 2000,
   "assuntos": [
     {
@@ -315,12 +315,13 @@
         "D12",
         "G4"
       ],
-      "descricao": "Frase dita por lula em Vídeo (Pelotas/RS)",
+      "descricao": "Frase dita por Lula em Conversa com Fernando Marroni, então candidato a prefeito de Pelotas (RS), captada por microfone de TV. O vídeo é de 2000, sem dia identificado. A redação varia: O Povo registra \"polo exportador de veados\", em tom de brincadeira, numa conversa privada; o Portal Manaus Alerta, \"Pelotas é uma cidade-polo, exportadora de veados\".",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "N/A"
+        "https://mais.opovo.com.br/colunistas/jocelio-leal/2020/11/01/piadas-ruins-nao-afetam-os-fas.html",
+        "https://portalmanausalerta.com.br/daciolo-resgata-video-de-fala-de-lula-sobre-pelotas-ser-polo-exportador-de-veados/"
       ],
       "pessoas_envolvidas": [
         "Lula"

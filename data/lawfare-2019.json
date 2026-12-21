@@ -1,9 +1,9 @@
 {
-  "total": 56,
-  "data_extração": "2026-12-16",
-  "periodo": "1979-07-01 a 2026-12-12",
+  "total": 58,
+  "data_extração": "2026-12-21",
+  "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-16: +0 fichas, 0 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +55 fichas, 35 atualizadas, 0 redirecionadas, 3 removidas.",
   "ano": 2019,
   "assuntos": [
     {
@@ -1167,6 +1167,34 @@
       "id": 1898
     },
     {
+      "titulo": "Habeas Corpus para Aldemir Bendine",
+      "data_evento": "2019-08-01",
+      "data_iso": "2019-08-01T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Anulação da condenação de Aldemir Bendine devido a objeções no procedimento.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://oglobo.globo.com/brasil/maioria-dos-habeas-corpus-concedidos-pelo-stf-entre-2018-2019-foi-por-prisoes-mal-fundamentadas-diz-pesquisa-25197166"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2019-08-01-habeas-corpus-para-aldemir-bendine.md",
+      "id": 2194
+    },
+    {
       "titulo": "Em 05 de agosto de 2019, a ministra Rosa Weber deu prazo de 15 dias para Bolsonaro explicar declarações sobre Dilma Rousseff.",
       "data_evento": "2019-08-05",
       "data_iso": "2019-08-05T00:00:00Z",
@@ -1533,6 +1561,34 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\lawfare\\2019-10-21-em-21-de-outubro-de-2019.md",
       "id": 471
+    },
+    {
+      "titulo": "Habeas Corpus para Mulher com 1g de Maconha",
+      "data_evento": "2019-11-01",
+      "data_iso": "2019-11-01T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus para mulher condenada por portar 1g de maconha, anulando sentença.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.gazetadopovo.com.br/republica/quem-sao-os-ministros-do-stf-que-mais-concedem-habeas-corpus/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2019-11-01-habeas-corpus-para-mulher-com-1g-de-maconha.md",
+      "id": 2195
     },
     {
       "titulo": "STF declara inconstitucional execução da pena após condenação em 2ª instância (ADCs 43, 44 e 54)",

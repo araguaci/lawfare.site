@@ -1,9 +1,9 @@
 {
-  "total": 26,
-  "data_extração": "2026-12-16",
-  "periodo": "1979-07-01 a 2026-12-12",
+  "total": 27,
+  "data_extração": "2026-12-21",
+  "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-16: +0 fichas, 0 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +55 fichas, 35 atualizadas, 0 redirecionadas, 3 removidas.",
   "ano": 2007,
   "assuntos": [
     {
@@ -723,6 +723,34 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\operacoes\\2007-05-17-operacao-navalha.md",
       "id": 278
+    },
+    {
+      "titulo": "Habeas Corpus para Acusado de Descaminho",
+      "data_evento": "2007-09-11",
+      "data_iso": "2007-09-11T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus para acusado de descaminho, confirmando liminar.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://noticias.stf.jus.br/postsnoticias/concedido-habeas-corpus-para-acusado-de-descaminho/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2007-09-11-habeas-corpus-para-acusado-de-descaminho.md",
+      "id": 2180
     },
     {
       "titulo": "Operação Rodin",

@@ -1,41 +1,11 @@
 {
-  "total": 411,
-  "data_extração": "2026-12-16",
-  "periodo": "1979-07-01 a 2026-12-12",
+  "total": 422,
+  "data_extração": "2026-12-21",
+  "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-16: +0 fichas, 0 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +55 fichas, 35 atualizadas, 0 redirecionadas, 3 removidas.",
   "ano": 2025,
   "assuntos": [
-    {
-      "titulo": "Edson Fachin - Os atos golpistas são resultado de um movimento subterrâneo que buscava um golpe de Estado...",
-      "data_evento": "2025-01-01",
-      "data_iso": "2025-01-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "golpe de estado",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Edson Fachin em sobre os eventos de 8/1/2023",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://noticias-stf-wp-prd.s3.sa-east-1.amazonaws.com/wp-content/uploads/wpallimport/uploads/2025/01/08150808/Pronunciamento-do-Ministro-Edson-Fachin.pdf"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2025-01-01-edson-fachin-os-atos-golpistas-sao-res.md",
-      "id": 1065
-    },
     {
       "titulo": "Esquema de Corrupção com Ex-Governador Witzel",
       "data_evento": "2025-01-01",
@@ -774,6 +744,37 @@
       "id": 1680
     },
     {
+      "titulo": "Edson Fachin - Os atentados de 8 de janeiro foram a face visível de um movimento subterrâneo que articulava um golpe de Estado...",
+      "data_evento": "2025-01-08",
+      "data_iso": "2025-01-08T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "golpe de estado",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Edson Fachin em Cerimônia dos dois anos do 8 de janeiro (Brasília). No mesmo ato Fachin também transmitiu a manifestação oficial de Luís Roberto Barroso, então presidente do STF; o Migalhas atribui a frase ao pronunciamento de Fachin.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.migalhas.com.br/quentes/422637/jamais-desistiremos-da-democracia--diz-fachin-em-ato-que-marca-8-1",
+        "https://noticias-stf-wp-prd.s3.sa-east-1.amazonaws.com/wp-content/uploads/wpallimport/uploads/2025/01/08150808/Pronunciamento-do-Ministro-Edson-Fachin.pdf"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2025-01-08-edson-fachin-os-atos-golpistas-sao-res.md",
+      "id": 1065
+    },
+    {
       "titulo": "Lula — 'Eu sou um amante da democracia, porque os amantes são mais apaixonados pela amante do que pelas mulheres'",
       "data_evento": "2025-01-08",
       "data_iso": "2025-01-08T12:00:00.000Z",
@@ -982,65 +983,6 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\bancos\\2025-01-22-escandalo-banco-do-brasil-credito-rural.md",
       "id": 1088
-    },
-    {
-      "titulo": "Cristiano Zanin - Não tenho nenhum sentimento negativo contra Bolsonaro...",
-      "data_evento": "2025-02-01",
-      "data_iso": "2025-02-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "isenção judicial",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Cristiano Zanin em negando impedimento em julgar o ex-presidente, o que gerou dúvidas sobre sua isenção devido à proximidade com Lula",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.facebook.com/cnnbrasil/videos/o-ministro-cristiano-zanin-do-supremo-tribunal-federal-stf-disse-estar-apto-para/1098533718738642/"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2025-02-01-cristiano-zanin-nao-tenho-nenhum-sentimen.md",
-      "id": 1089
-    },
-    {
-      "titulo": "Dias Toffoli - Houve vício ab initio nos acordos, com tortura psicológica....",
-      "data_evento": "2025-02-01",
-      "data_iso": "2025-02-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "crítica à Lava Jato",
-        "P01",
-        "D12",
-        "D08",
-        "G3"
-      ],
-      "descricao": "Frase dita por Dias Toffoli em anulação atos contra Palocci- Anulou provas da Lava Jato por coação.",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://agenciabrasil.ebc.com.br/justica/noticia/2020-09/abrir-inquerito-das-fake-news-foi-decisao-mais-dificil-diz-toffoli"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2025-02-01-dias-toffoli-houve-vicio-ab-initio-nos.md",
-      "id": 1090
     },
     {
       "titulo": "XIV Cimeira Luso-Brasileira: acordos de investigação conjunta PCC assinados entre Portugal e Brasil",
@@ -1889,6 +1831,37 @@
       "id": 1110
     },
     {
+      "titulo": "Cristiano Zanin - Tampouco tenho qualquer sentimento negativo que possa afetar minha atuação como magistrado no caso em questão...",
+      "data_evento": "2025-02-27",
+      "data_iso": "2025-02-27T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "isenção judicial",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Cristiano Zanin em Manifestação a Barroso sobre o pedido da defesa de Bolsonaro para que não participasse do julgamento",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.migalhas.com.br/quentes/425533/ministro-zanin-diz-que-nao-se-considera-impedido-para-julgar-bolsonaro",
+        "https://www.facebook.com/cnnbrasil/videos/o-ministro-cristiano-zanin-do-supremo-tribunal-federal-stf-disse-estar-apto-para/1098533718738642/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2025-02-27-cristiano-zanin-nao-tenho-nenhum-sentimen.md",
+      "id": 1089
+    },
+    {
       "titulo": "Pcc E Cv Anunciam Fim Da Guerra",
       "data_evento": "2025-02-27",
       "data_iso": "2025-02-27T00:00:00Z",
@@ -1991,36 +1964,6 @@
       ],
       "lacuna_investigativa": "Data de fechamento efetivo não confirmada em fonte primária brasileira: registros da CMPort na bolsa de Hong Kong indicam conclusão e consolidação da Vast como subsidiária indireta; Lloyd's List noticiou adiamento; Prumo negou conclusão em jun/2025. Aprovação do CADE não localizada.",
       "analise": "Diferente do capítulo Amapá (petróleo/Margem Equatorial, id_1759), aqui não é leilão federal de bloco exploratório — é aquisição direta de participação societária em ativo logístico privado já operacional, por empresa estatal chinesa, com um fundo de private equity americano (EIG) como vendedor. Padrão de infraestrutura compartilhada (P10): controle de ativo crítico de escoamento nacional de petróleo passa a capital estatal estrangeiro via transação de mercado, sem que a operação em si envolva irregularidade aparente no processo de venda. O risco estrutural — já verbalizado por especialistas em fonte jornalística — é de concentração de controle sobre infraestrutura logística essencial (30% das exportações de petróleo do país) nas mãos de um único operador estatal estrangeiro, replicando padrão observado em outros portos da América do Sul (Chancay/Peru, TCP/Paranaguá)."
-    },
-    {
-      "titulo": "Cármen Lúcia - Ditadura mata, ditadura vive da morte...",
-      "data_evento": "2025-03-01",
-      "data_iso": "2025-03-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "crítica ao autoritarismo",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Cármen Lúcia em no julgamento de suposto golpe de Bolsonaro",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://g1.globo.com/politica/noticia/2025/03/26/tentativa-de-golpe-de-estado-veja-os-principais-trechos-do-julgamento-no-stf.ghtml"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2025-03-01-carmen-lucia-ditadura-mata-ditadura-vi.md",
-      "id": 1114
     },
     {
       "titulo": "UK Home Office publica CPIN 'Brazil: Organised Criminal Groups' confirmando estrutura, alcance e modus operandi de PCC e CV via missão de averiguação em campo",
@@ -2360,6 +2303,37 @@
         "P09",
         "P11"
       ]
+    },
+    {
+      "titulo": "Cármen Lúcia - Ditadura mata, ditadura vive da morte...",
+      "data_evento": "2025-03-26",
+      "data_iso": "2025-03-26T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "crítica ao autoritarismo",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Cármen Lúcia em no julgamento de suposto golpe de Bolsonaro",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.migalhas.com.br/quentes/427102/carmen-vota-para-tornar-bolsonaro-reu-ditadura-vive-da-morte",
+        "https://g1.globo.com/politica/noticia/2025/03/26/tentativa-de-golpe-de-estado-veja-os-principais-trechos-do-julgamento-no-stf.ghtml"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2025-03-26-carmen-lucia-ditadura-mata-ditadura-vi.md",
+      "id": 1114
     },
     {
       "titulo": "Processo da AGU contra Brasil Paralelo",
@@ -3023,6 +2997,34 @@
       "id": 1131
     },
     {
+      "titulo": "Edson Fachin - O Congresso Nacional hoje é interpelado a discutir a regulamentação de tais plataformas e, por consequência, a criar legítimos mecanismos de contenção democrática dos impactos danosos das fake news...",
+      "data_evento": "2025-04-29",
+      "data_iso": "2025-04-29T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "regulação redes",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Edson Fachin em Fórum Liberdade de Expressão, promovido pelo Estadão (Brasília). Fachin, então vice-presidente do STF, abriu o fórum dos 150 anos do jornal. Na mesma palestra disse: \"Ao Direito o que é do Direito, à Política o que é da Política\".",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.terra.com.br/noticias/brasil/politica/fachin-no-estadao-ministro-aponta-cobranca-ao-congresso-por-regulacao-das-redes-sociais,a121813c049ad9ebdaf1a7716968118fto3bxb4p.html"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2025-04-29-edson-fachin-a-liberdade-deve-proteger.md",
+      "id": 704
+    },
+    {
       "titulo": "À CSP, Glenn Greenwald acusa Alexandre de Moraes de abuso de poder",
       "data_evento": "2025-04-30",
       "data_iso": "2025-04-30T00:00:00Z",
@@ -3225,6 +3227,35 @@
       "id": 1135
     },
     {
+      "titulo": "André Mendonça - Se o cidadão não puder chamar um político de ladrão…...",
+      "data_evento": "2025-05-07",
+      "data_iso": "2025-05-07T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "liberdade de expressão",
+        "sem-padrao",
+        "D01",
+        "G4"
+      ],
+      "descricao": "Frase dita por André Mendonça em Plenário do STF, no julgamento do aumento de pena por ofensa a agentes públicos, em debate com Flávio Dino",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.migalhas.com.br/quentes/429844/mendonca-relativiza-ofensa-e-dino-diz-inadmitir-ser-chamado-de-ladrao",
+        "https://m.youtube.com/watch?v=I3NnxsTMtks"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2025-05-07-andre-mendonca-mas-se-o-cidadao-nao-pude.md",
+      "id": 1159
+    },
+    {
       "titulo": "Zema lança mundialmente o projeto \"Vale do Lítio\" na Nasdaq, em Nova York",
       "data_evento": "2025-05-09",
       "data_iso": "2025-05-09T12:00:00.000Z",
@@ -3389,6 +3420,34 @@
       ],
       "lacuna_investigativa": "Data e licenças das obras do complexo de Lagoa do Barro; incentivos fiscais concedidos; impacto do curtailment do ONS sobre a viabilidade.",
       "analise": "ev-inference: CGN aparece agora em CE (id_2136), PI e (via turbinas Goldwind) RN — a mesma estatal chinesa forma um cinturão de geração no semiárido nordestino, enquanto o estado oferece o excedente renovável que, segundo o próprio governador, já é exportado ao Sudeste."
+    },
+    {
+      "titulo": "Habeas Corpus para Virgínia Fonseca Ficar em Silêncio na CPI das Bets",
+      "data_evento": "2025-05-12",
+      "data_iso": "2025-05-12T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Autorizado Virgínia Fonseca a ficar em silêncio na CPI das Bets.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.cnnbrasil.com.br/politica/stf-autoriza-virginia-a-ficar-em-silencio-na-cpi-das-bets/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2025-05-12-habeas-corpus-para-virginia-fonseca-ficar-em-silencio-na-cpi-das-bets.md",
+      "id": 2202
     },
     {
       "titulo": "Acordo Swap Brasil-China: liquidez em reais e yuan",
@@ -3995,37 +4054,6 @@
       "id": 2080
     },
     {
-      "titulo": "André Mendonça - A liberdade de expressão nas redes sociais é fundamental para a publicação de informações que responsabilizem instituições públicas poderosas, incluindo governos, elites políticas e plataformas digitais...",
-      "data_evento": "2025-06-01",
-      "data_iso": "2025-06-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "liberdade de expressão",
-        "big-techs",
-        "sem-padrao",
-        "D01",
-        "G4"
-      ],
-      "descricao": "Frase dita por André Mendonça em sobre responsabilidade de big techs",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.gazetadopovo.com.br/vida-e-cidadania/andre-mendonca-critica-ativismo-do-stf-e-defende-ampla-liberdade-de-expressao/"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2025-06-01-andre-mendonca-a-liberdade-de-expressao-.md",
-      "id": 1144
-    },
-    {
       "titulo": "Cármen Lúcia - Não se pode permitir que nós estejamos numa ágora onde haja 213 milhões de pequenos tiranos soberanos...",
       "data_evento": "2025-06-01",
       "data_iso": "2025-06-01T00:00:00Z",
@@ -4056,35 +4084,6 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\indecoro\\2025-06-01-carmen-lucia-nao-se-pode-permitir-que-.md",
       "id": 1145
-    },
-    {
-      "titulo": "Gilmar Mendes - Nós todos somos admiradores do regime chinês... A cor do gato não importa, o importante é que ele cace o rato...",
-      "data_evento": "2025-06-01",
-      "data_iso": "2025-06-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "admiração regime autoritário",
-        "sem-padrao",
-        "D12",
-        "D02",
-        "G3"
-      ],
-      "descricao": "Frase dita por Gilmar Mendes em em julgamento sobre redes sociais, gerando críticas",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.youtube.com/watch?v=fb5o84Oa89c"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2025-06-01-gilmar-mendes-nos-todos-somos-admirador.md",
-      "id": 1146
     },
     {
       "titulo": "Estudo técnico documenta ~46.000 sites bloqueados na internet brasileira, maioria sob sigilo",
@@ -4402,6 +4401,38 @@
       "id": 1149
     },
     {
+      "titulo": "André Mendonça - …ajudando a responsabilizar poderosas instituições da arena pública, incluindo governos, elites políticas e plataformas digitais...",
+      "data_evento": "2025-06-04",
+      "data_iso": "2025-06-04T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "liberdade de expressão",
+        "big-techs",
+        "sem-padrao",
+        "D01",
+        "G4"
+      ],
+      "descricao": "Frase dita por André Mendonça em Voto no STF sobre a responsabilidade das plataformas, ao listar benefícios das redes sociais",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://conjur.com.br/2025-jun-04/e-preciso-reconhecer-os-beneficios-das-plataformas-digitais-diz-mendonca/",
+        "https://www.gazetadopovo.com.br/vida-e-cidadania/andre-mendonca-critica-ativismo-do-stf-e-defende-ampla-liberdade-de-expressao/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2025-06-04-andre-mendonca-a-liberdade-de-expressao-.md",
+      "id": 1144
+    },
+    {
       "titulo": "TCU aprova solução consensual do Galeão (Acórdão 1.260/2025): saída da Infraero, fim da obrigação da terceira pista e outorga variável",
       "data_evento": "2025-06-04",
       "data_iso": "2025-06-04T12:00:00.000Z",
@@ -4546,6 +4577,36 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\2025-08-15-juizes-pedem-que-cnj-autorize-identificacao-de-quem-consulta-seus-salarios.md",
       "id": 1260
+    },
+    {
+      "titulo": "Gilmar Mendes - Nós todos somos admiradores do regime chinês... A cor do gato não importa, o importante é que ele cace o rato...",
+      "data_evento": "2025-06-11",
+      "data_iso": "2025-06-11T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "admiração regime autoritário",
+        "sem-padrao",
+        "D12",
+        "D02",
+        "G3"
+      ],
+      "descricao": "Frase dita por Gilmar Mendes em em julgamento sobre redes sociais, gerando críticas",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.brasilparalelo.com.br/noticias/somos-admiradores-do-regime-chines-diz-gilmar-mendes-em-julgamento-sobre-redes-sociais",
+        "https://www.youtube.com/watch?v=fb5o84Oa89c"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2025-06-11-gilmar-mendes-nos-todos-somos-admirador.md",
+      "id": 1146
     },
     {
       "titulo": "Democracia Abalada ⚖️✨",
@@ -5344,64 +5405,6 @@
       "id": 1533
     },
     {
-      "titulo": "André Mendonça - Mas se o cidadão não puder chamar o político de ladrão…...",
-      "data_evento": "2025-07-01",
-      "data_iso": "2025-07-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "liberdade de expressão",
-        "sem-padrao",
-        "D01",
-        "G4"
-      ],
-      "descricao": "Frase dita por André Mendonça em discordando de pena maior por ofensas a agentes públicos",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://m.youtube.com/watch?v=I3NnxsTMtks"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2025-07-01-andre-mendonca-mas-se-o-cidadao-nao-pude.md",
-      "id": 1159
-    },
-    {
-      "titulo": "André Mendonça - Reconheceu ser 'minoria num STF que insiste em legislar, como na destruição do Marco Civil da Internet.'...",
-      "data_evento": "2025-07-01",
-      "data_iso": "2025-07-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "ativismo judicial",
-        "sem-padrao",
-        "D01",
-        "G4"
-      ],
-      "descricao": "Frase dita por André Mendonça em",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.instagram.com/reel/DLm-jyROY_4/"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2025-07-01-andre-mendonca-reconheceu-ser-minoria-nu.md",
-      "id": 1160
-    },
-    {
       "titulo": "Luiz Fux - Não há risco imediato que justifique novas restrições...",
       "data_evento": "2025-07-01",
       "data_iso": "2025-07-01T00:00:00Z",
@@ -5431,36 +5434,6 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\indecoro\\2025-07-01-luiz-fux-nao-ha-risco-imediato-que.md",
       "id": 1161
-    },
-    {
-      "titulo": "Luiz Fux - O Judiciário não pode exercer função inibitória da liberdade de expressão...",
-      "data_evento": "2025-07-01",
-      "data_iso": "2025-07-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "censura",
-        "sem-padrao",
-        "D01",
-        "G4"
-      ],
-      "descricao": "Frase dita por Luiz Fux em criticando censura em medidas contra Bolsonaro",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.gazetadopovo.com.br/ideias/derrotamos-bolsonarismo-outras-frases-colocam-duvida-isencao-ministros-stf/"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2025-07-01-luiz-fux-o-judiciario-nao-pode-exe.md",
-      "id": 1162
     },
     {
       "titulo": "Supersalários No Judiciário Crescem 49,3% Em 2024",
@@ -6648,6 +6621,36 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\lawfare\\2025-07-19-restricoes-de-vistos-dos-eua.md",
       "id": 1186
+    },
+    {
+      "titulo": "Luiz Fux - O exercício da jurisdição cautelar por magistrados e Tribunais não pode converter-se em prática judicial inibitória […] da liberdade constitucional de expressão e de comunicação...",
+      "data_evento": "2025-07-21",
+      "data_iso": "2025-07-21T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "censura",
+        "sem-padrao",
+        "D01",
+        "G4"
+      ],
+      "descricao": "Frase dita por Luiz Fux em Voto contra as restrições impostas a Bolsonaro. O trecho é de uma decisão de 2015 de Celso de Mello, ministro aposentado, que Fux reproduziu no voto.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.gazetadopovo.com.br/republica/fux-diverge-de-moraes-e-vota-contra-restricoes-impostas-a-bolsonaro/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2025-07-21-luiz-fux-o-judiciario-nao-pode-exe.md",
+      "id": 1162
     },
     {
       "titulo": "Moraes bloqueia bens, contas e Pix de Eduardo Bolsonaro e sua mulher nos EUA por incitar tarifaço de Trump",
@@ -7938,6 +7941,7 @@
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
+        "https://monitormercantil.com.br/barroso-diz-que-atuacao-de-moraes-evitou-grave-erosao-democratica/",
         "https://noticias.uol.com.br/politica/ultimas-noticias/2025/08/01/frases-ministros-stf-primeira-sessao.htm"
       ],
       "pessoas_envolvidas": [],
@@ -8561,6 +8565,44 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\decano\\2025-08-06-lancamento-da-obra-jurisdicao-constitucional-da-liberdade-para-a-liberdade.md",
       "id": 1242
+    },
+    {
+      "titulo": "Deputados da oposição ocupam Mesa Diretora da Câmara por 30 horas em protesto à prisão preventiva de Bolsonaro",
+      "data_evento": "2025-08-06",
+      "data_iso": "2025-08-06T00:00:00.000Z",
+      "categoria": "lawfare",
+      "tags": [
+        "lawfare",
+        "van-hattem",
+        "pollon",
+        "ze-trovao",
+        "ocupacao-camara",
+        "prisao-bolsonaro",
+        "moraes",
+        "oposição",
+        "protesto-parlamentar",
+        "mesa-diretora",
+        "hugo-motta"
+      ],
+      "descricao": "Na retomada das atividades parlamentares após o recesso de meio de ano, deputados da oposição — liderados por Marcel Van Hattem (Novo-RS), Marcos Pollon (PL-MS) e Zé Trovão (PL-SC) — ocuparam fisicamente a Mesa Diretora da Câmara dos Deputados, impedindo o presidente Hugo Motta...",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.cnnbrasil.com.br/politica/conselho-de-etica-suspende-deputados/",
+        "https://www.abcmais.com/politica/conselho-de-etica-aprova-suspensao-de-marcel-van-hattem-marcos-pollon-e-ze-trovao-por-motim-em-reacao-a-prisao-de-bolsonaro/",
+        "https://jornaldebrasilia.com.br/noticias/politica-e-poder/conselho-de-etica-vota-para-suspender-deputados-van-hattem-e-marcos-pollon-por-motim-contra-motta/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF",
+        "Câmara"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/lawfare/2025-08-06-timeline-1481-deputados-da-oposicao-ocupam-mesa-diretora.md",
+      "id": 2203
     },
     {
       "titulo": "Oposição desocupa Senado sem acordo para impeachment de Moraes",
@@ -13945,6 +13987,34 @@
       "analise": "ev-inference: a proximidade de dois dias entre o acordo estadual (APPA, id_1733) e o acordo federal (MPor, id_1734), ambos assinados na China, sugere articulação coordenada entre os níveis de governo na negociação com a mesma estatal chinesa — diferente do padrão observado em São Paulo (Capítulo 11), onde não há evidência de articulação Estado-União na concessão portuária da COFCO em Santos."
     },
     {
+      "titulo": "Promotor Gakiya sinaliza publicamente designação terrorista iminente do PCC e CV pelos EUA",
+      "data_evento": "2025-11-08",
+      "data_iso": "2025-11-08T00:00:00.000Z",
+      "categoria": "crise-diplomatica",
+      "tags": [
+        "crise-diplomatica",
+        "pcc",
+        "crime-organizado",
+        "faccoes-criminosas",
+        "investigacao-criminal",
+        "gaeco"
+      ],
+      "descricao": "Lincoln Gakiya (GAECO/SP) declarou à Bloomberg que os EUA devem designar em breve o PCC como organização terrorista. Primeira sinalização pública documentada de que o pedido americano estava em curso nos bastidores diplomáticos.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.bloomberg.com/news/articles/2025-11-08/eua-devem-classificar-pcc-como-terroristas-diz-promotor-de-sp"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/crise-diplomatica/2025-11-08-promotor-gakiya-sinaliza-designacao-terrorista-iminente-do-pcc-e-cv-pelos-eua.md",
+      "id": 2204
+    },
+    {
       "titulo": "STF forma maioria para tornar Eduardo Tagliaferro réu por revelações da Vaza Toga",
       "data_evento": "2025-11-09",
       "data_iso": "2025-11-09T00:00:00Z",
@@ -14034,6 +14104,128 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\dragao-onca\\2025-11-10-id1662-cop30-e-realizada-em-belem-com-mais-de-55-mil-participantes-incendio-suspende-ne.md",
       "id": 1662
+    },
+    {
+      "titulo": "COP30 em Belém vira vexame internacional: líderes boicotam, ONU critica organização e coquetel de Janja fica vazio",
+      "data_evento": "2025-11-10",
+      "data_iso": "2025-11-10T00:00:00.000Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "extravagancia",
+        "relacoes-internacionais",
+        "verba-publica",
+        "onu",
+        "diplomacia",
+        "gastos-publicos",
+        "lula",
+        "janja",
+        "simon-stiell",
+        "helder-barbalho",
+        "relevancia-alta"
+      ],
+      "descricao": "\"COP30 em Belém fracassa: apenas 31 chefes de Estado comparecem, líderes do Mercosul e BRICS boicotam, ONU envia carta de crítica e coquetel de Janja e Lula fica praticamente vazio.\"",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://revistaoeste.com/revista/edicao-296/o-fiasco-da-cop30/",
+        "https://www.cmjornal.pt/mais-cm/especiais/cop30/detalhe/lula-volta-a-pressa-a-cop30-apos-chuva-de-criticas-para-tentar-evitar-fracasso"
+      ],
+      "pessoas_envolvidas": [
+        "ID",
+        "Categoria",
+        "Relevância",
+        "Impacto Diplomático",
+        "Tipo de Escândalo",
+        "País",
+        "Valor Envolvido",
+        "Prioridade"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 5 bilhões",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/indecoro/2025-11-10-cop30-em-belem-vira-vexame-internacional.md",
+      "id": 2205
+    },
+    {
+      "titulo": "Invasão da Blue Zone da COP30: manifestantes causam caos, ferem policiais da ONU e provocam vexame global",
+      "data_evento": "2025-11-11",
+      "data_iso": "2025-11-11T00:00:00.000Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "relacoes-internacionais",
+        "onu",
+        "diplomacia",
+        "soberania",
+        "simon-stiell",
+        "lula",
+        "helder-barbalho",
+        "relevancia-alta"
+      ],
+      "descricao": "\"Dezenas de manifestantes invadem Blue Zone da COP30 em menos de 48h do início, causam destruição e ferem 4 policiais da ONU, levando a carta de crítica do secretário-executivo da UNFCCC ao governo Lula.\"",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://revistaoeste.com/revista/edicao-296/o-fiasco-da-cop30/"
+      ],
+      "pessoas_envolvidas": [
+        "ID",
+        "Categoria",
+        "Relevância",
+        "Impacto Diplomático",
+        "Tipo de Escândalo",
+        "País",
+        "Valor Envolvido",
+        "Prioridade"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/indecoro/2025-11-11-invasao-da-blue-zone-da-cop30.md",
+      "id": 2206
+    },
+    {
+      "titulo": "Janja anuncia na COP30 que Amazônia tem '50 milhões de habitantes e 300 idiomas', mais do que o dobro real",
+      "data_evento": "2025-11-11",
+      "data_iso": "2025-11-11T00:00:00.000Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "relacoes-internacionais",
+        "onu",
+        "diplomacia",
+        "lula",
+        "janja",
+        "relevancia-alta"
+      ],
+      "descricao": "\"Em discurso na COP30, Janja anuncia que a Amazônia tem '50 milhões de habitantes e 300 idiomas', mais do que o dobro dos números reais, gerando chacota internacional.\"",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.brasilagro.com.br/conteudo/cop30-o-fracasso-de-bilhoes-por-paula-sousa.html"
+      ],
+      "pessoas_envolvidas": [
+        "ID",
+        "Categoria",
+        "Relevância",
+        "Impacto Diplomático",
+        "Tipo de Escândalo",
+        "País",
+        "Valor Envolvido",
+        "Prioridade"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/indecoro/2025-11-11-janja-anuncia-na-cop30-que-amazonia-tem-50-milhoes-de-habitantes-e-300-idiomas.md",
+      "id": 2207
     },
     {
       "titulo": "Áudio revela colaboradora informal do TSE admitindo ter denunciado empresários",
@@ -14232,6 +14424,39 @@
       "id": 2093
     },
     {
+      "titulo": "1ª Turma do STF torna Tagliaferro réu por 4 a 0",
+      "data_evento": "2025-11-13",
+      "data_iso": "2025-11-13T00:00:00.000Z",
+      "categoria": "vazatoga",
+      "tags": [
+        "vazatoga",
+        "stf",
+        "alexandre-de-moraes",
+        "inq4781"
+      ],
+      "descricao": "A Primeira Turma do STF aceita a denúncia da PGR e torna Eduardo Tagliaferro réu por unanimidade (Moraes, Zanin, Dino e Cármen Lúcia). Moraes, relator, rejeita todas as preliminares da defesa — inclui...",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.cartacapital.com.br/politica/por-4-a-0-stf-torna-reu-eduardo-tagliaferro-ex-assessor-de-moraes/"
+      ],
+      "pessoas_envolvidas": [
+        "Alexandre de Moraes",
+        "Cristiano Zanin / Flávio Dino / Cármen Lúcia",
+        "PGR"
+      ],
+      "instituicoes_envolvidas": [
+        "STF",
+        "PGR"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/vazatoga/2025-11-13-1-turma-do-stf-torna-tagliaferro-reu-por-4-a-0.md",
+      "id": 2208
+    },
+    {
       "titulo": "STF torna Eduardo Bolsonaro réu por coação e articulação de sanções com EUA",
       "data_evento": "2025-11-15",
       "data_iso": "2025-11-15T00:00:00Z",
@@ -14351,6 +14576,45 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\indecoro\\2025-11-15-gilmar-mendes-200-milhoes-de-juristas-blindagem-do-stf.md",
       "id": 2009
+    },
+    {
+      "titulo": "Gafe de Janja na China: primeira-dama critica rede social chinesa em jantar oficial com Xi Jinping",
+      "data_evento": "2025-11-15",
+      "data_iso": "2025-11-15T00:00:00.000Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "diplomacia",
+        "relacoes-internacionais",
+        "lula",
+        "big-techs",
+        "janja",
+        "xi-jinping",
+        "relevancia-alta"
+      ],
+      "descricao": "\"Janja pede palavra em jantar oficial com presidente Xi Jinping e faz críticas ao TikTok (rede social chinesa), causando gafe diplomática que gerou repercussão negativa no Brasil e no exterior.\"",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.gazetadopovo.com.br/vozes/lucio-vaz/viagens-internacionais-de-lula-chegam-a-r-15-milhoes/"
+      ],
+      "pessoas_envolvidas": [
+        "ID",
+        "Categoria",
+        "Relevância",
+        "Impacto Diplomático",
+        "Tipo de Escândalo",
+        "País",
+        "Valor Envolvido",
+        "Prioridade"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 704 mi",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/indecoro/2025-11-15-gafe-de-janja-na-china.md",
+      "id": 2209
     },
     {
       "titulo": "Banco Master é liquidado pelo Banco Central após suspeitas de fraude bilionária",
@@ -14686,6 +14950,51 @@
       "id": 1991
     },
     {
+      "titulo": "Governo gasta R$ 787 milhões na COP30 com contrato de R$ 478 mi à OEI sem licitação",
+      "data_evento": "2025-11-17",
+      "data_iso": "2025-11-17T00:00:00.000Z",
+      "categoria": "extravagancia",
+      "tags": [
+        "extravagancia",
+        "gastos-publicos",
+        "verba-publica",
+        "escandalos",
+        "corrupcao",
+        "onu",
+        "diplomacia",
+        "lula",
+        "rui-costa",
+        "valter-correia",
+        "relevancia-alta"
+      ],
+      "descricao": "\"Governo Lula gasta R$ 787 mi na COP30, incluindo R$ 478 mi em contrato sem licitação com OEI espanhola, enquanto estrutura do evento apresenta falhas básicas criticadas pela ONU.\"",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://jornaldebrasilia.com.br/noticias/politica-e-poder/governo-lula-ja-gastou-r-787-milhoes-de-r-1-bilhao-previsto-para-cop30-e-fala-em-sancao-para-falhas/",
+        "https://www.cnnbrasil.com.br/politica/cop30-entenda-contratacao-de-organizacao-por-quase-r-500-mi-pelo-governo/"
+      ],
+      "pessoas_envolvidas": [
+        "ID",
+        "Categoria",
+        "Relevância",
+        "Impacto Diplomático",
+        "Tipo de Escândalo",
+        "País",
+        "Valor Envolvido",
+        "Prioridade"
+      ],
+      "instituicoes_envolvidas": [
+        "TCU"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 787 milhões",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/extravagancia/2025-11-17-governo-gasta-r-787-milhoes-na-cop30-com-contrato-de-r-478-mi-a-oei.md",
+      "id": 2210
+    },
+    {
       "titulo": "Banco Central liquida extrajudicialmente o Banco Master — rombo de R$ 41 bilhões ao FGC, maior da história",
       "data_evento": "2025-11-18",
       "data_iso": "2025-11-18T00:00:00Z",
@@ -14852,6 +15161,49 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\stf\\2025-11-19-ministerio-da-previdencia-confirma-18-rpps-estaduaismunicipais-com-r186-19-bilhao-expostos.md",
       "id": 1962
+    },
+    {
+      "titulo": "EUA reduzem tarifas sobre produtos agrícolas brasileiros após pressão diplomática",
+      "data_evento": "2025-11-20",
+      "data_iso": "2025-11-20T00:00:00.000Z",
+      "categoria": "crise-diplomatica",
+      "tags": [
+        "crise-diplomatica",
+        "sancoes",
+        "relacoes-internacionais",
+        "diplomacia",
+        "trump",
+        "lula",
+        "secao301",
+        "donald-trump",
+        "mauro-vieira",
+        "marco-rubio",
+        "relevancia-alta"
+      ],
+      "descricao": "\"EUA anunciam retirada retroativa (a partir de 13/nov) de tarifas de 40% sobre café, carnes, frutas, minérios e alimentos processados brasileiros.\"",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://opeb.org/2025/12/18/do-tarifaco-a-agenda-positiva-nas-relacoes-brasil-eua/",
+        "https://pt.wikipedia.org/wiki/Crise_diplom%C3%A1tica_entre_Brasil_e_Estados_Unidos_em_2025"
+      ],
+      "pessoas_envolvidas": [
+        "ID",
+        "Categoria",
+        "Relevância",
+        "Impacto Diplomático",
+        "Tipo de Escândalo",
+        "País",
+        "Valor Envolvido",
+        "Prioridade"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/crise-diplomatica/2025-11-20-eua-reduzem-tarifas-sobre-produtos-agricolas-brasileiros-apos-pressao.md",
+      "id": 2211
     },
     {
       "titulo": "Eduardo Leite lidera missão a Shenzhen: reunião com a BYD, visita à Huawei e ao Porto de Yantian",
@@ -15402,6 +15754,38 @@
       "id": 1998
     },
     {
+      "titulo": "Moraes determina citação por edital alegando paradeiro desconhecido — contradição com pedido de extradição anterior",
+      "data_evento": "2025-12-01",
+      "data_iso": "2025-12-01T00:00:00.000Z",
+      "categoria": "vazatoga",
+      "tags": [
+        "vazatoga",
+        "stf",
+        "alexandre-de-moraes"
+      ],
+      "descricao": "Moraes determina a citação de Tagliaferro por edital, alegando que o réu se encontra em 'lugar incerto e não sabido'. A decisão contradiz diretamente o pedido de extradição formulado pelo próprio Mora...",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.ainvestigacao.com/p/moraes-e-forcado-a-anular-audiencia",
+        "https://revistaoeste.com/no-ponto/tagliaferro-moraes-stf/"
+      ],
+      "pessoas_envolvidas": [
+        "Alexandre de Moraes",
+        "Eduardo Tagliaferro",
+        "Paulo Faria / Filipe de Oliveira"
+      ],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/vazatoga/2025-12-01-moraes-determina-citacao-por-edital-alegando-paradeiro-desconhecido-contradicao-com-pedido-de-extradicao-anterior.md",
+      "id": 2212
+    },
+    {
       "titulo": "TikTok/ByteDance formaliza investimento de mais de R$ 200 bilhões em data center na ZPE do Pecém",
       "data_evento": "2025-12-03",
       "data_iso": "2025-12-03T12:00:00.000Z",
@@ -15662,6 +16046,50 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\crise-diplomatica\\2025-12-12-ofac-remove-sancoes-contra-moraes-apos-135-dias-em-contexto-de-negociacao-tarifaria-e-liga.md",
       "id": 1796
+    },
+    {
+      "titulo": "EUA revogam sanções Magnitsky contra Alexandre de Moraes e esposa após acordo diplomático",
+      "data_evento": "2025-12-13",
+      "data_iso": "2025-12-13T00:00:00.000Z",
+      "categoria": "crise-diplomatica",
+      "tags": [
+        "crise-diplomatica",
+        "sancoes",
+        "soberania",
+        "alexandre-de-moraes",
+        "diplomacia",
+        "trump",
+        "lula",
+        "viviane-barci-de-moraes",
+        "donald-trump",
+        "relevancia-alta"
+      ],
+      "descricao": "\"Após telefonema de Lula a Trump em 3/dez, EUA retiram Alexandre de Moraes e esposa da lista de sancionados pela Lei Magnitsky, encerrando ciclo de sanções pessoais.\"",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://pt.wikipedia.org/wiki/Crise_diplom%C3%A1tica_entre_Brasil_e_Estados_Unidos_em_2025",
+        "https://www.sindsep-pe.com.br/noticias-detalhe/em-2025-lula-coloca-a-diplomacia-brasileira-em-destaque-veja-erros-e-acertos-da-politica-externa/15456"
+      ],
+      "pessoas_envolvidas": [
+        "ID",
+        "Categoria",
+        "Relevância",
+        "Impacto Diplomático",
+        "Tipo de Escândalo",
+        "País",
+        "Valor Envolvido",
+        "Prioridade"
+      ],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/crise-diplomatica/2025-12-13-eua-revogam-sancoes-magnitsky-contra-alexandre-de-moraes-e-esposa-apos.md",
+      "id": 2213
     },
     {
       "titulo": "Remuneração Acima Do Teto Coloca 40 Mil Servidores No Grupo Do 1% Mais Rico Do País",

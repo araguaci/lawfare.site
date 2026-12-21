@@ -1,9 +1,9 @@
 {
-  "total": 2005,
-  "data_extração": "2026-12-16",
-  "periodo": "1979-07-01 a 2026-12-12",
+  "total": 2057,
+  "data_extração": "2026-12-21",
+  "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-16: +0 fichas, 0 atualizadas, 0 redirecionadas, 0 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +55 fichas, 35 atualizadas, 0 redirecionadas, 3 removidas.",
   "assuntos": [
     {
       "titulo": "Lula - Por exemplo, o Hitler, mesmo errado, tinha aquilo de que eu admiro num homem, o fogo de se propor a fazer alguma coisa e tentar fazer....",
@@ -19,12 +19,12 @@
         "D12",
         "G4"
       ],
-      "descricao": "Frase dita por lula em Entrevista à Playboy",
+      "descricao": "Frase dita por Lula em Entrevista à Playboy (nº 48, julho de 1979). Perguntado em seguida se admirava Hitler, Lula respondeu \"Não, não\" e disse que admirava \"a disposição, a força, a dedicação\", não as ideias nem a ideologia.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://oglobo.globo.com/politica/relembre-as-50-frases-mais-polemicas-de-lula-durante-os-oito-anos-de-mandato-2903171"
+        "https://www.e-farsas.com/lula-disse-em-entrevista-a-playboy-em-1979-que-admirava-hitler.html"
       ],
       "pessoas_envolvidas": [
         "Lula"
@@ -3344,12 +3344,13 @@
         "D12",
         "G4"
       ],
-      "descricao": "Frase dita por lula em Vídeo (Pelotas/RS)",
+      "descricao": "Frase dita por Lula em Conversa com Fernando Marroni, então candidato a prefeito de Pelotas (RS), captada por microfone de TV. O vídeo é de 2000, sem dia identificado. A redação varia: O Povo registra \"polo exportador de veados\", em tom de brincadeira, numa conversa privada; o Portal Manaus Alerta, \"Pelotas é uma cidade-polo, exportadora de veados\".",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "N/A"
+        "https://mais.opovo.com.br/colunistas/jocelio-leal/2020/11/01/piadas-ruins-nao-afetam-os-fas.html",
+        "https://portalmanausalerta.com.br/daciolo-resgata-video-de-fala-de-lula-sobre-pelotas-ser-polo-exportador-de-veados/"
       ],
       "pessoas_envolvidas": [
         "Lula"
@@ -8059,6 +8060,34 @@
       "id": 278
     },
     {
+      "titulo": "Habeas Corpus para Acusado de Descaminho",
+      "data_evento": "2007-09-11",
+      "data_iso": "2007-09-11T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus para acusado de descaminho, confirmando liminar.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://noticias.stf.jus.br/postsnoticias/concedido-habeas-corpus-para-acusado-de-descaminho/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2007-09-11-habeas-corpus-para-acusado-de-descaminho.md",
+      "id": 2180
+    },
+    {
       "titulo": "Operação Rodin",
       "data_evento": "2007-11-22",
       "data_iso": "2007-11-22T00:00:00Z",
@@ -8347,6 +8376,34 @@
       "id": 289
     },
     {
+      "titulo": "Habeas Corpus para Acusados na Operação Navalha",
+      "data_evento": "2008-01-01",
+      "data_iso": "2008-01-01T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus a vários investigados na Operação Navalha, incluindo Vicente Vasconcelos Coni, Zuleido Soares Veras, Maria de Fátima Cesar Palmeira, …",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://noticias.stf.jus.br/postsnoticias/integra-das-decisoes-do-ministro-gilmar-mendes-em-mais-4-habeas-corpus-de-acusados-na-operacao-navalha/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2008-01-01-habeas-corpus-para-acusados-na-operacao-navalha.md",
+      "id": 2181
+    },
+    {
       "titulo": "Soltura De Cláudio Roberto Ferreira",
       "data_evento": "2008-05-01",
       "data_iso": "2008-05-01T00:00:00Z",
@@ -8376,6 +8433,35 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\impunidade\\2008-05-01-soltura-de-claudio-roberto-ferreira.md",
       "id": 290
+    },
+    {
+      "titulo": "Habeas Corpus para Daniel Dantas",
+      "data_evento": "2008-07-01",
+      "data_iso": "2008-07-01T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus duas vezes em 48 horas para o banqueiro Daniel Dantas na Operação Satiagraha, gerando polêmica.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://pt.wikipedia.org/wiki/Gilmar_Mendes",
+        "https://www.gazetadopovo.com.br/republica/quem-sao-os-ministros-do-stf-que-mais-concedem-habeas-corpus/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2008-07-01-habeas-corpus-para-daniel-dantas.md",
+      "id": 2182
     },
     {
       "titulo": "Caso Daniel Dantas - Opportunity",
@@ -8437,6 +8523,34 @@
       "id": 292
     },
     {
+      "titulo": "Habeas Corpus para Acusados de Fraudar Previdência",
+      "data_evento": "2008-10-21",
+      "data_iso": "2008-10-21T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus a acusados de fraudar a Previdência, confirmando liminar.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://noticias.stf.jus.br/postsnoticias/concedido-habeas-corpus-a-acusados-de-fraudar-previdencia/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2008-10-21-habeas-corpus-para-acusados-de-fraudar-previdencia.md",
+      "id": 2183
+    },
+    {
       "titulo": "Escândalo da Renascer em Cristo",
       "data_evento": "2009-01-01",
       "data_iso": "2009-01-01T00:00:00Z",
@@ -8493,37 +8607,6 @@
       "id": 294
     },
     {
-      "titulo": "Lula - …comportamentos irracionais de gente branca, de olhos azuis....",
-      "data_evento": "2009-01-01",
-      "data_iso": "2009-01-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "lula",
-        "racismo",
-        "estereótipo racial",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por lula em Coletiva com Gordon Brown (Londres)",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://oglobo.globo.com/politica/relembre-as-50-frases-mais-polemicas-de-lula-durante-os-oito-anos-de-mandato-2903171"
-      ],
-      "pessoas_envolvidas": [
-        "Lula"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2009-01-01-lula-comportamentos-irracionai.md",
-      "id": 295
-    },
-    {
       "titulo": "China ultrapassa os EUA e se torna o principal parceiro comercial do Brasil",
       "data_evento": "2009-01-01",
       "data_iso": "2009-01-01T12:00:00.000Z",
@@ -8554,6 +8637,34 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\dragao-onca\\2009-01-01-id1644-china-ultrapassa-os-eua-e-se-torna-o-principal-parceiro-comercial-do-brasil.md",
       "id": 1644
+    },
+    {
+      "titulo": "Habeas Corpus para Subprocurador na Operação Anaconda",
+      "data_evento": "2009-01-01",
+      "data_iso": "2009-01-01T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus para subprocurador da República envolvido na Operação Anaconda.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://noticias.stf.jus.br/postsnoticias/concedido-habeas-corpus-para-subprocurador-da-republica-envolvido-na-operacao-anaconda/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2009-01-01-habeas-corpus-para-subprocurador-na-operacao-anaconda.md",
+      "id": 2184
     },
     {
       "titulo": "Operação Castelo De Areia",
@@ -8588,6 +8699,38 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\operacoes\\2009-03-25-operacao-castelo-de-areia.md",
       "id": 296
+    },
+    {
+      "titulo": "Lula - …comportamentos irracionais de gente branca, de olhos azuis....",
+      "data_evento": "2009-03-26",
+      "data_iso": "2009-03-26T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "lula",
+        "racismo",
+        "estereótipo racial",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Lula em Coletiva com Gordon Brown (Brasília)",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.truthdig.com/articles/brazils-president-says-whites-caused-global-crisis/",
+        "https://oglobo.globo.com/politica/relembre-as-50-frases-mais-polemicas-de-lula-durante-os-oito-anos-de-mandato-2903171"
+      ],
+      "pessoas_envolvidas": [
+        "Lula"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2009-03-26-lula-comportamentos-irracionai.md",
+      "id": 295
     },
     {
       "titulo": "Fenômeno Da Chacina E Crime Organizado",
@@ -9005,6 +9148,34 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\escandalos\\2010-01-01-pcc-vai-investir-em-terrorismo.md",
       "id": 308
+    },
+    {
+      "titulo": "Habeas Corpus para Empresário em Escândalo de Corrupção no DF",
+      "data_evento": "2010-01-25",
+      "data_iso": "2010-01-25T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Garantido direito ao silêncio para empresário citado em escândalo de corrupção no DF.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://noticias.stf.jus.br/postsnoticias/stf-garante-o-direito-ao-silencio-para-empresario-citado-em-escandalo-de-corrupcao-no-df/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2010-01-25-habeas-corpus-para-empresario-em-escandalo-de-corrupcao-no-df.md",
+      "id": 2185
     },
     {
       "titulo": "Lula e Hu Jintao assinam Plano de Ação Conjunta Brasil-China 2010-2014",
@@ -9661,6 +9832,34 @@
       "id": 325
     },
     {
+      "titulo": "Habeas Corpus para Condenado a 39 Anos Receber Visita de Filhos",
+      "data_evento": "2011-09-13",
+      "data_iso": "2011-09-13T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus para condenado a 39 anos receber visitas de filhos.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://noticias.stf.jus.br/postsnoticias/condenado-a-39-anos-de-reclusao-podera-receber-visita-de-filhos/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2011-09-13-habeas-corpus-para-condenado-a-39-anos-receber-visita-de-filhos.md",
+      "id": 2186
+    },
+    {
       "titulo": "Caso Edgard Antônio Lippmann Júnior",
       "data_evento": "2012-01-01",
       "data_iso": "2012-01-01T00:00:00Z",
@@ -10193,6 +10392,34 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\operacoes\\2013-05-14-operacao-ararath.md",
       "id": 342
+    },
+    {
+      "titulo": "Habeas Corpus para Afastar Prisão Preventiva Insuficiente",
+      "data_evento": "2013-06-05",
+      "data_iso": "2013-06-05T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Deferido habeas corpus para afastar prisão preventiva decretada com fundamentação insuficiente.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://noticias.stf.jus.br/postsnoticias/concedido-hc-para-afastar-prisao-preventiva-decretada-com-fundamentacao-insuficiente/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2013-06-05-habeas-corpus-para-afastar-prisao-preventiva-insuficiente.md",
+      "id": 2187
     },
     {
       "titulo": "Prisão Preventiva de Inocente por Reconhecimento Fotográfico Viciado — Caso Biazucci",
@@ -11268,37 +11495,6 @@
       "id": 367
     },
     {
-      "titulo": "Lula - Cadê as mulheres do grelo duro do nosso partido?...",
-      "data_evento": "2016-01-01",
-      "data_iso": "2016-01-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "lula",
-        "sexismo",
-        "linguagem vulgar",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por lula em Áudio interceptado (Lava Jato)",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://oglobo.globo.com/politica/relembre-as-50-frases-mais-polemicas-de-lula-durante-os-oito-anos-de-mandato-2903171"
-      ],
-      "pessoas_envolvidas": [
-        "Lula"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2016-01-01-lula-cade-as-mulheres-do-grelo.md",
-      "id": 368
-    },
-    {
       "titulo": "Operação Sépsis",
       "data_evento": "2016-01-01",
       "data_iso": "2016-01-01T00:00:00Z",
@@ -11425,6 +11621,38 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\justica\\2016-01-01-folha-mostra-que-10-dos-33-ministros-do-stj-tem-parentes-advogando-no-tribunal-e-que-o-pre.md",
       "id": 2097
+    },
+    {
+      "titulo": "Lula - Cadê as mulheres do grelo duro do nosso partido?...",
+      "data_evento": "2016-03-01",
+      "data_iso": "2016-03-01T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "lula",
+        "sexismo",
+        "linguagem vulgar",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por lula em Áudio interceptado (Lava Jato). Os áudios vieram a público em março de 2016 e a reportagem é de 18/03/2016; o dia da ligação não consta das fontes.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.gazetadopovo.com.br/vida-publica/boca-suja-de-lula-revela-preconceitos-que-se-manifestam-entre-4-paredes-0pmtiirb0amd0ccnh6oiuteev",
+        "https://www.gazetadopovo.com.br/ideias/nove-vezes-em-que-o-lula-foi-desrespeitoso-com-as-mulheres/"
+      ],
+      "pessoas_envolvidas": [
+        "Lula"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2016-03-01-lula-cade-as-mulheres-do-grelo.md",
+      "id": 368
     },
     {
       "titulo": "Validade De Provas Colhidas",
@@ -12997,6 +13225,33 @@
       "id": 406
     },
     {
+      "titulo": "Habeas Corpus para Jacob Barata Filho",
+      "data_evento": "2017-08-01",
+      "data_iso": "2017-08-01T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido múltiplos habeas corpus para o empresário Jacob Barata Filho na Lava Jato RJ, gerando controvérsias por conexões pessoais.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://pt.wikipedia.org/wiki/Gilmar_Mendes",
+        "https://gauchazh.clicrbs.com.br/politica/noticia/2018/06/os-principais-beneficiados-por-habeas-corpus-de-gilmar-mendes-neste-ano-cji2ayx8l0arx01paomj8a4lx.html"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2017-08-01-habeas-corpus-para-jacob-barata-filho.md",
+      "id": 2188
+    },
+    {
       "titulo": "Entrevista sobre momentos de crise",
       "data_evento": "2017-08-30",
       "data_iso": "2017-08-30T00:00:00Z",
@@ -13560,6 +13815,84 @@
       "id": 421
     },
     {
+      "titulo": "Habeas Corpus para Celso Luiz",
+      "data_evento": "2018-06-01",
+      "data_iso": "2018-06-01T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus para Celso Luiz.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://gauchazh.clicrbs.com.br/politica/noticia/2018/06/os-principais-beneficiados-por-habeas-corpus-de-gilmar-mendes-neste-ano-cji2ayx8l0arx01paomj8a4lx.html"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2018-06-01-habeas-corpus-para-celso-luiz.md",
+      "id": 2189
+    },
+    {
+      "titulo": "Habeas Corpus para Condenados em 2ª Instância",
+      "data_evento": "2018-06-01",
+      "data_iso": "2018-06-01T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus para condenados em segunda instância.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://gauchazh.clicrbs.com.br/politica/noticia/2018/06/os-principais-beneficiados-por-habeas-corpus-de-gilmar-mendes-neste-ano-cji2ayx8l0arx01paomj8a4lx.html"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2018-06-01-habeas-corpus-para-condenados-em-2-instancia.md",
+      "id": 2190
+    },
+    {
+      "titulo": "Habeas Corpus para Sérgio Côrtes",
+      "data_evento": "2018-06-01",
+      "data_iso": "2018-06-01T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus para Sérgio Côrtes na Lava Jato.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://gauchazh.clicrbs.com.br/politica/noticia/2018/06/os-principais-beneficiados-por-habeas-corpus-de-gilmar-mendes-neste-ano-cji2ayx8l0arx01paomj8a4lx.html"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2018-06-01-habeas-corpus-para-sergio-cortes.md",
+      "id": 2191
+    },
+    {
       "titulo": "Declaração em sessão do STF",
       "data_evento": "2018-06-06",
       "data_iso": "2018-06-06T00:00:00Z",
@@ -13664,6 +13997,34 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\impunidade\\2018-09-01-tuv-sud-emite-laudos-de-estabilidade-fraudados-da-b1-jun-e-set-2018-mp-de-brumadinho-arqui.md",
       "id": 1920
+    },
+    {
+      "titulo": "Habeas Corpus para Ex-Secretário de Alckmin",
+      "data_evento": "2018-09-05",
+      "data_iso": "2018-09-05T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus para ex-secretário de Alckmin.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://oglobo.globo.com/brasil/maioria-dos-habeas-corpus-concedidos-pelo-stf-entre-2018-2019-foi-por-prisoes-mal-fundamentadas-diz-pesquisa-25197166"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2018-09-05-habeas-corpus-para-ex-secretario-de-alckmin.md",
+      "id": 2192
     },
     {
       "titulo": "Semanalmente, juízes do Supremo decidem sozinhos sobre aplicação da Constituição.",
@@ -13858,6 +14219,34 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\extravagancia\\2018-12-06-pmdf-licita-viaturas-dodge-journey.md",
       "id": 428
+    },
+    {
+      "titulo": "Habeas Corpus para Ex-Secretário de Gestão do RJ",
+      "data_evento": "2018-12-07",
+      "data_iso": "2018-12-07T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Aplicadas medidas cautelares a ex-secretário de Gestão do RJ.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=398028&ori=1"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2018-12-07-habeas-corpus-para-ex-secretario-de-gestao-do-rj.md",
+      "id": 2193
     },
     {
       "titulo": "Vale anuncia compra da New Steel Global N.V. por US$500 milhões no mesmo dia em que COPAM/MG concede licença para comercializar rejeitos das Barragens I e VI",
@@ -15057,6 +15446,34 @@
       "id": 1898
     },
     {
+      "titulo": "Habeas Corpus para Aldemir Bendine",
+      "data_evento": "2019-08-01",
+      "data_iso": "2019-08-01T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Anulação da condenação de Aldemir Bendine devido a objeções no procedimento.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://oglobo.globo.com/brasil/maioria-dos-habeas-corpus-concedidos-pelo-stf-entre-2018-2019-foi-por-prisoes-mal-fundamentadas-diz-pesquisa-25197166"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2019-08-01-habeas-corpus-para-aldemir-bendine.md",
+      "id": 2194
+    },
+    {
       "titulo": "Em 05 de agosto de 2019, a ministra Rosa Weber deu prazo de 15 dias para Bolsonaro explicar declarações sobre Dilma Rousseff.",
       "data_evento": "2019-08-05",
       "data_iso": "2019-08-05T00:00:00Z",
@@ -15423,6 +15840,34 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\lawfare\\2019-10-21-em-21-de-outubro-de-2019.md",
       "id": 471
+    },
+    {
+      "titulo": "Habeas Corpus para Mulher com 1g de Maconha",
+      "data_evento": "2019-11-01",
+      "data_iso": "2019-11-01T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus para mulher condenada por portar 1g de maconha, anulando sentença.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.gazetadopovo.com.br/republica/quem-sao-os-ministros-do-stf-que-mais-concedem-habeas-corpus/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2019-11-01-habeas-corpus-para-mulher-com-1g-de-maconha.md",
+      "id": 2195
     },
     {
       "titulo": "STF declara inconstitucional execução da pena após condenação em 2ª instância (ADCs 43, 44 e 54)",
@@ -17878,6 +18323,34 @@
       "id": 539
     },
     {
+      "titulo": "Habeas Corpus para Fabrício Queiroz e Márcia Aguiar",
+      "data_evento": "2020-08-01",
+      "data_iso": "2020-08-01T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus garantindo prisão domiciliar para Fabrício Queiroz e Márcia Aguiar.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://g1.globo.com/politica/noticia/2020/11/25/gilmar-libera-para-julgamento-habeas-corpus-que-colocou-queiroz-em-prisao-domiciliar.ghtml"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "FAB"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2020-08-01-habeas-corpus-para-fabricio-queiroz-e-marcia-aguiar.md",
+      "id": 2196
+    },
+    {
       "titulo": "Em 03 de agosto de 2020, o ministro Fachin deu cinco dias para Câmara explicar o apoio de Bolsonaro a apoiadores bloqueados após a decisão do ministro Alexandre de Moraes.",
       "data_evento": "2020-08-03",
       "data_iso": "2020-08-03T00:00:00Z",
@@ -19240,6 +19713,34 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\lawfare\\2020-12-17-em-17-de-dezembro-de-2020.md",
       "id": 578
+    },
+    {
+      "titulo": "Habeas Corpus para Doleiro Chaaya Moghrabi",
+      "data_evento": "2020-12-20",
+      "data_iso": "2020-12-20T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Concedido habeas corpus a doleiro horas após sua prisão.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://oglobo.globo.com/politica/noticia/2024/11/06/ministros-do-stf-aumentam-rigor-e-concedem-apenas-4-de-cada-100-habeas-corpus-julgados.ghtml"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2020-12-20-habeas-corpus-para-doleiro-chaaya-moghrabi.md",
+      "id": 2197
     },
     {
       "titulo": "Em 23 de dezembro de 2020, a ministra Cármen Lúcia determinou que Bolsonaro e Ricardo Salles prestassem depoimento em ação sobre o desmatamento.",
@@ -21635,6 +22136,47 @@
       "id": 651
     },
     {
+      "titulo": "Mare Liberum — Início do período auditado: Porto do Rio e Alfândega do Galeão",
+      "data_evento": "2021-07-01",
+      "data_iso": "2021-07-01T00:00:00.000Z",
+      "categoria": "operacoes",
+      "tags": [
+        "operacoes",
+        "mare-liberum",
+        "porto-rio",
+        "galeão",
+        "alfândega",
+        "importação",
+        "receita-federal"
+      ],
+      "descricao": "Marco inicial do intervalo temporal coberto pelas 17.000 Declarações de Importação irregulares identificadas pela Corregedoria da Receita Federal. Porto do Rio e Aeroporto do Galeão como alfândegas-alvo.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/04/pf-deflagra-operacao-para-combater-corrupcao-na-alfandega-do-porto-do-rio"
+      ],
+      "pessoas_envolvidas": [
+        "ID timeline:",
+        "Tipo de registro:",
+        "Status:",
+        "Verificado:",
+        "Alfândega do Porto do Rio de Janeiro",
+        "Alfândega do Aeroporto Internacional do Galeão (GIG)",
+        "Total de mercadorias auditadas:",
+        "Período coberto:",
+        "P05"
+      ],
+      "instituicoes_envolvidas": [
+        "PF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 86,6 bilhões (acumulado Jul/2021–Mar/2026)",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/operacoes/2021-07-01-timeline-146-mare-liberum-inicio-periodo-auditado-porto-rio-galeao.md",
+      "id": 2198
+    },
+    {
       "titulo": "Nova prorrogação do inquérito das fake news por mais 90 dias",
       "data_evento": "2021-07-02",
       "data_iso": "2021-07-02T00:00:00Z",
@@ -22281,6 +22823,34 @@
       "id": 667
     },
     {
+      "titulo": "Gilmar Mendes - Quem posa usando armas, ameaçando as pessoas, não está usando a liberdade de expressão...",
+      "data_evento": "2021-08-27",
+      "data_iso": "2021-08-27T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "liberdade de expressão",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Gilmar Mendes em Entrevista à GloboNews, sobre limites à expressão e a prisão de Roberto Jefferson",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.metropoles.com/brasil/politica-brasil/gilmar-mendes-posar-com-armas-e-ameacar-nao-e-liberdade-de-expressao"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2021-08-27-gilmar-mendes-quem-posa-usando-armas-am.md",
+      "id": 722
+    },
+    {
       "titulo": "Entrevista no Jornal Gente",
       "data_evento": "2021-08-30",
       "data_iso": "2021-08-30T00:00:00Z",
@@ -22486,6 +23056,34 @@
       "id": 673
     },
     {
+      "titulo": "Habeas Corpus para Soltura de Condenado com Reconhecimento Fotográfico",
+      "data_evento": "2021-10-06",
+      "data_iso": "2021-10-06T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Determinado soltura de condenado baseado apenas em reconhecimento fotográfico.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=474352&ori=1"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2021-10-06-habeas-corpus-para-soltura-de-condenado-com-reconhecimento-fotografico.md",
+      "id": 2199
+    },
+    {
       "titulo": "Entrevista ao Conjur",
       "data_evento": "2021-10-13",
       "data_iso": "2021-10-13T00:00:00Z",
@@ -22575,6 +23173,34 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\decano\\2021-11-03-palestra-sae-talks.md",
       "id": 675
+    },
+    {
+      "titulo": "Habeas Corpus para Detentos do Presídio",
+      "data_evento": "2021-11-19",
+      "data_iso": "2021-11-19T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Determinado que detentos do Presídio recebam benefícios.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=476900&ori=1"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2021-11-19-habeas-corpus-para-detentos-do-presidio.md",
+      "id": 2200
     },
     {
       "titulo": "Senado aprova por 47 a 32 André Mendonça, ex-AGU e ex-ministro da Justiça, como o 'terrivelmente evangélico' prometido por Bolsonaro, após quatro meses de sabatina retida por Alcolumbre",
@@ -22938,34 +23564,6 @@
       "id": 686
     },
     {
-      "titulo": "Edson Fachin - A Justiça Eleitoral pode estar sob ataque de hackers, com origem principal na Rússia...",
-      "data_evento": "2022-02-01",
-      "data_iso": "2022-02-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "ameaça cibernética",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Edson Fachin em criticando interferências externas nas eleições",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "N/A"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2022-02-01-edson-fachin-a-justica-eleitoral-pode-.md",
-      "id": 687
-    },
-    {
       "titulo": "Luiz Fux - Em 2022 não há espaço para ações contra o regime democrático...",
       "data_evento": "2022-02-01",
       "data_iso": "2022-02-01T00:00:00Z",
@@ -22983,6 +23581,7 @@
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
+        "https://www.cnnbrasil.com.br/politica/fux-discursa-na-retomada-de-trabalhos-do-stf/",
         "https://agenciabrasil.ebc.com.br/justica/noticia/2022-08/noticias-falsas-causam-danos-irreparaveis-diz-presidente-do-stf"
       ],
       "pessoas_envolvidas": [],
@@ -22994,6 +23593,74 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\indecoro\\2022-02-01-luiz-fux-em-2022-nao-ha-espaco-par.md",
       "id": 688
+    },
+    {
+      "titulo": "Corregedoria da Receita Federal inicia investigação interna — Porto do Rio",
+      "data_evento": "2022-02-01",
+      "data_iso": "2022-02-01T00:00:00.000Z",
+      "categoria": "operacoes",
+      "tags": [
+        "operacoes",
+        "mare-liberum",
+        "corregedoria",
+        "investigação-interna",
+        "porto-rio",
+        "receita-federal"
+      ],
+      "descricao": "A Corregedoria da Receita Federal identifica indícios de irregularidades no despacho aduaneiro do Porto do Rio a partir de mecanismos internos de controle e denúncias. Início formal das investigações que culminarão na Mare Liberum 4 anos depois.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.brasil247.com/regionais/sudeste/pf-deflagra-operacao-contra-esquema-bilionario-na-alfandega-do-rio-de-janeiro"
+      ],
+      "pessoas_envolvidas": [
+        "ID timeline:",
+        "Tipo de registro:",
+        "Status:",
+        "Verificado:",
+        "Categoria:",
+        "Corregedoria da Receita Federal",
+        "Auditores-Fiscais investigados — Porto do Rio",
+        "P01",
+        "P04"
+      ],
+      "instituicoes_envolvidas": [
+        "PF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 86,6 bilhões",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/operacoes/2022-02-01-timeline-147-mare-liberum-corregedoria-rfb-investigacao-interna.md",
+      "id": 2201
+    },
+    {
+      "titulo": "Edson Fachin - A Justiça Eleitoral pode estar sob ataque de hackers, com origem principal na Rússia...",
+      "data_evento": "2022-02-16",
+      "data_iso": "2022-02-16T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "ameaça cibernética",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Edson Fachin em criticando interferências externas nas eleições",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.congressoemfoco.com.br/artigo/12534/fachin-alerta-justica-eleitoral-ja-pode-estar-sob-ataque-de-hackers"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2022-02-16-edson-fachin-a-justica-eleitoral-pode-.md",
+      "id": 687
     },
     {
       "titulo": "Procurador Lucas Furtado, do TCU, recebeu auxílio-moradia mesmo com mansão em Brasília.",
@@ -23080,64 +23747,6 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\lawfare\\2022-02-18-barroso-participa-de-evento-nos-eua-sobre-como-se-livrar-de-um-presidente-radar.md",
       "id": 691
-    },
-    {
-      "titulo": "Cármen Lúcia - O cupim do autoritarismo, o cupim do populismo......",
-      "data_evento": "2022-03-01",
-      "data_iso": "2022-03-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "crítica ao populismo",
-        "sem-padrao",
-        "D12",
-        "G3"
-      ],
-      "descricao": "Frase dita por Cármen Lúcia em criticando políticas ambientais de Bolsonaro, em julgamento no STF",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "N/A"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2022-03-01-carmen-lucia-o-cupim-do-autoritarismo-.md",
-      "id": 692
-    },
-    {
-      "titulo": "Cristiano Zanin - Moro deve desculpas...",
-      "data_evento": "2022-03-01",
-      "data_iso": "2022-03-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "crítica à Lava Jato",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Cristiano Zanin em entrevista à Veja, criticando Sergio Moro por supostos abusos na Lava Jato",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "N/A"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2022-03-01-cristiano-zanin-moro-deve-desculpas.md",
-      "id": 693
     },
     {
       "titulo": "IAT licencia resort da família Massa/Ratinho para construção em área de preservação permanente do Rio Paraná",
@@ -23255,6 +23864,34 @@
       "id": 694
     },
     {
+      "titulo": "Cristiano Zanin - Moro deve desculpas...",
+      "data_evento": "2022-03-18",
+      "data_iso": "2022-03-18T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "crítica à Lava Jato",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Cristiano Zanin em entrevista à Veja, criticando Sergio Moro por supostos abusos na Lava Jato",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.brasil247.com/brasil/lava-jato-emparedou-magistrados-e-tribunais-contra-lula-diz-zanin"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2022-03-18-cristiano-zanin-moro-deve-desculpas.md",
+      "id": 693
+    },
+    {
       "titulo": "Alexandre de Moraes, do Supremo Tribunal Federal (STF), determinou a suspensão do aplicativo de mensagens A ordem atende a um pedido da e foi encaminhada a plataformas digitais e provedores de internet, que devem adotar os mecanismos para inviabilizar a utilização do aplicativo Telegram no país.",
       "data_evento": "2022-03-18",
       "data_iso": "2022-03-18T00:00:00Z",
@@ -23319,60 +23956,34 @@
       "id": 696
     },
     {
-      "titulo": "Flávio Dino - Bolsonaro perderá, mas nós precisamos que o bolsonarismo volte para a sua casinha, que o demônio volte para o inferno....",
-      "data_evento": "2022-04-01",
-      "data_iso": "2022-04-01T00:00:00Z",
+      "titulo": "Cármen Lúcia - O cupim do autoritarismo, o cupim do populismo......",
+      "data_evento": "2022-03-31",
+      "data_iso": "2022-03-31T00:00:00Z",
       "categoria": "indecoro",
       "tags": [
         "indecoro",
         "polêmica",
-        "anti-bolsonarismo",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Flávio Dino em Criticando bolsonarismo, em entrevista ao Valor",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://g1.globo.com/politica/noticia/2023/11/27/relembre-frases-de-flavio-dino.ghtml"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2022-04-01-flavio-dino-bolsonaro-perdera-mas-nos.md",
-      "id": 697
-    },
-    {
-      "titulo": "Luís Roberto Barroso - As Forças Armadas estão sendo orientadas para atacar o processo eleitoral...",
-      "data_evento": "2022-04-01",
-      "data_iso": "2022-04-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "crítica militar",
+        "crítica ao populismo",
         "sem-padrao",
         "D12",
         "G3"
       ],
-      "descricao": "Frase dita por Luís Roberto Barroso em em seminário na Alemanha",
+      "descricao": "Frase dita por Cármen Lúcia em criticando políticas ambientais de Bolsonaro, em julgamento no STF",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
-        "https://www.gazetadopovo.com.br/vida-e-cidadania/derrotamos-bolsonarismo-historico-frases-politicas-barroso/"
+        "https://www.brasildefato.com.br/2022/03/31/carmen-lucia-volta-a-comparar-gestao-bolsonaro-a-cupins-e-ve-omissao-inconstitucional/"
       ],
       "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2022-04-01-luis-roberto-barroso-as-forcas-armadas-estao-s.md",
-      "id": 698
+      "fonte_arquivo": "_posts\\indecoro\\2022-03-31-carmen-lucia-o-cupim-do-autoritarismo-.md",
+      "id": 692
     },
     {
       "titulo": "Próteses Penianas Para Forças Armadas",
@@ -23529,6 +24140,35 @@
       "id": 702
     },
     {
+      "titulo": "Flávio Dino - Bolsonaro perderá, mas nós precisamos que o bolsonarismo volte para a sua casinha, que o demônio volte para o inferno....",
+      "data_evento": "2022-04-18",
+      "data_iso": "2022-04-18T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "anti-bolsonarismo",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Flávio Dino em Criticando bolsonarismo, em entrevista ao Valor",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.brasil247.com/poder/precisamos-que-o-demonio-volte-para-o-inferno-diz-flavio-dino-sobre-bolsonaro/",
+        "https://g1.globo.com/politica/noticia/2023/11/27/relembre-frases-de-flavio-dino.ghtml"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2022-04-18-flavio-dino-bolsonaro-perdera-mas-nos.md",
+      "id": 697
+    },
+    {
       "titulo": "Condenação de Daniel Silveira a 8 anos e 9 meses de prisão",
       "data_evento": "2022-04-20",
       "data_iso": "2022-04-20T00:00:00Z",
@@ -23564,6 +24204,35 @@
       "id": 703
     },
     {
+      "titulo": "Luís Roberto Barroso - As Forças Armadas estão sendo orientadas para atacar o processo eleitoral...",
+      "data_evento": "2022-04-24",
+      "data_iso": "2022-04-24T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "crítica militar",
+        "sem-padrao",
+        "D12",
+        "G3"
+      ],
+      "descricao": "Frase dita por Luís Roberto Barroso em em seminário na Alemanha",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.cnnbrasil.com.br/politica/barroso-diz-que-forcas-armadas-sao-orientadas-a-atacar-processo-eleitoral/",
+        "https://www.gazetadopovo.com.br/vida-e-cidadania/derrotamos-bolsonarismo-historico-frases-politicas-barroso/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2022-04-24-luis-roberto-barroso-as-forcas-armadas-estao-s.md",
+      "id": 698
+    },
+    {
       "titulo": "Vale incorpora e extingue as três entidades da New Steel — patrimônio avaliado em R$78,5 milhões, 4% do valor pago em 2018",
       "data_evento": "2022-04-29",
       "data_iso": "2022-04-29T12:00:00.000Z",
@@ -23592,64 +24261,6 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\escandalos\\2022-04-29-vale-incorpora-e-extingue-as-tres-entidades-da-new-steel-patrimonio-avaliado-em-r785-milho.md",
       "id": 1923
-    },
-    {
-      "titulo": "Edson Fachin - A liberdade deve proteger a liberdade, a democracia deve proteger a democracia...",
-      "data_evento": "2022-05-01",
-      "data_iso": "2022-05-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "regulação redes",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Edson Fachin em defendendo regulação de redes sociais contra desinformação",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.gazetadopovo.com.br/republica/fachin-polemicas-declaracoes-publicas-lula-general-lula/"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2022-05-01-edson-fachin-a-liberdade-deve-proteger.md",
-      "id": 704
-    },
-    {
-      "titulo": "Luiz Fux - Vem ao lume notícias de atos preparatórios de terrorismos contra o STF...",
-      "data_evento": "2022-05-01",
-      "data_iso": "2022-05-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "ameaça terrorismo",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Luiz Fux em defendendo inquérito de fake news e Moraes, alegando sigilo necessário",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "N/A"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2022-05-01-luiz-fux-vem-ao-lume-noticias-de-a.md",
-      "id": 705
     },
     {
       "titulo": "Tratoraço",
@@ -23827,6 +24438,36 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\lawfare\\2022-05-14-preso-por-ordem-do-stf-em-2021.md",
       "id": 710
+    },
+    {
+      "titulo": "Luiz Fux - Veio a lume notícia de atos preparatórios de ataque terrorista contra o STF...",
+      "data_evento": "2022-05-18",
+      "data_iso": "2022-05-18T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "ameaça terrorismo",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Luiz Fux em defendendo inquérito de fake news e Moraes, alegando sigilo necessário",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.correiobraziliense.com.br/politica/2022/05/5008750-ministros-saem-em-defesa-de-moraes-apos-acusacao-de-bolsonaro.html"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2022-05-18-luiz-fux-vem-ao-lume-noticias-de-a.md",
+      "id": 705
     },
     {
       "titulo": "Em 18 de maio de 2022, Toffoli rejeita pedido de Bolsonaro ao STF para investigar Alexandre Moraes por abuso de autoridade.",
@@ -24223,34 +24864,6 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\lawfare\\2022-07-15-em-15-de-julho-de-2022.md",
       "id": 721
-    },
-    {
-      "titulo": "Gilmar Mendes - Quem posa usando armas, ameaçando as pessoas, não está usando a liberdade de expressão...",
-      "data_evento": "2022-08-01",
-      "data_iso": "2022-08-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "liberdade de expressão",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Gilmar Mendes em sobre limites à expressão e caso Roberto Jefferson",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "N/A"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2022-08-01-gilmar-mendes-quem-posa-usando-armas-am.md",
-      "id": 722
     },
     {
       "titulo": "Implementação de campanhas e treinamentos institucionais",
@@ -25762,6 +26375,36 @@
       "id": 752
     },
     {
+      "titulo": "Alexandre de Moraes - A democracia foi atacada, aviltada, mas sobreviveu...",
+      "data_evento": "2022-11-14",
+      "data_iso": "2022-11-14T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "defesa democracia",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Alexandre de Moraes em Lide Brazil Conference (Nova York)",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.diariodocentrodomundo.com.br/extremistas-antidemocraticos-merecem-e-terao-a-aplicacao-da-lei-penal-diz-moraes/",
+        "https://www.correiobraziliense.com.br/politica/2022/11/5051824-democracia-foi-atacada-no-brasil-mas-sobreviveu-diz-alexandre-de-moraes.html",
+        "https://www.bbc.com/portuguese/articles/c14zjp3l6d7o"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2022-11-14-alexandre-de-moraes-a-democracia-foi-atacada-.md",
+      "id": 755
+    },
+    {
       "titulo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), determinou o bloqueio de contas de 43 pessoas e empresas que podem ter relação com a organização de atos antidemocráticos que se espalharam pelo país após a derrota do presidente Jair Bolsonaro (PL) nas eleições.",
       "data_evento": "2022-11-17",
       "data_iso": "2022-11-17T00:00:00Z",
@@ -25979,34 +26622,6 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\dossie\\2022-11-24-desmonetizacao-de-canais-conservadores.md",
       "id": 754
-    },
-    {
-      "titulo": "Alexandre de Moraes - A democracia foi atacada, aviltada, mas sobreviveu...",
-      "data_evento": "2022-12-01",
-      "data_iso": "2022-12-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "defesa democracia",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Alexandre de Moraes em Após eleições, em conferência",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.bbc.com/portuguese/articles/c14zjp3l6d7o"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2022-12-01-alexandre-de-moraes-a-democracia-foi-atacada-.md",
-      "id": 755
     },
     {
       "titulo": "Gabinete paralelo avança contra o Gettr para calar Allan dos Santos; frase 'use sua criatividade' se torna símbolo da perseguição a veículos independentes",
@@ -28345,36 +28960,6 @@
       "id": 804
     },
     {
-      "titulo": "Flávio Dino - Satanás inventou o grupo de WhatsApp, a fake news, político que se elege com fake news....",
-      "data_evento": "2023-04-01",
-      "data_iso": "2023-04-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "fake news",
-        "sem-padrao",
-        "D01",
-        "G4"
-      ],
-      "descricao": "Frase dita por Flávio Dino em Sobre fake news, no Pronasci",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.gazetadopovo.com.br/ideias/derrotamos-bolsonarismo-outras-frases-colocam-duvida-isencao-ministros-stf/"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2023-04-01-flavio-dino-satanas-inventou-o-grupo-.md",
-      "id": 805
-    },
-    {
       "titulo": "Lula - Pessoas que sofrem de transtornos mentais têm 'problemas de desequilíbrio de parafuso' e, também, relacionou essas pessoas à promoção de violência nas escolas....",
       "data_evento": "2023-04-01",
       "data_iso": "2023-04-01T00:00:00Z",
@@ -28621,6 +29206,37 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\dossie\\2023-04-25-censura-a-telegram-por-campanha-contra-pl-das-fake-news.md",
       "id": 808
+    },
+    {
+      "titulo": "Flávio Dino - Satanás inventou o grupo de WhatsApp, a fake news, político que se elege com fake news....",
+      "data_evento": "2023-04-26",
+      "data_iso": "2023-04-26T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "fake news",
+        "sem-padrao",
+        "D01",
+        "G4"
+      ],
+      "descricao": "Frase dita por Flávio Dino em Sobre fake news, no Pronasci",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://mais.opovo.com.br/jornal/politica/2023/04/27/dino-defende-cpmi-para-a-vitoria-da-verdade-e-diz-que-satanas-criou-a-fake-news.html",
+        "https://www.gazetadopovo.com.br/ideias/derrotamos-bolsonarismo-outras-frases-colocam-duvida-isencao-ministros-stf/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2023-04-26-flavio-dino-satanas-inventou-o-grupo-.md",
+      "id": 805
     },
     {
       "titulo": "Busca contra Bolsonaro por fraude em cartão de vacinação",
@@ -29851,36 +30467,6 @@
       "id": 844
     },
     {
-      "titulo": "Luís Roberto Barroso - Nós derrotamos o bolsonarismo para permitir a democracia...",
-      "data_evento": "2023-07-01",
-      "data_iso": "2023-07-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "anti-bolsonarismo",
-        "sem-padrao",
-        "D12",
-        "G3"
-      ],
-      "descricao": "Frase dita por Luís Roberto Barroso em em congresso da UNE",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.cnnbrasil.com.br/politica/saiba-quem-e-luis-roberto-barroso-novo-presidente-do-stf/"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2023-07-01-luis-roberto-barroso-nos-derrotamos-o-bolsonar.md",
-      "id": 845
-    },
-    {
       "titulo": "Em 04 de julho de 2023, Lula indica Lewandowski, ex-ministro do STF, para cargo no Mercosul.",
       "data_evento": "2023-07-04",
       "data_iso": "2023-07-04T00:00:00Z",
@@ -29988,6 +30574,38 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\dossie\\2023-07-06-indiciamento-de-bolsonaro-por-incitacao-ao-81.md",
       "id": 848
+    },
+    {
+      "titulo": "Luís Roberto Barroso - Nós derrotamos o bolsonarismo para permitir a democracia...",
+      "data_evento": "2023-07-12",
+      "data_iso": "2023-07-12T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "anti-bolsonarismo",
+        "sem-padrao",
+        "D12",
+        "G3"
+      ],
+      "descricao": "Frase dita por Luís Roberto Barroso em em congresso da UNE",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.cnnbrasil.com.br/politica/nos-derrotamos-o-bolsonarismo-diz-barroso-em-evento-da-une/",
+        "https://www.gazetadopovo.com.br/vida-e-cidadania/derrotamos-bolsonarismo-historico-frases-politicas-barroso/",
+        "https://www.cnnbrasil.com.br/politica/saiba-quem-e-luis-roberto-barroso-novo-presidente-do-stf/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2023-07-12-luis-roberto-barroso-nos-derrotamos-o-bolsonar.md",
+      "id": 845
     },
     {
       "titulo": "Em 12 de julho de 2023, Nós derrotamos o bolsonarismo, diz Barroso em evento da UNE.",
@@ -30167,7 +30785,7 @@
       "id": 855
     },
     {
-      "titulo": "Lula - Lula agradece à África por tudo que foi produzido durante 350 anos de escravidão...",
+      "titulo": "Lula - Nós temos uma profunda gratidão ao continente africano por tudo o que foi produzido durante 350 anos de escravidão no nosso país...",
       "data_evento": "2023-07-19",
       "data_iso": "2023-07-19T00:00:00Z",
       "categoria": "indecoro",
@@ -30180,11 +30798,12 @@
         "D12",
         "G4"
       ],
-      "descricao": "Frase dita por lula em Celac",
+      "descricao": "Frase dita por Lula em Discurso em Cabo Verde, ao lado do presidente José Maria Neves. Lula completou que a forma de o Brasil pagar seria com tecnologia, formação de gente e ajuda ao continente africano.",
       "relevancia": "media",
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
+        "https://www.metropoles.com/brasil/lula-agradece-pelo-que-foi-produzido-durante-350-anos-de-escravidao",
         "https://g1.globo.com/politica/noticia/2024/07/20/violencia-contra-a-mulher-escravidao-guerras-capacitismo-lula-coleciona-gafes-em-discursos-recentes.ghtml"
       ],
       "pessoas_envolvidas": [
@@ -30416,35 +31035,6 @@
       "id": 863
     },
     {
-      "titulo": "Alexandre de Moraes - Colocar em dúvida o funcionamento da urna eletrônica é colocar em dúvida a democracia brasileira...",
-      "data_evento": "2023-08-01",
-      "data_iso": "2023-08-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "defesa eleitoral",
-        "sem-padrao",
-        "D01",
-        "D12",
-        "G3"
-      ],
-      "descricao": "Frase dita por Alexandre de Moraes em Em palestra sobre eleições",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.gazetadopovo.com.br/mundo/acoes-de-moraes-ganham-proporcao-global-acompanhe-linha-do-tempo/"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2023-08-01-alexandre-de-moraes-colocar-em-duvida-o-funci.md",
-      "id": 865
-    },
-    {
       "titulo": "Busca contra hacker de invasão ao CNJ",
       "data_evento": "2023-08-04",
       "data_iso": "2023-08-04T00:00:00Z",
@@ -30476,6 +31066,36 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\dossie\\2023-08-04-busca-contra-hacker-de-invasao-ao-cnj.md",
       "id": 866
+    },
+    {
+      "titulo": "Alexandre de Moraes - Colocar em dúvida o funcionamento da urna eletrônica é colocar em dúvida a democracia brasileira...",
+      "data_evento": "2023-08-07",
+      "data_iso": "2023-08-07T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "defesa eleitoral",
+        "sem-padrao",
+        "D01",
+        "D12",
+        "G3"
+      ],
+      "descricao": "Frase dita por Alexandre de Moraes em Palestra na Escola Judiciária Eleitoral Paulista do TRE-SP (São Paulo)",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.ocafezinho.com/2023/08/08/duvidar-da-urna-e-colocar-em-duvida-a-democracia-diz-presidente-do-tse-em-sp/amp/",
+        "https://www.gazetadopovo.com.br/mundo/acoes-de-moraes-ganham-proporcao-global-acompanhe-linha-do-tempo/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2023-08-07-alexandre-de-moraes-colocar-em-duvida-o-funci.md",
+      "id": 865
     },
     {
       "titulo": "Prisão de 5 pessoas por trama de assassinato contra Moraes",
@@ -30616,6 +31236,37 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\stf\\2023-08-21-stf-declara-inconstitucional-por-7-a-4-o-inciso-do-cpc-que-impedia-juizes-de-julgar-client.md",
       "id": 2102
+    },
+    {
+      "titulo": "Flávio Dino - Talvez o comandante supremo da época, o ex-presidente da República, não tenha dado ordens corretas e isso pode ter gerado que alguns membros das Forças Armadas tenham cometido eventuais erros ou até crimes...",
+      "data_evento": "2023-08-23",
+      "data_iso": "2023-08-23T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "crítica a Bolsonaro",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Flávio Dino em Sobre Bolsonaro, após reunião com o ministro da Defesa, José Múcio",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.itatiaia.com.br/politica/bolsonaro-pode-ter-levado-militares-a-cometer-erros-ou-ate-crimes-diz-flavio-dino/",
+        "https://noticias.uol.com.br/politica/ultimas-noticias/2023/12/13/flavio-dino-sabatina-ccj-senado.htm"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "Senado"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2023-08-23-flavio-dino-o-ex-presidente-nao-deu-o.md",
+      "id": 880
     },
     {
       "titulo": "PF confirma à CPMI que imagens das câmeras do Palácio da Justiça de 8/1 foram apagadas; ministério entrega gravações de 4 de 185 câmeras",
@@ -31238,36 +31889,6 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\bancos\\2023-10-31-vorcaro-organiza-festa-privada-no-madame-sata-sp-com-120-mulheres-para-20-homens-mensagens.md",
       "id": 1941
-    },
-    {
-      "titulo": "Flávio Dino - O ex-presidente não deu ordens corretas, gerando erros ou crimes nas Forças Armadas....",
-      "data_evento": "2023-11-01",
-      "data_iso": "2023-11-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "crítica a Bolsonaro",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Flávio Dino em Sobre Bolsonaro, após reunião",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://noticias.uol.com.br/politica/ultimas-noticias/2023/12/13/flavio-dino-sabatina-ccj-senado.htm"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "Senado"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2023-11-01-flavio-dino-o-ex-presidente-nao-deu-o.md",
-      "id": 880
     },
     {
       "titulo": "Ex-comandante da Aeronáutica Baptista Júnior assume consultoria na Airbus meses após aprovar compra exclusiva de jatos A330 convertidos em KC-30",
@@ -32961,37 +33582,6 @@
       "id": 908
     },
     {
-      "titulo": "Lula - Uma afrodescendente assim gosta de um batuque, de um tambor....",
-      "data_evento": "2024-02-01",
-      "data_iso": "2024-02-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "lula",
-        "racismo",
-        "estereótipo étnico",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por lula em Volkswagen, São Bernardo do Campo (SP)",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml"
-      ],
-      "pessoas_envolvidas": [
-        "Lula"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2024-02-01-lula-uma-afrodescendente-assim.md",
-      "id": 909
-    },
-    {
       "titulo": "Supersalário Acima R$1Mi Para Desembargador Tj-Ro (27 Casos)",
       "data_evento": "2024-02-01",
       "data_iso": "2024-02-01T00:00:00Z",
@@ -33100,6 +33690,38 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\stf\\2024-02-01-escritorios-ligados-as-familias-de-moraes-e-lewandowski-prestavam-servicos-juridicos-ao-ba.md",
       "id": 1793
+    },
+    {
+      "titulo": "Lula - Uma afrodescendente assim gosta de um batuque, de um tambor....",
+      "data_evento": "2024-02-02",
+      "data_iso": "2024-02-02T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "lula",
+        "racismo",
+        "estereótipo étnico",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por lula em Volkswagen, São Bernardo do Campo (SP)",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.metropoles.com/sao-paulo/lula-jovem-negra",
+        "https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml"
+      ],
+      "pessoas_envolvidas": [
+        "Lula"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2024-02-02-lula-uma-afrodescendente-assim.md",
+      "id": 909
     },
     {
       "titulo": "Busca contra o general Augusto Heleno na Operação Tempus Veritatis (trama golpista)",
@@ -33304,6 +33926,7 @@
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
+        "https://www.correiobraziliense.com.br/politica/2024/02/6804763-israel-reage-a-fala-de-lula-que-compara-mortes-em-gaza-ao-holocausto.html",
         "https://www.poder360.com.br/governo/lula-soma-96-frases-controversas-desde-que-assumiu-presidencia/",
         "https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml"
       ],
@@ -33514,37 +34137,6 @@
       "id": 919
     },
     {
-      "titulo": "Lula - Quando uma mulher tem uma profissão… não vai ficar 'preciso de R$ 5 para comprar um batom, R$ 10 para comprar uma calcinha'....",
-      "data_evento": "2024-03-01",
-      "data_iso": "2024-03-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "lula",
-        "sexismo",
-        "independência feminina",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por lula em Palácio do Planalto",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml"
-      ],
-      "pessoas_envolvidas": [
-        "Lula"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "R$ 5 ",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2024-03-01-lula-quando-uma-mulher-tem-uma.md",
-      "id": 920
-    },
-    {
       "titulo": "Ex-comandantes do Exército e da Aeronáutica relatam à PF ter rejeitado a minuta de decreto de exceção apresentada em 2022",
       "data_evento": "2024-03-01",
       "data_iso": "2024-03-01T12:00:00.000Z",
@@ -33687,6 +34279,38 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\lawfare\\2024-03-06-pgr-pede-soltura-por-mudanca-no-quadro-inicial.md",
       "id": 922
+    },
+    {
+      "titulo": "Lula - Quando uma mulher tem uma profissão… não vai ficar 'preciso de R$ 5 para comprar um batom, R$ 10 para comprar uma calcinha'....",
+      "data_evento": "2024-03-12",
+      "data_iso": "2024-03-12T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "lula",
+        "sexismo",
+        "independência feminina",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por lula em Palácio do Planalto",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.folhape.com.br/politica/mais-apaixonado-por-amante-parar-de-ter-filho-as-gafes-de-lula/383294/",
+        "https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml"
+      ],
+      "pessoas_envolvidas": [
+        "Lula"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 5 ",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2024-03-12-lula-quando-uma-mulher-tem-uma.md",
+      "id": 920
     },
     {
       "titulo": "OFAC/Tesouro EUA sanciona Diego Gonçalves do Carmo — lavagem de R$1,2bi para o PCC",
@@ -33895,36 +34519,6 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\lawfare\\2024-03-25-prisao-do-advogado-de-filipe-martins.md",
       "id": 927
-    },
-    {
-      "titulo": "Dias Toffoli - O maior erro da minha carreira foi ter homologado o acordo de leniência da Odebrecht....",
-      "data_evento": "2024-04-01",
-      "data_iso": "2024-04-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "autocrítica",
-        "P04",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Dias Toffoli em entrevista à Folha- Admitiu falha em caso de corrupção.",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www1.folha.uol.com.br/poder/2025/02/stf-adota-perfil-politico-e-de-unidade-em-contraposicao-a-rachas-do-passado.shtml"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2024-04-01-dias-toffoli-o-maior-erro-da-minha-car.md",
-      "id": 928
     },
     {
       "titulo": "Lula - 12,3 milhões de crianças morreram em Gaza....",
@@ -34500,129 +35094,6 @@
       "id": 1529
     },
     {
-      "titulo": "Alexandre de Moraes - Burrice mesmo, natural...",
-      "data_evento": "2024-05-01",
-      "data_iso": "2024-05-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "ironia",
-        "sem-padrao",
-        "D08",
-        "D12",
-        "G3"
-      ],
-      "descricao": "Frase dita por Alexandre de Moraes em Sobre suposta falsificação de mandado por Zambelli e hacker",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://oglobo.globo.com/politica/noticia/2024/05/23/burrice-verde-periquito-e-narnia-veja-as-frases-ironicas-de-alexandre-de-moraes.ghtml"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2024-05-01-alexandre-de-moraes-burrice-mesmo-natural.md",
-      "id": 937
-    },
-    {
-      "titulo": "Alexandre de Moraes - O cabo, o soldado, o coronel, estão todos presos...",
-      "data_evento": "2024-05-01",
-      "data_iso": "2024-05-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "ironia",
-        "sem-padrao",
-        "D08",
-        "D12",
-        "G3"
-      ],
-      "descricao": "Frase dita por Alexandre de Moraes em Ironizando declaração de Eduardo Bolsonaro sobre fechar o STF",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://oglobo.globo.com/politica/noticia/2024/05/23/burrice-verde-periquito-e-narnia-veja-as-frases-ironicas-de-alexandre-de-moraes.ghtml"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2024-05-01-alexandre-de-moraes-o-cabo-o-soldado-o-corone.md",
-      "id": 938
-    },
-    {
-      "titulo": "Lula - Companheira, quando é que vai fechar a porteira, companheira? Não pode mais ter filho....",
-      "data_evento": "2024-05-01",
-      "data_iso": "2024-05-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "lula",
-        "sexismo",
-        "direitos reprodutivos",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por lula em Minha Casa, Minha Vida (Maceió)",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml",
-        "https://www.gazetadopovo.com.br/republica/10-falas-questionaveis-de-lula-que-geraram-problemas-para-a-imagem-do-governo/"
-      ],
-      "pessoas_envolvidas": [
-        "Lula"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2024-05-01-lula-companheira-quando-e-que-.md",
-      "id": 939
-    },
-    {
-      "titulo": "Lula - Uma máquina de lavar roupa é uma coisa muito importante para as mulheres....",
-      "data_evento": "2024-05-01",
-      "data_iso": "2024-05-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "lula",
-        "sexismo",
-        "estereótipos de gênero",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por lula em Anúncio de medidas para o RS",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.gazetadopovo.com.br/republica/10-falas-questionaveis-de-lula-que-geraram-problemas-para-a-imagem-do-governo/"
-      ],
-      "pessoas_envolvidas": [
-        "Lula"
-      ],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2024-05-01-lula-uma-maquina-de-lavar-roup.md",
-      "id": 940
-    },
-    {
       "titulo": "Gilmar anula monocraticamente quebra de sigilo da CPI do Banco Master por duas vezes",
       "data_evento": "2024-05-01",
       "data_iso": "2024-05-01T12:00:00.000Z",
@@ -34785,6 +35256,71 @@
       "id": 942
     },
     {
+      "titulo": "Lula - Uma máquina de lavar roupa é uma coisa muito importante para as mulheres....",
+      "data_evento": "2024-05-09",
+      "data_iso": "2024-05-09T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "lula",
+        "sexismo",
+        "estereótipos de gênero",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por lula em Anúncio de medidas para o RS",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://movimentoeconomico.com.br/geral/2024/05/09/governo-anuncia-r-509-bilhoes-para-o-rs-veja-para-onde-vai-o-dinheiro/",
+        "https://www.gazetadopovo.com.br/republica/10-falas-questionaveis-de-lula-que-geraram-problemas-para-a-imagem-do-governo/"
+      ],
+      "pessoas_envolvidas": [
+        "Lula"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2024-05-09-lula-uma-maquina-de-lavar-roup.md",
+      "id": 940
+    },
+    {
+      "titulo": "Lula - Companheira, quando é que vai fechar a porteira, companheira? Não pode mais ter filho....",
+      "data_evento": "2024-05-10",
+      "data_iso": "2024-05-10T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "lula",
+        "sexismo",
+        "direitos reprodutivos",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por lula em Minha Casa, Minha Vida (Maceió)",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://abcdoabc.com.br/quando-vai-fechar-a-porteira-diz-lula-a-mae-de-cinco-filhos-em-alagoas/",
+        "https://oglobo.globo.com/politica/noticia/2024/07/17/lula-acumula-gafes-em-terceiro-mandato-na-presidencia-relembre.ghtml",
+        "https://www.gazetadopovo.com.br/republica/10-falas-questionaveis-de-lula-que-geraram-problemas-para-a-imagem-do-governo/"
+      ],
+      "pessoas_envolvidas": [
+        "Lula"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2024-05-10-lula-companheira-quando-e-que-.md",
+      "id": 939
+    },
+    {
       "titulo": "Kleber Freitas encontrado morto em casa após pedido de flexibilização de cautelar não respondido pelo STF",
       "data_evento": "2024-05-10",
       "data_iso": "2024-05-10T12:00:00.000Z",
@@ -34887,6 +35423,36 @@
       "id": 1578
     },
     {
+      "titulo": "Alexandre de Moraes - Eu chamaria burrice natural, achando que isso não fosse ser descoberto...",
+      "data_evento": "2024-05-21",
+      "data_iso": "2024-05-21T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "ironia",
+        "sem-padrao",
+        "D08",
+        "D12",
+        "G3"
+      ],
+      "descricao": "Frase dita por Alexandre de Moraes em 1ª Turma do STF, sobre os mandados falsos atribuídos a Zambelli e ao hacker Delgatti. Moraes completava uma fala de Cármen Lúcia, que se dizia preocupada com a \"desinteligência natural\".",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.cnnbrasil.com.br/politica/stf-zambelli-delgatti-reus-cnj-site/",
+        "https://oglobo.globo.com/politica/noticia/2024/05/23/burrice-verde-periquito-e-narnia-veja-as-frases-ironicas-de-alexandre-de-moraes.ghtml"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2024-05-21-alexandre-de-moraes-burrice-mesmo-natural.md",
+      "id": 937
+    },
+    {
       "titulo": "Anulação De Atos Da Lava Jato Contra Marcelo Odebrecht",
       "data_evento": "2024-05-21",
       "data_iso": "2024-05-21T00:00:00Z",
@@ -34918,6 +35484,39 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\impunidade\\2024-05-21-anulacao-de-atos-da-lava-jato-contra-marcelo-odebrecht.md",
       "id": 944
+    },
+    {
+      "titulo": "Alexandre de Moraes - O cabo, o soldado, o coronel, estão todos presos...",
+      "data_evento": "2024-05-22",
+      "data_iso": "2024-05-22T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "ironia",
+        "sem-padrao",
+        "D08",
+        "D12",
+        "G3"
+      ],
+      "descricao": "Frase dita por Alexandre de Moraes em Seminário sobre inteligência artificial no TSE, ironizando fala de Eduardo Bolsonaro de 2018 sobre fechar o STF",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.diariodepernambuco.com.br/noticia/politica/2024/05/cabo-e-soldado-estao-presos-diz-moraes-ironizando-eduardo-bolsonar.html",
+        "https://www.congressoemfoco.com.br/noticia/18938/alexandre-de-moraes-manda-recado-para-eduardo-bolsonaro-o-cabo-e-o-soldado-estao-presos",
+        "https://oglobo.globo.com/politica/noticia/2024/05/23/burrice-verde-periquito-e-narnia-veja-as-frases-ironicas-de-alexandre-de-moraes.ghtml"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2024-05-22-alexandre-de-moraes-o-cabo-o-soldado-o-corone.md",
+      "id": 938
     },
     {
       "titulo": "Brasil retira embaixador de Israel",
@@ -38221,36 +38820,6 @@
       "id": 1013
     },
     {
-      "titulo": "Flávio Dino - A democracia do 'piti' eu nunca tinha visto....",
-      "data_evento": "2024-12-01",
-      "data_iso": "2024-12-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "crítica ao Congresso",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Flávio Dino em Criticando Congresso por reação a decisão no STF, em evento",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "N/A"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2024-12-01-flavio-dino-a-democracia-do-piti-eu-n.md",
-      "id": 1014
-    },
-    {
       "titulo": "Licença-Compensatória Cnmp E Cnj",
       "data_evento": "2024-12-01",
       "data_iso": "2024-12-01T00:00:00Z",
@@ -39819,6 +40388,36 @@
       "id": 1577
     },
     {
+      "titulo": "Flávio Dino - A democracia do 'piti' eu nunca tinha visto....",
+      "data_evento": "2024-12-12",
+      "data_iso": "2024-12-12T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "crítica ao Congresso",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Flávio Dino em Criticando Congresso por reação a decisão no STF, em evento",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.correiobraziliense.com.br/politica/2024/12/7010588-dino-fala-em-democracia-do-piti-em-meio-a-crise-das-emendas-parlamentares.html"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2024-12-12-flavio-dino-a-democracia-do-piti-eu-n.md",
+      "id": 1014
+    },
+    {
       "titulo": "Entrevista a CartaCapital",
       "data_evento": "2024-12-12",
       "data_iso": "2024-12-12T00:00:00Z",
@@ -40020,36 +40619,6 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\bancos\\2024-12-26-stj-concede-10127-hcsrhcs-a-acusados-de-trafico-em-2024-quase-metade-de-todas-as-concessoe.md",
       "id": 1808
-    },
-    {
-      "titulo": "Edson Fachin - Os atos golpistas são resultado de um movimento subterrâneo que buscava um golpe de Estado...",
-      "data_evento": "2025-01-01",
-      "data_iso": "2025-01-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "golpe de estado",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Edson Fachin em sobre os eventos de 8/1/2023",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://noticias-stf-wp-prd.s3.sa-east-1.amazonaws.com/wp-content/uploads/wpallimport/uploads/2025/01/08150808/Pronunciamento-do-Ministro-Edson-Fachin.pdf"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2025-01-01-edson-fachin-os-atos-golpistas-sao-res.md",
-      "id": 1065
     },
     {
       "titulo": "Esquema de Corrupção com Ex-Governador Witzel",
@@ -40789,6 +41358,37 @@
       "id": 1680
     },
     {
+      "titulo": "Edson Fachin - Os atentados de 8 de janeiro foram a face visível de um movimento subterrâneo que articulava um golpe de Estado...",
+      "data_evento": "2025-01-08",
+      "data_iso": "2025-01-08T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "golpe de estado",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Edson Fachin em Cerimônia dos dois anos do 8 de janeiro (Brasília). No mesmo ato Fachin também transmitiu a manifestação oficial de Luís Roberto Barroso, então presidente do STF; o Migalhas atribui a frase ao pronunciamento de Fachin.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.migalhas.com.br/quentes/422637/jamais-desistiremos-da-democracia--diz-fachin-em-ato-que-marca-8-1",
+        "https://noticias-stf-wp-prd.s3.sa-east-1.amazonaws.com/wp-content/uploads/wpallimport/uploads/2025/01/08150808/Pronunciamento-do-Ministro-Edson-Fachin.pdf"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2025-01-08-edson-fachin-os-atos-golpistas-sao-res.md",
+      "id": 1065
+    },
+    {
       "titulo": "Lula — 'Eu sou um amante da democracia, porque os amantes são mais apaixonados pela amante do que pelas mulheres'",
       "data_evento": "2025-01-08",
       "data_iso": "2025-01-08T12:00:00.000Z",
@@ -40997,65 +41597,6 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\bancos\\2025-01-22-escandalo-banco-do-brasil-credito-rural.md",
       "id": 1088
-    },
-    {
-      "titulo": "Cristiano Zanin - Não tenho nenhum sentimento negativo contra Bolsonaro...",
-      "data_evento": "2025-02-01",
-      "data_iso": "2025-02-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "isenção judicial",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Cristiano Zanin em negando impedimento em julgar o ex-presidente, o que gerou dúvidas sobre sua isenção devido à proximidade com Lula",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.facebook.com/cnnbrasil/videos/o-ministro-cristiano-zanin-do-supremo-tribunal-federal-stf-disse-estar-apto-para/1098533718738642/"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2025-02-01-cristiano-zanin-nao-tenho-nenhum-sentimen.md",
-      "id": 1089
-    },
-    {
-      "titulo": "Dias Toffoli - Houve vício ab initio nos acordos, com tortura psicológica....",
-      "data_evento": "2025-02-01",
-      "data_iso": "2025-02-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "crítica à Lava Jato",
-        "P01",
-        "D12",
-        "D08",
-        "G3"
-      ],
-      "descricao": "Frase dita por Dias Toffoli em anulação atos contra Palocci- Anulou provas da Lava Jato por coação.",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://agenciabrasil.ebc.com.br/justica/noticia/2020-09/abrir-inquerito-das-fake-news-foi-decisao-mais-dificil-diz-toffoli"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2025-02-01-dias-toffoli-houve-vicio-ab-initio-nos.md",
-      "id": 1090
     },
     {
       "titulo": "XIV Cimeira Luso-Brasileira: acordos de investigação conjunta PCC assinados entre Portugal e Brasil",
@@ -41904,6 +42445,37 @@
       "id": 1110
     },
     {
+      "titulo": "Cristiano Zanin - Tampouco tenho qualquer sentimento negativo que possa afetar minha atuação como magistrado no caso em questão...",
+      "data_evento": "2025-02-27",
+      "data_iso": "2025-02-27T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "isenção judicial",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Cristiano Zanin em Manifestação a Barroso sobre o pedido da defesa de Bolsonaro para que não participasse do julgamento",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.migalhas.com.br/quentes/425533/ministro-zanin-diz-que-nao-se-considera-impedido-para-julgar-bolsonaro",
+        "https://www.facebook.com/cnnbrasil/videos/o-ministro-cristiano-zanin-do-supremo-tribunal-federal-stf-disse-estar-apto-para/1098533718738642/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2025-02-27-cristiano-zanin-nao-tenho-nenhum-sentimen.md",
+      "id": 1089
+    },
+    {
       "titulo": "Pcc E Cv Anunciam Fim Da Guerra",
       "data_evento": "2025-02-27",
       "data_iso": "2025-02-27T00:00:00Z",
@@ -42006,36 +42578,6 @@
       ],
       "lacuna_investigativa": "Data de fechamento efetivo não confirmada em fonte primária brasileira: registros da CMPort na bolsa de Hong Kong indicam conclusão e consolidação da Vast como subsidiária indireta; Lloyd's List noticiou adiamento; Prumo negou conclusão em jun/2025. Aprovação do CADE não localizada.",
       "analise": "Diferente do capítulo Amapá (petróleo/Margem Equatorial, id_1759), aqui não é leilão federal de bloco exploratório — é aquisição direta de participação societária em ativo logístico privado já operacional, por empresa estatal chinesa, com um fundo de private equity americano (EIG) como vendedor. Padrão de infraestrutura compartilhada (P10): controle de ativo crítico de escoamento nacional de petróleo passa a capital estatal estrangeiro via transação de mercado, sem que a operação em si envolva irregularidade aparente no processo de venda. O risco estrutural — já verbalizado por especialistas em fonte jornalística — é de concentração de controle sobre infraestrutura logística essencial (30% das exportações de petróleo do país) nas mãos de um único operador estatal estrangeiro, replicando padrão observado em outros portos da América do Sul (Chancay/Peru, TCP/Paranaguá)."
-    },
-    {
-      "titulo": "Cármen Lúcia - Ditadura mata, ditadura vive da morte...",
-      "data_evento": "2025-03-01",
-      "data_iso": "2025-03-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "crítica ao autoritarismo",
-        "sem-padrao",
-        "D12",
-        "G4"
-      ],
-      "descricao": "Frase dita por Cármen Lúcia em no julgamento de suposto golpe de Bolsonaro",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://g1.globo.com/politica/noticia/2025/03/26/tentativa-de-golpe-de-estado-veja-os-principais-trechos-do-julgamento-no-stf.ghtml"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2025-03-01-carmen-lucia-ditadura-mata-ditadura-vi.md",
-      "id": 1114
     },
     {
       "titulo": "UK Home Office publica CPIN 'Brazil: Organised Criminal Groups' confirmando estrutura, alcance e modus operandi de PCC e CV via missão de averiguação em campo",
@@ -42375,6 +42917,37 @@
         "P09",
         "P11"
       ]
+    },
+    {
+      "titulo": "Cármen Lúcia - Ditadura mata, ditadura vive da morte...",
+      "data_evento": "2025-03-26",
+      "data_iso": "2025-03-26T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "crítica ao autoritarismo",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Cármen Lúcia em no julgamento de suposto golpe de Bolsonaro",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.migalhas.com.br/quentes/427102/carmen-vota-para-tornar-bolsonaro-reu-ditadura-vive-da-morte",
+        "https://g1.globo.com/politica/noticia/2025/03/26/tentativa-de-golpe-de-estado-veja-os-principais-trechos-do-julgamento-no-stf.ghtml"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2025-03-26-carmen-lucia-ditadura-mata-ditadura-vi.md",
+      "id": 1114
     },
     {
       "titulo": "Processo da AGU contra Brasil Paralelo",
@@ -43038,6 +43611,34 @@
       "id": 1131
     },
     {
+      "titulo": "Edson Fachin - O Congresso Nacional hoje é interpelado a discutir a regulamentação de tais plataformas e, por consequência, a criar legítimos mecanismos de contenção democrática dos impactos danosos das fake news...",
+      "data_evento": "2025-04-29",
+      "data_iso": "2025-04-29T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "regulação redes",
+        "sem-padrao",
+        "D12",
+        "G4"
+      ],
+      "descricao": "Frase dita por Edson Fachin em Fórum Liberdade de Expressão, promovido pelo Estadão (Brasília). Fachin, então vice-presidente do STF, abriu o fórum dos 150 anos do jornal. Na mesma palestra disse: \"Ao Direito o que é do Direito, à Política o que é da Política\".",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.terra.com.br/noticias/brasil/politica/fachin-no-estadao-ministro-aponta-cobranca-ao-congresso-por-regulacao-das-redes-sociais,a121813c049ad9ebdaf1a7716968118fto3bxb4p.html"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2025-04-29-edson-fachin-a-liberdade-deve-proteger.md",
+      "id": 704
+    },
+    {
       "titulo": "À CSP, Glenn Greenwald acusa Alexandre de Moraes de abuso de poder",
       "data_evento": "2025-04-30",
       "data_iso": "2025-04-30T00:00:00Z",
@@ -43240,6 +43841,35 @@
       "id": 1135
     },
     {
+      "titulo": "André Mendonça - Se o cidadão não puder chamar um político de ladrão…...",
+      "data_evento": "2025-05-07",
+      "data_iso": "2025-05-07T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "liberdade de expressão",
+        "sem-padrao",
+        "D01",
+        "G4"
+      ],
+      "descricao": "Frase dita por André Mendonça em Plenário do STF, no julgamento do aumento de pena por ofensa a agentes públicos, em debate com Flávio Dino",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.migalhas.com.br/quentes/429844/mendonca-relativiza-ofensa-e-dino-diz-inadmitir-ser-chamado-de-ladrao",
+        "https://m.youtube.com/watch?v=I3NnxsTMtks"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2025-05-07-andre-mendonca-mas-se-o-cidadao-nao-pude.md",
+      "id": 1159
+    },
+    {
       "titulo": "Zema lança mundialmente o projeto \"Vale do Lítio\" na Nasdaq, em Nova York",
       "data_evento": "2025-05-09",
       "data_iso": "2025-05-09T12:00:00.000Z",
@@ -43404,6 +44034,34 @@
       ],
       "lacuna_investigativa": "Data e licenças das obras do complexo de Lagoa do Barro; incentivos fiscais concedidos; impacto do curtailment do ONS sobre a viabilidade.",
       "analise": "ev-inference: CGN aparece agora em CE (id_2136), PI e (via turbinas Goldwind) RN — a mesma estatal chinesa forma um cinturão de geração no semiárido nordestino, enquanto o estado oferece o excedente renovável que, segundo o próprio governador, já é exportado ao Sudeste."
+    },
+    {
+      "titulo": "Habeas Corpus para Virgínia Fonseca Ficar em Silêncio na CPI das Bets",
+      "data_evento": "2025-05-12",
+      "data_iso": "2025-05-12T00:00:00.000Z",
+      "categoria": "decano",
+      "tags": [
+        "gilmar-mendes",
+        "decano",
+        "habeas-corpus",
+        "stf"
+      ],
+      "descricao": "Autorizado Virgínia Fonseca a ficar em silêncio na CPI das Bets.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.cnnbrasil.com.br/politica/stf-autoriza-virginia-a-ficar-em-silencio-na-cpi-das-bets/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/decano/2025-05-12-habeas-corpus-para-virginia-fonseca-ficar-em-silencio-na-cpi-das-bets.md",
+      "id": 2202
     },
     {
       "titulo": "Acordo Swap Brasil-China: liquidez em reais e yuan",
@@ -44010,37 +44668,6 @@
       "id": 2080
     },
     {
-      "titulo": "André Mendonça - A liberdade de expressão nas redes sociais é fundamental para a publicação de informações que responsabilizem instituições públicas poderosas, incluindo governos, elites políticas e plataformas digitais...",
-      "data_evento": "2025-06-01",
-      "data_iso": "2025-06-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "liberdade de expressão",
-        "big-techs",
-        "sem-padrao",
-        "D01",
-        "G4"
-      ],
-      "descricao": "Frase dita por André Mendonça em sobre responsabilidade de big techs",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.gazetadopovo.com.br/vida-e-cidadania/andre-mendonca-critica-ativismo-do-stf-e-defende-ampla-liberdade-de-expressao/"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2025-06-01-andre-mendonca-a-liberdade-de-expressao-.md",
-      "id": 1144
-    },
-    {
       "titulo": "Cármen Lúcia - Não se pode permitir que nós estejamos numa ágora onde haja 213 milhões de pequenos tiranos soberanos...",
       "data_evento": "2025-06-01",
       "data_iso": "2025-06-01T00:00:00Z",
@@ -44071,35 +44698,6 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\indecoro\\2025-06-01-carmen-lucia-nao-se-pode-permitir-que-.md",
       "id": 1145
-    },
-    {
-      "titulo": "Gilmar Mendes - Nós todos somos admiradores do regime chinês... A cor do gato não importa, o importante é que ele cace o rato...",
-      "data_evento": "2025-06-01",
-      "data_iso": "2025-06-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "admiração regime autoritário",
-        "sem-padrao",
-        "D12",
-        "D02",
-        "G3"
-      ],
-      "descricao": "Frase dita por Gilmar Mendes em em julgamento sobre redes sociais, gerando críticas",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.youtube.com/watch?v=fb5o84Oa89c"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2025-06-01-gilmar-mendes-nos-todos-somos-admirador.md",
-      "id": 1146
     },
     {
       "titulo": "Estudo técnico documenta ~46.000 sites bloqueados na internet brasileira, maioria sob sigilo",
@@ -44417,6 +45015,38 @@
       "id": 1149
     },
     {
+      "titulo": "André Mendonça - …ajudando a responsabilizar poderosas instituições da arena pública, incluindo governos, elites políticas e plataformas digitais...",
+      "data_evento": "2025-06-04",
+      "data_iso": "2025-06-04T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "liberdade de expressão",
+        "big-techs",
+        "sem-padrao",
+        "D01",
+        "G4"
+      ],
+      "descricao": "Frase dita por André Mendonça em Voto no STF sobre a responsabilidade das plataformas, ao listar benefícios das redes sociais",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://conjur.com.br/2025-jun-04/e-preciso-reconhecer-os-beneficios-das-plataformas-digitais-diz-mendonca/",
+        "https://www.gazetadopovo.com.br/vida-e-cidadania/andre-mendonca-critica-ativismo-do-stf-e-defende-ampla-liberdade-de-expressao/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2025-06-04-andre-mendonca-a-liberdade-de-expressao-.md",
+      "id": 1144
+    },
+    {
       "titulo": "TCU aprova solução consensual do Galeão (Acórdão 1.260/2025): saída da Infraero, fim da obrigação da terceira pista e outorga variável",
       "data_evento": "2025-06-04",
       "data_iso": "2025-06-04T12:00:00.000Z",
@@ -44561,6 +45191,36 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\2025-08-15-juizes-pedem-que-cnj-autorize-identificacao-de-quem-consulta-seus-salarios.md",
       "id": 1260
+    },
+    {
+      "titulo": "Gilmar Mendes - Nós todos somos admiradores do regime chinês... A cor do gato não importa, o importante é que ele cace o rato...",
+      "data_evento": "2025-06-11",
+      "data_iso": "2025-06-11T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "admiração regime autoritário",
+        "sem-padrao",
+        "D12",
+        "D02",
+        "G3"
+      ],
+      "descricao": "Frase dita por Gilmar Mendes em em julgamento sobre redes sociais, gerando críticas",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.brasilparalelo.com.br/noticias/somos-admiradores-do-regime-chines-diz-gilmar-mendes-em-julgamento-sobre-redes-sociais",
+        "https://www.youtube.com/watch?v=fb5o84Oa89c"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2025-06-11-gilmar-mendes-nos-todos-somos-admirador.md",
+      "id": 1146
     },
     {
       "titulo": "Democracia Abalada ⚖️✨",
@@ -45359,64 +46019,6 @@
       "id": 1533
     },
     {
-      "titulo": "André Mendonça - Mas se o cidadão não puder chamar o político de ladrão…...",
-      "data_evento": "2025-07-01",
-      "data_iso": "2025-07-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "liberdade de expressão",
-        "sem-padrao",
-        "D01",
-        "G4"
-      ],
-      "descricao": "Frase dita por André Mendonça em discordando de pena maior por ofensas a agentes públicos",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://m.youtube.com/watch?v=I3NnxsTMtks"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2025-07-01-andre-mendonca-mas-se-o-cidadao-nao-pude.md",
-      "id": 1159
-    },
-    {
-      "titulo": "André Mendonça - Reconheceu ser 'minoria num STF que insiste em legislar, como na destruição do Marco Civil da Internet.'...",
-      "data_evento": "2025-07-01",
-      "data_iso": "2025-07-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "ativismo judicial",
-        "sem-padrao",
-        "D01",
-        "G4"
-      ],
-      "descricao": "Frase dita por André Mendonça em",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.instagram.com/reel/DLm-jyROY_4/"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2025-07-01-andre-mendonca-reconheceu-ser-minoria-nu.md",
-      "id": 1160
-    },
-    {
       "titulo": "Luiz Fux - Não há risco imediato que justifique novas restrições...",
       "data_evento": "2025-07-01",
       "data_iso": "2025-07-01T00:00:00Z",
@@ -45446,36 +46048,6 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\indecoro\\2025-07-01-luiz-fux-nao-ha-risco-imediato-que.md",
       "id": 1161
-    },
-    {
-      "titulo": "Luiz Fux - O Judiciário não pode exercer função inibitória da liberdade de expressão...",
-      "data_evento": "2025-07-01",
-      "data_iso": "2025-07-01T00:00:00Z",
-      "categoria": "indecoro",
-      "tags": [
-        "indecoro",
-        "polêmica",
-        "censura",
-        "sem-padrao",
-        "D01",
-        "G4"
-      ],
-      "descricao": "Frase dita por Luiz Fux em criticando censura em medidas contra Bolsonaro",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.gazetadopovo.com.br/ideias/derrotamos-bolsonarismo-outras-frases-colocam-duvida-isencao-ministros-stf/"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts\\indecoro\\2025-07-01-luiz-fux-o-judiciario-nao-pode-exe.md",
-      "id": 1162
     },
     {
       "titulo": "Supersalários No Judiciário Crescem 49,3% Em 2024",
@@ -46663,6 +47235,36 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\lawfare\\2025-07-19-restricoes-de-vistos-dos-eua.md",
       "id": 1186
+    },
+    {
+      "titulo": "Luiz Fux - O exercício da jurisdição cautelar por magistrados e Tribunais não pode converter-se em prática judicial inibitória […] da liberdade constitucional de expressão e de comunicação...",
+      "data_evento": "2025-07-21",
+      "data_iso": "2025-07-21T00:00:00Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "polêmica",
+        "censura",
+        "sem-padrao",
+        "D01",
+        "G4"
+      ],
+      "descricao": "Frase dita por Luiz Fux em Voto contra as restrições impostas a Bolsonaro. O trecho é de uma decisão de 2015 de Celso de Mello, ministro aposentado, que Fux reproduziu no voto.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.gazetadopovo.com.br/republica/fux-diverge-de-moraes-e-vota-contra-restricoes-impostas-a-bolsonaro/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts\\indecoro\\2025-07-21-luiz-fux-o-judiciario-nao-pode-exe.md",
+      "id": 1162
     },
     {
       "titulo": "Moraes bloqueia bens, contas e Pix de Eduardo Bolsonaro e sua mulher nos EUA por incitar tarifaço de Trump",
@@ -47953,6 +48555,7 @@
       "impacto_diplomatico": "N/A",
       "tipo_escandalo": "N/A",
       "fontes": [
+        "https://monitormercantil.com.br/barroso-diz-que-atuacao-de-moraes-evitou-grave-erosao-democratica/",
         "https://noticias.uol.com.br/politica/ultimas-noticias/2025/08/01/frases-ministros-stf-primeira-sessao.htm"
       ],
       "pessoas_envolvidas": [],
@@ -48576,6 +49179,44 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\decano\\2025-08-06-lancamento-da-obra-jurisdicao-constitucional-da-liberdade-para-a-liberdade.md",
       "id": 1242
+    },
+    {
+      "titulo": "Deputados da oposição ocupam Mesa Diretora da Câmara por 30 horas em protesto à prisão preventiva de Bolsonaro",
+      "data_evento": "2025-08-06",
+      "data_iso": "2025-08-06T00:00:00.000Z",
+      "categoria": "lawfare",
+      "tags": [
+        "lawfare",
+        "van-hattem",
+        "pollon",
+        "ze-trovao",
+        "ocupacao-camara",
+        "prisao-bolsonaro",
+        "moraes",
+        "oposição",
+        "protesto-parlamentar",
+        "mesa-diretora",
+        "hugo-motta"
+      ],
+      "descricao": "Na retomada das atividades parlamentares após o recesso de meio de ano, deputados da oposição — liderados por Marcel Van Hattem (Novo-RS), Marcos Pollon (PL-MS) e Zé Trovão (PL-SC) — ocuparam fisicamente a Mesa Diretora da Câmara dos Deputados, impedindo o presidente Hugo Motta...",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.cnnbrasil.com.br/politica/conselho-de-etica-suspende-deputados/",
+        "https://www.abcmais.com/politica/conselho-de-etica-aprova-suspensao-de-marcel-van-hattem-marcos-pollon-e-ze-trovao-por-motim-em-reacao-a-prisao-de-bolsonaro/",
+        "https://jornaldebrasilia.com.br/noticias/politica-e-poder/conselho-de-etica-vota-para-suspender-deputados-van-hattem-e-marcos-pollon-por-motim-contra-motta/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF",
+        "Câmara"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/lawfare/2025-08-06-timeline-1481-deputados-da-oposicao-ocupam-mesa-diretora.md",
+      "id": 2203
     },
     {
       "titulo": "Oposição desocupa Senado sem acordo para impeachment de Moraes",
@@ -53960,6 +54601,34 @@
       "analise": "ev-inference: a proximidade de dois dias entre o acordo estadual (APPA, id_1733) e o acordo federal (MPor, id_1734), ambos assinados na China, sugere articulação coordenada entre os níveis de governo na negociação com a mesma estatal chinesa — diferente do padrão observado em São Paulo (Capítulo 11), onde não há evidência de articulação Estado-União na concessão portuária da COFCO em Santos."
     },
     {
+      "titulo": "Promotor Gakiya sinaliza publicamente designação terrorista iminente do PCC e CV pelos EUA",
+      "data_evento": "2025-11-08",
+      "data_iso": "2025-11-08T00:00:00.000Z",
+      "categoria": "crise-diplomatica",
+      "tags": [
+        "crise-diplomatica",
+        "pcc",
+        "crime-organizado",
+        "faccoes-criminosas",
+        "investigacao-criminal",
+        "gaeco"
+      ],
+      "descricao": "Lincoln Gakiya (GAECO/SP) declarou à Bloomberg que os EUA devem designar em breve o PCC como organização terrorista. Primeira sinalização pública documentada de que o pedido americano estava em curso nos bastidores diplomáticos.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.bloomberg.com/news/articles/2025-11-08/eua-devem-classificar-pcc-como-terroristas-diz-promotor-de-sp"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/crise-diplomatica/2025-11-08-promotor-gakiya-sinaliza-designacao-terrorista-iminente-do-pcc-e-cv-pelos-eua.md",
+      "id": 2204
+    },
+    {
       "titulo": "STF forma maioria para tornar Eduardo Tagliaferro réu por revelações da Vaza Toga",
       "data_evento": "2025-11-09",
       "data_iso": "2025-11-09T00:00:00Z",
@@ -54049,6 +54718,128 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\dragao-onca\\2025-11-10-id1662-cop30-e-realizada-em-belem-com-mais-de-55-mil-participantes-incendio-suspende-ne.md",
       "id": 1662
+    },
+    {
+      "titulo": "COP30 em Belém vira vexame internacional: líderes boicotam, ONU critica organização e coquetel de Janja fica vazio",
+      "data_evento": "2025-11-10",
+      "data_iso": "2025-11-10T00:00:00.000Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "extravagancia",
+        "relacoes-internacionais",
+        "verba-publica",
+        "onu",
+        "diplomacia",
+        "gastos-publicos",
+        "lula",
+        "janja",
+        "simon-stiell",
+        "helder-barbalho",
+        "relevancia-alta"
+      ],
+      "descricao": "\"COP30 em Belém fracassa: apenas 31 chefes de Estado comparecem, líderes do Mercosul e BRICS boicotam, ONU envia carta de crítica e coquetel de Janja e Lula fica praticamente vazio.\"",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://revistaoeste.com/revista/edicao-296/o-fiasco-da-cop30/",
+        "https://www.cmjornal.pt/mais-cm/especiais/cop30/detalhe/lula-volta-a-pressa-a-cop30-apos-chuva-de-criticas-para-tentar-evitar-fracasso"
+      ],
+      "pessoas_envolvidas": [
+        "ID",
+        "Categoria",
+        "Relevância",
+        "Impacto Diplomático",
+        "Tipo de Escândalo",
+        "País",
+        "Valor Envolvido",
+        "Prioridade"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 5 bilhões",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/indecoro/2025-11-10-cop30-em-belem-vira-vexame-internacional.md",
+      "id": 2205
+    },
+    {
+      "titulo": "Invasão da Blue Zone da COP30: manifestantes causam caos, ferem policiais da ONU e provocam vexame global",
+      "data_evento": "2025-11-11",
+      "data_iso": "2025-11-11T00:00:00.000Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "relacoes-internacionais",
+        "onu",
+        "diplomacia",
+        "soberania",
+        "simon-stiell",
+        "lula",
+        "helder-barbalho",
+        "relevancia-alta"
+      ],
+      "descricao": "\"Dezenas de manifestantes invadem Blue Zone da COP30 em menos de 48h do início, causam destruição e ferem 4 policiais da ONU, levando a carta de crítica do secretário-executivo da UNFCCC ao governo Lula.\"",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://revistaoeste.com/revista/edicao-296/o-fiasco-da-cop30/"
+      ],
+      "pessoas_envolvidas": [
+        "ID",
+        "Categoria",
+        "Relevância",
+        "Impacto Diplomático",
+        "Tipo de Escândalo",
+        "País",
+        "Valor Envolvido",
+        "Prioridade"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/indecoro/2025-11-11-invasao-da-blue-zone-da-cop30.md",
+      "id": 2206
+    },
+    {
+      "titulo": "Janja anuncia na COP30 que Amazônia tem '50 milhões de habitantes e 300 idiomas', mais do que o dobro real",
+      "data_evento": "2025-11-11",
+      "data_iso": "2025-11-11T00:00:00.000Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "relacoes-internacionais",
+        "onu",
+        "diplomacia",
+        "lula",
+        "janja",
+        "relevancia-alta"
+      ],
+      "descricao": "\"Em discurso na COP30, Janja anuncia que a Amazônia tem '50 milhões de habitantes e 300 idiomas', mais do que o dobro dos números reais, gerando chacota internacional.\"",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.brasilagro.com.br/conteudo/cop30-o-fracasso-de-bilhoes-por-paula-sousa.html"
+      ],
+      "pessoas_envolvidas": [
+        "ID",
+        "Categoria",
+        "Relevância",
+        "Impacto Diplomático",
+        "Tipo de Escândalo",
+        "País",
+        "Valor Envolvido",
+        "Prioridade"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/indecoro/2025-11-11-janja-anuncia-na-cop30-que-amazonia-tem-50-milhoes-de-habitantes-e-300-idiomas.md",
+      "id": 2207
     },
     {
       "titulo": "Áudio revela colaboradora informal do TSE admitindo ter denunciado empresários",
@@ -54247,6 +55038,39 @@
       "id": 2093
     },
     {
+      "titulo": "1ª Turma do STF torna Tagliaferro réu por 4 a 0",
+      "data_evento": "2025-11-13",
+      "data_iso": "2025-11-13T00:00:00.000Z",
+      "categoria": "vazatoga",
+      "tags": [
+        "vazatoga",
+        "stf",
+        "alexandre-de-moraes",
+        "inq4781"
+      ],
+      "descricao": "A Primeira Turma do STF aceita a denúncia da PGR e torna Eduardo Tagliaferro réu por unanimidade (Moraes, Zanin, Dino e Cármen Lúcia). Moraes, relator, rejeita todas as preliminares da defesa — inclui...",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.cartacapital.com.br/politica/por-4-a-0-stf-torna-reu-eduardo-tagliaferro-ex-assessor-de-moraes/"
+      ],
+      "pessoas_envolvidas": [
+        "Alexandre de Moraes",
+        "Cristiano Zanin / Flávio Dino / Cármen Lúcia",
+        "PGR"
+      ],
+      "instituicoes_envolvidas": [
+        "STF",
+        "PGR"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/vazatoga/2025-11-13-1-turma-do-stf-torna-tagliaferro-reu-por-4-a-0.md",
+      "id": 2208
+    },
+    {
       "titulo": "STF torna Eduardo Bolsonaro réu por coação e articulação de sanções com EUA",
       "data_evento": "2025-11-15",
       "data_iso": "2025-11-15T00:00:00Z",
@@ -54366,6 +55190,45 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\indecoro\\2025-11-15-gilmar-mendes-200-milhoes-de-juristas-blindagem-do-stf.md",
       "id": 2009
+    },
+    {
+      "titulo": "Gafe de Janja na China: primeira-dama critica rede social chinesa em jantar oficial com Xi Jinping",
+      "data_evento": "2025-11-15",
+      "data_iso": "2025-11-15T00:00:00.000Z",
+      "categoria": "indecoro",
+      "tags": [
+        "indecoro",
+        "diplomacia",
+        "relacoes-internacionais",
+        "lula",
+        "big-techs",
+        "janja",
+        "xi-jinping",
+        "relevancia-alta"
+      ],
+      "descricao": "\"Janja pede palavra em jantar oficial com presidente Xi Jinping e faz críticas ao TikTok (rede social chinesa), causando gafe diplomática que gerou repercussão negativa no Brasil e no exterior.\"",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.gazetadopovo.com.br/vozes/lucio-vaz/viagens-internacionais-de-lula-chegam-a-r-15-milhoes/"
+      ],
+      "pessoas_envolvidas": [
+        "ID",
+        "Categoria",
+        "Relevância",
+        "Impacto Diplomático",
+        "Tipo de Escândalo",
+        "País",
+        "Valor Envolvido",
+        "Prioridade"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 704 mi",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/indecoro/2025-11-15-gafe-de-janja-na-china.md",
+      "id": 2209
     },
     {
       "titulo": "Banco Master é liquidado pelo Banco Central após suspeitas de fraude bilionária",
@@ -54701,6 +55564,51 @@
       "id": 1991
     },
     {
+      "titulo": "Governo gasta R$ 787 milhões na COP30 com contrato de R$ 478 mi à OEI sem licitação",
+      "data_evento": "2025-11-17",
+      "data_iso": "2025-11-17T00:00:00.000Z",
+      "categoria": "extravagancia",
+      "tags": [
+        "extravagancia",
+        "gastos-publicos",
+        "verba-publica",
+        "escandalos",
+        "corrupcao",
+        "onu",
+        "diplomacia",
+        "lula",
+        "rui-costa",
+        "valter-correia",
+        "relevancia-alta"
+      ],
+      "descricao": "\"Governo Lula gasta R$ 787 mi na COP30, incluindo R$ 478 mi em contrato sem licitação com OEI espanhola, enquanto estrutura do evento apresenta falhas básicas criticadas pela ONU.\"",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://jornaldebrasilia.com.br/noticias/politica-e-poder/governo-lula-ja-gastou-r-787-milhoes-de-r-1-bilhao-previsto-para-cop30-e-fala-em-sancao-para-falhas/",
+        "https://www.cnnbrasil.com.br/politica/cop30-entenda-contratacao-de-organizacao-por-quase-r-500-mi-pelo-governo/"
+      ],
+      "pessoas_envolvidas": [
+        "ID",
+        "Categoria",
+        "Relevância",
+        "Impacto Diplomático",
+        "Tipo de Escândalo",
+        "País",
+        "Valor Envolvido",
+        "Prioridade"
+      ],
+      "instituicoes_envolvidas": [
+        "TCU"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 787 milhões",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/extravagancia/2025-11-17-governo-gasta-r-787-milhoes-na-cop30-com-contrato-de-r-478-mi-a-oei.md",
+      "id": 2210
+    },
+    {
       "titulo": "Banco Central liquida extrajudicialmente o Banco Master — rombo de R$ 41 bilhões ao FGC, maior da história",
       "data_evento": "2025-11-18",
       "data_iso": "2025-11-18T00:00:00Z",
@@ -54867,6 +55775,49 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\stf\\2025-11-19-ministerio-da-previdencia-confirma-18-rpps-estaduaismunicipais-com-r186-19-bilhao-expostos.md",
       "id": 1962
+    },
+    {
+      "titulo": "EUA reduzem tarifas sobre produtos agrícolas brasileiros após pressão diplomática",
+      "data_evento": "2025-11-20",
+      "data_iso": "2025-11-20T00:00:00.000Z",
+      "categoria": "crise-diplomatica",
+      "tags": [
+        "crise-diplomatica",
+        "sancoes",
+        "relacoes-internacionais",
+        "diplomacia",
+        "trump",
+        "lula",
+        "secao301",
+        "donald-trump",
+        "mauro-vieira",
+        "marco-rubio",
+        "relevancia-alta"
+      ],
+      "descricao": "\"EUA anunciam retirada retroativa (a partir de 13/nov) de tarifas de 40% sobre café, carnes, frutas, minérios e alimentos processados brasileiros.\"",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://opeb.org/2025/12/18/do-tarifaco-a-agenda-positiva-nas-relacoes-brasil-eua/",
+        "https://pt.wikipedia.org/wiki/Crise_diplom%C3%A1tica_entre_Brasil_e_Estados_Unidos_em_2025"
+      ],
+      "pessoas_envolvidas": [
+        "ID",
+        "Categoria",
+        "Relevância",
+        "Impacto Diplomático",
+        "Tipo de Escândalo",
+        "País",
+        "Valor Envolvido",
+        "Prioridade"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/crise-diplomatica/2025-11-20-eua-reduzem-tarifas-sobre-produtos-agricolas-brasileiros-apos-pressao.md",
+      "id": 2211
     },
     {
       "titulo": "Eduardo Leite lidera missão a Shenzhen: reunião com a BYD, visita à Huawei e ao Porto de Yantian",
@@ -55417,6 +56368,38 @@
       "id": 1998
     },
     {
+      "titulo": "Moraes determina citação por edital alegando paradeiro desconhecido — contradição com pedido de extradição anterior",
+      "data_evento": "2025-12-01",
+      "data_iso": "2025-12-01T00:00:00.000Z",
+      "categoria": "vazatoga",
+      "tags": [
+        "vazatoga",
+        "stf",
+        "alexandre-de-moraes"
+      ],
+      "descricao": "Moraes determina a citação de Tagliaferro por edital, alegando que o réu se encontra em 'lugar incerto e não sabido'. A decisão contradiz diretamente o pedido de extradição formulado pelo próprio Mora...",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.ainvestigacao.com/p/moraes-e-forcado-a-anular-audiencia",
+        "https://revistaoeste.com/no-ponto/tagliaferro-moraes-stf/"
+      ],
+      "pessoas_envolvidas": [
+        "Alexandre de Moraes",
+        "Eduardo Tagliaferro",
+        "Paulo Faria / Filipe de Oliveira"
+      ],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/vazatoga/2025-12-01-moraes-determina-citacao-por-edital-alegando-paradeiro-desconhecido-contradicao-com-pedido-de-extradicao-anterior.md",
+      "id": 2212
+    },
+    {
       "titulo": "TikTok/ByteDance formaliza investimento de mais de R$ 200 bilhões em data center na ZPE do Pecém",
       "data_evento": "2025-12-03",
       "data_iso": "2025-12-03T12:00:00.000Z",
@@ -55677,6 +56660,50 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\crise-diplomatica\\2025-12-12-ofac-remove-sancoes-contra-moraes-apos-135-dias-em-contexto-de-negociacao-tarifaria-e-liga.md",
       "id": 1796
+    },
+    {
+      "titulo": "EUA revogam sanções Magnitsky contra Alexandre de Moraes e esposa após acordo diplomático",
+      "data_evento": "2025-12-13",
+      "data_iso": "2025-12-13T00:00:00.000Z",
+      "categoria": "crise-diplomatica",
+      "tags": [
+        "crise-diplomatica",
+        "sancoes",
+        "soberania",
+        "alexandre-de-moraes",
+        "diplomacia",
+        "trump",
+        "lula",
+        "viviane-barci-de-moraes",
+        "donald-trump",
+        "relevancia-alta"
+      ],
+      "descricao": "\"Após telefonema de Lula a Trump em 3/dez, EUA retiram Alexandre de Moraes e esposa da lista de sancionados pela Lei Magnitsky, encerrando ciclo de sanções pessoais.\"",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://pt.wikipedia.org/wiki/Crise_diplom%C3%A1tica_entre_Brasil_e_Estados_Unidos_em_2025",
+        "https://www.sindsep-pe.com.br/noticias-detalhe/em-2025-lula-coloca-a-diplomacia-brasileira-em-destaque-veja-erros-e-acertos-da-politica-externa/15456"
+      ],
+      "pessoas_envolvidas": [
+        "ID",
+        "Categoria",
+        "Relevância",
+        "Impacto Diplomático",
+        "Tipo de Escândalo",
+        "País",
+        "Valor Envolvido",
+        "Prioridade"
+      ],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/crise-diplomatica/2025-12-13-eua-revogam-sancoes-magnitsky-contra-alexandre-de-moraes-e-esposa-apos.md",
+      "id": 2213
     },
     {
       "titulo": "Remuneração Acima Do Teto Coloca 40 Mil Servidores No Grupo Do 1% Mais Rico Do País",
@@ -56222,6 +57249,35 @@
       "id": 1684
     },
     {
+      "titulo": "R$ 793 milhões em CDBs do Master sem titular identificado",
+      "data_evento": "2026-01-01",
+      "data_iso": "2026-01-01T00:00:00.000Z",
+      "categoria": "stf",
+      "tags": [
+        "stf",
+        "CDBs sem titular",
+        "remuneração disfarçada",
+        "captura judicial",
+        "captura legislativa"
+      ],
+      "descricao": "Investigadores do BC, Coaf, PF e MPF identificam quase R$ 800 milhões em CDBs do Banco Master liquidado cujos titulares não reclamaram os valores. A hipótese investigativa é que os CDBs funcionavam co...",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://revistaliberta.com.br/digital/cdbs-banco-master-793-milhoes-sem-dono/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "PF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 793 milhões",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/stf/2026-01-01-r-793-milhoes-em-cdbs-do-master-sem-titular-identificado.md",
+      "id": 2214
+    },
+    {
       "titulo": "Forças americanas capturam Nicolás Maduro em Caracas na Operação Absolute Resolve e o levam a Nova York",
       "data_evento": "2026-01-03",
       "data_iso": "2026-01-03T12:00:00.000Z",
@@ -56626,6 +57682,45 @@
       "id": 1994
     },
     {
+      "titulo": "Emendas Pix: Lula libera volume recorde de emendas parlamentares opacas consolidando 'máquina de reeleição'",
+      "data_evento": "2026-01-21",
+      "data_iso": "2026-01-21T00:00:00.000Z",
+      "categoria": "escandalos",
+      "tags": [
+        "escandalos",
+        "corrupcao",
+        "gastos-publicos",
+        "verba-publica",
+        "lula",
+        "relevancia-alta"
+      ],
+      "descricao": "\"Análise aponta que Lula tornou-se o presidente que mais liberou emendas parlamentares da história, com mecanismos opacos que impedem fiscalização, consolidando máquina eleitoral para 2026.\"",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.congressoemfoco.com.br/artigo/115703/emendas-pix-a-propina-de-2026-e-a-institucionalizacao-da-corrupcao"
+      ],
+      "pessoas_envolvidas": [
+        "ID",
+        "Categoria",
+        "Relevância",
+        "Impacto Diplomático",
+        "Tipo de Escândalo",
+        "País",
+        "Valor Envolvido",
+        "Prioridade"
+      ],
+      "instituicoes_envolvidas": [
+        "TCU"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/escandalos/2026-01-21-emendas-pix.md",
+      "id": 2215
+    },
+    {
       "titulo": "Operação Barco de Papel: PF cumpre mandados contra os três ex-dirigentes do Rioprevidência; dinheiro é jogado de janela em apartamento ligado a Antunes",
       "data_evento": "2026-01-23",
       "data_iso": "2026-01-23T12:00:00.000Z",
@@ -56660,6 +57755,44 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\operacoes\\2026-01-23-operacao-barco-de-papel-pf-cumpre-mandados-contra-os-tres-ex-dirigentes-do-rioprevidencia-.md",
       "id": 1967
+    },
+    {
+      "titulo": "Gastos do governo Lula com viagens batem recorde histórico pelo 3º ano consecutivo: R$ 2,44 bilhões em 2025",
+      "data_evento": "2026-01-24",
+      "data_iso": "2026-01-24T00:00:00.000Z",
+      "categoria": "extravagancia",
+      "tags": [
+        "extravagancia",
+        "gastos-publicos",
+        "verba-publica",
+        "escandalos",
+        "lula",
+        "relevancia-alta"
+      ],
+      "descricao": "\"Portal da Transparência revela que gastos com viagens do governo federal atingiram R$ 2,44 bilhões em 2025, 3º recorde consecutivo, superando os 6 anos anteriores somados (2017-2022).\"",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.metropoles.com/brasil/gastos-com-viagens-a-servico-somam-r-7-bilhoes-no-governo-lula",
+        "https://www.blogdobgpb.com.br/2026/03/31/gastos-disparam-e-governo-lula-torra-r-107-milhoes-em-viagens-em-apenas-18-dias/"
+      ],
+      "pessoas_envolvidas": [
+        "ID",
+        "Categoria",
+        "Relevância",
+        "Impacto Diplomático",
+        "Tipo de Escândalo",
+        "País",
+        "Valor Envolvido",
+        "Prioridade"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 2,44 bilhões",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/extravagancia/2026-01-24-gastos-do-governo-lula-com-viagens-batem-recorde-historico-pelo-3o-ano-consecutivo.md",
+      "id": 2216
     },
     {
       "titulo": "Reportagem documenta pareceres sem ressalvas de quatro auditorias globais sobre balanços fraudulentos do ecossistema Master/Reag",
@@ -57508,6 +58641,46 @@
       "prioridade": 2,
       "fonte_arquivo": "_posts\\escandalos\\2026-02-19-timeline-142-transparencia-internacional-57-das-empresas-brasileiras-sem-controles-es.md",
       "id": 2004
+    },
+    {
+      "titulo": "Governo Lula acumula R$ 1,437 bilhão em cartão corporativo com 99% das despesas em sigilo",
+      "data_evento": "2026-02-22",
+      "data_iso": "2026-02-22T00:00:00.000Z",
+      "categoria": "extravagancia",
+      "tags": [
+        "extravagancia",
+        "gastos-publicos",
+        "verba-publica",
+        "escandalos",
+        "lula",
+        "relevancia-alta",
+        "sigilo"
+      ],
+      "descricao": "\"TCU aponta que mais de 99% das despesas do cartão corporativo do governo Lula são sigilosas. Total acumulado: R$ 1,437 bilhão desde 2023, com pagamentos a iFood e materiais de construção.\"",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://bpmoney.com.br/politica/governo-lula-gasta-r-423-bi-em-cartao-corporativo/"
+      ],
+      "pessoas_envolvidas": [
+        "ID",
+        "Categoria",
+        "Relevância",
+        "Impacto Diplomático",
+        "Tipo de Escândalo",
+        "País",
+        "Valor Envolvido",
+        "Prioridade"
+      ],
+      "instituicoes_envolvidas": [
+        "TCU"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 1,437 bi",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/extravagancia/2026-02-22-governo-lula-acumula-r-1.md",
+      "id": 2217
     },
     {
       "titulo": "Renegociação da PPP Ponte Salvador-Itaparica: valor sobe para R$10,6 bi, TIR do consórcio chinês é reduzida, Jerônimo cita reuniões diretas com Xi Jinping",
@@ -58371,6 +59544,38 @@
       "id": 1915
     },
     {
+      "titulo": "Operação Compliance Zero — 3ª fase: servidores do BC presos por corrupção interna",
+      "data_evento": "2026-03-04",
+      "data_iso": "2026-03-04T00:00:00.000Z",
+      "categoria": "bancos",
+      "tags": [
+        "bancos",
+        "corrupção BC",
+        "regulador capturado",
+        "consultor informal",
+        "vazamento sigiloso",
+        "supervisão bancária"
+      ],
+      "descricao": "A PF cumpre 7 mandados de prisão e 25 de busca e apreensão. Paulo Sérgio Neves de Souza (ex-diretor de Fiscalização do BC, 2017–2023) e Belline Santana (ex-chefe do Departamento de Supervisão Bancária...",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.correiobraziliense.com.br/economia/2026/03/7369594-escandalo-do-banco-master-gera-tensao-entre-servidores-do-banco-central.html",
+        "https://www.brasil247.com/economia/banco-central-avalia-reforcar-supervisao-apos-escandalo-no-banco-master"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF",
+        "PF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/bancos/2026-03-04-operacao-compliance-zero-3-fase-servidores-do-bc-presos-por-corrupcao-interna.md",
+      "id": 2218
+    },
+    {
       "titulo": "Gilmar Mendes suspende quebra de sigilo de empresa da família Toffoli requisitada por CPI do Crime Organizado",
       "data_evento": "2026-03-05",
       "data_iso": "2026-03-05T12:00:00Z",
@@ -58651,6 +59856,36 @@
       "id": 1588
     },
     {
+      "titulo": "CGU instala inquérito preliminar contra servidores do BC após sindicância interna",
+      "data_evento": "2026-03-10",
+      "data_iso": "2026-03-10T00:00:00.000Z",
+      "categoria": "stf",
+      "tags": [
+        "stf",
+        "CGU",
+        "PAD",
+        "PAR",
+        "banco central",
+        "corrupção estrutural"
+      ],
+      "descricao": "O BC finaliza sindicância interna e envia material à CGU em 10/mar/2026. A CGU abre 'inquérito preliminar' para verificar admissibilidade. Prazo para conclusão: 180 dias. Se confirmados indícios, pode...",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.brasilemfolhas.com.br/2026/03/cgu-investiga-servidores-banco-central-caso-master/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "Banco Central"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/stf/2026-03-10-cgu-instala-inquerito-preliminar-contra-servidores-do-bc-apos-sindicancia-interna.md",
+      "id": 2219
+    },
+    {
       "titulo": "Governo da Bahia e Petrobras assinam contrato de uso do estaleiro de Maragogipe pelo consórcio chinês da Ponte Salvador-Itaparica",
       "data_evento": "2026-03-11",
       "data_iso": "2026-03-11T12:00:00.000Z",
@@ -58694,6 +59929,135 @@
       ]
     },
     {
+      "titulo": "Brasil rejeita pedido formal dos EUA para designar PCC e CV como terroristas — reunião em Brasília",
+      "data_evento": "2026-03-11",
+      "data_iso": "2026-03-11T00:00:00.000Z",
+      "categoria": "crise-diplomatica",
+      "tags": [
+        "crise-diplomatica",
+        "pcc",
+        "soberania",
+        "crime-organizado",
+        "faccoes-criminosas",
+        "lawfare"
+      ],
+      "descricao": "David Gamble (State Dept.) apresentou pedido formal de designação a 8 autoridades brasileiras em Brasília. Secretário Sarrubo rejeitou: 'não temos organizações terroristas aqui'. Ponto de inflexão: EUA passam a operar unilateralmente.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.yahoo.com/news/brazil-rejects-us-request-classify-212732152.html",
+        "https://www.riotimesonline.com/brazil-scrambles-to-block-u-s-terror-label-for-its-gangs/"
+      ],
+      "pessoas_envolvidas": [
+        "113 brasileiros",
+        "18 brasileiros"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/crise-diplomatica/2026-03-11-brasil-rejeita-pedido-formal-dos-eua-para-designar-pcc-e-cv-como-terroristas.md",
+      "id": 2220
+    },
+    {
+      "titulo": "Chanceler Mauro Vieira telefona a Rubio pedindo adiamento da designação terrorista até encontro Lula-Trump",
+      "data_evento": "2026-03-11",
+      "data_iso": "2026-03-11T00:00:00.000Z",
+      "categoria": "crise-diplomatica",
+      "tags": [
+        "crise-diplomatica",
+        "pcc",
+        "soberania",
+        "lawfare"
+      ],
+      "descricao": "MRE pediu que a designação de PCC e CV fosse adiada até encontro presidencial. Rubio não acatou. O pedido de adiamento documenta que o governo brasileiro reconhecia a inevitabilidade da decisão americana.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://en.sociedademilitar.com.br/2026/03/militares-temem-violacao-soberania-brasileira-eua-pcc-cv-terroristas-wvt.html"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/crise-diplomatica/2026-03-11-chanceler-mauro-vieira-telefona-a-rubio-pedindo-adiamento-da-designacao-terrorista.md",
+      "id": 2221
+    },
+    {
+      "titulo": "CPI do Banco Master: quebra de sigilos e investigação de aeronave Embraer Legacy 650",
+      "data_evento": "2026-03-11",
+      "data_iso": "2026-03-11T00:00:00.000Z",
+      "categoria": "lawfare",
+      "tags": [
+        "lawfare",
+        "CPI",
+        "aeronave",
+        "diário de bordo",
+        "PCC",
+        "conexões criminosas",
+        "sigilo"
+      ],
+      "descricao": "A CPI aprova requerimentos para obter lista de passageiros e registros de propriedade de aeronave Embraer Legacy 650, suspeita de uso por Vorcaro e sócios para deslocamentos estratégicos. Os diários d...",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.gazetadopovo.com.br/republica/quem-sao-os-novos-alvos-da-cpi-que-investiga-fraudes-no-banco-master/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/lawfare/2026-03-11-cpi-do-banco-master-quebra-de-sigilos-e-investigacao-de-aeronave-embraer-legacy-650.md",
+      "id": 2222
+    },
+    {
+      "titulo": "EUA abrem 2ª investigação Seção 301 contra Brasil por uso de trabalho forçado em exportações",
+      "data_evento": "2026-03-12",
+      "data_iso": "2026-03-12T00:00:00.000Z",
+      "categoria": "crise-diplomatica",
+      "tags": [
+        "crise-diplomatica",
+        "secao301",
+        "relacoes-internacionais",
+        "sancoes",
+        "diplomacia",
+        "trump",
+        "soberania",
+        "jamieson-greer",
+        "lula",
+        "relevancia-alta"
+      ],
+      "descricao": "\"USTR inclui Brasil em lista de 60 países investigados por trabalho forçado em exportações, segunda investigação da Seção 301 contra o Brasil em menos de um ano. Audiências marcadas para 28/04/2026.\"",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://francesnews.com.br/post/2026/03/26/17611-brasil-entra-na-mira-dos-eua-pais-e-investigado-por-suposta-pratica-de-trabalho-forcado-em-nova-rodada-da-secao-301",
+        "https://jornaldebrasilia.com.br/noticias/mundo/eua-incluem-brasil-em-lista-de-paises-investigados-por-uso-de-trabalho-forcado/"
+      ],
+      "pessoas_envolvidas": [
+        "ID",
+        "Categoria",
+        "Relevância",
+        "Impacto Diplomático",
+        "Tipo de Escândalo",
+        "País",
+        "Valor Envolvido",
+        "Prioridade"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/crise-diplomatica/2026-03-12-eua-abrem-2a-investigacao-secao-301-contra-brasil-por-uso-de-trabalho.md",
+      "id": 2223
+    },
+    {
       "titulo": "Brasil revoga visto de assessor de Trump Darren Beattie por falsidade de informações",
       "data_evento": "2026-03-13",
       "data_iso": "2026-03-13T12:00:00Z",
@@ -58734,6 +60098,38 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\crise-diplomatica\\2026-03-13-brasil-revoga-visto-de-assessor-de-trump-darren-beattie-por-falsidade-de-informacoes.md",
       "id": 1515
+    },
+    {
+      "titulo": "Audiência de instrução realizada sem intimação regular do réu — testemunhos colhidos sem contraditório",
+      "data_evento": "2026-03-17",
+      "data_iso": "2026-03-17T00:00:00.000Z",
+      "categoria": "vazatoga",
+      "tags": [
+        "vazatoga",
+        "stf",
+        "alexandre-de-moraes"
+      ],
+      "descricao": "Audiência de instrução na AP 2720/DF é realizada por videoconferência sem a presença de Tagliaferro ou de seus advogados. Apenas a Defensoria Pública da União comparece — convocada de última hora. Cin...",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.ainvestigacao.com/p/moraes-e-forcado-a-anular-audiencia",
+        "https://www.gazetadopovo.com.br/republica/moraes-destitui-advogados-de-tagliaferro-e-nomeia-defensor-publico/"
+      ],
+      "pessoas_envolvidas": [
+        "Alexandre de Moraes",
+        "Claudionor Barros Leitão (DPU)",
+        "5 testemunhas da PGR"
+      ],
+      "instituicoes_envolvidas": [
+        "PGR"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/vazatoga/2026-03-17-audiencia-de-instrucao-realizada-sem-intimacao-regular-do-reu-testemunhos-colhidos-sem-contraditorio.md",
+      "id": 2224
     },
     {
       "titulo": "CNJ abre Pedido de Providências sobre o desembargador Marco Antônio Cogan (TJSP), chamado pelo tenente-coronel Geraldo Neto ao apartamento onde a soldado Gisele Alves Santana morreu",
@@ -59140,6 +60536,73 @@
       "id": 1935
     },
     {
+      "titulo": "Governo dispara R$ 233 milhões em viagens em apenas 85 dias de 2026",
+      "data_evento": "2026-03-27",
+      "data_iso": "2026-03-27T00:00:00.000Z",
+      "categoria": "extravagancia",
+      "tags": [
+        "extravagancia",
+        "gastos-publicos",
+        "verba-publica",
+        "lula",
+        "relevancia-media"
+      ],
+      "descricao": "\"Em 85 dias de 2026, governo Lula já gasta R$ 233,1 mi em viagens — valor que dobrou entre 9 e 27 de março. Ministério da Justiça lidera com R$ 61,7 mi.\"",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.blogdobgpb.com.br/2026/03/31/gastos-disparam-e-governo-lula-torra-r-107-milhoes-em-viagens-em-apenas-18-dias/"
+      ],
+      "pessoas_envolvidas": [
+        "ID",
+        "Categoria",
+        "Relevância",
+        "Impacto Diplomático",
+        "Tipo de Escândalo",
+        "País",
+        "Valor Envolvido",
+        "Prioridade"
+      ],
+      "instituicoes_envolvidas": [],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 233 milhões",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/extravagancia/2026-03-27-governo-dispara-r-233-milhoes-em-viagens-em-apenas-85-dias-de-2026.md",
+      "id": 2225
+    },
+    {
+      "titulo": "Moraes reconhece nulidade absoluta da audiência — anula todos os depoimentos colhidos",
+      "data_evento": "2026-03-27",
+      "data_iso": "2026-03-27T00:00:00.000Z",
+      "categoria": "vazatoga",
+      "tags": [
+        "vazatoga",
+        "stf",
+        "alexandre-de-moraes"
+      ],
+      "descricao": "Alexandre de Moraes declara nulidade absoluta da audiência de instrução de 17 de março, reconhecendo cerceamento de defesa. Todos os depoimentos são invalidados. A decisão de anulação, porém, traz em ...",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.ainvestigacao.com/p/moraes-e-forcado-a-anular-audiencia",
+        "https://jornalbrasilonline.com.br/moraes-sofre-derrota-e-e-obrigado-a-anular-seu-proprio-ato-em-caso-envolvendo-um-de-seus-maiores-algozes/"
+      ],
+      "pessoas_envolvidas": [
+        "Alexandre de Moraes",
+        "Paulo Faria / Filipe de Oliveira"
+      ],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/vazatoga/2026-03-27-moraes-reconhece-nulidade-absoluta-da-audiencia-anula-todos-os-depoimentos-colhidos.md",
+      "id": 2226
+    },
+    {
       "titulo": "Circula anúncio de 'complexo sino-brasileiro' de R$ 8 bi em Suape para hidrogênio verde e e-metanol, sem empresa chinesa identificada",
       "data_evento": "2026-03-29",
       "data_iso": "2026-03-29T12:00:00.000Z",
@@ -59372,6 +60835,46 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\bancos\\2026-03-30-aena-controlada-pelo-estado-espanhol-51-via-enaire-vence-venda-assistida-de-100-da-concess.md",
       "id": 1981
+    },
+    {
+      "titulo": "Estatais federais registram rombo recorde de R$ 4,16 bilhões no pior 1º bimestre da história",
+      "data_evento": "2026-03-31",
+      "data_iso": "2026-03-31T00:00:00.000Z",
+      "categoria": "escandalos",
+      "tags": [
+        "escandalos",
+        "gastos-publicos",
+        "verba-publica",
+        "corrupcao",
+        "extravagancia",
+        "lula",
+        "relevancia-alta"
+      ],
+      "descricao": "\"Banco Central revela déficit recorde de R$ 4,16 bilhões nas estatais federais no 1º bimestre de 2026, pior resultado da série histórica iniciada em 2002.\"",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.blogdobgpb.com.br/2026/03/31/estatais-federais-tem-rombo-recorde-de-r-41-bilhoes-no-pior-1o-bimestre-da-historia/"
+      ],
+      "pessoas_envolvidas": [
+        "ID",
+        "Categoria",
+        "Relevância",
+        "Impacto Diplomático",
+        "Tipo de Escândalo",
+        "País",
+        "Valor Envolvido",
+        "Prioridade"
+      ],
+      "instituicoes_envolvidas": [
+        "Banco Central"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "R$ 4,16 bilhões",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/escandalos/2026-03-31-estatais-federais-registram-rombo-recorde-de-r-4.md",
+      "id": 2227
     },
     {
       "titulo": "Investigação Seção 301 (original) avança para fase final: delegação brasileira convocada a Washington",
@@ -61881,6 +63384,36 @@
       "analise": "ev-inference: P11 sem capital chinês no núcleo — a celulose de MS é de grupos não chineses, mas o comprador final é a China e agora até o arame do fardo é chinês. A dependência não exige propriedade."
     },
     {
+      "titulo": "Senador Flávio Bolsonaro visita Trump na Casa Branca e pede formalmente designação de PCC e CV",
+      "data_evento": "2026-05-01",
+      "data_iso": "2026-05-01T00:00:00.000Z",
+      "categoria": "crise-diplomatica",
+      "tags": [
+        "crise-diplomatica",
+        "bolsonaro",
+        "pcc",
+        "trump",
+        "faccoes-criminosas",
+        "lawfare"
+      ],
+      "descricao": "Flávio Bolsonaro visitou Trump na Casa Branca e pediu 'enfaticamente' a designação do PCC e CV como FTOs. A designação formal ocorreu menos de 60 dias depois. Correlação temporal documentada — causalidade direta é ev-inference.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.breitbart.com/latin-america/2026/05/28/exclusive-u-s-state-department-to-designate-brazils-top-criminal-gangs-as-terrorist-groups/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "Senado"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/crise-diplomatica/2026-05-01-flavio-bolsonaro-visita-trump-na-casa-branca-e-pede-designacao-de-pcc-e-cv.md",
+      "id": 2228
+    },
+    {
       "titulo": "Partido Novo protocola representação na PGR contra Andrei Rodrigues",
       "data_evento": "2026-05-04",
       "data_iso": "2026-05-04T12:00:00.000Z",
@@ -61980,6 +63513,86 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\escandalos\\2026-05-05-condenacao-de-eden-marcio-lima-de-almeida-por-morte-da-esposa-e-confirmada-ex-tabeliao-per.md",
       "id": 1817
+    },
+    {
+      "titulo": "Conselho de Ética da Câmara vota pela suspensão de 60 dias dos mandatos de Van Hattem, Pollon e Zé Trovão",
+      "data_evento": "2026-05-05",
+      "data_iso": "2026-05-05T00:00:00.000Z",
+      "categoria": "lawfare",
+      "tags": [
+        "lawfare",
+        "van-hattem",
+        "pollon",
+        "ze-trovao",
+        "conselho-de-etica",
+        "suspensao-mandato",
+        "duplo-padrão",
+        "oposição",
+        "decoro-parlamentar",
+        "moses-rodrigues",
+        "repressão-seletiva"
+      ],
+      "descricao": "O Conselho de Ética e Decoro Parlamentar da Câmara dos Deputados aprovou a suspensão de 60 dias dos mandatos dos deputados Marcel Van Hattem, Marcos Pollon e Zé Trovão pela ocupação da Mesa Diretora em agosto de 2025.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.cnnbrasil.com.br/politica/conselho-de-etica-suspende-deputados/",
+        "https://istoe.com.br/conselho-de-etica-aprova-suspensao-de-tres-deputados-por-ocupacao-da-mesa",
+        "https://jornalrazao.com/politica/ze-trovao-chora-conselho-etica-mandato-suspenso-60-dias",
+        "https://ocp.news/politica/sessao-que-suspendeu-ze-trovao-van-hatten-e-pollon-teve-presidencia-de-schiochet",
+        "https://correiodoestado.com.br/politica/eduardo-bolsonaro-sai-em-defesa-de-pollon-e-diz-que-afastamento-e/466111/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "Câmara"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/lawfare/2026-05-05-timeline-1482-conselho-de-etica-da-camara-vota-pela-suspensao.md",
+      "id": 2229
+    },
+    {
+      "titulo": "Duplo padrão — ocupações do plenário da Câmara: oposição punida em 2026; esquerda impune em 2016",
+      "data_evento": "2026-05-05",
+      "data_iso": "2026-05-05T00:00:00.000Z",
+      "categoria": "lawfare",
+      "tags": [
+        "lawfare",
+        "duplo-padrao",
+        "van-hattem",
+        "pollon",
+        "ze-trovao",
+        "ocupacao-camara",
+        "2016",
+        "2025",
+        "impeachment-dilma",
+        "assimetria-institucional",
+        "seletividade-punitiva"
+      ],
+      "descricao": "Registro analítico de duplo padrão institucional na aplicação do decoro parlamentar por ocupação do plenário da Câmara dos Deputados em contextos históricos comparáveis.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.cnnbrasil.com.br/politica/conselho-de-etica-suspende-deputados/",
+        "https://istoe.com.br/conselho-de-etica-aprova-suspensao-de-tres-deputados-por-ocupacao-da-mesa",
+        "https://www.poder360.com.br/brasil/como-vota-deputado-relembre-sessao-de-abertura-do-impeachment-de-dilma/",
+        "https://agenciabrasil.ebc.com.br/politica/noticia/2016-04/psol-referindo-se-cunha-processo-de-impeachment-comandado-por-reu-e"
+      ],
+      "pessoas_envolvidas": [
+        "Ref ID:"
+      ],
+      "instituicoes_envolvidas": [
+        "STF",
+        "Câmara"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/lawfare/2026-05-05-timeline-1483-duplo-padrao-ocupacoes-do-plenario.md",
+      "id": 2230
     },
     {
       "titulo": "Congressistas dos EUA alertam Rubio sobre designação de FTOs como interferência eleitoral no Brasil",
@@ -63250,6 +64863,67 @@
       ],
       "lacuna_investigativa": "Fonte única para o P&D CGN–PIT; propriedade intelectual dos resultados não informada.",
       "analise": "ev-inference: simetria — no Piauí, o hidrogênio verde (a maior aposta do estado) é europeu e japonês; o capital chinês ocupa geração e armazenamento. O estado diversifica parceiros por setor, como Goiás em minério (id_1741–1745)."
+    },
+    {
+      "titulo": "Departamento de Estado designa PCC e CV como SDGT com efeito imediato e inicia FTO com vigência 05/06/2026",
+      "data_evento": "2026-05-28",
+      "data_iso": "2026-05-28T00:00:00.000Z",
+      "categoria": "crise-diplomatica",
+      "tags": [
+        "crise-diplomatica",
+        "pcc",
+        "soberania",
+        "crime-organizado",
+        "faccoes-criminosas",
+        "lawfare"
+      ],
+      "descricao": "Marco Rubio publicou designação formal de PCC e CV como SDGTs (Seção 219 INA + EO 13224). Efeitos imediatos: congelamento de ativos, criminalização de suporte material, inadmissibilidade de membros. Bloqueio brasileiro não funcionou.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.state.gov/releases/office-of-the-spokesperson/2026/05/terrorist-designation-of-comando-vermelho-and-primeiro-comando-da-capital/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "STF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/crise-diplomatica/2026-05-28-departamento-de-estado-designa-pcc-e-cv-como-sdgt-com-efeito-imediato.md",
+      "id": 2231
+    },
+    {
+      "titulo": "FTO entra em vigor — publicação no Federal Register criminaliza suporte material a PCC e CV",
+      "data_evento": "2026-05-28",
+      "data_iso": "2026-05-28T00:00:00.000Z",
+      "categoria": "crise-diplomatica",
+      "tags": [
+        "crise-diplomatica",
+        "pcc",
+        "crime-organizado",
+        "sancoes",
+        "faccoes-criminosas",
+        "bancos",
+        "lavagem-de-dinheiro"
+      ],
+      "descricao": "A partir de 05/06/2026, fornecer qualquer suporte material a PCC ou CV é crime federal nos EUA. Inclui serviços financeiros via bancos correspondentes, fintechs com exposição ao dólar e serviços jurídicos.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.state.gov/releases/office-of-the-spokesperson/2026/05/terrorist-designation-of-comando-vermelho-and-primeiro-comando-da-capital/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "Banco Central"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/crise-diplomatica/2026-06-05-fto-entra-em-vigor-publicacao-no-federal-register-criminaliza-suporte-material-a-pcc-e-cv.md",
+      "id": 2232
     },
     {
       "titulo": "Ministro Luiz Fux (STF) nega pedido da Mesa Diretora da Alerj para que Douglas Ruas assuma interinamente o governo do Rio de Janeiro",
@@ -70229,6 +71903,104 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\penduricalhos\\2026-12-12-depois-da-decisao-do-stf-gasto-com-a-gratificacao-de-juizes-por-varas-acumuladas-triplica-.md",
       "id": 2176
+    },
+    {
+      "titulo": "STF valida a Lei da Dosimetria e devolve a Moraes, caso a caso, o recálculo das penas do 8/1 e da trama golpista",
+      "data_evento": "2026-12-15",
+      "data_iso": "2026-12-15T12:00:00.000Z",
+      "categoria": "stf",
+      "tags": [
+        "stf",
+        "sem-padrao",
+        "D08",
+        "G0"
+      ],
+      "descricao": "O plenário virtual do STF encerrou em 15/12/2026 o julgamento das ADIs 7966, 7967, 7968 e 7969 e manteve válida a Lei 15.402/2026 (Lei da Dosimetria). As ações eram da ABI, da Federação PSOL-Rede, do PDT e da Federação Brasil da Esperança (PT, PCdoB e PV). A sessão começou em 04/12, e a maioria se formou no dia 06. Oito ministros ficaram com o relator, Alexandre de Moraes, contando o próprio relator; Flávio Dino votou com ressalvas. Edson Fachin votou por derrubar, por vício formal, o trecho sobre progressão de regime. Luiz Fux também consta como divergente, mas reconheceu a constitucionalidade de toda a lei e propôs interpretação mais favorável aos condenados. A decisão não reduz nenhuma pena de forma automática: cada defesa precisa pedir, e Moraes analisa caso a caso. O relator deixou registrado que as penas por golpe de Estado e por abolição violenta do Estado Democrático de Direito continuam sendo somadas quando houver mais de uma ação. As reportagens estimam em cerca de 455 os condenados que podem ser alcançados, incluindo Jair Bolsonaro (27 anos e 3 meses).",
+      "relevancia": "alta",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "chokepoint_judicial",
+      "fontes": [
+        "https://www.cnnbrasil.com.br/politica/stf-resultado-lei-da-dosimetria/",
+        "https://coad.com.br/home/noticias-detalhe/141157/stf-conclui-julgamento-sobre-validade-da-lei-da-dosimetria",
+        "https://sbtnews.sbt.com.br/noticia/politica/stf-deve-concluir-julgamento-da-lei-da-dosimetria-nesta-terca",
+        "https://www.brasil247.com/brasil/stf-valida-lei-da-dosimetria-por-9-a-1-e-abre-caminho-para-reducao-da-pena-de-bolsonaro/",
+        "https://www.esmaelmorais.com.br/stf-valida-lei-dosimetria-pena-bolsonaro-execucao/"
+      ],
+      "pessoas_envolvidas": [
+        "Alexandre de Moraes (Relator das ADIs e das ações penais; decidirá os pedidos de recálculo)",
+        "Edson Fachin (Presidente do STF; divergência parcial, por vício formal)",
+        "Luiz Fux (Divergiu na interpretação; reconheceu a lei como constitucional)",
+        "Flávio Dino (Acompanhou o relator com ressalvas; seu voto formou a maioria)",
+        "Jair Bolsonaro (Condenado na AP 2668; potencial beneficiário)"
+      ],
+      "instituicoes_envolvidas": [
+        "STF",
+        "Congresso Nacional",
+        "ABI",
+        "PSOL",
+        "PDT",
+        "PT"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\stf\\2026-12-15-stf-valida-a-lei-da-dosimetria-e-devolve-a-moraes-caso-a-caso-o-recalculo-das-penas-do-81-.md",
+      "id": 2178,
+      "connections": [
+        "id_2049"
+      ],
+      "lacuna_investigativa": "Faltam o acórdão e a lista oficial de votos. Também falta saber quantos pedidos de recálculo foram apresentados, em que prazo serão decididos e se a soma das penas será mantida no caso de Bolsonaro.",
+      "analise": "Decisão colegiada e fundamentada, por isso sem padrão; G0 porque não há dano a graduar. O ponto a acompanhar é o efeito prático: a mesma autoridade que relatou as condenações e suspendeu a lei em maio decidirá quem recebe a redução. A ressalva sobre a soma das penas em caso de mais de uma ação pode limitar o benefício justamente para os condenados da trama golpista. Isso é inferência: nenhuma fonte informa decisão sobre caso concreto."
+    },
+    {
+      "titulo": "PGR segue sem decidir se pede investigação de Moraes, Toffoli e Nunes Marques: PF aponta indícios e Fachin abre novo prazo de 15 dias",
+      "data_evento": "2026-12-17",
+      "data_iso": "2026-12-17T12:00:00.000Z",
+      "categoria": "stf",
+      "tags": [
+        "stf",
+        "P02",
+        "D12",
+        "D08",
+        "G2"
+      ],
+      "descricao": "O primeiro prazo de 15 dias da PGR, aberto em 24/11/2026, terminou sem pedido de investigação nem de arquivamento. Em 01/12, o procurador-geral Paulo Gonet pediu que a PF complementasse os quatro relatórios sobre ministros citados no celular de Daniel Vorcaro, por deixarem de fora áudios, imagens, documentos e dados de outros aparelhos. Em 03/12, Edson Fachin deu dez dias à PF e esclareceu que o envio cabe aos delegados dos inquéritos, não à direção-geral. Em 09/12, os delegados entregaram relatórios que apontam indícios de crime de Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques, sem dizer quais crimes; sobre André Mendonça, não viram fato com relevância penal. O material seguiu para a PGR em 10/12. Em 17/12, Fachin determinou que a PGR se manifeste em até 15 dias sobre a análise conjunta dos relatórios, o que, segundo a Folha PE, joga o exame pela Corte para 2027. Reportagens indicam que a PGR só deve concluir a análise depois de fevereiro de 2027. Os ministros citados negam irregularidades.",
+      "relevancia": "alta",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "chokepoint_judicial",
+      "fontes": [
+        "https://www.folhape.com.br/politica/caso-master-fachin-determina-manifestacao-da-pgr-sobre-analise/530312/",
+        "https://abcdoabc.com.br/pgr-analise-relatorios-ministros-stf-2027/",
+        "https://oantagonista.com.br/brasil/caso-master-pgr-deve-pedir-para-investigar-toffoli-moraes-e-nunes-marques/",
+        "https://acritica.net/justica/gonet-pede-ampliacao-de-relatorios-da-pf-sobre-quatro-ministros-do-stf-no-caso-master/"
+      ],
+      "pessoas_envolvidas": [
+        "Paulo Gonet (PGR; pediu complemento dos relatórios e ainda não se manifestou no mérito)",
+        "Edson Fachin (Presidente do STF; deu dez dias à PF e novo prazo de 15 dias à PGR)",
+        "Alexandre de Moraes (Citado; relatório aponta indícios; nega irregularidades)",
+        "Dias Toffoli (Citado; relatório aponta indícios; nega irregularidades)",
+        "Kassio Nunes Marques (Citado; relatório aponta indícios; nega irregularidades)",
+        "André Mendonça (Citado; a PF não viu fato com relevância penal)",
+        "Andrei Rodrigues (Diretor-geral da PF; responsável pela primeira versão dos relatórios)"
+      ],
+      "instituicoes_envolvidas": [
+        "PGR",
+        "STF",
+        "PF"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 1,
+      "fonte_arquivo": "_posts\\stf\\2026-12-17-pgr-segue-sem-decidir-se-pede-investigacao-de-moraes-toffoli-e-nunes-marques-pf-aponta-ind.md",
+      "id": 2179,
+      "connections": [
+        "id_2045",
+        "id_2046",
+        "id_2037",
+        "id_1905"
+      ],
+      "lacuna_investigativa": "Falta a manifestação da PGR e a forma de contagem do novo prazo durante o recesso. Faltam também o teor dos relatórios sob sigilo, o motivo de a primeira versão ter deixado elementos de fora e a data em que o plenário retomará a questão de ordem, devolvida por Flávio Dino em 16/12.",
+      "analise": "O prazo não foi ignorado: a PGR respondeu com pedido de diligência. O efeito, porém, é que, até 17/12, ninguém havia decidido se os ministros serão investigados. A decisão depende de um procurador-geral que também aparece no material de Vorcaro e de um plenário formado por colegas dos citados. A classificação repete a da ficha 2045, da qual esta é continuação."
     }
   ]
 }
