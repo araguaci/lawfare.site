@@ -86,7 +86,9 @@ def ler(arquivo: Path) -> str:
 def arquivo_legado(url: str) -> Path | None:
     """Repo file that the legacy site served at this URL."""
     rel = unquote(urlsplit(url).path).lstrip("/")
-    for c in (rel, rel + "index.html", rel.rstrip("/") + ".html", rel.rstrip("/") + "/index.html"):
+    # Jekyll pages kept as Markdown at the repo root (biblioteca.md -> /biblioteca.html).
+    fonte_md = re.sub(r"\.html$", "", rel.rstrip("/")) + ".md"
+    for c in (rel, rel + "index.html", rel.rstrip("/") + ".html", rel.rstrip("/") + "/index.html", fonte_md):
         p = TIMELINE / c
         if c and p.is_file():
             return p

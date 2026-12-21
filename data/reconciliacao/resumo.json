@@ -4,8 +4,8 @@
   "fichas_site": 2056,
   "por_classe": {
     "ficha": 1968,
-    "indice": 319,
-    "pagina-especial-estudo": 242,
+    "indice": 320,
+    "pagina-especial-estudo": 241,
     "pagina-especial-dragao-onca": 105,
     "copia-de-ficha": 49,
     "evento-pendente-fonte": 30,
@@ -17,8 +17,8 @@
     "pagina-especial-dossie": 1
   },
   "por_acao": {
-    "redirect": 2329,
-    "criar-pagina": 348,
+    "redirect": 2330,
+    "criar-pagina": 347,
     "aguardar-fonte": 30,
     "mesma-url": 26,
     "descartar": 18,
@@ -41,7 +41,7 @@
     "home": 1,
     "vazatoga2": 1
   },
-  "destino_inexistente": 32,
+  "destino_inexistente": 30,
   "sem_destino_provisorio": 0,
   "colisoes": 52
 }
