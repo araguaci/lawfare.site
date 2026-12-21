@@ -1968,6 +1968,20 @@
  },
  {
   "secao": "estudos",
+  "slug": "biblioteca",
+  "url": "/estudos/biblioteca/",
+  "tipo": "post",
+  "fonte": "biblioteca.md",
+  "urls_antigas": [
+   "/biblioteca.html"
+  ],
+  "data": "2025-08-20",
+  "titulo": "Biblioteca",
+  "descricao": "",
+  "id_corpus": ""
+ },
+ {
+  "secao": "estudos",
   "slug": "biomm-insider-operacao-completa",
   "url": "/estudos/biomm-insider-operacao-completa/",
   "tipo": "post",

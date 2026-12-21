@@ -342,7 +342,10 @@ def main() -> int:
             destino = "/dragao-onca/" if slug in ("", "dragao-onca", "odragaoeaonca", "index", "index.legacy", "index.prev") else f"/dragao-onca/{slug}/"
             return linha(url, "dragao-onca", "pagina-especial-dragao-onca", "criar-pagina", destino,
                          nota="seção /dragao-onca/ ainda não existe; ver Fase 3")
-        if primeiro in ("artigos", "vazatoga", "vazatoga2", "suntzu", "book") or url.endswith(".html"):
+        if primeiro == "book":
+            return linha(url, "raiz", "indice", "redirect", "/estudos/",
+                         nota="aba do tema Chirpy que só redirecionava para a categoria Estudos")
+        if primeiro in ("artigos", "vazatoga", "vazatoga2", "suntzu") or url.endswith(".html"):
             slug = re.sub(r"\.html$", "", partes[-1]) if partes else primeiro
             slug = re.sub(r"[^a-z0-9-]+", "-", norm_title(slug).replace(" ", "-")).strip("-")
             return linha(url, primeiro if primeiro in ("artigos", "vazatoga", "vazatoga2", "suntzu") else "raiz",

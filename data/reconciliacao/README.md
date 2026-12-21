@@ -68,7 +68,7 @@ Os 2 eventos que já tinham id no timeline (15 e 17/12) entraram no mesmo sync.
 | `/pageN/` | 227 | Redirect para `/pagina/N/` aproximada (22 → 50 por página) |
 | Série (`/odragaoeaonca/`, `/dragao-onca/`, `/dragao-onca-*.html`) | 81 | Páginas em `/dragao-onca/` (desde 2026-12-21) |
 | PDFs da série | 14 | Copiados para `/dragao-onca/arquivos/`; são documentos, não páginas |
-| Páginas HTML soltas na raiz | 48 | Páginas em `/estudos/` (exceto `/book/` e `/biblioteca.html`, sem origem) |
+| Páginas HTML soltas na raiz | 48 | Páginas em `/estudos/`; `/biblioteca.html` vem de `biblioteca.md`, e `/book/` (aba que só redirecionava) vai para o índice |
 | `/artigos/`, `/vazatoga/`, `/suntzu/` | 47 | Páginas em `/estudos/` |
 | Categorias e `featured_categories` | 58 | `/categoria/{slug}/1/` (o site não serve `/categoria/{slug}/` sem a página) |
 | `/timeline/` e arquivos anuais (`/timeline/2003/` a `/timeline/2026/`, `ate-2002`) | 26 | Mesma URL: o site tem o índice e uma página por ano desde 2026-12-21 |
@@ -101,7 +101,6 @@ isso no repositório da série O Dragão e a Onça, que não está nesta máquin
 ## Decisões pendentes
 
 - **Os 30 pendentes de fonte:** achar reportagem, ato oficial ou autos para cada um e importar, ou registrar o descarte.
-- **`/book/` e `/biblioteca.html`:** o legado gera essas páginas, mas não há arquivo de origem no repositório. O redirect provisório vai para `/estudos/`.
 - **Os 12 textos fora do recorte:** ficam só no repositório congelado. O redirect provisório vai para a home.
 
 ## Seções /estudos/ e /dragao-onca/

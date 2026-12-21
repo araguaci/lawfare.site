@@ -2278,12 +2278,12 @@
 /penduricalhos/,categoria,indice,redirect,/categoria/penduricalhos/1/,sim,/categoria/penduricalhos/1/,,,,,
 /felipe-neto/,tag,indice,redirect,/tags/,sim,/tags/,,,,,mapear para /tag/{slug}/1/ quando a tag existir
 /timeline/,timeline,indice,mesma-url,/timeline/,sim,/timeline/,,,,,
-/book/,raiz,pagina-especial-estudo,criar-pagina,/estudos/book/,nao,/estudos/,,,,,seção /estudos/ ainda não existe; ver Fase 3
+/book/,raiz,indice,redirect,/estudos/,sim,/estudos/,,,,,aba do tema Chirpy que só redirecionava para a categoria Estudos
 /tags/,tag,indice,redirect,/tags/,sim,/tags/,,,,,mapear para /tag/{slug}/1/ quando a tag existir
 /categories/,categoria,indice,redirect,/,sim,/,,,,,categoria '/categories/' não existe no site
 /about/,pagina,institucional,redirect,/sobre/,sim,/sobre/,,,,,
 /about.html,pagina,institucional,redirect,/sobre/,sim,/sobre/,,,,,
-/biblioteca.html,raiz,pagina-especial-estudo,criar-pagina,/estudos/biblioteca/,nao,/estudos/,,,,,seção /estudos/ ainda não existe; ver Fase 3
+/biblioteca.html,raiz,pagina-especial-estudo,criar-pagina,/estudos/biblioteca/,sim,/estudos/biblioteca/,,,,,seção /estudos/ ainda não existe; ver Fase 3
 /contact.html,pagina,institucional,redirect,/sobre/,sim,/sobre/,,,,,
 /,home,indice,redirect,/,sim,/,,,,,
 /methodology.html,pagina,institucional,redirect,/qualificadores/,sim,/qualificadores/,,,,,
