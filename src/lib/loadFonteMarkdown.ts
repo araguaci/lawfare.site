@@ -31,6 +31,13 @@ export function resolveFonteFilePath(fonte: string | undefined): string | null {
   return path.join(process.cwd(), 'public', normalized);
 }
 
+/** Markdown from the timeline (front matter allowed) to HTML with this site's addresses. */
+export async function renderMarkdown(raw: string): Promise<string> {
+  const { content } = matter(raw);
+  const cleaned = separarNotas(stripKramdownIAL(content));
+  return reescreverEnderecos(await marked.parse(cleaned));
+}
+
 export type FonteMarkdownResult = {
   html: string;
   publicUrl: string;
@@ -45,10 +52,7 @@ export async function loadFonteMarkdown(
 
   try {
     const raw = await readFile(filePath, 'utf-8');
-    const { content } = matter(raw);
-    const cleaned = separarNotas(stripKramdownIAL(content));
-    const html = reescreverEnderecos(await marked.parse(cleaned));
-    return { html, publicUrl };
+    return { html: await renderMarkdown(raw), publicUrl };
   } catch {
     return null;
   }

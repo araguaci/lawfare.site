@@ -3,8 +3,10 @@ import type { GetStaticPaths } from 'astro';
 import Base from '../../layouts/Base.astro';
 import SharePanel from '../../components/SharePanel.astro';
 import { slugDoAno, rotuloDoSlug } from '../../lib/anos';
+import { citacoesDe, SECAO_ROTULO } from '../../lib/secoes';
 import { formatDate, formatKicker, categoriaLabel, categoriaColor, categoriaVars, relevanciaVars, getExcerpt } from '../../types/evento';
 import { loadFonteMarkdown } from '../../lib/loadFonteMarkdown';
+import { enderecoAtual } from '../../lib/linksPosts';
 import { SITE_URL } from '../../lib/site';
 import data from '../../data/assuntos.json';
 import idChanges from '../../data/id-changes.json';
@@ -21,6 +23,7 @@ const { evento } = Astro.props;
 const fonteMd = await loadFonteMarkdown(evento.fonte_arquivo);
 const dateFormatted = formatDate(evento.data_iso || evento.data_evento);
 const anoSlug = slugDoAno(evento.data_evento);
+const citadoEm = citacoesDe(evento.id);
 const excerpt = getExcerpt(evento.descricao, 200);
 const shareExcerpt = getExcerpt(evento.descricao, 160);
 const publicUrl = `${SITE_URL}/evento/${evento.id}`;
@@ -56,6 +59,7 @@ const jsonLd = JSON.stringify({
   <article data-pagefind-body class="evento-page">
 
     <!-- Metadados ocultos para filtros do Pagefind -->
+    <span data-pagefind-filter="tipo" style="display:none">Ficha</span>
     <span data-pagefind-filter="categoria" data-pagefind-meta="categoria" style="display:none">{evento.categoria}</span>
     <span data-pagefind-filter="relevancia" data-pagefind-meta="relevancia" style="display:none">{evento.relevancia}</span>
     {(evento.tags as string[]).map(tag => (
@@ -136,6 +140,17 @@ const jsonLd = JSON.stringify({
     <!-- Detalhes -->
     <div class="evento-details">
 
+      {citadoEm.length > 0 && (
+        <section class="detail-section citado-em" data-pagefind-ignore>
+          <h2 class="detail-title">Citado em</h2>
+          <ul>
+            {citadoEm.map(c => (
+              <li><a href={c.url}>{c.titulo}</a><small>{SECAO_ROTULO[c.secao]}</small></li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       {(evento.pessoas_envolvidas as string[]).filter(p => p && p !== 'N/A').length > 0 && (
         <section class="detail-section">
           <h2 class="detail-title">Pessoas envolvidas</h2>
@@ -188,6 +203,7 @@ const jsonLd = JSON.stringify({
           <ul class="fontes-list">
             {(evento.fontes as string[])
               .filter(f => f && f !== 'N/A')
+              .map(f => enderecoAtual(f))
               .map(fonte => (
                 <li>
                   {fonte.startsWith('http') ? (

@@ -1,0 +1,52 @@
+- &nbsp;
+{:toc .large-only}
+
+# ADIs ABI e PSOL-Rede contra Lei da Dosimetria — Sorteadas a Alexandre de Moraes por prevenção
+
+***
+
+## 🧭 Resumo
+
+No mesmo dia da promulgação da Lei 15.402/2026, ABI e PSOL-Rede protocolaram ADIs no STF. O sistema sorteou Alexandre de Moraes como relator — o mesmo ministro que presidiu os inquéritos, proferiu as condenações e calculou as penas dos réus do 8J. A ADI do PSOL-Rede foi distribuída a Moraes por prevenção. Configuração: vítima + acusador original + relator da ADI = nemo judex in causa propria em sua forma mais completa documentada no corpus.
+
+***
+
+## 🏷️ Metadados do corpus
+
+| Campo | Valor |
+| --- | --- |
+| `id_corpus` | **174** |
+| Categoria analítica | lawfare |
+| País / âmbito | Brasil |
+| Dimensão global | não |
+
+### Atores
+
+- Alexandre de Moraes
+- ABI
+- Federação PSOL-Rede
+
+### Instituições
+
+- STF
+- ABI
+- PSOL-Rede
+
+## 📐 Padrões sistêmicos
+
+A versão anterior desta seção usava um glossário antigo (P01–P12), em que os códigos tinham outros significados, e foi retirada em 30/11/2026. Para a taxonomia atual, ver [padrões sistêmicos](/posts/padroes-sistemicos/) e o METHODOLOGY.md §7b.
+
+## 🔗 Registros relacionados
+
+- [Lei 15.402/2026 (Lei da Dosimetria) — Promulgada por Alcolumbre após derrubada do veto Lula](/posts/lei-15402-2026-lei-dosimetria-promulgada-alcolumbre/) (`id_corpus` 173)
+- [Sequestro de Pauta — Mecanismo de Postergação das Revisões Criminais de 1.402 Condenados](/posts/sequestro-pauta-dosimetria-1402-condenados-limbo-processual/) (`id_corpus` 175)
+
+## 📎 Artigos de apoio (Gosurf)
+
+- [Duplo Padrao Judicial](https://gosurf.site/duplo-padrao-judicial) (`duplo-padrao-judicial`)
+- [Padroes Sistemicos Dashboard](https://gosurf.site/padroes-sistemicos-dashboard) (`padroes-sistemicos-dashboard`)
+
+## 📚 Fontes verificáveis
+
+1. [Moraes é sorteado relator de ações contra a Lei da Dosimetria](https://revistaoeste.com/politica/moraes-e-sorteado-relator-de-acoes-contra-a-lei-da-dosimetria/) — Revista Oeste — 2026-05-08
+2. [Moraes assume relatoria de ações que podem derrubar Lei da Dosimetria](https://ndmais.com.br/justica/moraes-assume-relatoria-de-acoes-que-podem-derrubar-lei-da-dosimetria-entenda-o-impacto/) — NDMais — 2026-05-08

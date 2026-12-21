@@ -112,6 +112,7 @@ const currentPath = Astro.url.pathname;
           <a href="/" class:list={['nav-link', { 'nav-link--active': currentPath === '/' }]}>Início</a>
           <a href="/pagina/1" class:list={['nav-link', { 'nav-link--active': currentPath.startsWith('/pagina') || currentPath.startsWith('/timeline') }]}>Timeline</a>
           <a href="/tags" class:list={['nav-link', { 'nav-link--active': currentPath.startsWith('/tag') }]}>Tags</a>
+          <a href="/estudos/" class:list={['nav-link', { 'nav-link--active': currentPath.startsWith('/estudos') || currentPath.startsWith('/dragao-onca') }]}>Estudos</a>
           <a href="/teia" class:list={['nav-link', { 'nav-link--active': currentPath.startsWith('/teia') }]} title="Teia de coocorrência">Teia</a>
           <a href="/investigadores" class:list={['nav-link', { 'nav-link--active': currentPath.startsWith('/investigadores') }]} title="Investigadores externos">Investigar</a>
           <a href="/roteiro" class:list={['nav-link', { 'nav-link--active': currentPath.startsWith('/roteiro') }]}>Roteiro</a>
@@ -143,6 +144,8 @@ const currentPath = Astro.url.pathname;
       <div class="footer-right">
         <a href="/pagina/1">Timeline</a>
         · <a href="/timeline/">Por ano</a>
+        · <a href="/estudos/">Estudos</a>
+        · <a href="/dragao-onca/">O Dragão e a Onça</a>
         · <a href="/teia">Teia</a>
         · <a href="/investigadores">Investigadores</a>
         · <a href="/roteiro">Roteiro</a>

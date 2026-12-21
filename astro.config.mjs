@@ -9,6 +9,14 @@ import sitemap from '@astrojs/sitemap';
 const idRedirects = JSON.parse(
   readFileSync(new URL('./src/data/redirects.json', import.meta.url), 'utf8'),
 );
+// Legacy standalone pages copied to public/ by scripts/importar-secoes.py:
+// Astro does not see them, so they go into the sitemap by hand.
+const paginasCopiadas = JSON.parse(
+  readFileSync(new URL('./src/data/secoes.json', import.meta.url), 'utf8'),
+)
+  .filter((p) => p.tipo === 'pagina' && p.slug !== 'viewer')
+  .map((p) => `https://www.lawfare.site${p.url}`);
+
 const redirects = Object.fromEntries(
   Object.entries(idRedirects).map(([oldId, info]) => [`/evento/${oldId}`, `/evento/${info.novo_id}`]),
 );
@@ -48,6 +56,7 @@ export default defineConfig({
     // Gera /sitemap-index.xml, já anunciado no robots.txt. Fora: dados
     // brutos, RSS e a página offline do service worker.
     sitemap({
+      customPages: paginasCopiadas,
       filter: (page) => !/^\/(dados|offline)(\/|$)|\.(json|xml)$/.test(new URL(page).pathname),
       // Fichas são linkadas e declaram canonical sem barra final.
       serialize: (item) => ({ ...item, url: item.url.replace(/(\/evento\/[^/]+)\/$/, '$1') }),

@@ -1,0 +1,15 @@
+---
+import type { GetStaticPaths } from 'astro';
+import SecaoPost from '../../components/SecaoPost.astro';
+import { paginasDa } from '../../lib/secoes';
+
+// Markdown studies only; the standalone HTML pages are copied to public/estudos/.
+export const getStaticPaths = (() =>
+  paginasDa('estudos')
+    .filter((p) => p.tipo === 'post')
+    .map((pagina) => ({ params: { slug: pagina.slug }, props: { pagina } }))) satisfies GetStaticPaths;
+
+const { pagina } = Astro.props;
+---
+
+<SecaoPost pagina={pagina} />

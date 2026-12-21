@@ -1,4 +1,5 @@
 import data from '../data/assuntos.json';
+import mapaLegado from '../data/mapa-legado.json';
 import { tagRegistry } from '../data/tagRegistry';
 import { slugifyTag } from './tagRegistry';
 
@@ -109,12 +110,56 @@ function corrigirLinksInvalidos(html: string): string {
   );
 }
 
+const MAPA_LEGADO = mapaLegado as Record<string, string>;
+const HOSTS_LEGADOS: Record<string, string> = {
+  'lawfare-timeline.vercel.app': '',
+  'odragaoeaonca.vercel.app': '/odragaoeaonca',
+};
+
+/** Same normalization as `chave()` in scripts/importar-secoes.py. */
+function chaveLegada(caminho: string): string {
+  let p = decodificar(caminho);
+  if (!p.startsWith('/')) p = `/${p}`;
+  if (p.endsWith('/index.html')) p = p.slice(0, -'index.html'.length);
+  if (!p.endsWith('/') && !/\.[a-z0-9]{1,5}$/i.test(p)) p += '/';
+  return p.toLowerCase();
+}
+
+/**
+ * Legacy addresses that now have a page here (studies, the series, year
+ * archives…), from src/data/mapa-legado.json. Runs last, so it also catches
+ * what the other steps sent back to the timeline. Targets that are only the
+ * home page are left alone: the original page says more.
+ */
+function reescreverLegado(html: string): string {
+  return html.replace(
+    /href="(?:https?:\/\/([^/"]+))?(\/[^"#?]*)([?#][^"]*)?"/g,
+    (link, host: string | undefined, caminho: string, resto = '') => {
+      const prefixo = host === undefined ? '' : HOSTS_LEGADOS[host.toLowerCase()];
+      if (prefixo === undefined) return link;
+      const alvo = MAPA_LEGADO[chaveLegada(prefixo + caminho)];
+      return alvo && alvo !== '/' ? `href="${alvo}${resto}"` : link;
+    }
+  );
+}
+
+/** Absolute legacy URL → its page on this site, when there is one (else the URL itself). */
+export function enderecoAtual(url: string): string {
+  const m = url.match(/^https?:\/\/([^/]+)(\/[^#?]*)?([?#].*)?$/);
+  if (!m) return url;
+  const prefixo = HOSTS_LEGADOS[m[1].toLowerCase()];
+  if (prefixo === undefined) return url;
+  const alvo = MAPA_LEGADO[chaveLegada(prefixo + (m[2] ?? '/'))];
+  return alvo && alvo !== '/' ? `https://www.lawfare.site${alvo}${m[3] ?? ''}` : url;
+}
+
 /** Ajusta para este site todos os endereços herdados do timeline. */
 export function reescreverEnderecos(html: string): string {
   return [
     reescreverLinksPosts,
     reescreverLinksPaginas,
     reescreverLinksTags,
+    reescreverLegado,
     reescreverImagens,
     corrigirLinksInvalidos,
   ].reduce((saida, ajustar) => ajustar(saida), html);

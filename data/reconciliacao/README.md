@@ -66,10 +66,10 @@ Os 2 eventos que já tinham id no timeline (15 e 17/12) entraram no mesmo sync.
 | Seção | URLs | Ação |
 |---|---:|---|
 | `/pageN/` | 227 | Redirect para `/pagina/N/` aproximada (22 → 50 por página) |
-| Série (`/odragaoeaonca/`, `/dragao-onca/`, `/dragao-onca-*.html`) | 81 | Criar páginas em `/dragao-onca/` |
-| PDFs da série | 14 | Copiar para `/dragao-onca/arquivos/`; são documentos, não páginas |
-| Páginas HTML soltas na raiz | 48 | Criar páginas em `/estudos/` |
-| `/artigos/`, `/vazatoga/`, `/suntzu/` | 47 | Criar páginas em `/estudos/` |
+| Série (`/odragaoeaonca/`, `/dragao-onca/`, `/dragao-onca-*.html`) | 81 | Páginas em `/dragao-onca/` (desde 2026-12-21) |
+| PDFs da série | 14 | Copiados para `/dragao-onca/arquivos/`; são documentos, não páginas |
+| Páginas HTML soltas na raiz | 48 | Páginas em `/estudos/` (exceto `/book/` e `/biblioteca.html`, sem origem) |
+| `/artigos/`, `/vazatoga/`, `/suntzu/` | 47 | Páginas em `/estudos/` |
 | Categorias e `featured_categories` | 58 | `/categoria/{slug}/1/` (o site não serve `/categoria/{slug}/` sem a página) |
 | `/timeline/` e arquivos anuais (`/timeline/2003/` a `/timeline/2026/`, `ate-2002`) | 26 | Mesma URL: o site tem o índice e uma página por ano desde 2026-12-21 |
 | Tags | 7 | `/tags/` |
@@ -101,14 +101,34 @@ isso no repositório da série O Dragão e a Onça, que não está nesta máquin
 ## Decisões pendentes
 
 - **Os 30 pendentes de fonte:** achar reportagem, ato oficial ou autos para cada um e importar, ou registrar o descarte.
-- **Seções novas:** `/estudos/` e `/dragao-onca/` ainda não existem. Até existirem, o redirect usa `destino_provisorio` (a categoria correspondente).
+- **`/book/` e `/biblioteca.html`:** o legado gera essas páginas, mas não há arquivo de origem no repositório. O redirect provisório vai para `/estudos/`.
 - **Os 12 textos fora do recorte:** ficam só no repositório congelado. O redirect provisório vai para a home.
+
+## Seções /estudos/ e /dragao-onca/
+
+`scripts/importar-secoes.py` lê esta tabela e o timeline e monta as duas seções:
+
+- **Páginas HTML do legado** (dossiês, painéis, capítulos e linhas do tempo da
+  série) são copiadas como foram feitas para `public/{secao}/{slug}/index.html`.
+  Os links internos passam pela tabela, os arquivos que elas usam vão para
+  `public/{secao}/arquivos/`, e cada página ganha canonical no lawfare.site e um
+  botão de volta. Quando o mesmo destino tem mais de uma origem (raiz do timeline
+  e submódulo `odragaoeaonca`), vence o arquivo com commit mais recente.
+- **Estudos em Markdown** vão para `src/data/secoes/` e o Astro os renderiza com
+  o layout do site.
+- `src/data/secoes.json` lista as páginas; `src/data/mapa-legado.json` leva cada
+  endereço antigo ao destino daqui (usado nos links das fichas);
+  `src/data/citacoes.json` alimenta o bloco "Citado em" das fichas.
 
 ## Para refazer
 
 ```bash
+python scripts/importar-secoes.py
 python scripts/reconciliar-timeline.py --titulos-colisao data/reconciliacao/titulos-colisao.json
 ```
+
+Rode o importador antes da reconciliação: é ele que cria os destinos que a
+tabela confere. As pastas geradas são apagadas e refeitas a cada execução.
 
 Sem `--sitemap`, o sitemap é baixado do legado. O caminho do timeline segue
 `LAWFARE_TIMELINE`, como no sync. Se surgirem colisões novas, atualize
