@@ -1,43 +1,80 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { tagRegistry } from '../../data/tagRegistry';
+import { GRUPOS_CODIGO, isCodigoTag, ordenarCodigos, ordenarTags } from '../../lib/tagCatalogo';
 
 const { tagCounts, tagToSlug } = tagRegistry;
+const href = (tag: string) => `/tag/${tagToSlug.get(tag)}/1`;
 
-const rows = [...tagCounts.entries()]
-  .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'pt-BR'));
-const totalTags = rows.length;
+const entradas = [...tagCounts.entries()];
+const codigos = entradas.filter(([tag]) => isCodigoTag(tag));
+const temas = ordenarTags(entradas.filter(([tag]) => !isCodigoTag(tag)));
+
+// Theme tags used by a single event stay out of the HTML; the filter loads
+// them from /tags/todas.json. Each one is still linked from its ficha.
+const temasNaPagina = temas.filter(([, n]) => n > 1);
+const avulsas = temas.length - temasNaPagina.length;
+
+const grupos = GRUPOS_CODIGO.map((g) => ({
+  ...g,
+  tags: ordenarCodigos(
+    codigos.filter(([tag]) => tag.startsWith(g.prefixo) || (g.prefixo === 'P' && tag === 'sem-padrao')),
+  ),
+}));
+const fmt = (n: number) => n.toLocaleString('pt-BR');
 ---
 
 <Base
   title="Índice de tags — Lawfare Timeline"
-  description={`${totalTags} tags usadas nos eventos — navegue por tema.`}
+  description={`${fmt(temas.length)} tags de tema e ${codigos.length} códigos de classificação usados nos eventos.`}
   canonical={Astro.url.href}
 >
   <article class="tags-page" data-pagefind-ignore>
     <div class="page-header">
       <a href="/" class="back-link">← Início</a>
       <h1 class="page-title">Índice de tags</h1>
-      <p class="page-sub">{totalTags} tags · ordenadas por frequência</p>
-      <p class="page-sub">G0–G4, D00–D12 e P01–P14 são códigos de classificação: <a href="/qualificadores">veja o que significam</a>.</p>
+      <p class="page-sub">{fmt(temas.length)} tags de tema · {codigos.length} códigos de classificação</p>
     </div>
 
-    <p class="tags-intro">
-      Cada tag agrupa eventos que a mencionam. Use também a
-      <a href="/pagina/1">timeline</a> ou a
-      <a href="/pagina/1">busca</a> no topo do site.
-    </p>
-
-    <ul class="tags-catalog">
-      {rows.map(([tag, count]) => (
-        <li>
-          <a href={`/tag/${tagToSlug.get(tag)}/1`} class="tags-catalog-link">
-            {tag}
-          </a>
-          <span class="tags-catalog-n">{count}</span>
-        </li>
+    <section class="tags-codigos" aria-labelledby="tags-codigos-h">
+      <h2 id="tags-codigos-h" class="tags-h2">Códigos de classificação</h2>
+      <p class="tags-intro">
+        Gravidade, dimensão e padrão de cada ficha.{' '}
+        <a href="/qualificadores">Veja o que cada código significa</a>.
+      </p>
+      {grupos.map((g) => (
+        <div class="tags-codigos-grupo">
+          <h3>{g.titulo}</h3>
+          <ul>
+            {g.tags.map(([tag, n]) => (
+              <li><a href={href(tag)}>{tag}</a> <span>{n}</span></li>
+            ))}
+          </ul>
+        </div>
       ))}
-    </ul>
+    </section>
+
+    <section aria-labelledby="tags-temas-h">
+      <h2 id="tags-temas-h" class="tags-h2">Temas</h2>
+      <p class="tags-intro">
+        Ordenados por número de eventos. Esta lista mostra as {fmt(temasNaPagina.length)} tags
+        usadas em mais de um evento; as outras {fmt(avulsas)} aparecem no filtro abaixo e na
+        página de cada ficha.
+      </p>
+
+      <div class="tags-filtro" hidden>
+        <label for="tags-filtro-q">Filtrar todas as {fmt(temas.length)} tags</label>
+        <input id="tags-filtro-q" type="search" autocomplete="off" placeholder="Ex.: Moraes, Banestado, PCC" />
+        <button type="button" id="tags-todas">Mostrar também as {fmt(avulsas)} tags de um só evento</button>
+        <p id="tags-filtro-status" class="tags-filtro-status" aria-live="polite"></p>
+      </div>
+
+      <ul class="tags-catalog" id="tags-lista">
+        {temasNaPagina.map(([tag, n]) => (
+          <li><a href={href(tag)}>{tag}</a><span>{n}</span></li>
+        ))}
+      </ul>
+    </section>
 
     <nav class="sobre-nav">
       <a href="/">← Início</a>
@@ -46,3 +83,78 @@ const totalTags = rows.length;
     </nav>
   </article>
 </Base>
+
+<script>
+  type Linha = [string, string, number];
+
+  const caixa = document.querySelector<HTMLElement>('.tags-filtro');
+  const campo = document.querySelector<HTMLInputElement>('#tags-filtro-q');
+  const botao = document.querySelector<HTMLButtonElement>('#tags-todas');
+  const lista = document.querySelector<HTMLUListElement>('#tags-lista');
+  const status = document.querySelector<HTMLElement>('#tags-filtro-status');
+
+  if (caixa && campo && botao && lista && status) {
+    caixa.hidden = false;
+    let todas: Linha[] | null = null;
+    let mostrarAvulsas = false;
+
+    const normalizar = (s: string) =>
+      s.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '');
+
+    async function carregar(): Promise<Linha[]> {
+      if (todas) return todas;
+      status!.textContent = 'Carregando tags…';
+      const resp = await fetch('/tags/todas.json');
+      if (!resp.ok) throw new Error(String(resp.status));
+      todas = (await resp.json()) as Linha[];
+      return todas;
+    }
+
+    function desenhar(linhas: Linha[]) {
+      const frag = document.createDocumentFragment();
+      for (const [tag, slug, n] of linhas) {
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        a.href = `/tag/${slug}/1`;
+        a.textContent = tag;
+        const span = document.createElement('span');
+        span.textContent = String(n);
+        li.append(a, span);
+        frag.append(li);
+      }
+      lista!.replaceChildren(frag);
+    }
+
+    async function atualizar(): Promise<boolean> {
+      try {
+        const base = await carregar();
+        const q = normalizar(campo!.value.trim());
+        const linhas = base.filter(
+          ([tag, , n]) => (q ? normalizar(tag).includes(q) : mostrarAvulsas || n > 1),
+        );
+        desenhar(linhas);
+        status!.textContent = q
+          ? `${linhas.length.toLocaleString('pt-BR')} tags com “${campo!.value.trim()}”`
+          : '';
+        return true;
+      } catch {
+        status!.textContent = 'Não foi possível carregar a lista completa. Tente de novo.';
+        return false;
+      }
+    }
+
+    let espera: number | undefined;
+    campo.addEventListener('input', () => {
+      clearTimeout(espera);
+      espera = window.setTimeout(atualizar, 150);
+    });
+    botao.addEventListener('click', async () => {
+      mostrarAvulsas = true;
+      botao.disabled = true;
+      // Hide the button only once the list is in; on failure it stays to retry.
+      if (await atualizar()) botao.hidden = true;
+      else mostrarAvulsas = false;
+      botao.disabled = false;
+    });
+  }
+</script>
