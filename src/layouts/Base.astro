@@ -1,5 +1,9 @@
 ---
 import ThemeSwitcher from '../components/ThemeSwitcher.astro';
+// Fonts are self-hosted (no request to Google, cached a year under /_assets).
+import '../styles/fonts.css';
+// Body text font, preloaded so the first paint does not wait on CSS discovery.
+import interLatin from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
 
 interface Props {
   title: string;
@@ -61,13 +65,7 @@ const currentPath = Astro.url.pathname;
   <meta name="description" content={description} />
   <link rel="canonical" href={canonicalUrl} />
 
-  <!-- Google Fonts: Plus Jakarta Sans, Inter, JetBrains Mono -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
-    rel="stylesheet"
-  />
+  <link rel="preload" href={interLatin} as="font" type="font/woff2" crossorigin />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
