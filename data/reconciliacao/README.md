@@ -120,11 +120,31 @@ isso no repositório da série O Dragão e a Onça, que não está nesta máquin
   endereço antigo ao destino daqui (usado nos links das fichas);
   `src/data/citacoes.json` alimenta o bloco "Citado em" das fichas.
 
+## Redirects 308 do legado
+
+`scripts/gerar-redirects-legado.py` transforma esta tabela nos redirects que
+aposentam os dois sites antigos. Cada URL vai para o `destino` quando ele
+existe e, se não existe, para o `destino_provisorio`.
+
+- **lawfare-timeline.vercel.app:** Routing Middleware em
+  `lawfare-timeline/docs/middleware.js` (o projeto na Vercel publica `docs/`).
+  São 2.995 endereços: é demais para o `vercel.json`, e a conta só permite
+  1.000 bulk redirects. O middleware ignora maiúsculas, barra final e
+  `index.html`, e não toca em arquivos (imagens, PDFs), porque as fichas daqui
+  ainda usam `/assets/img` de lá. Os 102 renomes de slug do legado ficam em
+  `renomes-legado.json` e vão direto ao destino final. As listagens de tag
+  têm uma regra curinga em `docs/vercel.json`.
+- **odragaoeaonca.vercel.app:** `redirects` no `vercel.json` da série e um
+  `service-worker.js` que apaga o cache antigo e se desregistra.
+
+Depois de mudar a tabela, rode o gerador e publique os dois repositórios.
+
 ## Para refazer
 
 ```bash
 python scripts/importar-secoes.py
 python scripts/reconciliar-timeline.py --titulos-colisao data/reconciliacao/titulos-colisao.json
+python scripts/gerar-redirects-legado.py   # escreve nos repositórios do legado
 ```
 
 Rode o importador antes da reconciliação: é ele que cria os destinos que a
