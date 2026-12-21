@@ -1,8 +1,8 @@
 {
   "gerado_em": "2026-12-21",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "total_eventos": 2057,
-  "total_verificado": 2057,
+  "total_eventos": 2056,
+  "total_verificado": 2056,
   "anos": [
     {
       "ano": 1979,
@@ -241,7 +241,7 @@
     },
     {
       "ano": 2026,
-      "total": 382,
+      "total": 381,
       "arquivo": "lawfare-2026.json"
     }
   ]

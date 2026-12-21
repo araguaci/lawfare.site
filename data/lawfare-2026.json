@@ -1,9 +1,9 @@
 {
-  "total": 382,
+  "total": 381,
   "data_extração": "2026-12-21",
   "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-21: +55 fichas, 35 atualizadas, 0 redirecionadas, 3 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +54 fichas, 35 atualizadas, 0 redirecionadas, 3 removidas.",
   "ano": 2026,
   "assuntos": [
     {
@@ -584,28 +584,19 @@
         "relevancia-alta"
       ],
       "descricao": "\"Análise aponta que Lula tornou-se o presidente que mais liberou emendas parlamentares da história, com mecanismos opacos que impedem fiscalização, consolidando máquina eleitoral para 2026.\"",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
+      "relevancia": "alta",
+      "impacto_diplomatico": "medio",
+      "tipo_escandalo": "corrupcao",
       "fontes": [
         "https://www.congressoemfoco.com.br/artigo/115703/emendas-pix-a-propina-de-2026-e-a-institucionalizacao-da-corrupcao"
       ],
-      "pessoas_envolvidas": [
-        "ID",
-        "Categoria",
-        "Relevância",
-        "Impacto Diplomático",
-        "Tipo de Escândalo",
-        "País",
-        "Valor Envolvido",
-        "Prioridade"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "TCU"
       ],
       "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
+      "valor_envolvido": "bilhões (não divulgado)",
+      "prioridade": 4,
       "fonte_arquivo": "_posts/escandalos/2026-01-21-emendas-pix.md",
       "id": 2215
     },
@@ -659,27 +650,18 @@
         "relevancia-alta"
       ],
       "descricao": "\"Portal da Transparência revela que gastos com viagens do governo federal atingiram R$ 2,44 bilhões em 2025, 3º recorde consecutivo, superando os 6 anos anteriores somados (2017-2022).\"",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
+      "relevancia": "alta",
+      "impacto_diplomatico": "baixo",
+      "tipo_escandalo": "gastos",
       "fontes": [
         "https://www.metropoles.com/brasil/gastos-com-viagens-a-servico-somam-r-7-bilhoes-no-governo-lula",
         "https://www.blogdobgpb.com.br/2026/03/31/gastos-disparam-e-governo-lula-torra-r-107-milhoes-em-viagens-em-apenas-18-dias/"
       ],
-      "pessoas_envolvidas": [
-        "ID",
-        "Categoria",
-        "Relevância",
-        "Impacto Diplomático",
-        "Tipo de Escândalo",
-        "País",
-        "Valor Envolvido",
-        "Prioridade"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
-      "valor_envolvido": "R$ 2,44 bilhões",
-      "prioridade": 2,
+      "valor_envolvido": "R$ 2,44 bilhões (2025) / R$ 7 bilhões (total governo Lula 3)",
+      "prioridade": 4,
       "fonte_arquivo": "_posts/extravagancia/2026-01-24-gastos-do-governo-lula-com-viagens-batem-recorde-historico-pelo-3o-ano-consecutivo.md",
       "id": 2216
     },
@@ -1546,28 +1528,19 @@
         "sigilo"
       ],
       "descricao": "\"TCU aponta que mais de 99% das despesas do cartão corporativo do governo Lula são sigilosas. Total acumulado: R$ 1,437 bilhão desde 2023, com pagamentos a iFood e materiais de construção.\"",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
+      "relevancia": "alta",
+      "impacto_diplomatico": "baixo",
+      "tipo_escandalo": "gastos",
       "fontes": [
         "https://bpmoney.com.br/politica/governo-lula-gasta-r-423-bi-em-cartao-corporativo/"
       ],
-      "pessoas_envolvidas": [
-        "ID",
-        "Categoria",
-        "Relevância",
-        "Impacto Diplomático",
-        "Tipo de Escândalo",
-        "País",
-        "Valor Envolvido",
-        "Prioridade"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "TCU"
       ],
       "pais": "Brasil",
-      "valor_envolvido": "R$ 1,437 bi",
-      "prioridade": 2,
+      "valor_envolvido": "R$ 1,437 bilhão",
+      "prioridade": 4,
       "fonte_arquivo": "_posts/extravagancia/2026-02-22-governo-lula-acumula-r-1.md",
       "id": 2217
     },
@@ -2838,10 +2811,7 @@
         "https://www.yahoo.com/news/brazil-rejects-us-request-classify-212732152.html",
         "https://www.riotimesonline.com/brazil-scrambles-to-block-u-s-terror-label-for-its-gangs/"
       ],
-      "pessoas_envolvidas": [
-        "113 brasileiros",
-        "18 brasileiros"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
@@ -2922,27 +2892,18 @@
         "relevancia-alta"
       ],
       "descricao": "\"USTR inclui Brasil em lista de 60 países investigados por trabalho forçado em exportações, segunda investigação da Seção 301 contra o Brasil em menos de um ano. Audiências marcadas para 28/04/2026.\"",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
+      "relevancia": "alta",
+      "impacto_diplomatico": "alto",
+      "tipo_escandalo": "diplomatico",
       "fontes": [
         "https://francesnews.com.br/post/2026/03/26/17611-brasil-entra-na-mira-dos-eua-pais-e-investigado-por-suposta-pratica-de-trabalho-forcado-em-nova-rodada-da-secao-301",
         "https://jornaldebrasilia.com.br/noticias/mundo/eua-incluem-brasil-em-lista-de-paises-investigados-por-uso-de-trabalho-forcado/"
       ],
-      "pessoas_envolvidas": [
-        "ID",
-        "Categoria",
-        "Relevância",
-        "Impacto Diplomático",
-        "Tipo de Escândalo",
-        "País",
-        "Valor Envolvido",
-        "Prioridade"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
-      "prioridade": 2,
+      "prioridade": 1,
       "fonte_arquivo": "_posts/crise-diplomatica/2026-03-12-eua-abrem-2a-investigacao-secao-301-contra-brasil-por-uso-de-trabalho.md",
       "id": 2223
     },
@@ -3008,8 +2969,7 @@
       ],
       "pessoas_envolvidas": [
         "Alexandre de Moraes",
-        "Claudionor Barros Leitão (DPU)",
-        "5 testemunhas da PGR"
+        "Claudionor Barros Leitão (DPU)"
       ],
       "instituicoes_envolvidas": [
         "PGR"
@@ -3438,25 +3398,16 @@
       ],
       "descricao": "\"Em 85 dias de 2026, governo Lula já gasta R$ 233,1 mi em viagens — valor que dobrou entre 9 e 27 de março. Ministério da Justiça lidera com R$ 61,7 mi.\"",
       "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
+      "impacto_diplomatico": "baixo",
+      "tipo_escandalo": "gastos",
       "fontes": [
         "https://www.blogdobgpb.com.br/2026/03/31/gastos-disparam-e-governo-lula-torra-r-107-milhoes-em-viagens-em-apenas-18-dias/"
       ],
-      "pessoas_envolvidas": [
-        "ID",
-        "Categoria",
-        "Relevância",
-        "Impacto Diplomático",
-        "Tipo de Escândalo",
-        "País",
-        "Valor Envolvido",
-        "Prioridade"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [],
       "pais": "Brasil",
-      "valor_envolvido": "R$ 233 milhões",
-      "prioridade": 2,
+      "valor_envolvido": "R$ 233,1 milhões",
+      "prioridade": 5,
       "fonte_arquivo": "_posts/extravagancia/2026-03-27-governo-dispara-r-233-milhoes-em-viagens-em-apenas-85-dias-de-2026.md",
       "id": 2225
     },
@@ -3740,28 +3691,19 @@
         "relevancia-alta"
       ],
       "descricao": "\"Banco Central revela déficit recorde de R$ 4,16 bilhões nas estatais federais no 1º bimestre de 2026, pior resultado da série histórica iniciada em 2002.\"",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
+      "relevancia": "alta",
+      "impacto_diplomatico": "medio",
+      "tipo_escandalo": "gastos",
       "fontes": [
         "https://www.blogdobgpb.com.br/2026/03/31/estatais-federais-tem-rombo-recorde-de-r-41-bilhoes-no-pior-1o-bimestre-da-historia/"
       ],
-      "pessoas_envolvidas": [
-        "ID",
-        "Categoria",
-        "Relevância",
-        "Impacto Diplomático",
-        "Tipo de Escândalo",
-        "País",
-        "Valor Envolvido",
-        "Prioridade"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "Banco Central"
       ],
       "pais": "Brasil",
       "valor_envolvido": "R$ 4,16 bilhões",
-      "prioridade": 2,
+      "prioridade": 3,
       "fonte_arquivo": "_posts/escandalos/2026-03-31-estatais-federais-registram-rombo-recorde-de-r-4.md",
       "id": 2227
     },
@@ -6273,36 +6215,6 @@
       "analise": "ev-inference: P11 sem capital chinês no núcleo — a celulose de MS é de grupos não chineses, mas o comprador final é a China e agora até o arame do fardo é chinês. A dependência não exige propriedade."
     },
     {
-      "titulo": "Senador Flávio Bolsonaro visita Trump na Casa Branca e pede formalmente designação de PCC e CV",
-      "data_evento": "2026-05-01",
-      "data_iso": "2026-05-01T00:00:00.000Z",
-      "categoria": "crise-diplomatica",
-      "tags": [
-        "crise-diplomatica",
-        "bolsonaro",
-        "pcc",
-        "trump",
-        "faccoes-criminosas",
-        "lawfare"
-      ],
-      "descricao": "Flávio Bolsonaro visitou Trump na Casa Branca e pediu 'enfaticamente' a designação do PCC e CV como FTOs. A designação formal ocorreu menos de 60 dias depois. Correlação temporal documentada — causalidade direta é ev-inference.",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.breitbart.com/latin-america/2026/05/28/exclusive-u-s-state-department-to-designate-brazils-top-criminal-gangs-as-terrorist-groups/"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "Senado"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts/crise-diplomatica/2026-05-01-flavio-bolsonaro-visita-trump-na-casa-branca-e-pede-designacao-de-pcc-e-cv.md",
-      "id": 2228
-    },
-    {
       "titulo": "Partido Novo protocola representação na PGR contra Andrei Rodrigues",
       "data_evento": "2026-05-04",
       "data_iso": "2026-05-04T12:00:00.000Z",
@@ -6440,7 +6352,7 @@
       "valor_envolvido": "N/A",
       "prioridade": 2,
       "fonte_arquivo": "_posts/lawfare/2026-05-05-timeline-1482-conselho-de-etica-da-camara-vota-pela-suspensao.md",
-      "id": 2229
+      "id": 2228
     },
     {
       "titulo": "Duplo padrão — ocupações do plenário da Câmara: oposição punida em 2026; esquerda impune em 2016",
@@ -6470,9 +6382,7 @@
         "https://www.poder360.com.br/brasil/como-vota-deputado-relembre-sessao-de-abertura-do-impeachment-de-dilma/",
         "https://agenciabrasil.ebc.com.br/politica/noticia/2016-04/psol-referindo-se-cunha-processo-de-impeachment-comandado-por-reu-e"
       ],
-      "pessoas_envolvidas": [
-        "Ref ID:"
-      ],
+      "pessoas_envolvidas": [],
       "instituicoes_envolvidas": [
         "STF",
         "Câmara"
@@ -6481,7 +6391,7 @@
       "valor_envolvido": "N/A",
       "prioridade": 2,
       "fonte_arquivo": "_posts/lawfare/2026-05-05-timeline-1483-duplo-padrao-ocupacoes-do-plenario.md",
-      "id": 2230
+      "id": 2229
     },
     {
       "titulo": "Congressistas dos EUA alertam Rubio sobre designação de FTOs como interferência eleitoral no Brasil",
@@ -7781,38 +7691,7 @@
       "valor_envolvido": "N/A",
       "prioridade": 2,
       "fonte_arquivo": "_posts/crise-diplomatica/2026-05-28-departamento-de-estado-designa-pcc-e-cv-como-sdgt-com-efeito-imediato.md",
-      "id": 2231
-    },
-    {
-      "titulo": "FTO entra em vigor — publicação no Federal Register criminaliza suporte material a PCC e CV",
-      "data_evento": "2026-05-28",
-      "data_iso": "2026-05-28T00:00:00.000Z",
-      "categoria": "crise-diplomatica",
-      "tags": [
-        "crise-diplomatica",
-        "pcc",
-        "crime-organizado",
-        "sancoes",
-        "faccoes-criminosas",
-        "bancos",
-        "lavagem-de-dinheiro"
-      ],
-      "descricao": "A partir de 05/06/2026, fornecer qualquer suporte material a PCC ou CV é crime federal nos EUA. Inclui serviços financeiros via bancos correspondentes, fintechs com exposição ao dólar e serviços jurídicos.",
-      "relevancia": "media",
-      "impacto_diplomatico": "N/A",
-      "tipo_escandalo": "N/A",
-      "fontes": [
-        "https://www.state.gov/releases/office-of-the-spokesperson/2026/05/terrorist-designation-of-comando-vermelho-and-primeiro-comando-da-capital/"
-      ],
-      "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "Banco Central"
-      ],
-      "pais": "Brasil",
-      "valor_envolvido": "N/A",
-      "prioridade": 2,
-      "fonte_arquivo": "_posts/crise-diplomatica/2026-06-05-fto-entra-em-vigor-publicacao-no-federal-register-criminaliza-suporte-material-a-pcc-e-cv.md",
-      "id": 2232
+      "id": 2230
     },
     {
       "titulo": "Ministro Luiz Fux (STF) nega pedido da Mesa Diretora da Alerj para que Douglas Ruas assuma interinamente o governo do Rio de Janeiro",
@@ -8119,6 +7998,37 @@
       "prioridade": 1,
       "fonte_arquivo": "_posts\\justica\\2026-06-03-corregedor-nacional-mauro-campbell-arquiva-sumariamente-a-apuracao-sobre-o-desembargador-f.md",
       "id": 2110
+    },
+    {
+      "titulo": "FTO entra em vigor — publicação no Federal Register criminaliza suporte material a PCC e CV",
+      "data_evento": "2026-06-05",
+      "data_iso": "2026-06-05T00:00:00.000Z",
+      "categoria": "crise-diplomatica",
+      "tags": [
+        "crise-diplomatica",
+        "pcc",
+        "crime-organizado",
+        "sancoes",
+        "faccoes-criminosas",
+        "bancos",
+        "lavagem-de-dinheiro"
+      ],
+      "descricao": "A partir de 05/06/2026, fornecer qualquer suporte material a PCC ou CV é crime federal nos EUA. Inclui serviços financeiros via bancos correspondentes, fintechs com exposição ao dólar e serviços jurídicos.",
+      "relevancia": "media",
+      "impacto_diplomatico": "N/A",
+      "tipo_escandalo": "N/A",
+      "fontes": [
+        "https://www.state.gov/releases/office-of-the-spokesperson/2026/05/terrorist-designation-of-comando-vermelho-and-primeiro-comando-da-capital/"
+      ],
+      "pessoas_envolvidas": [],
+      "instituicoes_envolvidas": [
+        "Banco Central"
+      ],
+      "pais": "Brasil",
+      "valor_envolvido": "N/A",
+      "prioridade": 2,
+      "fonte_arquivo": "_posts/crise-diplomatica/2026-06-05-fto-entra-em-vigor-publicacao-no-federal-register-criminaliza-suporte-material-a-pcc-e-cv.md",
+      "id": 2231
     },
     {
       "titulo": "Operação Infiltrados — MPSP/GAECO prende chefe da DISE Campinas e ex-estagiário do MP por suspeita de colaboração com o PCC",

@@ -3,7 +3,7 @@
   "data_extração": "2026-12-21",
   "periodo": "1979-07-01 a 2026-12-17",
   "fonte_original": "lawfare-timeline/_data/lawfare.json",
-  "nota": "Sync do lawfare-timeline em 2026-12-21: +55 fichas, 35 atualizadas, 0 redirecionadas, 3 removidas.",
+  "nota": "Sync do lawfare-timeline em 2026-12-21: +54 fichas, 35 atualizadas, 0 redirecionadas, 3 removidas.",
   "ano": 2018,
   "assuntos": [
     {
@@ -684,9 +684,7 @@
         "https://oglobo.globo.com/brasil/maioria-dos-habeas-corpus-concedidos-pelo-stf-entre-2018-2019-foi-por-prisoes-mal-fundamentadas-diz-pesquisa-25197166"
       ],
       "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
+      "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,
@@ -906,9 +904,7 @@
         "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=398028&ori=1"
       ],
       "pessoas_envolvidas": [],
-      "instituicoes_envolvidas": [
-        "STF"
-      ],
+      "instituicoes_envolvidas": [],
       "pais": "Brasil",
       "valor_envolvido": "N/A",
       "prioridade": 2,

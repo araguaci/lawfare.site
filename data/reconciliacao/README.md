@@ -21,7 +21,7 @@ Colunas da tabela: `url_antiga`, `secao`, `classe`, `acao`, `destino`
 `destino_provisorio` (endereço que existe hoje, usado até a página final ser
 criada), `id`, `arquivo`, `titulo`, `data` e `nota`.
 
-## De onde vem a diferença entre 2.246 posts e 2.057 fichas
+## De onde vem a diferença entre 2.246 posts e 2.056 fichas
 
 O sitemap publicado do legado tem 2.232 URLs em `/posts/` e 3 posts com
 permalink em `/timeline/{id}/`. Há ainda 11 posts no repositório que entraram
@@ -29,9 +29,9 @@ depois do último deploy. São 2.246 ao todo:
 
 | Classe | Posts | Destino |
 |---|---:|---|
-| `ficha` | 1.969 | `/evento/{id}`, casado pelo arquivo de origem da ficha |
+| `ficha` | 1.968 | `/evento/{id}`, casado pelo arquivo de origem da ficha |
 | `copia-de-ficha` | 49 | Ficha com o mesmo título e data, que veio de outro arquivo |
-| `duplicata` | 14 | Ficha canônica, conforme `src/data/redirects.json` ou o registro de importação |
+| `duplicata` | 15 | Ficha canônica, conforme `src/data/redirects.json` ou o registro de importação |
 | `pagina-especial-estudo` | 147 | Estudos e painéis (códigos T), viram `/estudos/{slug}/` |
 | `pagina-especial-dragao-onca` | 24 | Capítulos da série, viram `/dragao-onca/{slug}/` |
 | `pagina-especial-dossie` | 1 | Página própria |
@@ -47,12 +47,12 @@ O timeline decidiu cada post com `scripts/importar_posts_sem_id.py`. O registro
 fica em `_data/classificacao-padroes/importacao-posts-sem-id-2026-12-21.json`,
 e a reconciliação o lê:
 
-- **53 importados** como #2180–#2232 e trazidos pelo sync. Entraram sem padrão,
+- **52 importados** como #2180–#2231 e trazidos pelo sync. Entraram sem padrão,
   dimensão e gravidade, porque os códigos dos posts vinham do glossário antigo.
 - **20 estudos** (códigos T, dossiês por ministro, análises na raiz de `_posts`)
   vão para `/estudos/{slug}/`.
-- **4 duplicatas** de fichas que já existem: Escudo das Américas (#2063), IPC
-  (#1098), e dois posts cujo id no corpus é uma duplicata já redirecionada
+- **5 duplicatas** de fichas que já existem: Escudo das Américas (#2063), IPC
+  (#1098), visita de Flávio Bolsonaro a Trump (#1573), e dois posts cujo id no corpus é uma duplicata já redirecionada
   (rota de Corumbá → #1492, busca contra a fonte de jornalista → #1849).
 - **30 pendentes de fonte**: governo 13, stf 5, operacoes 5, decano 4, lawfare 2
   e crise-diplomatica 1. Dezoito vêm de lotes com citação sem link e doze só
