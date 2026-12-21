@@ -29,10 +29,12 @@ const tags = (evento.tags as string[]).slice(0, 3).filter((t) => t && t !== 'N/A
     {isAlta && <b>● Alta</b>}
   </header>
   <div>
-    <p>
-      {mostrarCategoria && <a href={`/categoria/${evento.categoria}/1`}>{categoriaLabel(evento.categoria)}</a>}
-      {tags.map((tag) => <span title={rotulo(tag)}>{tag}</span>)}
-    </p>
+    {(mostrarCategoria || tags.length > 0) && (
+      <p>
+        {mostrarCategoria && <a href={`/categoria/${evento.categoria}/1`}>{categoriaLabel(evento.categoria)}</a>}
+        {tags.map((tag) => <span title={rotulo(tag)}>{tag}</span>)}
+      </p>
+    )}
     <h2><a href={`/evento/${evento.id}`}>{evento.titulo}</a></h2>
     {excerpt && <p>{excerpt}</p>}
     <footer>
